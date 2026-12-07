@@ -1,0 +1,182 @@
+{
+  "id": "ISO-ANNOT-LINE-AP-PRECEDENCE-01",
+  "stage": "Qualified; see measured qualification-receipt.json. Frozen original pre-capture plan retained separately.",
+  "license": "MIT",
+  "iso": "ISO 32000-1:2008 12.5.6.7 Table 175 BS/L; 12.5.5",
+  "canonicalPlannedPath": "tests/testdata/pdf-original-v2/12-Interactive-Features/12.05-Annotations/12.05.06.07-Line/annotation-line-ap-precedence",
+  "pdfFile": "../../../tests/testdata/pdf-original-v2/12-Interactive-Features/12.05-Annotations/12.05.06.07-Line/annotation-line-ap-precedence/original.pdf",
+  "pdfBytes": 1401,
+  "pdfSha256": "d3c5b78013c281f60737db2611b518621bfa88a646340ad2687175c4f072a5e9",
+  "oracleFile": "../../../tests/testdata/pdf-original-v2/12-Interactive-Features/12.05-Annotations/12.05.06.07-Line/annotation-line-ap-precedence/oracle.json",
+  "oracleSha256": "219426716d40a0998ddd734d45f2bfd22c468e32be2122552d1b9df31ca7b9d6",
+  "sourceFile": "../../../tests/OneImage.Pdf.Tests/AnnotationLineAppearancePrecedenceTests.cs",
+  "sourceSha256": "a97a4c5e3c8cf91e94f61fa446154a860362bc69834baf447e2a863c747ece88",
+  "authorFile": "author.py",
+  "authorSha256": "e28cad84b7c96ca7716505d3d4e07116f8e96c173ba480c32e555ce0abdbf2be",
+  "modelCheckerFile": "check-models.py",
+  "modelCheckerSha256": "fa0dd3e63ec84745e40b46a509a087c9a6f2880b49af76e505692d903a6d0fd2",
+  "dpis": [
+    72,
+    144
+  ],
+  "sizes": {
+    "72": [
+      320,
+      160
+    ],
+    "144": [
+      640,
+      320
+    ]
+  },
+  "referenceVersions": {
+    "pdfium": "153.0.7999.0",
+    "pypdfium2": "5.13.0",
+    "pdfjs": "6.5.438",
+    "pdfjsBuild": "0a4153349",
+    "canvas": "1.1.1",
+    "node": "24.22.3",
+    "mupdf": "1.26.11",
+    "pymupdf": "1.26.6"
+  },
+  "settings": {
+    "page": 0,
+    "pageBox": "CropBox",
+    "annotations": "view",
+    "intent": "display",
+    "generateAppearances": false,
+    "background": [
+      255,
+      255,
+      255,
+      255
+    ],
+    "scale": "dpi/72",
+    "rotation": 0
+  },
+  "productPins": {
+    "main": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+    "OneImage": "27da9db1ace8d5bdfd7467e4117d8b7e29755178f7e66c85e144a2218a1115a5",
+    "OneImagePdf": "861cffeeee8bdf0e41840a54127db63fd644d563adbfda1a7efcb8ac06204d63",
+    "bundledOnePdf": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce"
+  },
+  "sourceAudit": [
+    {
+      "pin": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "path": "tests/OneImage.Pdf.Tests/SpecTruth/StructureTests.cs",
+      "key": "annotationNextAudit2",
+      "scope": "Named AS states, normalized Rect and F0/F4 View/Print; no Line /L or /BS competing with AP.",
+      "gitBlob": "4358860e445cf8243fb6ea73543526075f7bf70d",
+      "sha256": "1005d99e4199c7727f6b0164a3959cc61535e4082d0b62bc07076d7a9f113a91",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12/tests/OneImage.Pdf.Tests/SpecTruth/StructureTests.cs"
+    },
+    {
+      "pin": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "path": "tests/OneImage.Pdf.Tests/FormTests.cs",
+      "key": "annotationLineMain0",
+      "scope": "Generated Widget field appearances and annotations-off; no ordinary Line AP precedence.",
+      "gitBlob": "8793caf94892479a4450147dabebb705d586de21",
+      "sha256": "291c6b503725dc2045c3d08d4ac5a8ec83b3d2d784e9b506fe806be9295c5e5b",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12/tests/OneImage.Pdf.Tests/FormTests.cs"
+    },
+    {
+      "pin": "fc96ef968267bbdbcffc4d2ab638c4d20264ebdc",
+      "path": "tools/mit-pdf-corpus/generate.py",
+      "key": "renderNext_generator13",
+      "scope": "Square AP Hidden/visible and button state; no competing Line /L or /BS.",
+      "gitBlob": "2bec22ea083ea4eb6a54f64335e581bf1f3b813f",
+      "sha256": "08d35a4dcfb8de6904a28b27acf39161236f4d29eaf72b489ea003c226919551",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/fc96ef968267bbdbcffc4d2ab638c4d20264ebdc/tools/mit-pdf-corpus/generate.py"
+    },
+    {
+      "pin": "e43ea392966d5117aff924fd3208f9e06feafc13",
+      "path": "tests/OneImage.Pdf.Tests/FreeTextAppearancePrecedenceTests.cs",
+      "key": "renderNext_freeText",
+      "scope": "FreeText AP over DA colors; distinct subtype and overridden entries.",
+      "gitBlob": "7a89f43c70029391927e81b9401f931b04b020f4",
+      "sha256": "4e8fe025667eebdd65c85ae8a1849024ca26c21368dd6c40265e82ebefc2ac44",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/e43ea392966d5117aff924fd3208f9e06feafc13/tests/OneImage.Pdf.Tests/FreeTextAppearancePrecedenceTests.cs"
+    },
+    {
+      "pin": "e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd",
+      "path": "tools/pdf-original-corpus-v2/geometry/generate.py",
+      "key": "annotationLineAudit0",
+      "scope": "Page geometry/path clip cases, not competing Line appearance.",
+      "gitBlob": "dcdac41134ed99d4496132ff8128689e6242b30b",
+      "sha256": "b03df26f1accc273aee45c5eb9d8b65deff9d63969203d22db189f0781bb46cb",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd/tools/pdf-original-corpus-v2/geometry/generate.py"
+    }
+  ],
+  "previousDraft107": {
+    "head": "3e2072e392a597437d6fff4a0774aa68273e95e7",
+    "scope": "Flags and N versus R/D under Stamp; not Line L/BS; unchanged"
+  },
+  "noveltyScope": "No exact competing Line L/BS witness in the inspected pinned assertions. No absence claim about unavailable historical records; no upstream equivalence or tested coverage credit.",
+  "analyticExecution": {
+    "runtime": "tool-host JavaScript; not a PDF adapter or managed product",
+    "sha256Calibration": "empty, abc and exact previously verified 17647-byte C# test hash",
+    "originalObjects": 7,
+    "streams": 2,
+    "xrefOffsetsVerified": true,
+    "regions": 42,
+    "models": {
+      "72": {
+        "literal": {
+          "visits": 1728,
+          "wrong": 0
+        },
+        "rebuild-L-and-BS": {
+          "visits": 1728,
+          "wrong": 240
+        },
+        "rebuild-L-default-width": {
+          "visits": 1728,
+          "wrong": 112
+        },
+        "omit-horizontal-AP": {
+          "visits": 1728,
+          "wrong": 56
+        },
+        "omit-vertical-AP": {
+          "visits": 1728,
+          "wrong": 56
+        },
+        "omit-both-APs": {
+          "visits": 1728,
+          "wrong": 112
+        }
+      },
+      "144": {
+        "literal": {
+          "visits": 6912,
+          "wrong": 0
+        },
+        "rebuild-L-and-BS": {
+          "visits": 6912,
+          "wrong": 960
+        },
+        "rebuild-L-default-width": {
+          "visits": 6912,
+          "wrong": 544
+        },
+        "omit-horizontal-AP": {
+          "visits": 6912,
+          "wrong": 224
+        },
+        "omit-vertical-AP": {
+          "visits": 6912,
+          "wrong": 224
+        },
+        "omit-both-APs": {
+          "visits": 6912,
+          "wrong": 448
+        }
+      }
+    }
+  },
+  "referenceCaptures": 0,
+  "productRowsExecuted": 0,
+  "expectedPngs": 0,
+  "githubWritesThisBatch": 0,
+  "blocker": "Managed cloud execution environment unavailable. Do not substitute global older PDF.js/Canvas or rerender a prior hold."
+}

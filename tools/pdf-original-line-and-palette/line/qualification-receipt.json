@@ -1,0 +1,92 @@
+{
+  "sourceSha256": "a97a4c5e3c8cf91e94f61fa446154a860362bc69834baf447e2a863c747ece88",
+  "pdfSha256": "d3c5b78013c281f60737db2611b518621bfa88a646340ad2687175c4f072a5e9",
+  "oracleSha256": "219426716d40a0998ddd734d45f2bfd22c468e32be2122552d1b9df31ca7b9d6",
+  "referenceCaptures": 6,
+  "referenceDeclaredInteriorsAgree": true,
+  "referenceProbeVisits": 25920,
+  "productDistinctRows": 2,
+  "productActualExecutions": 2,
+  "productSummary": {
+    "$type": "test-assembly-finished",
+    "AssemblyUniqueID": "19bf634922b2eb0e58ed46c5792684cbaf2c4e4c9ee00709f7191d0551ef0ed6",
+    "ExecutionTime": 0.368,
+    "FinishTime": "2026-12-07T20:01:26.7872660+00:00",
+    "TestsFailed": 0,
+    "TestsNotRun": 0,
+    "TestsSkipped": 0,
+    "TestsTotal": 2
+  },
+  "passedUniqueIds": [
+    "3ab2da04c53432cdb152810f26f947d97c6fb7b20cc27d551dcf8f55da069bdc",
+    "a9c6d419d806309d610b134742fb380f16e620cb6269019513216e4079123147"
+  ],
+  "loadedRuntime": [
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OneImage",
+      "path": "/tmp/oneimage-line-ap-a2cpjq9h/product/OneImage.dll",
+      "sha256": "27da9db1ace8d5bdfd7467e4117d8b7e29755178f7e66c85e144a2218a1115a5",
+      "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OneImage.Pdf",
+      "path": "/tmp/oneimage-line-ap-a2cpjq9h/product/OneImage.Pdf.dll",
+      "sha256": "861cffeeee8bdf0e41840a54127db63fd644d563adbfda1a7efcb8ac06204d63",
+      "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OnePdf",
+      "path": "/tmp/oneimage-line-ap-a2cpjq9h/product/OnePdf.dll",
+      "sha256": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce",
+      "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OnePdf.Fonts",
+      "path": "/tmp/oneimage-line-ap-a2cpjq9h/product/OnePdf.Fonts.dll",
+      "sha256": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17",
+      "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "framework": ".NET 10.0.14"
+    }
+  ],
+  "productFrames": [
+    {
+      "dpi": 72,
+      "width": 320,
+      "height": 160,
+      "visits": 1728,
+      "wrong": 0,
+      "rawSha256": "5b4e99a05c3cc57391ea5b47d74a08d309ed1de5f28b26e296913f7d0aecaeb1",
+      "pngSha256": "a993b2b8a5457b518e4ffba7aa370ee3c7e5d312a09f62ec8f646f608c8092d3"
+    },
+    {
+      "dpi": 144,
+      "width": 640,
+      "height": 320,
+      "visits": 6912,
+      "wrong": 0,
+      "rawSha256": "c0fe2cdda6837751f13037d8747840fdee61b20dfc3bcfe07a0af01fb0707717",
+      "pngSha256": "2a2852807330cebaea068abc41b47caceac59aa77bd093568efd29a4ee03a47e"
+    }
+  ],
+  "analyzers": {
+    "Microsoft.CodeAnalysis.CSharp.NetAnalyzers.dll": "8237bee387127c2666b4eee7841f0501f3f7543855fb2eab36ce65952316c774",
+    "Microsoft.CodeAnalysis.NetAnalyzers.dll": "584d6dd702c0cd6cb224a534a35d1b75514d25297e22e54f077c12cd692a7611",
+    "System.Text.Json.SourceGeneration.dll": "b43a11e2c5c5a8f09d53430387089c84a37442431ebbec5a63e381ce05ee7c27",
+    "System.Text.RegularExpressions.Generator.dll": "fd3e72f57400296a842685b28f40b700a86b5fd98dde56b4a6cb2e351b3f3858",
+    "xunit.analyzers.dll": "866342de0fb9304d29a168912a5eba2682e572276b5248b694fdf04a4388c0b1"
+  },
+  "compilerDiagnostics": {
+    "errors": 0,
+    "warnings": 0,
+    "bannerOnly": true
+  },
+  "normalProjectCI": "Not run; existing separate full project build hold remains.",
+  "scope": "Original ordinary MIT Line AP over L/BS; no upstream parity; no current OnePDF-fork semantic extraction result"
+}

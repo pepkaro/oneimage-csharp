@@ -1,0 +1,28 @@
+[
+  {
+    "name": "discovery",
+    "command": [
+      "/tmp/oneimage-line-ap-a2cpjq9h/dotnet/dotnet",
+      "/tmp/oneimage-line-ap-a2cpjq9h/palette/product/OneImage.Pdf.Tests.dll",
+      "-list",
+      "full/json",
+      "-preEnumerateTheories",
+      "-noLogo",
+      "-noColor"
+    ],
+    "exitCode": 0
+  },
+  {
+    "name": "execution",
+    "command": [
+      "/tmp/oneimage-line-ap-a2cpjq9h/dotnet/dotnet",
+      "/tmp/oneimage-line-ap-a2cpjq9h/palette/product/OneImage.Pdf.Tests.dll",
+      "-preEnumerateTheories",
+      "-automated",
+      "async",
+      "-noLogo",
+      "-noColor"
+    ],
+    "exitCode": 0
+  }
+]
