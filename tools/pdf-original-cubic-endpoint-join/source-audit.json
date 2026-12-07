@@ -1,0 +1,52 @@
+{
+  "clause": "ISO 32000-1:2008 8.5.2.2; 8.5.3.2; 8.4.3.4 Table 55",
+  "normativeUrls": [
+    "https://hellowac.github.io/pdf-std-zh-cn/iso32000/c8/s5/",
+    "https://hellowac.github.io/pdf-std-zh-cn/iso32000/c8/s4/"
+  ],
+  "obligation": "The outgoing tangent of a cubic at P3 is 3(P3-P2). A connected straight segment's configured join extends these stroke edges, not the chord P3-P0.",
+  "scope": "Source-scoped ordinary visual assertion. No exact upstream equivalence or claim of absence in inaccessible historical archives.",
+  "sources": [
+    {
+      "repo": "pepkaro/oneimage-csharp",
+      "pin": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "path": "tests/OneImage.Pdf.Tests/SpecTruth/StrokeTests.cs",
+      "blob": "1e847f6bd7c18eabf10a73ae886e765e893d2718",
+      "finding": "MiterJoinFillsTheCorner, BevelJoinCutsTheCorner and the other join tests use straight segments. No cubic-to-line endpoint-tangent join witness.",
+      "sha256": "58cb3cb1983c70596076c5377509fc03169acda6bb97ea7b01d8d0727820b964"
+    },
+    {
+      "repo": "pepkaro/oneimage-csharp",
+      "pin": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "path": "tests/OneImage.Tests/Drawing/StrokeTests.cs",
+      "blob": "6943bc3dcabd4d6380ee6e10d84fc5f70b30551e",
+      "finding": "CurvesStayOnTheirCenterLine lines222-231 asserts circle cardinal/interior samples. It does not assert a cubic-to-straight join. Only ordinary relevant assertions audited; unrelated excluded tests were not pursued.",
+      "sha256": "3ca38ae8a8ae0f64753f6d8ec700393442d1690775c7595e178a95ae620bf067"
+    },
+    {
+      "repo": "pepkaro/oneimage-csharp",
+      "pin": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "path": "tests/OneImage.Tests/Drawing/StrokeImageSharpTests.cs",
+      "blob": "449f78af69248adc15f7db79d00a3a12c15bb5b9",
+      "finding": "Curves lines157-163 compares one isolated cubic with ImageSharp, without a following straight segment. No chord-versus-endpoint-tangent interior assertion.",
+      "sha256": "f4a44ea115f3241d1168612d2cc4288f7bb432a48fe6923ca956e89258a800c3"
+    },
+    {
+      "repo": "pepkaro/oneimage-csharp",
+      "pin": "e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd",
+      "path": "tools/pdf-original-corpus-v2/joins/generate.py",
+      "blob": "a75106e4485d0583ab067cfc9b14c7766547c3b9",
+      "finding": "Three published original join fixtures use the straight polyline (30,30)\u2192(70,30)\u2192(70,70).",
+      "sha256": "ff9ffcce6eb16a5ca7276150d068a6ae70de7193124c92ea1cbfa2828d54eb52"
+    },
+    {
+      "repo": "pepkaro/oneimage-csharp",
+      "pin": "e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd",
+      "path": "tools/pdf-original-corpus-v2/cases.json",
+      "blob": "a9a09eee2bb2ce8d9184cc6e5e3f9003d6f85811",
+      "finding": "Related documented assertions are ordinary straight miter, round and bevel joins. No documented cubic endpoint-tangent join assertion.",
+      "sha256": "829a5a678990516c22d48fe2374fcdf93395b6c3f2819183eb73538ffa0f4074",
+      "sha256Provenance": "Reused exact previously verified hash for unchanged Git blob a9a09eee2bb2ce8d9184cc6e5e3f9003d6f85811, also recorded in draft109 source audit."
+    }
+  ]
+}

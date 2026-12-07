@@ -1,0 +1,52 @@
+{
+  "files": {
+    "author.py": {
+      "bytes": 4820,
+      "sha256": "b472f66fdd910c11ef223b47a1c1f24346731b8b119efc7805c4ce4858ba7936"
+    },
+    "original.pdf": {
+      "bytes": 824,
+      "sha256": "5db3fd231442bc1640e6132cf29a83dadbd308b81cf37f606129cd6470e05369"
+    },
+    "oracle.json": {
+      "bytes": 9219,
+      "sha256": "c1010b662ad6fe1337d9596f1bc36ddd6670f1231a0803379a16ae56cce41cfe"
+    },
+    "manifest.json": {
+      "bytes": 237,
+      "sha256": "d9b6359ade9aaf50a68c1056c87f32fa359ee771e32f799bbe2e16cde7f9540b"
+    }
+  },
+  "modelChecks": {
+    "72": {
+      "literal": {
+        "visits": 1036,
+        "wrong": 0
+      },
+      "chord-for-tangent": {
+        "visits": 1036,
+        "wrong": 4
+      },
+      "bevel-for-miter": {
+        "visits": 1036,
+        "wrong": 4
+      }
+    },
+    "144": {
+      "literal": {
+        "visits": 4144,
+        "wrong": 0
+      },
+      "chord-for-tangent": {
+        "visits": 4144,
+        "wrong": 16
+      },
+      "bevel-for-miter": {
+        "visits": 4144,
+        "wrong": 16
+      }
+    }
+  },
+  "referenceCaptures": 0,
+  "productExecutions": 0
+}
