@@ -1,0 +1,90 @@
+{
+  "id": "NORMAL-AP-MODE-01",
+  "stage": "Qualified original static display case(s); see measured receipt.",
+  "license": "MIT",
+  "cases": [
+    {
+      "id": "ISO-ANNOT-NORMAL-AP-MODE-01",
+      "pdfFile": "../../../tests/testdata/pdf-original-v2/12-Interactive-features/12.05-Annotations/12.05.05-Appearance-streams/annotation-normal-ap-mode/original.pdf",
+      "pdfBytes": 1788,
+      "pdfSha256": "5971f253e9344a4935ea9924cf341554470bee1fc3669d2e6219c8c42d52d7f8",
+      "oracleFile": "../../../tests/testdata/pdf-original-v2/12-Interactive-features/12.05-Annotations/12.05.05-Appearance-streams/annotation-normal-ap-mode/oracle.json",
+      "oracleSha256": "bdfac252cfe607c29896070850ad68484f17be55dcc60d16372f77fdf1ef9e2a",
+      "expectedSizes": {
+        "72": [
+          320,
+          128
+        ],
+        "144": [
+          640,
+          256
+        ]
+      }
+    }
+  ],
+  "engineVersions": {
+    "pdfium": "153.0.7999.0",
+    "pdfjs": "6.5.438",
+    "mupdf": "1.26.11"
+  },
+  "bindings": {
+    "pypdfium2": "5.13.0",
+    "pdfjsBuild": "0a4153349",
+    "Canvas": "1.1.1",
+    "Node": "24.22.3",
+    "PyMuPDF": "1.26.6"
+  },
+  "settings": {
+    "page": 0,
+    "dpis": [
+      72,
+      144
+    ],
+    "annotations": "view",
+    "intent": "display",
+    "pageBox": "CropBox",
+    "rotation": 0,
+    "userUnit": 1,
+    "background": [
+      255,
+      255,
+      255,
+      255
+    ],
+    "physicalScale": "dpi/72",
+    "generateAppearances": false
+  },
+  "testSource": "../../../tests/OneImage.Pdf.Tests/AnnotationNormalAppearanceModeTests.cs",
+  "testSha256": "1424f471c8c6e8e52b2a5695723728459ca2bef6c23120437b3ba415fcb43b83",
+  "productPin": {
+    "source": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+    "OneImage": "27da9db1ace8d5bdfd7467e4117d8b7e29755178f7e66c85e144a2218a1115a5",
+    "OneImagePdf": "861cffeeee8bdf0e41840a54127db63fd644d563adbfda1a7efcb8ac06204d63",
+    "bundledOnePdfVersion": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+    "OnePdf": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce",
+    "OnePdfFonts": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17",
+    "recovery": {
+      "libraryFileId": "libfile_fde3_f-5b12594564cc81918504e3cfe087037c_a29deb1549008191a2148bfaa7396d19",
+      "file": "oneimage-image-sample-layout-draft106-recovery.zip",
+      "bytes": 10941488,
+      "sha256": "13f5eefedee014bb66dfc6940ca6302e862874b4d0ae0f200ddfb9985d0213c3",
+      "scope": "Verified prior runtime/analyzers; not accessed or loaded in this offline turn. Validate every managed pin again before use."
+    }
+  },
+  "expectedReferenceCaptures": 6,
+  "expectedXunitRows": 2,
+  "qualificationGate": "All three references must pass unchanged literal interiors at bothDPIs, including visible AP positive controls, before product grading on a case. Any route inability or mismatch remains held; no majority output promotion.",
+  "counts": {
+    "referenceCaptures": 0,
+    "productExecutions": 0,
+    "passingFixtures": 0,
+    "upstreamEquivalenceCredit": 0
+  },
+  "receiptSchema": "captures.json with exactly6 unique id/dpi/engine rows; actual version,inputSha256,page0,annotations=view,intent=display,whiteRGBA,CropBox,dpi/72,png path and actual pngSha256. normalize-receipt.py converts the measured pinned-driver receipt, not proposed filenames.",
+  "adapterSha256": {
+    "references.py": "9f4aaab00cc894ac02432a77336f985f22675f10cd9f757da4a0c726f73c5bde",
+    "render-pdfjs.mjs": "ab1d2ec18697613b803b40bd1dbab096ae5173bbb748df6633ca9db4924d41f6",
+    "normalize-receipt.py": "78f507613ad5ae9c36f8b5fb0083ebcce8975040955da95f944420b04ad9f696",
+    "verify-captures.py": "357346748150af22ae620ec51c1d649cfaeb3baececbf7af8b257bc76180f88f"
+  }
+}

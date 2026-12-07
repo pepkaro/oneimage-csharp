@@ -1,0 +1,187 @@
+{
+  "runs": [
+    {
+      "run": ".",
+      "distinctRows": 4,
+      "executions": 4,
+      "passedUniqueIds": [
+        "b6776b4c44e7a51ee1b86c1e5f5da382aec527b00caa55ab002594f63e5b762c",
+        "b51a9b7945006dbee1c8f690f53043a7db6eb073ae6d96a7ccf75be55ca16046",
+        "ef6e1aa16f173eff42415b53c450b46dea484ac43e33759bc7a89de20caa218b",
+        "beb5b6de53cc58c3ce3634d50f89b2e04102003dc22a0e9b99ca17de0348624c"
+      ],
+      "summary": {
+        "$type": "test-assembly-finished",
+        "AssemblyUniqueID": "d02ae8bbc4f4a851351d5e7871d224bc869a07504139149f962769dbdcaacead",
+        "ExecutionTime": 0.336,
+        "FinishTime": "2026-12-07T19:27:47.5899671+00:00",
+        "TestsFailed": 0,
+        "TestsNotRun": 0,
+        "TestsSkipped": 0,
+        "TestsTotal": 4
+      },
+      "sourceSha256": "31dc900a67e36bad0670195b8d5ceb12996c005bd7916165a58fc783d08cd385"
+    },
+    {
+      "run": "appearance-modes",
+      "distinctRows": 2,
+      "executions": 2,
+      "passedUniqueIds": [
+        "f81276fce16f2f98a9a052b2052d7f6f1d745ec28a30ccce50066bbd6a4e088f",
+        "70e184cac0242bde6d944841ae08739d36ccbbfc503f53e7069718ca46e10cca"
+      ],
+      "summary": {
+        "$type": "test-assembly-finished",
+        "AssemblyUniqueID": "2257b470f015add7f138d48b797c225351f4c05188127f855e31e3577f229fd1",
+        "ExecutionTime": 0.274,
+        "FinishTime": "2026-12-07T19:34:12.6020243+00:00",
+        "TestsFailed": 0,
+        "TestsNotRun": 0,
+        "TestsSkipped": 0,
+        "TestsTotal": 2
+      },
+      "sourceSha256": "1424f471c8c6e8e52b2a5695723728459ca2bef6c23120437b3ba415fcb43b83"
+    }
+  ],
+  "distinctRows": 6,
+  "actualExecutions": 6,
+  "loadedRuntime": [
+    {
+      "run": ".",
+      "loaded": [
+        {
+          "kind": "loaded-runtime-pin",
+          "name": "OneImage",
+          "path": "/tmp/oneimage-annotation-flags-8fks2emk/product/OneImage.dll",
+          "sha256": "27da9db1ace8d5bdfd7467e4117d8b7e29755178f7e66c85e144a2218a1115a5",
+          "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+          "framework": ".NET 10.0.14"
+        },
+        {
+          "kind": "loaded-runtime-pin",
+          "name": "OneImage.Pdf",
+          "path": "/tmp/oneimage-annotation-flags-8fks2emk/product/OneImage.Pdf.dll",
+          "sha256": "861cffeeee8bdf0e41840a54127db63fd644d563adbfda1a7efcb8ac06204d63",
+          "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+          "framework": ".NET 10.0.14"
+        },
+        {
+          "kind": "loaded-runtime-pin",
+          "name": "OnePdf",
+          "path": "/tmp/oneimage-annotation-flags-8fks2emk/product/OnePdf.dll",
+          "sha256": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce",
+          "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+          "framework": ".NET 10.0.14"
+        },
+        {
+          "kind": "loaded-runtime-pin",
+          "name": "OnePdf.Fonts",
+          "path": "/tmp/oneimage-annotation-flags-8fks2emk/product/OnePdf.Fonts.dll",
+          "sha256": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17",
+          "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+          "framework": ".NET 10.0.14"
+        }
+      ]
+    },
+    {
+      "run": "appearance-modes",
+      "loaded": [
+        {
+          "kind": "loaded-runtime-pin",
+          "name": "OneImage",
+          "path": "/tmp/oneimage-annotation-flags-8fks2emk/appearance-modes/product/OneImage.dll",
+          "sha256": "27da9db1ace8d5bdfd7467e4117d8b7e29755178f7e66c85e144a2218a1115a5",
+          "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+          "framework": ".NET 10.0.14"
+        },
+        {
+          "kind": "loaded-runtime-pin",
+          "name": "OneImage.Pdf",
+          "path": "/tmp/oneimage-annotation-flags-8fks2emk/appearance-modes/product/OneImage.Pdf.dll",
+          "sha256": "861cffeeee8bdf0e41840a54127db63fd644d563adbfda1a7efcb8ac06204d63",
+          "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+          "framework": ".NET 10.0.14"
+        },
+        {
+          "kind": "loaded-runtime-pin",
+          "name": "OnePdf",
+          "path": "/tmp/oneimage-annotation-flags-8fks2emk/appearance-modes/product/OnePdf.dll",
+          "sha256": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce",
+          "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+          "framework": ".NET 10.0.14"
+        },
+        {
+          "kind": "loaded-runtime-pin",
+          "name": "OnePdf.Fonts",
+          "path": "/tmp/oneimage-annotation-flags-8fks2emk/appearance-modes/product/OnePdf.Fonts.dll",
+          "sha256": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17",
+          "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+          "framework": ".NET 10.0.14"
+        }
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "id": "ISO-ANNOT-NOVIEW-DISPLAY-01",
+      "dpi": 72,
+      "width": 224,
+      "height": 112,
+      "visits": 3972,
+      "wrong": 0,
+      "rgbaSha256": "df6c207fedfe115a9228ddd73b8431149a4e72b83184320afea52931103b2bfe",
+      "pngSha256": "f6fedf76209d0076109ca7d38ef61d53a5de1ade994ce96aebdae345a08d6b91"
+    },
+    {
+      "id": "ISO-ANNOT-NOVIEW-DISPLAY-01",
+      "dpi": 144,
+      "width": 448,
+      "height": 224,
+      "visits": 15888,
+      "wrong": 0,
+      "rgbaSha256": "0aad6eed0dc9ed8caeb3201e4fab02d3c61e9c2b69ab2f313ffa9e5afb8593f3",
+      "pngSha256": "b6e685352663b53cfb2517cf6d90e1de3917bf300bfa71e868e2b15c4ac4748d"
+    },
+    {
+      "id": "ISO-ANNOT-INTERACTION-FLAGS-PAINT-01",
+      "dpi": 72,
+      "width": 224,
+      "height": 112,
+      "visits": 4084,
+      "wrong": 0,
+      "rgbaSha256": "315a94e9e868da980594fc57f6644f6ef7545b950b6d388b82131bf409f14f64",
+      "pngSha256": "777db530472513919cee4ea9bcf50e17e40a7768f7d03ab2dd64f68e6cff795b"
+    },
+    {
+      "id": "ISO-ANNOT-INTERACTION-FLAGS-PAINT-01",
+      "dpi": 144,
+      "width": 448,
+      "height": 224,
+      "visits": 16336,
+      "wrong": 0,
+      "rgbaSha256": "7d59f5a92ac048f93ec6aa4d4978c80b1497e149beb920013435ceceeb0f9a37",
+      "pngSha256": "7469dce8c3cee832f84f3a75e345bc94c916676b336a1dcea5f12dbad167013c"
+    },
+    {
+      "id": "ISO-ANNOT-NORMAL-AP-MODE-01",
+      "dpi": 72,
+      "width": 320,
+      "height": 128,
+      "visits": 5508,
+      "wrong": 0,
+      "rgbaSha256": "4261ab5b1ae16d70cc876561d6b5ac3dbc29abc693b2acd798f76083475edfe7",
+      "pngSha256": "30d10365df4f8f439cb3f7cd5effe664cc325a4db0f6012b9551f3f74eabadc2"
+    },
+    {
+      "id": "ISO-ANNOT-NORMAL-AP-MODE-01",
+      "dpi": 144,
+      "width": 640,
+      "height": 256,
+      "visits": 22032,
+      "wrong": 0,
+      "rgbaSha256": "21518c5d4eb29e56ca13cd080649f545c488e395db4c64a43cc8b746af518035",
+      "pngSha256": "8ab8e794c95b0c91bc2d59e472b0a233b1ae21adb72a8df0e86ed32c4e3450b5"
+    }
+  ],
+  "scope": "Two separate focused assemblies/runs (4+2 rows), no combined normal-project CI claim."
+}

@@ -1,0 +1,108 @@
+{
+  "id": "STATIC-ANNOTATION-DISPLAY-FLAGS-01",
+  "stage": "Qualified original static display case(s); see measured receipt.",
+  "license": "MIT",
+  "cases": [
+    {
+      "id": "ISO-ANNOT-NOVIEW-DISPLAY-01",
+      "pdfFile": "../../tests/testdata/pdf-original-v2/12-Interactive-features/12.05-Annotations/12.05.03-Annotation-flags/annotation-noview-display/original.pdf",
+      "pdfBytes": 1435,
+      "pdfSha256": "e395a8e4145985b00ec106a126e77bdfa4d4b9cf1b475b136481be13b095c2ae",
+      "oracleFile": "../../tests/testdata/pdf-original-v2/12-Interactive-features/12.05-Annotations/12.05.03-Annotation-flags/annotation-noview-display/oracle.json",
+      "oracleSha256": "5a84410c9add93f0af5497d84e938d009a2300b822289eae754a72108601f696",
+      "expectedSizes": {
+        "72": [
+          224,
+          112
+        ],
+        "144": [
+          448,
+          224
+        ]
+      }
+    },
+    {
+      "id": "ISO-ANNOT-INTERACTION-FLAGS-PAINT-01",
+      "pdfFile": "../../tests/testdata/pdf-original-v2/12-Interactive-features/12.05-Annotations/12.05.03-Annotation-flags/annotation-interaction-flags-paint/original.pdf",
+      "pdfBytes": 1766,
+      "pdfSha256": "122ef4b9945194c79ed3d3342e208ee2b3f8825fbe9459e38c53c952a7c2be5a",
+      "oracleFile": "../../tests/testdata/pdf-original-v2/12-Interactive-features/12.05-Annotations/12.05.03-Annotation-flags/annotation-interaction-flags-paint/oracle.json",
+      "oracleSha256": "709c17662e5e2410875f6a84f30dee5c47472e5fa274d733fba238ed518ade1c",
+      "expectedSizes": {
+        "72": [
+          224,
+          112
+        ],
+        "144": [
+          448,
+          224
+        ]
+      }
+    }
+  ],
+  "engineVersions": {
+    "pdfium": "153.0.7999.0",
+    "pdfjs": "6.5.438",
+    "mupdf": "1.26.11"
+  },
+  "bindings": {
+    "pypdfium2": "5.13.0",
+    "pdfjsBuild": "0a4153349",
+    "Canvas": "1.1.1",
+    "Node": "24.22.3",
+    "PyMuPDF": "1.26.6"
+  },
+  "settings": {
+    "page": 0,
+    "dpis": [
+      72,
+      144
+    ],
+    "annotations": "view",
+    "intent": "display",
+    "pageBox": "CropBox",
+    "rotation": 0,
+    "userUnit": 1,
+    "background": [
+      255,
+      255,
+      255,
+      255
+    ],
+    "physicalScale": "dpi/72",
+    "generateAppearances": false
+  },
+  "testSource": "../../tests/OneImage.Pdf.Tests/AnnotationDisplayFlagInteriorsTests.cs",
+  "testSha256": "31dc900a67e36bad0670195b8d5ceb12996c005bd7916165a58fc783d08cd385",
+  "productPin": {
+    "source": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+    "OneImage": "27da9db1ace8d5bdfd7467e4117d8b7e29755178f7e66c85e144a2218a1115a5",
+    "OneImagePdf": "861cffeeee8bdf0e41840a54127db63fd644d563adbfda1a7efcb8ac06204d63",
+    "bundledOnePdfVersion": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+    "OnePdf": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce",
+    "OnePdfFonts": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17",
+    "recovery": {
+      "libraryFileId": "libfile_fde3_f-5b12594564cc81918504e3cfe087037c_a29deb1549008191a2148bfaa7396d19",
+      "file": "oneimage-image-sample-layout-draft106-recovery.zip",
+      "bytes": 10941488,
+      "sha256": "13f5eefedee014bb66dfc6940ca6302e862874b4d0ae0f200ddfb9985d0213c3",
+      "scope": "Verified prior runtime/analyzers; not accessed or loaded in this offline turn. Validate every managed pin again before use."
+    }
+  },
+  "expectedReferenceCaptures": 12,
+  "expectedXunitRows": 4,
+  "qualificationGate": "All three references must pass unchanged literal interiors at bothDPIs, including visible AP positive controls, before product grading on a case. Any route inability or mismatch remains held; no majority output promotion.",
+  "counts": {
+    "referenceCaptures": 0,
+    "productExecutions": 0,
+    "passingFixtures": 0,
+    "upstreamEquivalenceCredit": 0
+  },
+  "receiptSchema": "captures.json with exactly12 unique id/dpi/engine rows; actual version,inputSha256,page0,annotations=view,intent=display,whiteRGBA,CropBox,dpi/72,png path and actual pngSha256. normalize-receipt.py converts the measured pinned-driver receipt, not proposed filenames.",
+  "adapterSha256": {
+    "references.py": "9f4aaab00cc894ac02432a77336f985f22675f10cd9f757da4a0c726f73c5bde",
+    "render-pdfjs.mjs": "ab1d2ec18697613b803b40bd1dbab096ae5173bbb748df6633ca9db4924d41f6",
+    "verify-captures.py": "d2305b155527cd77bf4c48e7135732707b35e917d4f7b9d0a56941102c44d7a5",
+    "normalize-receipt.py": "574534f5e74a133f7c2d2bf9704564724e07a09cd82883fa1dc4304d9fcdd2b7"
+  }
+}

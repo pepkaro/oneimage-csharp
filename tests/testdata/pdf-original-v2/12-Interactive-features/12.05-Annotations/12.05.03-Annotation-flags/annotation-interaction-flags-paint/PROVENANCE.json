@@ -1,0 +1,60 @@
+{
+  "id": "ISO-ANNOT-INTERACTION-FLAGS-PAINT-01",
+  "license": "MIT",
+  "origin": "Independently authored standard Stamp annotations and black/white geometry, with no upstream or private inputs.",
+  "governingEdition": "ISO32000-1:2008",
+  "clause": "12.5.3",
+  "pdfSha256": "122ef4b9945194c79ed3d3342e208ee2b3f8825fbe9459e38c53c952a7c2be5a",
+  "oracleSha256": "709c17662e5e2410875f6a84f30dee5c47472e5fa274d733fba238ed518ade1c",
+  "expected": {
+    "72": {
+      "engine": "PDFium153.0.7999.0",
+      "sha256": "8968c36aea42656f0ae3e9ef46e25f8285f7caf9fb8cbc712093f0c2c23e48e9",
+      "size": [
+        224,
+        112
+      ]
+    },
+    "144": {
+      "engine": "PDFium153.0.7999.0",
+      "sha256": "f5fd1c7bee5bf57f104e8f71ec66952baad1f686092162a53f0008e2b3223f69",
+      "size": [
+        448,
+        224
+      ]
+    }
+  },
+  "settings": {
+    "page": 0,
+    "dpis": [
+      72,
+      144
+    ],
+    "annotations": "view",
+    "intent": "display",
+    "pageBox": "CropBox",
+    "rotation": 0,
+    "userUnit": 1,
+    "background": [
+      255,
+      255,
+      255,
+      255
+    ],
+    "physicalScale": "dpi/72",
+    "generateAppearances": false
+  },
+  "test": {
+    "path": "tests/OneImage.Pdf.Tests/AnnotationDisplayFlagInteriorsTests.cs",
+    "sha256": "31dc900a67e36bad0670195b8d5ceb12996c005bd7916165a58fc783d08cd385",
+    "isNoView": false,
+    "dpis": [
+      72,
+      144
+    ]
+  },
+  "referenceScope": "All three engines pass exact declared opaque interior probes. Other pixels are unscored.",
+  "receipt": "tools/pdf-original-static-annotations/qualification-receipt.json",
+  "sourceFreeze": "freeze.json is the unchanged pre-capture authoring record; actual results are in the measured receipt.",
+  "limitations": "Static display intent; no interactive/print/platform/full-CI/upstream equivalence claim."
+}

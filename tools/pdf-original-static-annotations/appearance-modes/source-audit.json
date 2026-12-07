@@ -1,0 +1,32 @@
+{
+  "stage": "Historical source audit frozen before captures; qualification-receipt.json records actual final validation.",
+  "license": "MIT",
+  "governing": "ISO32000-1:2008 12.5.5 Table168",
+  "standard": "https://hellowac.github.io/pdf-std-zh-cn/iso32000/c12/s5/",
+  "contract": "In an unactivated static display render, use normal AP/N, regardless of dictionary key order; R and D are defined alternative modes. No pointer event is generated or tested.",
+  "fixture": "Original standard Stamp annotations, AP keys R/D/N and D/N/R, N-only annotation control, flat N polygon; alternative R/D Form drawings and flat counterparts are independent geometry controls.",
+  "noveltyScope": "Inspected main StructureTests AppearanceStateSelectsTheStream tests AS selection in an N subdictionary; no R/D mode choice. Initial40-case generator has N-only AP and an unrelated ExtGState named D. Published FreeText tests AP versus DA and View/None. No unavailable historical source is presumed absent. No upstream equivalence claim.",
+  "inspected": [
+    {
+      "revision": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "path": "tests/OneImage.Pdf.Tests/SpecTruth/StructureTests.cs",
+      "gitBlob": "4358860e445cf8243fb6ea73543526075f7bf70d"
+    },
+    {
+      "revision": "fc96ef968267bbdbcffc4d2ab638c4d20264ebdc",
+      "path": "tools/mit-pdf-corpus/generate.py",
+      "gitBlob": "2bec22ea083ea4eb6a54f64335e581bf1f3b813f"
+    },
+    {
+      "revision": "e43ea392966d5117aff924fd3208f9e06feafc13",
+      "path": "tests/OneImage.Pdf.Tests/FreeTextAppearancePrecedenceTests.cs",
+      "gitBlob": "7a89f43c70029391927e81b9401f931b04b020f4"
+    }
+  ],
+  "calibration": "Same display-intent adapters just qualified on two flag cases, but this new case requires its own six reference captures before product grading. No prior capture is counted for it.",
+  "counts": {
+    "referenceCaptures": 0,
+    "productExecutions": 0,
+    "passingCases": 0
+  }
+}

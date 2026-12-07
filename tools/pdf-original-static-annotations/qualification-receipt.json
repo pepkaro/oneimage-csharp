@@ -1,0 +1,664 @@
+{
+  "status": "QUALIFIED_ORIGINAL_MIT_STATIC_ANNOTATION_BATCH",
+  "sourceMain": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+  "uniqueOriginalPDFs": 3,
+  "referenceCaptures": 18,
+  "referenceProbeVisits": 203460,
+  "referenceWrongPixels": 0,
+  "selectedExpectedPNGs": 6,
+  "focusedRuns": [
+    4,
+    2
+  ],
+  "uniqueXunitRows": 6,
+  "actualProductExecutions": 6,
+  "productProbeVisits": 67820,
+  "productWrongPixels": 0,
+  "testCompiles": {
+    "sources": {
+      "AnnotationDisplayFlagInteriorsTests.cs": "31dc900a67e36bad0670195b8d5ceb12996c005bd7916165a58fc783d08cd385",
+      "AnnotationNormalAppearanceModeTests.cs": "1424f471c8c6e8e52b2a5695723728459ca2bef6c23120437b3ba415fcb43b83"
+    },
+    "pinnedAnalyzersPerCompile": 5,
+    "diagnostics": 0,
+    "warningsAsErrors": true
+  },
+  "runtime": "Recovered exact main OneImage/bridge and bundled OnePDF/Fonts1.18 hashes validated and loaded; production was not rebuilt in this run.",
+  "normalProjectCI": "Not run; existing unrelated normal-build/MSBuild hold remains. Two separate focused runs are not a combined project or full-CI result.",
+  "scope": "Static display intent only; no pointer interaction, print, NoZoom/NoRotate, current OnePDF-fork semantic or upstream suite parity claim.",
+  "holds": "Existing Indexed and all other reference holds remain separate and excluded. No new reference disagreement in these three cases.",
+  "references": [
+    {
+      "id": "ISO-ANNOT-NOVIEW-DISPLAY-01",
+      "dpi": 72,
+      "engine": "pdfium",
+      "version": "153.0.7999.0",
+      "inputSha256": "e395a8e4145985b00ec106a126e77bdfa4d4b9cf1b475b136481be13b095c2ae",
+      "page": 0,
+      "annotations": "view",
+      "intent": "display",
+      "background": [
+        255,
+        255,
+        255,
+        255
+      ],
+      "pageBox": "CropBox",
+      "physicalScale": 1.0,
+      "png": "references/ISO-ANNOT-NOVIEW-DISPLAY-01-72-pdfium.png",
+      "pngSha256": "da201ce28e9a8590883b0c18aba95e593d46086b65e97002750ff17ffbb26616",
+      "width": 224,
+      "height": 112,
+      "visits": 3972,
+      "wrong": 0,
+      "failures": []
+    },
+    {
+      "id": "ISO-ANNOT-NOVIEW-DISPLAY-01",
+      "dpi": 72,
+      "engine": "mupdf",
+      "version": "1.26.11",
+      "inputSha256": "e395a8e4145985b00ec106a126e77bdfa4d4b9cf1b475b136481be13b095c2ae",
+      "page": 0,
+      "annotations": "view",
+      "intent": "display",
+      "background": [
+        255,
+        255,
+        255,
+        255
+      ],
+      "pageBox": "CropBox",
+      "physicalScale": 1.0,
+      "png": "references/ISO-ANNOT-NOVIEW-DISPLAY-01-72-mupdf.png",
+      "pngSha256": "825899b3037336e26526b4b63c6a0c5e597c5e4a4be8574b3009c6b9825ce16d",
+      "width": 224,
+      "height": 112,
+      "visits": 3972,
+      "wrong": 0,
+      "failures": []
+    },
+    {
+      "id": "ISO-ANNOT-NOVIEW-DISPLAY-01",
+      "dpi": 72,
+      "engine": "pdfjs",
+      "version": "6.5.438",
+      "inputSha256": "e395a8e4145985b00ec106a126e77bdfa4d4b9cf1b475b136481be13b095c2ae",
+      "page": 0,
+      "annotations": "view",
+      "intent": "display",
+      "background": [
+        255,
+        255,
+        255,
+        255
+      ],
+      "pageBox": "CropBox",
+      "physicalScale": 1.0,
+      "png": "references/ISO-ANNOT-NOVIEW-DISPLAY-01-72-pdfjs.png",
+      "pngSha256": "5a39ed881ad56c4f292ae109df07b35379820cb558a4d1b8cc9b732469427be6",
+      "width": 224,
+      "height": 112,
+      "visits": 3972,
+      "wrong": 0,
+      "failures": []
+    },
+    {
+      "id": "ISO-ANNOT-NOVIEW-DISPLAY-01",
+      "dpi": 144,
+      "engine": "pdfium",
+      "version": "153.0.7999.0",
+      "inputSha256": "e395a8e4145985b00ec106a126e77bdfa4d4b9cf1b475b136481be13b095c2ae",
+      "page": 0,
+      "annotations": "view",
+      "intent": "display",
+      "background": [
+        255,
+        255,
+        255,
+        255
+      ],
+      "pageBox": "CropBox",
+      "physicalScale": 2.0,
+      "png": "references/ISO-ANNOT-NOVIEW-DISPLAY-01-144-pdfium.png",
+      "pngSha256": "c2c0a5bb13775149d71c8b2631982ed8c30960d0bcb18e9f7a6885a6f8349e23",
+      "width": 448,
+      "height": 224,
+      "visits": 15888,
+      "wrong": 0,
+      "failures": []
+    },
+    {
+      "id": "ISO-ANNOT-NOVIEW-DISPLAY-01",
+      "dpi": 144,
+      "engine": "mupdf",
+      "version": "1.26.11",
+      "inputSha256": "e395a8e4145985b00ec106a126e77bdfa4d4b9cf1b475b136481be13b095c2ae",
+      "page": 0,
+      "annotations": "view",
+      "intent": "display",
+      "background": [
+        255,
+        255,
+        255,
+        255
+      ],
+      "pageBox": "CropBox",
+      "physicalScale": 2.0,
+      "png": "references/ISO-ANNOT-NOVIEW-DISPLAY-01-144-mupdf.png",
+      "pngSha256": "0672fdda2dc57d589c38920ee965c404b23f843469283311a9d6e76b6dcd6d59",
+      "width": 448,
+      "height": 224,
+      "visits": 15888,
+      "wrong": 0,
+      "failures": []
+    },
+    {
+      "id": "ISO-ANNOT-NOVIEW-DISPLAY-01",
+      "dpi": 144,
+      "engine": "pdfjs",
+      "version": "6.5.438",
+      "inputSha256": "e395a8e4145985b00ec106a126e77bdfa4d4b9cf1b475b136481be13b095c2ae",
+      "page": 0,
+      "annotations": "view",
+      "intent": "display",
+      "background": [
+        255,
+        255,
+        255,
+        255
+      ],
+      "pageBox": "CropBox",
+      "physicalScale": 2.0,
+      "png": "references/ISO-ANNOT-NOVIEW-DISPLAY-01-144-pdfjs.png",
+      "pngSha256": "c0a4a7134389472d827508456df57b45341b86f32d8d5a1af0cbd8464a346cb8",
+      "width": 448,
+      "height": 224,
+      "visits": 15888,
+      "wrong": 0,
+      "failures": []
+    },
+    {
+      "id": "ISO-ANNOT-INTERACTION-FLAGS-PAINT-01",
+      "dpi": 72,
+      "engine": "pdfium",
+      "version": "153.0.7999.0",
+      "inputSha256": "122ef4b9945194c79ed3d3342e208ee2b3f8825fbe9459e38c53c952a7c2be5a",
+      "page": 0,
+      "annotations": "view",
+      "intent": "display",
+      "background": [
+        255,
+        255,
+        255,
+        255
+      ],
+      "pageBox": "CropBox",
+      "physicalScale": 1.0,
+      "png": "references/ISO-ANNOT-INTERACTION-FLAGS-PAINT-01-72-pdfium.png",
+      "pngSha256": "8968c36aea42656f0ae3e9ef46e25f8285f7caf9fb8cbc712093f0c2c23e48e9",
+      "width": 224,
+      "height": 112,
+      "visits": 4084,
+      "wrong": 0,
+      "failures": []
+    },
+    {
+      "id": "ISO-ANNOT-INTERACTION-FLAGS-PAINT-01",
+      "dpi": 72,
+      "engine": "mupdf",
+      "version": "1.26.11",
+      "inputSha256": "122ef4b9945194c79ed3d3342e208ee2b3f8825fbe9459e38c53c952a7c2be5a",
+      "page": 0,
+      "annotations": "view",
+      "intent": "display",
+      "background": [
+        255,
+        255,
+        255,
+        255
+      ],
+      "pageBox": "CropBox",
+      "physicalScale": 1.0,
+      "png": "references/ISO-ANNOT-INTERACTION-FLAGS-PAINT-01-72-mupdf.png",
+      "pngSha256": "7db8a53d2da79137094b8e77580842559b0b9571357567f4e1b1c4b79bac5947",
+      "width": 224,
+      "height": 112,
+      "visits": 4084,
+      "wrong": 0,
+      "failures": []
+    },
+    {
+      "id": "ISO-ANNOT-INTERACTION-FLAGS-PAINT-01",
+      "dpi": 72,
+      "engine": "pdfjs",
+      "version": "6.5.438",
+      "inputSha256": "122ef4b9945194c79ed3d3342e208ee2b3f8825fbe9459e38c53c952a7c2be5a",
+      "page": 0,
+      "annotations": "view",
+      "intent": "display",
+      "background": [
+        255,
+        255,
+        255,
+        255
+      ],
+      "pageBox": "CropBox",
+      "physicalScale": 1.0,
+      "png": "references/ISO-ANNOT-INTERACTION-FLAGS-PAINT-01-72-pdfjs.png",
+      "pngSha256": "a49f6640f754641e574c021a4902ef5be7e1205d357f83e8389e39f2646d38d3",
+      "width": 224,
+      "height": 112,
+      "visits": 4084,
+      "wrong": 0,
+      "failures": []
+    },
+    {
+      "id": "ISO-ANNOT-INTERACTION-FLAGS-PAINT-01",
+      "dpi": 144,
+      "engine": "pdfium",
+      "version": "153.0.7999.0",
+      "inputSha256": "122ef4b9945194c79ed3d3342e208ee2b3f8825fbe9459e38c53c952a7c2be5a",
+      "page": 0,
+      "annotations": "view",
+      "intent": "display",
+      "background": [
+        255,
+        255,
+        255,
+        255
+      ],
+      "pageBox": "CropBox",
+      "physicalScale": 2.0,
+      "png": "references/ISO-ANNOT-INTERACTION-FLAGS-PAINT-01-144-pdfium.png",
+      "pngSha256": "f5fd1c7bee5bf57f104e8f71ec66952baad1f686092162a53f0008e2b3223f69",
+      "width": 448,
+      "height": 224,
+      "visits": 16336,
+      "wrong": 0,
+      "failures": []
+    },
+    {
+      "id": "ISO-ANNOT-INTERACTION-FLAGS-PAINT-01",
+      "dpi": 144,
+      "engine": "mupdf",
+      "version": "1.26.11",
+      "inputSha256": "122ef4b9945194c79ed3d3342e208ee2b3f8825fbe9459e38c53c952a7c2be5a",
+      "page": 0,
+      "annotations": "view",
+      "intent": "display",
+      "background": [
+        255,
+        255,
+        255,
+        255
+      ],
+      "pageBox": "CropBox",
+      "physicalScale": 2.0,
+      "png": "references/ISO-ANNOT-INTERACTION-FLAGS-PAINT-01-144-mupdf.png",
+      "pngSha256": "e7f8503e01d29a8e6c4956508ce4265ce14a989ec0c6ce72879cc6eb793c5391",
+      "width": 448,
+      "height": 224,
+      "visits": 16336,
+      "wrong": 0,
+      "failures": []
+    },
+    {
+      "id": "ISO-ANNOT-INTERACTION-FLAGS-PAINT-01",
+      "dpi": 144,
+      "engine": "pdfjs",
+      "version": "6.5.438",
+      "inputSha256": "122ef4b9945194c79ed3d3342e208ee2b3f8825fbe9459e38c53c952a7c2be5a",
+      "page": 0,
+      "annotations": "view",
+      "intent": "display",
+      "background": [
+        255,
+        255,
+        255,
+        255
+      ],
+      "pageBox": "CropBox",
+      "physicalScale": 2.0,
+      "png": "references/ISO-ANNOT-INTERACTION-FLAGS-PAINT-01-144-pdfjs.png",
+      "pngSha256": "1601d43483c048ebaf4e170db953e74a47bfdd7bc54f035ac1f9d6c11041f051",
+      "width": 448,
+      "height": 224,
+      "visits": 16336,
+      "wrong": 0,
+      "failures": []
+    },
+    {
+      "id": "ISO-ANNOT-NORMAL-AP-MODE-01",
+      "dpi": 72,
+      "engine": "pdfium",
+      "version": "153.0.7999.0",
+      "inputSha256": "5971f253e9344a4935ea9924cf341554470bee1fc3669d2e6219c8c42d52d7f8",
+      "page": 0,
+      "annotations": "view",
+      "intent": "display",
+      "background": [
+        255,
+        255,
+        255,
+        255
+      ],
+      "pageBox": "CropBox",
+      "physicalScale": 1.0,
+      "png": "references/ISO-ANNOT-NORMAL-AP-MODE-01-72-pdfium.png",
+      "pngSha256": "5770c4846fd1f3cbcad01e6fdfda87a4732e38b4e75102efca51b609f535ba95",
+      "width": 320,
+      "height": 128,
+      "visits": 5508,
+      "wrong": 0,
+      "failures": []
+    },
+    {
+      "id": "ISO-ANNOT-NORMAL-AP-MODE-01",
+      "dpi": 72,
+      "engine": "mupdf",
+      "version": "1.26.11",
+      "inputSha256": "5971f253e9344a4935ea9924cf341554470bee1fc3669d2e6219c8c42d52d7f8",
+      "page": 0,
+      "annotations": "view",
+      "intent": "display",
+      "background": [
+        255,
+        255,
+        255,
+        255
+      ],
+      "pageBox": "CropBox",
+      "physicalScale": 1.0,
+      "png": "references/ISO-ANNOT-NORMAL-AP-MODE-01-72-mupdf.png",
+      "pngSha256": "04427127001aed47c4b69745d0b3b7002094b78e1cbcdfc440730bfbeacc55f2",
+      "width": 320,
+      "height": 128,
+      "visits": 5508,
+      "wrong": 0,
+      "failures": []
+    },
+    {
+      "id": "ISO-ANNOT-NORMAL-AP-MODE-01",
+      "dpi": 72,
+      "engine": "pdfjs",
+      "version": "6.5.438",
+      "inputSha256": "5971f253e9344a4935ea9924cf341554470bee1fc3669d2e6219c8c42d52d7f8",
+      "page": 0,
+      "annotations": "view",
+      "intent": "display",
+      "background": [
+        255,
+        255,
+        255,
+        255
+      ],
+      "pageBox": "CropBox",
+      "physicalScale": 1.0,
+      "png": "references/ISO-ANNOT-NORMAL-AP-MODE-01-72-pdfjs.png",
+      "pngSha256": "ff91cf1ea7072d592c5da3b48f437438533e3fd1eb888b4c7fece29362a8bee7",
+      "width": 320,
+      "height": 128,
+      "visits": 5508,
+      "wrong": 0,
+      "failures": []
+    },
+    {
+      "id": "ISO-ANNOT-NORMAL-AP-MODE-01",
+      "dpi": 144,
+      "engine": "pdfium",
+      "version": "153.0.7999.0",
+      "inputSha256": "5971f253e9344a4935ea9924cf341554470bee1fc3669d2e6219c8c42d52d7f8",
+      "page": 0,
+      "annotations": "view",
+      "intent": "display",
+      "background": [
+        255,
+        255,
+        255,
+        255
+      ],
+      "pageBox": "CropBox",
+      "physicalScale": 2.0,
+      "png": "references/ISO-ANNOT-NORMAL-AP-MODE-01-144-pdfium.png",
+      "pngSha256": "d2dbd8c3756aa39f4831e20e98f9a39bd6c16efa70d8f12c7c2736c030a84a51",
+      "width": 640,
+      "height": 256,
+      "visits": 22032,
+      "wrong": 0,
+      "failures": []
+    },
+    {
+      "id": "ISO-ANNOT-NORMAL-AP-MODE-01",
+      "dpi": 144,
+      "engine": "mupdf",
+      "version": "1.26.11",
+      "inputSha256": "5971f253e9344a4935ea9924cf341554470bee1fc3669d2e6219c8c42d52d7f8",
+      "page": 0,
+      "annotations": "view",
+      "intent": "display",
+      "background": [
+        255,
+        255,
+        255,
+        255
+      ],
+      "pageBox": "CropBox",
+      "physicalScale": 2.0,
+      "png": "references/ISO-ANNOT-NORMAL-AP-MODE-01-144-mupdf.png",
+      "pngSha256": "9ec42fb8949fe3420a47c95f91cf527da15d22d45ab05940f582aedbdb5a1b49",
+      "width": 640,
+      "height": 256,
+      "visits": 22032,
+      "wrong": 0,
+      "failures": []
+    },
+    {
+      "id": "ISO-ANNOT-NORMAL-AP-MODE-01",
+      "dpi": 144,
+      "engine": "pdfjs",
+      "version": "6.5.438",
+      "inputSha256": "5971f253e9344a4935ea9924cf341554470bee1fc3669d2e6219c8c42d52d7f8",
+      "page": 0,
+      "annotations": "view",
+      "intent": "display",
+      "background": [
+        255,
+        255,
+        255,
+        255
+      ],
+      "pageBox": "CropBox",
+      "physicalScale": 2.0,
+      "png": "references/ISO-ANNOT-NORMAL-AP-MODE-01-144-pdfjs.png",
+      "pngSha256": "de69a0791079e088218f28992e4b25ac89da972d32efbb65b4de26a4a83f830a",
+      "width": 640,
+      "height": 256,
+      "visits": 22032,
+      "wrong": 0,
+      "failures": []
+    }
+  ],
+  "product": [
+    {
+      "id": "ISO-ANNOT-NOVIEW-DISPLAY-01",
+      "dpi": 72,
+      "width": 224,
+      "height": 112,
+      "visits": 3972,
+      "wrong": 0,
+      "rgbaSha256": "df6c207fedfe115a9228ddd73b8431149a4e72b83184320afea52931103b2bfe",
+      "pngSha256": "f6fedf76209d0076109ca7d38ef61d53a5de1ade994ce96aebdae345a08d6b91"
+    },
+    {
+      "id": "ISO-ANNOT-NOVIEW-DISPLAY-01",
+      "dpi": 144,
+      "width": 448,
+      "height": 224,
+      "visits": 15888,
+      "wrong": 0,
+      "rgbaSha256": "0aad6eed0dc9ed8caeb3201e4fab02d3c61e9c2b69ab2f313ffa9e5afb8593f3",
+      "pngSha256": "b6e685352663b53cfb2517cf6d90e1de3917bf300bfa71e868e2b15c4ac4748d"
+    },
+    {
+      "id": "ISO-ANNOT-INTERACTION-FLAGS-PAINT-01",
+      "dpi": 72,
+      "width": 224,
+      "height": 112,
+      "visits": 4084,
+      "wrong": 0,
+      "rgbaSha256": "315a94e9e868da980594fc57f6644f6ef7545b950b6d388b82131bf409f14f64",
+      "pngSha256": "777db530472513919cee4ea9bcf50e17e40a7768f7d03ab2dd64f68e6cff795b"
+    },
+    {
+      "id": "ISO-ANNOT-INTERACTION-FLAGS-PAINT-01",
+      "dpi": 144,
+      "width": 448,
+      "height": 224,
+      "visits": 16336,
+      "wrong": 0,
+      "rgbaSha256": "7d59f5a92ac048f93ec6aa4d4978c80b1497e149beb920013435ceceeb0f9a37",
+      "pngSha256": "7469dce8c3cee832f84f3a75e345bc94c916676b336a1dcea5f12dbad167013c"
+    },
+    {
+      "id": "ISO-ANNOT-NORMAL-AP-MODE-01",
+      "dpi": 72,
+      "width": 320,
+      "height": 128,
+      "visits": 5508,
+      "wrong": 0,
+      "rgbaSha256": "4261ab5b1ae16d70cc876561d6b5ac3dbc29abc693b2acd798f76083475edfe7",
+      "pngSha256": "30d10365df4f8f439cb3f7cd5effe664cc325a4db0f6012b9551f3f74eabadc2"
+    },
+    {
+      "id": "ISO-ANNOT-NORMAL-AP-MODE-01",
+      "dpi": 144,
+      "width": 640,
+      "height": 256,
+      "visits": 22032,
+      "wrong": 0,
+      "rgbaSha256": "21518c5d4eb29e56ca13cd080649f545c488e395db4c64a43cc8b746af518035",
+      "pngSha256": "8ab8e794c95b0c91bc2d59e472b0a233b1ae21adb72a8df0e86ed32c4e3450b5"
+    }
+  ],
+  "focusedExecution": [
+    {
+      "run": ".",
+      "distinctRows": 4,
+      "executions": 4,
+      "passedUniqueIds": [
+        "b6776b4c44e7a51ee1b86c1e5f5da382aec527b00caa55ab002594f63e5b762c",
+        "b51a9b7945006dbee1c8f690f53043a7db6eb073ae6d96a7ccf75be55ca16046",
+        "ef6e1aa16f173eff42415b53c450b46dea484ac43e33759bc7a89de20caa218b",
+        "beb5b6de53cc58c3ce3634d50f89b2e04102003dc22a0e9b99ca17de0348624c"
+      ],
+      "summary": {
+        "$type": "test-assembly-finished",
+        "AssemblyUniqueID": "d02ae8bbc4f4a851351d5e7871d224bc869a07504139149f962769dbdcaacead",
+        "ExecutionTime": 0.336,
+        "FinishTime": "2026-12-07T19:27:47.5899671+00:00",
+        "TestsFailed": 0,
+        "TestsNotRun": 0,
+        "TestsSkipped": 0,
+        "TestsTotal": 4
+      },
+      "sourceSha256": "31dc900a67e36bad0670195b8d5ceb12996c005bd7916165a58fc783d08cd385"
+    },
+    {
+      "run": "appearance-modes",
+      "distinctRows": 2,
+      "executions": 2,
+      "passedUniqueIds": [
+        "f81276fce16f2f98a9a052b2052d7f6f1d745ec28a30ccce50066bbd6a4e088f",
+        "70e184cac0242bde6d944841ae08739d36ccbbfc503f53e7069718ca46e10cca"
+      ],
+      "summary": {
+        "$type": "test-assembly-finished",
+        "AssemblyUniqueID": "2257b470f015add7f138d48b797c225351f4c05188127f855e31e3577f229fd1",
+        "ExecutionTime": 0.274,
+        "FinishTime": "2026-12-07T19:34:12.6020243+00:00",
+        "TestsFailed": 0,
+        "TestsNotRun": 0,
+        "TestsSkipped": 0,
+        "TestsTotal": 2
+      },
+      "sourceSha256": "1424f471c8c6e8e52b2a5695723728459ca2bef6c23120437b3ba415fcb43b83"
+    }
+  ],
+  "loadedRuntime": [
+    {
+      "run": ".",
+      "loaded": [
+        {
+          "kind": "loaded-runtime-pin",
+          "name": "OneImage",
+          "path": "/tmp/oneimage-annotation-flags-8fks2emk/product/OneImage.dll",
+          "sha256": "27da9db1ace8d5bdfd7467e4117d8b7e29755178f7e66c85e144a2218a1115a5",
+          "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+          "framework": ".NET 10.0.14"
+        },
+        {
+          "kind": "loaded-runtime-pin",
+          "name": "OneImage.Pdf",
+          "path": "/tmp/oneimage-annotation-flags-8fks2emk/product/OneImage.Pdf.dll",
+          "sha256": "861cffeeee8bdf0e41840a54127db63fd644d563adbfda1a7efcb8ac06204d63",
+          "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+          "framework": ".NET 10.0.14"
+        },
+        {
+          "kind": "loaded-runtime-pin",
+          "name": "OnePdf",
+          "path": "/tmp/oneimage-annotation-flags-8fks2emk/product/OnePdf.dll",
+          "sha256": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce",
+          "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+          "framework": ".NET 10.0.14"
+        },
+        {
+          "kind": "loaded-runtime-pin",
+          "name": "OnePdf.Fonts",
+          "path": "/tmp/oneimage-annotation-flags-8fks2emk/product/OnePdf.Fonts.dll",
+          "sha256": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17",
+          "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+          "framework": ".NET 10.0.14"
+        }
+      ]
+    },
+    {
+      "run": "appearance-modes",
+      "loaded": [
+        {
+          "kind": "loaded-runtime-pin",
+          "name": "OneImage",
+          "path": "/tmp/oneimage-annotation-flags-8fks2emk/appearance-modes/product/OneImage.dll",
+          "sha256": "27da9db1ace8d5bdfd7467e4117d8b7e29755178f7e66c85e144a2218a1115a5",
+          "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+          "framework": ".NET 10.0.14"
+        },
+        {
+          "kind": "loaded-runtime-pin",
+          "name": "OneImage.Pdf",
+          "path": "/tmp/oneimage-annotation-flags-8fks2emk/appearance-modes/product/OneImage.Pdf.dll",
+          "sha256": "861cffeeee8bdf0e41840a54127db63fd644d563adbfda1a7efcb8ac06204d63",
+          "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+          "framework": ".NET 10.0.14"
+        },
+        {
+          "kind": "loaded-runtime-pin",
+          "name": "OnePdf",
+          "path": "/tmp/oneimage-annotation-flags-8fks2emk/appearance-modes/product/OnePdf.dll",
+          "sha256": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce",
+          "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+          "framework": ".NET 10.0.14"
+        },
+        {
+          "kind": "loaded-runtime-pin",
+          "name": "OnePdf.Fonts",
+          "path": "/tmp/oneimage-annotation-flags-8fks2emk/appearance-modes/product/OnePdf.Fonts.dll",
+          "sha256": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17",
+          "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+          "framework": ".NET 10.0.14"
+        }
+      ]
+    }
+  ]
+}
