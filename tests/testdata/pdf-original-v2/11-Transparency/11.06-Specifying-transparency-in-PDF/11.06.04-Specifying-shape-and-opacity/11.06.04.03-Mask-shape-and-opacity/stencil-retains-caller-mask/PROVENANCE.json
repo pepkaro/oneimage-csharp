@@ -1,0 +1,392 @@
+{
+  "id": "stencil-retains-caller-mask",
+  "license": "MIT",
+  "authorship": "Independently authored by the assistant for this user; only original raw sample arrays and flat vector geometry; no third-party assets.",
+  "primaryClause": "ISO 32000-1:2008 11.6.4.3",
+  "relatedClauses": [
+    "8.9.6.2",
+    "11.6.4.2",
+    "11.6.5.3"
+  ],
+  "fixture": {
+    "id": "stencil-retains-caller-mask",
+    "sha256": "dbbbd9a224bf6b296fd94d32e5c33eeaf15663032e4169d433c4894780c82124",
+    "bytes": 2434,
+    "oracleSha256": "78457f83e02003c8c7fb9aaa1aff2f40d5c0fb786dedfd7d79fa1c9c9299163a",
+    "oracleBytes": 2769,
+    "width": 320,
+    "height": 128,
+    "dpis": [
+      72,
+      144
+    ]
+  },
+  "test": "tests/OneImage.Pdf.Tests/ImageCallerSoftMaskTests.cs",
+  "testSha256": "ca34737152d57e7ac3ccd688397e8a773c58f6bd81fa0bea45721d298e1336f4",
+  "referenceRecords": [
+    {
+      "id": "stencil-retains-caller-mask",
+      "engine": "pdfium",
+      "dpi": 72,
+      "page": 0,
+      "settings": {
+        "background": "white",
+        "annotations": "none",
+        "page_box": "CropBox falling back to MediaBox",
+        "physical_scale": "dpi/72 with declared page transform"
+      },
+      "input_sha256": "dbbbd9a224bf6b296fd94d32e5c33eeaf15663032e4169d433c4894780c82124",
+      "output": "references/stencil-retains-caller-mask-72-pdfium.png",
+      "sha256": "901a8f40562cc80ae305f5efe38d54a15b62234b385785012521966532a47d27",
+      "metadata": {
+        "engine": "PDFium",
+        "version": "153.0.7999.0",
+        "binding": "5.13.0",
+        "width": 320,
+        "height": 128,
+        "rotation": "page-declared",
+        "pixels_per_canvas_unit": 1.0,
+        "authored_user_unit": 1
+      }
+    },
+    {
+      "id": "stencil-retains-caller-mask",
+      "engine": "mupdf",
+      "dpi": 72,
+      "page": 0,
+      "settings": {
+        "background": "white",
+        "annotations": "none",
+        "page_box": "CropBox falling back to MediaBox",
+        "physical_scale": "dpi/72 with declared page transform"
+      },
+      "input_sha256": "dbbbd9a224bf6b296fd94d32e5c33eeaf15663032e4169d433c4894780c82124",
+      "output": "references/stencil-retains-caller-mask-72-mupdf.png",
+      "sha256": "b88879d73752418e8bc70d5493cc5ad89bafd3eada2be8be659de6081571de24",
+      "metadata": {
+        "engine": "MuPDF",
+        "version": "1.26.11",
+        "binding": "1.26.6",
+        "width": 320,
+        "height": 128,
+        "rotation": "page-declared"
+      }
+    },
+    {
+      "id": "stencil-retains-caller-mask",
+      "engine": "pdfjs",
+      "dpi": 72,
+      "page": 0,
+      "settings": {
+        "background": "white",
+        "annotations": "none",
+        "page_box": "CropBox falling back to MediaBox",
+        "physical_scale": "dpi/72 with declared page transform"
+      },
+      "input_sha256": "dbbbd9a224bf6b296fd94d32e5c33eeaf15663032e4169d433c4894780c82124",
+      "output": "references/stencil-retains-caller-mask-72-pdfjs.png",
+      "sha256": "665d6685ecf46653c06ccbd3bbee31a1682eeede0a5d4cf19b303f32e3c87609",
+      "metadata": {
+        "engine": "PDF.js",
+        "version": "6.5.438",
+        "build": "0a4153349",
+        "canvas": "@napi-rs/canvas1.1.1",
+        "runtime": "v24.22.3",
+        "backend": "Node Canvas, not native browser",
+        "width": 320,
+        "height": 128,
+        "dpi": 72,
+        "page": 0,
+        "annotations": "none",
+        "background": "white",
+        "rotation": "page-declared",
+        "systemFonts": false,
+        "xfa": false,
+        "eval": false
+      }
+    },
+    {
+      "id": "stencil-retains-caller-mask",
+      "engine": "pdfium",
+      "dpi": 144,
+      "page": 0,
+      "settings": {
+        "background": "white",
+        "annotations": "none",
+        "page_box": "CropBox falling back to MediaBox",
+        "physical_scale": "dpi/72 with declared page transform"
+      },
+      "input_sha256": "dbbbd9a224bf6b296fd94d32e5c33eeaf15663032e4169d433c4894780c82124",
+      "output": "references/stencil-retains-caller-mask-144-pdfium.png",
+      "sha256": "f6941714c2658866a6d99638ae5ac895e161551ec7ff68ac8b275461824eed90",
+      "metadata": {
+        "engine": "PDFium",
+        "version": "153.0.7999.0",
+        "binding": "5.13.0",
+        "width": 640,
+        "height": 256,
+        "rotation": "page-declared",
+        "pixels_per_canvas_unit": 2.0,
+        "authored_user_unit": 1
+      }
+    },
+    {
+      "id": "stencil-retains-caller-mask",
+      "engine": "mupdf",
+      "dpi": 144,
+      "page": 0,
+      "settings": {
+        "background": "white",
+        "annotations": "none",
+        "page_box": "CropBox falling back to MediaBox",
+        "physical_scale": "dpi/72 with declared page transform"
+      },
+      "input_sha256": "dbbbd9a224bf6b296fd94d32e5c33eeaf15663032e4169d433c4894780c82124",
+      "output": "references/stencil-retains-caller-mask-144-mupdf.png",
+      "sha256": "d34bfc8ddcb3c090467d659110fe1c9e4b456559e90649e52d11c54124cabdf1",
+      "metadata": {
+        "engine": "MuPDF",
+        "version": "1.26.11",
+        "binding": "1.26.6",
+        "width": 640,
+        "height": 256,
+        "rotation": "page-declared"
+      }
+    },
+    {
+      "id": "stencil-retains-caller-mask",
+      "engine": "pdfjs",
+      "dpi": 144,
+      "page": 0,
+      "settings": {
+        "background": "white",
+        "annotations": "none",
+        "page_box": "CropBox falling back to MediaBox",
+        "physical_scale": "dpi/72 with declared page transform"
+      },
+      "input_sha256": "dbbbd9a224bf6b296fd94d32e5c33eeaf15663032e4169d433c4894780c82124",
+      "output": "references/stencil-retains-caller-mask-144-pdfjs.png",
+      "sha256": "ba789ffbb5a19d94aa242b52563d12f5b660a8dd0851e6475b1d733e6eadf9ef",
+      "metadata": {
+        "engine": "PDF.js",
+        "version": "6.5.438",
+        "build": "0a4153349",
+        "canvas": "@napi-rs/canvas1.1.1",
+        "runtime": "v24.22.3",
+        "backend": "Node Canvas, not native browser",
+        "width": 640,
+        "height": 256,
+        "dpi": 144,
+        "page": 0,
+        "annotations": "none",
+        "background": "white",
+        "rotation": "page-declared",
+        "systemFonts": false,
+        "xfa": false,
+        "eval": false
+      }
+    }
+  ],
+  "referenceProbeResults": [
+    {
+      "id": "stencil-retains-caller-mask",
+      "engine": "pdfium",
+      "dpi": 72,
+      "page": 0,
+      "settings": {
+        "background": "white",
+        "annotations": "none",
+        "page_box": "CropBox falling back to MediaBox",
+        "physical_scale": "dpi/72 with declared page transform"
+      },
+      "input_sha256": "dbbbd9a224bf6b296fd94d32e5c33eeaf15663032e4169d433c4894780c82124",
+      "output": "references/stencil-retains-caller-mask-72-pdfium.png",
+      "sha256": "901a8f40562cc80ae305f5efe38d54a15b62234b385785012521966532a47d27",
+      "metadata": {
+        "engine": "PDFium",
+        "version": "153.0.7999.0",
+        "binding": "5.13.0",
+        "width": 320,
+        "height": 128,
+        "rotation": "page-declared",
+        "pixels_per_canvas_unit": 1.0,
+        "authored_user_unit": 1
+      },
+      "wrong": 0,
+      "visits": 9796
+    },
+    {
+      "id": "stencil-retains-caller-mask",
+      "engine": "mupdf",
+      "dpi": 72,
+      "page": 0,
+      "settings": {
+        "background": "white",
+        "annotations": "none",
+        "page_box": "CropBox falling back to MediaBox",
+        "physical_scale": "dpi/72 with declared page transform"
+      },
+      "input_sha256": "dbbbd9a224bf6b296fd94d32e5c33eeaf15663032e4169d433c4894780c82124",
+      "output": "references/stencil-retains-caller-mask-72-mupdf.png",
+      "sha256": "b88879d73752418e8bc70d5493cc5ad89bafd3eada2be8be659de6081571de24",
+      "metadata": {
+        "engine": "MuPDF",
+        "version": "1.26.11",
+        "binding": "1.26.6",
+        "width": 320,
+        "height": 128,
+        "rotation": "page-declared"
+      },
+      "wrong": 0,
+      "visits": 9796
+    },
+    {
+      "id": "stencil-retains-caller-mask",
+      "engine": "pdfjs",
+      "dpi": 72,
+      "page": 0,
+      "settings": {
+        "background": "white",
+        "annotations": "none",
+        "page_box": "CropBox falling back to MediaBox",
+        "physical_scale": "dpi/72 with declared page transform"
+      },
+      "input_sha256": "dbbbd9a224bf6b296fd94d32e5c33eeaf15663032e4169d433c4894780c82124",
+      "output": "references/stencil-retains-caller-mask-72-pdfjs.png",
+      "sha256": "665d6685ecf46653c06ccbd3bbee31a1682eeede0a5d4cf19b303f32e3c87609",
+      "metadata": {
+        "engine": "PDF.js",
+        "version": "6.5.438",
+        "build": "0a4153349",
+        "canvas": "@napi-rs/canvas1.1.1",
+        "runtime": "v24.22.3",
+        "backend": "Node Canvas, not native browser",
+        "width": 320,
+        "height": 128,
+        "dpi": 72,
+        "page": 0,
+        "annotations": "none",
+        "background": "white",
+        "rotation": "page-declared",
+        "systemFonts": false,
+        "xfa": false,
+        "eval": false
+      },
+      "wrong": 0,
+      "visits": 9796
+    },
+    {
+      "id": "stencil-retains-caller-mask",
+      "engine": "pdfium",
+      "dpi": 144,
+      "page": 0,
+      "settings": {
+        "background": "white",
+        "annotations": "none",
+        "page_box": "CropBox falling back to MediaBox",
+        "physical_scale": "dpi/72 with declared page transform"
+      },
+      "input_sha256": "dbbbd9a224bf6b296fd94d32e5c33eeaf15663032e4169d433c4894780c82124",
+      "output": "references/stencil-retains-caller-mask-144-pdfium.png",
+      "sha256": "f6941714c2658866a6d99638ae5ac895e161551ec7ff68ac8b275461824eed90",
+      "metadata": {
+        "engine": "PDFium",
+        "version": "153.0.7999.0",
+        "binding": "5.13.0",
+        "width": 640,
+        "height": 256,
+        "rotation": "page-declared",
+        "pixels_per_canvas_unit": 2.0,
+        "authored_user_unit": 1
+      },
+      "wrong": 0,
+      "visits": 39184
+    },
+    {
+      "id": "stencil-retains-caller-mask",
+      "engine": "mupdf",
+      "dpi": 144,
+      "page": 0,
+      "settings": {
+        "background": "white",
+        "annotations": "none",
+        "page_box": "CropBox falling back to MediaBox",
+        "physical_scale": "dpi/72 with declared page transform"
+      },
+      "input_sha256": "dbbbd9a224bf6b296fd94d32e5c33eeaf15663032e4169d433c4894780c82124",
+      "output": "references/stencil-retains-caller-mask-144-mupdf.png",
+      "sha256": "d34bfc8ddcb3c090467d659110fe1c9e4b456559e90649e52d11c54124cabdf1",
+      "metadata": {
+        "engine": "MuPDF",
+        "version": "1.26.11",
+        "binding": "1.26.6",
+        "width": 640,
+        "height": 256,
+        "rotation": "page-declared"
+      },
+      "wrong": 0,
+      "visits": 39184
+    },
+    {
+      "id": "stencil-retains-caller-mask",
+      "engine": "pdfjs",
+      "dpi": 144,
+      "page": 0,
+      "settings": {
+        "background": "white",
+        "annotations": "none",
+        "page_box": "CropBox falling back to MediaBox",
+        "physical_scale": "dpi/72 with declared page transform"
+      },
+      "input_sha256": "dbbbd9a224bf6b296fd94d32e5c33eeaf15663032e4169d433c4894780c82124",
+      "output": "references/stencil-retains-caller-mask-144-pdfjs.png",
+      "sha256": "ba789ffbb5a19d94aa242b52563d12f5b660a8dd0851e6475b1d733e6eadf9ef",
+      "metadata": {
+        "engine": "PDF.js",
+        "version": "6.5.438",
+        "build": "0a4153349",
+        "canvas": "@napi-rs/canvas1.1.1",
+        "runtime": "v24.22.3",
+        "backend": "Node Canvas, not native browser",
+        "width": 640,
+        "height": 256,
+        "dpi": 144,
+        "page": 0,
+        "annotations": "none",
+        "background": "white",
+        "rotation": "page-declared",
+        "systemFonts": false,
+        "xfa": false,
+        "eval": false
+      },
+      "wrong": 0,
+      "visits": 39184
+    }
+  ],
+  "referenceAcquisition": "New original stencil guard, frozen before six captures",
+  "settings": {
+    "page": 0,
+    "dpis": [
+      72,
+      144
+    ],
+    "cropBox": [
+      0,
+      0,
+      320,
+      128
+    ],
+    "rotation": 0,
+    "background": "opaque white",
+    "annotations": "none"
+  },
+  "engines": {
+    "PDFium": "153.0.7999.0; pypdfium2 5.13.0",
+    "PDF.js": "6.5.438 build 0a4153349; Canvas 1.1.1",
+    "MuPDF": "native 1.26.11; PyMuPDF 1.26.6"
+  },
+  "acceptance": "67 frozen flat interior rectangles; literal opaque black/white. Not whole-image pixel parity.",
+  "expectedSelection": "PDFium capture; all three engines agree on declared probes.",
+  "upstreamEquivalence": "No claim",
+  "issue": "https://github.com/pepkaro/oneimage-csharp/issues/102"
+}

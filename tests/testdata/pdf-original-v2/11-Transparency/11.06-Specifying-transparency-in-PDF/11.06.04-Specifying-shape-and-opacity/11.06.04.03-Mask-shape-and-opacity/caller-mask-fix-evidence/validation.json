@@ -1,0 +1,339 @@
+{
+  "issue": 102,
+  "base": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+  "productionOwner": "OneImage.Pdf",
+  "productionFile": "src/OneImage.Pdf/Render/CanvasDevice.Images.cs",
+  "changedProductionFiles": 1,
+  "onePdfProductionChange": false,
+  "exactOriginalPdfSha256": "8d980ac4a9984cd2d944db154b6382f889134d21647f422a686a4580c10e27d8",
+  "testSha256": "ca34737152d57e7ac3ccd688397e8a773c58f6bd81fa0bea45721d298e1336f4",
+  "productionPatchSha256": "d90756b6e4f0de6e9cce0f10a87118c0f4f0a9443e0c77a644f05b798677bfb9",
+  "baselineFocused": {
+    "lane": "baseline",
+    "exitCode": 1,
+    "uniqueRows": 5,
+    "actualExecutions": 5,
+    "passed": 3,
+    "failed": 2,
+    "loadedPins": [
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OneImage",
+        "path": "/tmp/oneimage-caller-mask-fix-pvidxxeh/baseline/OneImage.dll",
+        "sha256": "6e4477940a37751a8455e0a54304221b6d16fc796137c1d56b2e4591f8bd2118",
+        "version": "1.11.1+6882e774ac702b3937c9749340c6bc9866c2dd8f",
+        "framework": ".NET 10.0.14"
+      },
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OneImage.Pdf",
+        "path": "/tmp/oneimage-caller-mask-fix-pvidxxeh/baseline/OneImage.Pdf.dll",
+        "sha256": "b8f1717c316ff3292a99b2272022b2dfdeed6dc39deec0601f6457000a4d7a75",
+        "version": "1.11.1+6882e774ac702b3937c9749340c6bc9866c2dd8f",
+        "framework": ".NET 10.0.14"
+      },
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OnePdf",
+        "path": "/tmp/oneimage-caller-mask-fix-pvidxxeh/baseline/OnePdf.dll",
+        "sha256": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce",
+        "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+        "framework": ".NET 10.0.14"
+      },
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OnePdf.Fonts",
+        "path": "/tmp/oneimage-caller-mask-fix-pvidxxeh/baseline/OnePdf.Fonts.dll",
+        "sha256": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17",
+        "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+        "framework": ".NET 10.0.14"
+      }
+    ]
+  },
+  "candidateFocused": {
+    "lane": "candidate",
+    "exitCode": 0,
+    "uniqueRows": 5,
+    "actualExecutions": 5,
+    "passed": 5,
+    "failed": 0,
+    "loadedPins": [
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OneImage",
+        "path": "/tmp/oneimage-caller-mask-fix-pvidxxeh/candidate/OneImage.dll",
+        "sha256": "6e4477940a37751a8455e0a54304221b6d16fc796137c1d56b2e4591f8bd2118",
+        "version": "1.11.1+6882e774ac702b3937c9749340c6bc9866c2dd8f",
+        "framework": ".NET 10.0.14"
+      },
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OneImage.Pdf",
+        "path": "/tmp/oneimage-caller-mask-fix-pvidxxeh/candidate/OneImage.Pdf.dll",
+        "sha256": "341265fb38ecc4b597e46b03e6ac80c178670e600ed92e09e91944908426d378",
+        "version": "1.11.1+caller-mask-fix.base.eb47d5a",
+        "framework": ".NET 10.0.14"
+      },
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OnePdf",
+        "path": "/tmp/oneimage-caller-mask-fix-pvidxxeh/candidate/OnePdf.dll",
+        "sha256": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce",
+        "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+        "framework": ".NET 10.0.14"
+      },
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OnePdf.Fonts",
+        "path": "/tmp/oneimage-caller-mask-fix-pvidxxeh/candidate/OnePdf.Fonts.dll",
+        "sha256": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17",
+        "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+        "framework": ".NET 10.0.14"
+      }
+    ]
+  },
+  "baselineRows": [
+    {
+      "result": "test-passed",
+      "output": "stencil=True; dpi=72; visits=9796; wrong=0\n",
+      "messages": null
+    },
+    {
+      "result": "test-failed",
+      "output": "stencil=False; dpi=72; visits=9796; wrong=400\n",
+      "messages": [
+        "Assert.Equal() Failure: Values differ\nExpected: Tuple (0, 9796)\nActual:   Tuple (400, 9796)"
+      ]
+    },
+    {
+      "result": "test-passed",
+      "output": "stencil=True; dpi=144; visits=39184; wrong=0\n",
+      "messages": null
+    },
+    {
+      "result": "test-failed",
+      "output": "stencil=False; dpi=144; visits=39184; wrong=1600\n",
+      "messages": [
+        "Assert.Equal() Failure: Values differ\nExpected: Tuple (0, 39184)\nActual:   Tuple (1600, 39184)"
+      ]
+    },
+    {
+      "result": "test-passed",
+      "output": "Image alpha is the authored soft mask; plain image has no alpha; each following fill retains its caller mask.\n",
+      "messages": null
+    }
+  ],
+  "candidateRows": [
+    {
+      "result": "test-passed",
+      "output": "stencil=True; dpi=144; visits=39184; wrong=0\n",
+      "messages": null
+    },
+    {
+      "result": "test-passed",
+      "output": "stencil=False; dpi=144; visits=39184; wrong=0\n",
+      "messages": null
+    },
+    {
+      "result": "test-passed",
+      "output": "stencil=False; dpi=72; visits=9796; wrong=0\n",
+      "messages": null
+    },
+    {
+      "result": "test-passed",
+      "output": "stencil=True; dpi=72; visits=9796; wrong=0\n",
+      "messages": null
+    },
+    {
+      "result": "test-passed",
+      "output": "Image alpha is the authored soft mask; plain image has no alpha; each following fill retains its caller mask.\n",
+      "messages": null
+    }
+  ],
+  "stock": [
+    {
+      "lane": "baseline",
+      "exitCode": 0,
+      "uniqueRows": 15,
+      "actualExecutions": 15,
+      "passed": 15,
+      "failed": 0,
+      "loadedPins": [
+        {
+          "kind": "loaded-runtime-pin",
+          "name": "OneImage",
+          "path": "/tmp/oneimage-caller-mask-fix-pvidxxeh/baseline-stock/OneImage.dll",
+          "sha256": "6e4477940a37751a8455e0a54304221b6d16fc796137c1d56b2e4591f8bd2118",
+          "version": "1.11.1+6882e774ac702b3937c9749340c6bc9866c2dd8f",
+          "framework": ".NET 10.0.14"
+        },
+        {
+          "kind": "loaded-runtime-pin",
+          "name": "OneImage.Pdf",
+          "path": "/tmp/oneimage-caller-mask-fix-pvidxxeh/baseline-stock/OneImage.Pdf.dll",
+          "sha256": "b8f1717c316ff3292a99b2272022b2dfdeed6dc39deec0601f6457000a4d7a75",
+          "version": "1.11.1+6882e774ac702b3937c9749340c6bc9866c2dd8f",
+          "framework": ".NET 10.0.14"
+        },
+        {
+          "kind": "loaded-runtime-pin",
+          "name": "OnePdf",
+          "path": "/tmp/oneimage-caller-mask-fix-pvidxxeh/baseline-stock/OnePdf.dll",
+          "sha256": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce",
+          "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+          "framework": ".NET 10.0.14"
+        },
+        {
+          "kind": "loaded-runtime-pin",
+          "name": "OnePdf.Fonts",
+          "path": "/tmp/oneimage-caller-mask-fix-pvidxxeh/baseline-stock/OnePdf.Fonts.dll",
+          "sha256": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17",
+          "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+          "framework": ".NET 10.0.14"
+        }
+      ],
+      "selection": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "lane": "candidate",
+      "exitCode": 0,
+      "uniqueRows": 15,
+      "actualExecutions": 15,
+      "passed": 15,
+      "failed": 0,
+      "loadedPins": [
+        {
+          "kind": "loaded-runtime-pin",
+          "name": "OneImage",
+          "path": "/tmp/oneimage-caller-mask-fix-pvidxxeh/candidate-stock/OneImage.dll",
+          "sha256": "6e4477940a37751a8455e0a54304221b6d16fc796137c1d56b2e4591f8bd2118",
+          "version": "1.11.1+6882e774ac702b3937c9749340c6bc9866c2dd8f",
+          "framework": ".NET 10.0.14"
+        },
+        {
+          "kind": "loaded-runtime-pin",
+          "name": "OneImage.Pdf",
+          "path": "/tmp/oneimage-caller-mask-fix-pvidxxeh/candidate-stock/OneImage.Pdf.dll",
+          "sha256": "341265fb38ecc4b597e46b03e6ac80c178670e600ed92e09e91944908426d378",
+          "version": "1.11.1+caller-mask-fix.base.eb47d5a",
+          "framework": ".NET 10.0.14"
+        },
+        {
+          "kind": "loaded-runtime-pin",
+          "name": "OnePdf",
+          "path": "/tmp/oneimage-caller-mask-fix-pvidxxeh/candidate-stock/OnePdf.dll",
+          "sha256": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce",
+          "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+          "framework": ".NET 10.0.14"
+        },
+        {
+          "kind": "loaded-runtime-pin",
+          "name": "OnePdf.Fonts",
+          "path": "/tmp/oneimage-caller-mask-fix-pvidxxeh/candidate-stock/OnePdf.Fonts.dll",
+          "sha256": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17",
+          "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+          "framework": ".NET 10.0.14"
+        }
+      ],
+      "selection": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    }
+  ],
+  "cleanSourceReplay": {
+    "sourceSha256": "ca34737152d57e7ac3ccd688397e8a773c58f6bd81fa0bea45721d298e1336f4",
+    "patchSha256": "d90756b6e4f0de6e9cce0f10a87118c0f4f0a9443e0c77a644f05b798677bfb9",
+    "exitCode": 0,
+    "uniqueRows": 5,
+    "actualExecutions": 5,
+    "passed": 5,
+    "failed": 0,
+    "loadedPins": [
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OneImage",
+        "path": "/tmp/oneimage-caller-mask-fix-pvidxxeh/clean-replay/product/OneImage.dll",
+        "sha256": "6e4477940a37751a8455e0a54304221b6d16fc796137c1d56b2e4591f8bd2118",
+        "version": "1.11.1+6882e774ac702b3937c9749340c6bc9866c2dd8f",
+        "framework": ".NET 10.0.14"
+      },
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OneImage.Pdf",
+        "path": "/tmp/oneimage-caller-mask-fix-pvidxxeh/clean-replay/product/OneImage.Pdf.dll",
+        "sha256": "ba1ab20620f2dfbc96ee744f7d2646d462e92107dfcee86fed28b87a4282f0c8",
+        "version": "1.11.1+caller-mask-fix.base.eb47d5a",
+        "framework": ".NET 10.0.14"
+      },
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OnePdf",
+        "path": "/tmp/oneimage-caller-mask-fix-pvidxxeh/clean-replay/product/OnePdf.dll",
+        "sha256": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce",
+        "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+        "framework": ".NET 10.0.14"
+      },
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OnePdf.Fonts",
+        "path": "/tmp/oneimage-caller-mask-fix-pvidxxeh/clean-replay/product/OnePdf.Fonts.dll",
+        "sha256": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17",
+        "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+        "framework": ".NET 10.0.14"
+      }
+    ],
+    "scope": "Fresh exact base sources plus apply-checked patch; test recompiled with same five analyzers; no reference rerenders"
+  },
+  "accounting": {
+    "uniqueFinalTestRows": 20,
+    "newVisualRows": 4,
+    "newBoundarySemanticRows": 1,
+    "existingStockRows": 15,
+    "finalBaselineCandidateExecutions": 40,
+    "cleanSourceReplayExecutions": 5,
+    "preFinalDevelopmentExecutions": 10,
+    "allActualExecutionsInFixPass": 55,
+    "originalReferenceCapturesReused": 6,
+    "newStencilReferenceCaptures": 6,
+    "passingExplicitMaskCaseIncluded": false
+  },
+  "normalProjectCI": {
+    "qualified": false,
+    "baselineBuildExitCode": 1,
+    "baselineTestsExecuted": 0,
+    "baselineBuildDiagnostics": "Recorded Build FAILED with 0 warnings and 0 errors; no diagnostic cause established. Existing unchanged blocker was not retried.",
+    "fixCI": "Not yet run; direct compiler/analyzer lanes are not normal project CI."
+  },
+  "referenceResults": "12 scoped qualified views: six retained original plus six new stencil guard. Zero declared-interior errors.",
+  "noCanonicalOrParityCredit": true
+}

@@ -1,0 +1,143 @@
+{
+  "sourceSha256": "ca34737152d57e7ac3ccd688397e8a773c58f6bd81fa0bea45721d298e1336f4",
+  "patchSha256": "d90756b6e4f0de6e9cce0f10a87118c0f4f0a9443e0c77a644f05b798677bfb9",
+  "compile": [
+    {
+      "command": [
+        "/tmp/onepdf-actualtext-iclhb3yq/dotnet/dotnet",
+        "exec",
+        "/tmp/onepdf-actualtext-iclhb3yq/dotnet/sdk/10.0.403/Roslyn/bincore/csc.dll",
+        "/noconfig",
+        "@/tmp/oneimage-caller-mask-fix-pvidxxeh/clean-replay/bridge.rsp"
+      ],
+      "exitCode": 0,
+      "stdout": "Microsoft (R) Visual C# Compiler version 5.9.0-1.26523.112 (5a2162bea6845eabc1fc721624a43568c65db3b1)\nCopyright (C) Microsoft Corporation. All rights reserved.\n\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "/tmp/onepdf-actualtext-iclhb3yq/dotnet/dotnet",
+        "exec",
+        "/tmp/onepdf-actualtext-iclhb3yq/dotnet/sdk/10.0.403/Roslyn/bincore/csc.dll",
+        "/noconfig",
+        "@/tmp/oneimage-caller-mask-fix-pvidxxeh/clean-replay/test.rsp"
+      ],
+      "exitCode": 0,
+      "stdout": "Microsoft (R) Visual C# Compiler version 5.9.0-1.26523.112 (5a2162bea6845eabc1fc721624a43568c65db3b1)\nCopyright (C) Microsoft Corporation. All rights reserved.\n\n",
+      "stderr": ""
+    }
+  ],
+  "command": [
+    "/tmp/onepdf-actualtext-iclhb3yq/dotnet/dotnet",
+    "/tmp/oneimage-caller-mask-fix-pvidxxeh/clean-replay/product/OneImage.Pdf.Tests.dll",
+    "-preEnumerateTheories",
+    "-automated",
+    "async",
+    "-noLogo",
+    "-noColor",
+    "-class",
+    "OneImage.Pdf.Tests.ImageCallerSoftMaskTests"
+  ],
+  "exitCode": 0,
+  "uniqueRows": 5,
+  "actualExecutions": 5,
+  "passed": 5,
+  "failed": 0,
+  "loadedPins": [
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OneImage",
+      "path": "/tmp/oneimage-caller-mask-fix-pvidxxeh/clean-replay/product/OneImage.dll",
+      "sha256": "6e4477940a37751a8455e0a54304221b6d16fc796137c1d56b2e4591f8bd2118",
+      "version": "1.11.1+6882e774ac702b3937c9749340c6bc9866c2dd8f",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OneImage.Pdf",
+      "path": "/tmp/oneimage-caller-mask-fix-pvidxxeh/clean-replay/product/OneImage.Pdf.dll",
+      "sha256": "ba1ab20620f2dfbc96ee744f7d2646d462e92107dfcee86fed28b87a4282f0c8",
+      "version": "1.11.1+caller-mask-fix.base.eb47d5a",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OnePdf",
+      "path": "/tmp/oneimage-caller-mask-fix-pvidxxeh/clean-replay/product/OnePdf.dll",
+      "sha256": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce",
+      "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OnePdf.Fonts",
+      "path": "/tmp/oneimage-caller-mask-fix-pvidxxeh/clean-replay/product/OnePdf.Fonts.dll",
+      "sha256": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17",
+      "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "framework": ".NET 10.0.14"
+    }
+  ],
+  "rows": [
+    {
+      "$type": "test-passed",
+      "AssemblyUniqueID": "e6992c5f57327684bfd151d37d2b5fe3e027b21f5fc40533dcd5e35c3bcf9b0f",
+      "TestCollectionUniqueID": "07e9a5db36e3f4609cec3fb526d19f9488fcdcd26902e6a7e76efe0ea7ed8e5d",
+      "TestClassUniqueID": "a9694507e7eeac796fcb5d0897ece991f004f3298f8891dfa487e63ae63d4917",
+      "TestMethodUniqueID": "6ddffed80935e3c2d5bdfa69afedfe2e2ed4ce2edfe499dca3532899b44a594f",
+      "TestCaseUniqueID": "33b9b3aed109c969a577bac9c3742f0fd663569d3484735a670f0d26e67bdf2f",
+      "TestUniqueID": "b12925b9fc7d54b2d983a7d52bfef2cc8e282445cdffd92e51d30edf8b51281f",
+      "ExecutionTime": 0.247,
+      "FinishTime": "2026-12-07T15:03:45.9503524+00:00",
+      "Output": "stencil=False; dpi=144; visits=39184; wrong=0\n"
+    },
+    {
+      "$type": "test-passed",
+      "AssemblyUniqueID": "e6992c5f57327684bfd151d37d2b5fe3e027b21f5fc40533dcd5e35c3bcf9b0f",
+      "TestCollectionUniqueID": "07e9a5db36e3f4609cec3fb526d19f9488fcdcd26902e6a7e76efe0ea7ed8e5d",
+      "TestClassUniqueID": "a9694507e7eeac796fcb5d0897ece991f004f3298f8891dfa487e63ae63d4917",
+      "TestMethodUniqueID": "6ddffed80935e3c2d5bdfa69afedfe2e2ed4ce2edfe499dca3532899b44a594f",
+      "TestCaseUniqueID": "7d8cf4a6c2d156b9eb022b2f84cfb3ac5fb0477bf68d0fbcc2da0769cc2fb0ed",
+      "TestUniqueID": "7b85a7efe526e10ffe16e8f9a0aa6619a8589de73a723d7afb7cb7a0f8d0a302",
+      "ExecutionTime": 0.048,
+      "FinishTime": "2026-12-07T15:03:46.0035548+00:00",
+      "Output": "stencil=True; dpi=144; visits=39184; wrong=0\n"
+    },
+    {
+      "$type": "test-passed",
+      "AssemblyUniqueID": "e6992c5f57327684bfd151d37d2b5fe3e027b21f5fc40533dcd5e35c3bcf9b0f",
+      "TestCollectionUniqueID": "07e9a5db36e3f4609cec3fb526d19f9488fcdcd26902e6a7e76efe0ea7ed8e5d",
+      "TestClassUniqueID": "a9694507e7eeac796fcb5d0897ece991f004f3298f8891dfa487e63ae63d4917",
+      "TestMethodUniqueID": "6ddffed80935e3c2d5bdfa69afedfe2e2ed4ce2edfe499dca3532899b44a594f",
+      "TestCaseUniqueID": "94e387be1b33f83d5184de8cc63c8551c218baa32a27d1aeb0ec30d262125731",
+      "TestUniqueID": "7681ea6ffe17a5f5d1a65237870255e17d8e9a56aa6bd409df9d075d422323f2",
+      "ExecutionTime": 0.013,
+      "FinishTime": "2026-12-07T15:03:46.0179085+00:00",
+      "Output": "stencil=True; dpi=72; visits=9796; wrong=0\n"
+    },
+    {
+      "$type": "test-passed",
+      "AssemblyUniqueID": "e6992c5f57327684bfd151d37d2b5fe3e027b21f5fc40533dcd5e35c3bcf9b0f",
+      "TestCollectionUniqueID": "07e9a5db36e3f4609cec3fb526d19f9488fcdcd26902e6a7e76efe0ea7ed8e5d",
+      "TestClassUniqueID": "a9694507e7eeac796fcb5d0897ece991f004f3298f8891dfa487e63ae63d4917",
+      "TestMethodUniqueID": "6ddffed80935e3c2d5bdfa69afedfe2e2ed4ce2edfe499dca3532899b44a594f",
+      "TestCaseUniqueID": "c6c862a9d0d5f7d6ce85d01ed4eca14f896ded62b194b6c000018e92c6452c33",
+      "TestUniqueID": "7fd27ff75ae12c3e9be5c36b2aa5ca294322407b143ce2844d551cab6a2804a8",
+      "ExecutionTime": 0.014,
+      "FinishTime": "2026-12-07T15:03:46.0326454+00:00",
+      "Output": "stencil=False; dpi=72; visits=9796; wrong=0\n"
+    },
+    {
+      "$type": "test-passed",
+      "AssemblyUniqueID": "e6992c5f57327684bfd151d37d2b5fe3e027b21f5fc40533dcd5e35c3bcf9b0f",
+      "TestCollectionUniqueID": "07e9a5db36e3f4609cec3fb526d19f9488fcdcd26902e6a7e76efe0ea7ed8e5d",
+      "TestClassUniqueID": "a9694507e7eeac796fcb5d0897ece991f004f3298f8891dfa487e63ae63d4917",
+      "TestMethodUniqueID": "85e409434f51d52113fca7550df4893afafaac8d1a5e418f5f65b73d849e3d1a",
+      "TestCaseUniqueID": "3fb0c4bfeafd29d4fbce256b1eac2901e3442226854114c93b071235e37b3aba",
+      "TestUniqueID": "0345f2b8a16a42287fa1f81a3a55500168bbd012eef4a063ad8775664b427dc6",
+      "ExecutionTime": 0.003,
+      "FinishTime": "2026-12-07T15:03:46.0392391+00:00",
+      "Output": "Image alpha is the authored soft mask; plain image has no alpha; each following fill retains its caller mask.\n"
+    }
+  ],
+  "scope": "Fresh exact base sources plus apply-checked patch; test recompiled with same five analyzers; no reference rerenders"
+}
