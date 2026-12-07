@@ -1,0 +1,78 @@
+{
+  "uniqueRows": 2,
+  "actualTestExecutions": 4,
+  "passed": 4,
+  "failed": 0,
+  "finalSourceExecutions": 2,
+  "initialSourceExecutions": 2,
+  "compilerDiagnostics": 0,
+  "analyzerDiagnostics": 0,
+  "analyzerCount": 5,
+  "loadedAssemblies": [
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OneImage",
+      "path": "/tmp/oneimage-image-mask-false-1m77nvh3/product/OneImage.dll",
+      "sha256": "27da9db1ace8d5bdfd7467e4117d8b7e29755178f7e66c85e144a2218a1115a5",
+      "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OneImage.Pdf",
+      "path": "/tmp/oneimage-image-mask-false-1m77nvh3/product/OneImage.Pdf.dll",
+      "sha256": "861cffeeee8bdf0e41840a54127db63fd644d563adbfda1a7efcb8ac06204d63",
+      "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OnePdf",
+      "path": "/tmp/oneimage-image-mask-false-1m77nvh3/product/OnePdf.dll",
+      "sha256": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce",
+      "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OnePdf.Fonts",
+      "path": "/tmp/oneimage-image-mask-false-1m77nvh3/product/OnePdf.Fonts.dll",
+      "sha256": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17",
+      "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "framework": ".NET 10.0.14"
+    }
+  ],
+  "grades": [
+    {
+      "dpi": 72,
+      "visits": 4804,
+      "wrong": 0,
+      "rgbaSha256": "e1de39c72452af6734e1a609c34686e91590b902891cd65dc30485a14aa18138",
+      "pngSha256": "57b4564c6b74c8657c4723d4b497dabb57112de5f16bea178f47d117a913012f",
+      "png": "product-captures/image-mask-false-72.png"
+    },
+    {
+      "dpi": 144,
+      "visits": 19216,
+      "wrong": 0,
+      "rgbaSha256": "88738b622db617b1efb959424d9c1552a27b2427b354b24dc8c9a6f1a5913b18",
+      "pngSha256": "93f4f0bc5bd9809052df1cfd0804e17250c557818ad3930c247b5181ee72460f",
+      "png": "product-captures/image-mask-false-144.png"
+    }
+  ],
+  "tests": [
+    {
+      "name": "OneImage.Pdf.Tests.ImageMaskFalseTests.ExplicitFalseMatchesOmissionAndUsesImageColors(dpi: 144)",
+      "id": "fe98fcdb39784f052582a45a7f80404b415bd068f885592046ab1015ca4c5729",
+      "caseId": "0cd58b0548893655c313155cc604609aa1f5824dfc21c1db540dedf6b0481b39",
+      "output": "dpi=144 probes=19216 wrong=0\n"
+    },
+    {
+      "name": "OneImage.Pdf.Tests.ImageMaskFalseTests.ExplicitFalseMatchesOmissionAndUsesImageColors(dpi: 72)",
+      "id": "9e29f723fadb3cd756cb12efc4e942b633b4d1a400f5fbbec70312618cafb9ff",
+      "caseId": "88b49360f78230c30b084d2f3d9d236938adf13c5fba83ae6f62eca2c5eed3ba",
+      "output": "dpi=72 probes=4804 wrong=0\n"
+    }
+  ],
+  "normalProjectBuild": "Not rerun; existing full-project CI/build hold. Focused standalone compile only."
+}
