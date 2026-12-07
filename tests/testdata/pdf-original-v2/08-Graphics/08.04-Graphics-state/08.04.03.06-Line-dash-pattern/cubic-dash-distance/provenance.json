@@ -1,0 +1,108 @@
+{
+  "id": "ISO-CUBIC-DASH-DISTANCE-01",
+  "license": "MIT",
+  "provenance": "Independently authored geometry and PDF bytes; no external font, image, or upstream fixture assets.",
+  "clauses": [
+    "ISO 32000-1:2008 8.4.3.6",
+    "ISO 32000-1:2008 8.5.2.2"
+  ],
+  "contract": "A strictly monotone collinear cubic with nonuniform parameter t has the same user-distance dash positions as a straight path and filled rectangles.",
+  "source_audit": "tools/pdf-original-cubic-dash-distance/source-audit.json",
+  "frozen": {
+    "status": "frozen before any reference rendering",
+    "id": "ISO-CUBIC-DASH-DISTANCE-01",
+    "files": {
+      "original.pdf": {
+        "bytes": 662,
+        "sha256": "82ea6b5ac0d04f69914a45789f91759920eea716bad73894e2696bf444c4e0a7"
+      },
+      "oracle.json": {
+        "bytes": 8026,
+        "sha256": "f18c9a9579059e5470d3409bdacf88ef633392615ff681ca79bacc610ac55b76"
+      },
+      "author.py": {
+        "bytes": 4174,
+        "sha256": "710cdc15a5c817536d34c229449c22038fbd34f10a0c0b05e7f658d105b2be27"
+      },
+      "manifest.json": {
+        "bytes": 312,
+        "sha256": "b7c6efffbf86e32f25ace57670e2dc626646fde4782ca3105fc7db56977de765"
+      },
+      "source-audit.json": {
+        "bytes": 2516,
+        "sha256": "657ef973ff5a4009466062de61033228ef41b34528c01d9fadb97feed82addb6"
+      },
+      "CubicDashDistanceTests.cs": {
+        "bytes": 15658,
+        "sha256": "c69f18092ad671c3190f7c402799fd79d721f63912b9a008e2c4dd5efc5be2ad"
+      },
+      "verify-captures.py": {
+        "bytes": 1622,
+        "sha256": "a88b04bec0ae17a6b7d9cdbdb08c08986145a66007d5e2b694dae025d9b49f50"
+      },
+      "references.py": {
+        "bytes": 2564,
+        "sha256": "9f4aaab00cc894ac02432a77336f985f22675f10cd9f757da4a0c726f73c5bde"
+      },
+      "render-pdfjs.mjs": {
+        "bytes": 2198,
+        "sha256": "ab1d2ec18697613b803b40bd1dbab096ae5173bbb748df6633ca9db4924d41f6"
+      }
+    }
+  },
+  "reference_capture_count": 6,
+  "reference_agreement": "All six captures satisfy the same 35 exact opaque interior regions; no full-image equality claim.",
+  "selected_expected_engine": "PDFium 153.0.7999.0, pypdfium2 5.13.0",
+  "reference_engines": [
+    "PDFium 153.0.7999.0",
+    "PDF.js 6.5.438 build 0a4153349 with @napi-rs/canvas 1.1.1 / Node 24.22.3",
+    "MuPDF 1.26.11 via PyMuPDF 1.26.6"
+  ],
+  "page": 0,
+  "dimensions_points": [
+    184,
+    160
+  ],
+  "dpis": [
+    72,
+    144
+  ],
+  "settings": {
+    "page_box": "CropBox",
+    "background": "opaque white",
+    "annotations": "view; no annotations in this PDF",
+    "rotation": 0
+  },
+  "product": {
+    "unique_rows": 2,
+    "actual_executions": 2,
+    "passed": 2,
+    "compile_invocations": 1,
+    "analyzers": 5,
+    "compiler_diagnostics": 0,
+    "OneImage": "1.11.1 at eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+    "OnePdf": "Bundled raster-path dependency 1.18.0 at 7dfb0e36ef830358c9d854328564e4e7cdd4a924, no standalone parser grade",
+    "normal_project_CI": "Pending; not rerun"
+  },
+  "negative_model": {
+    "meaning": "Place dash boundaries uniformly in cubic t instead of geometric distance",
+    "wrong_pixels_72": 448,
+    "wrong_pixels_144": 1776
+  },
+  "upstream_equivalence": null,
+  "existing_reference_holds": "Unchanged and excluded",
+  "file_hashes": {
+    "original.pdf": {
+      "bytes": 662,
+      "sha256": "82ea6b5ac0d04f69914a45789f91759920eea716bad73894e2696bf444c4e0a7"
+    },
+    "oracle.json": {
+      "bytes": 8026,
+      "sha256": "f18c9a9579059e5470d3409bdacf88ef633392615ff681ca79bacc610ac55b76"
+    },
+    "CubicDashDistanceTests.cs": {
+      "bytes": 15658,
+      "sha256": "c69f18092ad671c3190f7c402799fd79d721f63912b9a008e2c4dd5efc5be2ad"
+    }
+  }
+}
