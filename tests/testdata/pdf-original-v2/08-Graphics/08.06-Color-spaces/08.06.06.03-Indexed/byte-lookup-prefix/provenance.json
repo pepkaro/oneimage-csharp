@@ -1,0 +1,154 @@
+{
+  "id": "ISO-INDEXED-BYTE-LOOKUP-01",
+  "license": "MIT",
+  "provenance": "Wholly authored PDF, palette, raster samples, geometry and oracle; no borrowed font/image/PDF assets.",
+  "clauses": [
+    "7.9.2.4",
+    "8.6.6.3"
+  ],
+  "contract": "The Indexed lookup is binary component data; FE FF are the first red/green bytes, not a text byte-order marker.",
+  "dimensions_points": [
+    352,
+    112
+  ],
+  "page": 0,
+  "dpis": [
+    72,
+    144
+  ],
+  "settings": {
+    "background": "opaque white",
+    "box": "CropBox",
+    "annotations": "view; no annotations exist"
+  },
+  "regions": 38,
+  "models": {
+    "72": {
+      "visits": 8720,
+      "wrong": {
+        "literal": 0,
+        "strip-leading-two-bytes": 2048,
+        "reverse-palette-entry-order": 2048
+      }
+    },
+    "144": {
+      "visits": 34880,
+      "wrong": {
+        "literal": 0,
+        "strip-leading-two-bytes": 8192,
+        "reverse-palette-entry-order": 8192
+      }
+    }
+  },
+  "reference_captures": 6,
+  "selected_reference": "PDFium153.0.7999.0/pypdfium2 5.13.0 after all three engines agree on declared interiors",
+  "product": {
+    "unique_rows": 2,
+    "total_executions": 2,
+    "passed": 2,
+    "failed": 0,
+    "analyzers": 5,
+    "compiler_diagnostics": 0,
+    "source_sha256": "d38c62145b9299629a9defdaf79999915fc93185e99dcf6fd7687015d3e894ff",
+    "source_embedded_bytes_verified": true,
+    "loaded": [
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OneImage",
+        "path": "/tmp/oneimage-indexed-byte-f8xhz7e0/product/OneImage.dll",
+        "sha256": "27da9db1ace8d5bdfd7467e4117d8b7e29755178f7e66c85e144a2218a1115a5",
+        "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+        "framework": ".NET 10.0.14"
+      },
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OneImage.Pdf",
+        "path": "/tmp/oneimage-indexed-byte-f8xhz7e0/product/OneImage.Pdf.dll",
+        "sha256": "861cffeeee8bdf0e41840a54127db63fd644d563adbfda1a7efcb8ac06204d63",
+        "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+        "framework": ".NET 10.0.14"
+      },
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OnePdf",
+        "path": "/tmp/oneimage-indexed-byte-f8xhz7e0/product/OnePdf.dll",
+        "sha256": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce",
+        "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+        "framework": ".NET 10.0.14"
+      },
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OnePdf.Fonts",
+        "path": "/tmp/oneimage-indexed-byte-f8xhz7e0/product/OnePdf.Fonts.dll",
+        "sha256": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17",
+        "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+        "framework": ".NET 10.0.14"
+      }
+    ],
+    "rows": [
+      {
+        "dpi": 72,
+        "width": 352,
+        "height": 112,
+        "visits": 8720,
+        "wrong": 0,
+        "rgba_sha256": "595fa507dbdc008694715af0fa17dcbc12d4df18ef1858aef377aa7ba9851b83",
+        "png_sha256": "53e64da5ba8c5d3c774734e4ee509d3760962abcb5c71dee392f51f5b872dbfb"
+      },
+      {
+        "dpi": 144,
+        "width": 704,
+        "height": 224,
+        "visits": 34880,
+        "wrong": 0,
+        "rgba_sha256": "a6882aca18620d0a440bc36887f335bd5e3c61cf6fa392442dafaa2c18397183",
+        "png_sha256": "a1379fd56c444944674615e090f6edfb929651f19b473840a9412834dcdcdac1"
+      }
+    ],
+    "normal_project_build": "Not run; existing full-project CI hold unchanged. Focused compilation only.",
+    "coverage": "One binary Indexed lookup prefix behavior, two DPI rows; no upstream equivalence or separate current OnePDF semantic credit."
+  },
+  "frozen": {
+    "stage": "All original inputs/source/oracle/scorer frozen before first reference capture",
+    "files": {
+      "original.pdf": {
+        "bytes": 1584,
+        "sha256": "6790f56f102d4045f8c03ff89eeb56c4af7e72f6d2e0dc4d7302b3e4dea448b3"
+      },
+      "oracle.json": {
+        "bytes": 8902,
+        "sha256": "871f008f0d507d3ba39e8607320bf104a83cb53c8a5a6a7c7cfeb076931681a4"
+      },
+      "author.py": {
+        "bytes": 4445,
+        "sha256": "7c045c0030ddf98180b443d6e0937e01671c77aeaa252a8847b91054fd5785dd"
+      },
+      "manifest.json": {
+        "bytes": 312,
+        "sha256": "54e44683d2bf077deba05791af78cf7feb33c7d798923a48c0c7bb6f0f80e310"
+      },
+      "source-audit.json": {
+        "bytes": 2964,
+        "sha256": "51381552593b2dabd3e95b66f49904df9fc4a4c44fccdde6c124a40ad560ec86"
+      },
+      "IndexedByteLookupTests.cs": {
+        "bytes": 18018,
+        "sha256": "d38c62145b9299629a9defdaf79999915fc93185e99dcf6fd7687015d3e894ff"
+      },
+      "verify-captures.py": {
+        "bytes": 1638,
+        "sha256": "c31ca9c13dc9450acabcd93e9a913292faf63bc3e68f6114b8cdaac8aeda5659"
+      },
+      "references.py": {
+        "bytes": 2564,
+        "sha256": "9f4aaab00cc894ac02432a77336f985f22675f10cd9f757da4a0c726f73c5bde"
+      },
+      "render-pdfjs.mjs": {
+        "bytes": 2198,
+        "sha256": "ab1d2ec18697613b803b40bd1dbab096ae5173bbb748df6633ca9db4924d41f6"
+      }
+    }
+  },
+  "upstream_equivalence": null,
+  "limits": "Bounded exact-source audit only; no full-corpus absence claim, current OnePDF semantic grade or full-image parity. Full project CI pending."
+}

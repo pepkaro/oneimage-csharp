@@ -1,0 +1,37 @@
+{
+  "compile": [
+    "/tmp/oneimage-cubic-dash-l077qybf/dotnet/dotnet",
+    "/tmp/oneimage-cubic-dash-l077qybf/dotnet/sdk/10.0.403/Roslyn/bincore/csc.dll",
+    "@/tmp/oneimage-indexed-byte-f8xhz7e0/focused-compile.rsp"
+  ],
+  "compile_exit": 0,
+  "normal_project_build": "Not rerun; full CI remains pending",
+  "initial_discovery": "One theory discovered without pre-enumeration; zero test executions. Retained separately.",
+  "discovery": [
+    "/tmp/oneimage-cubic-dash-l077qybf/dotnet/dotnet",
+    "/tmp/oneimage-indexed-byte-f8xhz7e0/product/OneImage.Pdf.Tests.dll",
+    "-preEnumerateTheories",
+    "-list",
+    "full/json"
+  ],
+  "discovery_exit": 0,
+  "environment": {
+    "ORIGINAL_PDF_CASE_CAPTURE_DIR": "/tmp/oneimage-indexed-byte-f8xhz7e0/product-captures"
+  },
+  "rejected_execution_command": [
+    "/tmp/oneimage-cubic-dash-l077qybf/dotnet/dotnet",
+    "/tmp/oneimage-indexed-byte-f8xhz7e0/product/OneImage.Pdf.Tests.dll",
+    "-preEnumerateTheories",
+    "-reporter",
+    "json"
+  ],
+  "rejected_execution_exit": 3,
+  "rejected_execution_scope": "Unknown reporter rejected before tests; zero rows executed.",
+  "execution": [
+    "/tmp/oneimage-cubic-dash-l077qybf/dotnet/dotnet",
+    "/tmp/oneimage-indexed-byte-f8xhz7e0/product/OneImage.Pdf.Tests.dll",
+    "-preEnumerateTheories",
+    "-automated"
+  ],
+  "execution_exit": 0
+}
