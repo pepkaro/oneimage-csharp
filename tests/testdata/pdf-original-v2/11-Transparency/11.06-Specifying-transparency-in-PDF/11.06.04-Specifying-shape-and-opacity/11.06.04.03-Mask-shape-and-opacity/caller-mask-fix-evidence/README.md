@@ -1,3 +1,7 @@
+# Current head: reconciled and untested — merge hold
+
+The results below are historical evidence for prior head `2d87b3d5090bedd44a4b3f63e8659f44c18ecf8b`, not a pass for the reconciled source. [Read the reconciliation, retained test groups, JPX limits and required validation](RECONCILIATION.md). The source patch and compiler/runtime receipts below remain unchanged as historical records.
+
 # Caller soft-mask override regression
 
 Fixes [OneImage #102](https://github.com/pepkaro/oneimage-csharp/issues/102).

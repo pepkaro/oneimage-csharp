@@ -73,12 +73,26 @@ internal sealed partial class CanvasDevice
         }
 
         var brush = new PixelBrush(raster, placement, nearest: magnified, stencil);
-        // 11.6.4.3: an image-specific mask overrides the graphics-state soft mask.
-        // Stencil alpha is intrinsic shape, so it still uses the caller's mask.
-        // Change only this paint call; following objects retain the caller state.
-        PdfGraphicsState paintState = !data.IsStencil && data.Alpha is not null
-            ? state with { SoftMaskId = 0 }
-            : state;
+        // 11.6.4.3: a decoded image dictionary mask replaces the caller's soft mask.
+        // Alpha alone also represents stencil coverage or embedded JPX alpha; it
+        // does not establish this dictionary-mask override.
+        bool ownMask = state.SoftMaskId != 0 && !data.IsStencil && data.Alpha is not null &&
+            (image.Dictionary.Get("SMask") is PdfStream || image.Dictionary.Get("Mask") is PdfStream or PdfArray);
+        if (ownMask)
+        {
+            PaintImageWithOwnMask(brush, quad, state);
+        }
+        else
+        {
+            PaintBrush(brush, quad, IntersectionRule.NonZero, state.FillAlpha, state);
+        }
+    }
+
+    // Keep the graphics-state copy on the image-owned-mask path only.
+    [System.Runtime.CompilerServices.MethodImpl(System.Runtime.CompilerServices.MethodImplOptions.NoInlining)]
+    private void PaintImageWithOwnMask(PixelBrush brush, DrawingPath quad, in PdfGraphicsState state)
+    {
+        PdfGraphicsState paintState = state with { SoftMaskId = 0 };
         PaintBrush(brush, quad, IntersectionRule.NonZero, state.FillAlpha, paintState);
     }
 
