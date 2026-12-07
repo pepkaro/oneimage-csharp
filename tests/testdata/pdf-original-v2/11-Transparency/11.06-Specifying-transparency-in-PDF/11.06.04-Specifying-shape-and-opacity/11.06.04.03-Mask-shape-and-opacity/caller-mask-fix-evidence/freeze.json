@@ -1,0 +1,34 @@
+{
+  "stage": "Frozen before guard capture and all candidate renders",
+  "originalFixtureUnchanged": true,
+  "cases": [
+    {
+      "id": "image-smask-overrides-gstate",
+      "file": "inputs/image-smask-overrides-gstate.pdf",
+      "sha256": "8d980ac4a9984cd2d944db154b6382f889134d21647f422a686a4580c10e27d8",
+      "bytes": 2533,
+      "oracleSha256": "cf0cb489bb80c78f09fbe1619a3d3a8348e8d72924ba0d69710920639809a852",
+      "oracleBytes": 2834,
+      "width": 320,
+      "height": 128,
+      "dpis": [
+        72,
+        144
+      ]
+    },
+    {
+      "id": "stencil-retains-caller-mask",
+      "file": "inputs/stencil-retains-caller-mask.pdf",
+      "sha256": "dbbbd9a224bf6b296fd94d32e5c33eeaf15663032e4169d433c4894780c82124",
+      "bytes": 2434,
+      "oracleSha256": "78457f83e02003c8c7fb9aaa1aff2f40d5c0fb786dedfd7d79fa1c9c9299163a",
+      "oracleBytes": 2769,
+      "width": 320,
+      "height": 128,
+      "dpis": [
+        72,
+        144
+      ]
+    }
+  ]
+}

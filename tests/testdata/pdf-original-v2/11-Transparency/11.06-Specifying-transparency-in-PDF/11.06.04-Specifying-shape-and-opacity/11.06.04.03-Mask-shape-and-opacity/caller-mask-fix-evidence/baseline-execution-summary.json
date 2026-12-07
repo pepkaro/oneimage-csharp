@@ -1,0 +1,151 @@
+{
+  "lane": "baseline",
+  "command": [
+    "/tmp/onepdf-actualtext-iclhb3yq/dotnet/dotnet",
+    "/tmp/oneimage-caller-mask-fix-pvidxxeh/baseline/OneImage.Pdf.Tests.dll",
+    "-preEnumerateTheories",
+    "-automated",
+    "async",
+    "-noLogo",
+    "-noColor",
+    "-class",
+    "OneImage.Pdf.Tests.ImageCallerSoftMaskTests"
+  ],
+  "exitCode": 1,
+  "uniqueRows": 5,
+  "actualExecutions": 5,
+  "passed": 3,
+  "failed": 2,
+  "rows": [
+    {
+      "$type": "test-passed",
+      "AssemblyUniqueID": "9e87678faf5ef740c14862a130216e14e8fa8ca87045c49253113b9a13aca3ad",
+      "TestCollectionUniqueID": "3ccac3f0382b5933443604a5fe804934a6274698a81d82473430a77318718bd7",
+      "TestClassUniqueID": "db2b85aa52e14b19bbe9219cc5c2fc1c3f59ab13b53c7a5ccd5b9b57c66d0b6a",
+      "TestMethodUniqueID": "9b2b0ce64d87bfa615023653f85893428698a30f6e9ad14094ba041c872fbfd5",
+      "TestCaseUniqueID": "17cdd9c593445983a9f844d64f1a70ea483c7117f3480ab5b927770510f2efc1",
+      "TestUniqueID": "ea70d48c8c70ff2603a427fb824e218c6229a2debcb4dc21ed5c9a6cd54aee91",
+      "ExecutionTime": 0.236,
+      "FinishTime": "2026-12-07T15:03:00.9288028+00:00",
+      "Output": "stencil=True; dpi=72; visits=9796; wrong=0\n"
+    },
+    {
+      "$type": "test-failed",
+      "AssemblyUniqueID": "9e87678faf5ef740c14862a130216e14e8fa8ca87045c49253113b9a13aca3ad",
+      "TestCollectionUniqueID": "3ccac3f0382b5933443604a5fe804934a6274698a81d82473430a77318718bd7",
+      "TestClassUniqueID": "db2b85aa52e14b19bbe9219cc5c2fc1c3f59ab13b53c7a5ccd5b9b57c66d0b6a",
+      "TestMethodUniqueID": "9b2b0ce64d87bfa615023653f85893428698a30f6e9ad14094ba041c872fbfd5",
+      "TestCaseUniqueID": "332655c50b3cab5e08c80ff88c2a5f610b44ce1e474d4cc119421e8e9b31a2d4",
+      "TestUniqueID": "137e4f8c6db4c5c0ed95884952164e544ccb2e1f0993a80064c116e152b7b298",
+      "ExecutionTime": 0.027,
+      "FinishTime": "2026-12-07T15:03:00.9741482+00:00",
+      "Output": "stencil=False; dpi=72; visits=9796; wrong=400\n",
+      "Cause": "Assertion",
+      "ExceptionParentIndices": [
+        -1
+      ],
+      "ExceptionTypes": [
+        "Xunit.Sdk.EqualException"
+      ],
+      "Messages": [
+        "Assert.Equal() Failure: Values differ\nExpected: Tuple (0, 9796)\nActual:   Tuple (400, 9796)"
+      ],
+      "StackTraces": [
+        "   at Xunit.Assert.Equal[T](T expected, T actual, IEqualityComparer`1 comparer) in /_/src/xunit.v3.assert/Asserts/EqualityAsserts.cs:line 103\n   at Xunit.Assert.Equal[T](T expected, T actual) in /_/src/xunit.v3.assert/Asserts/EqualityAsserts.cs:line 37\n   at OneImage.Pdf.Tests.ImageCallerSoftMaskTests.ImageMaskSelectionPreservesTheCallerForFollowingPaint(Boolean stencil, Int32 dpi) in /tmp/oneimage-caller-mask-fix-pvidxxeh/ImageCallerSoftMaskTests.cs:line 63\n   at InvokeStub_ImageCallerSoftMaskTests.ImageMaskSelectionPreservesTheCallerForFollowingPaint(Object, Span`1)\n   at System.Reflection.MethodBaseInvoker.InvokeWithFewArgs(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)"
+      ]
+    },
+    {
+      "$type": "test-passed",
+      "AssemblyUniqueID": "9e87678faf5ef740c14862a130216e14e8fa8ca87045c49253113b9a13aca3ad",
+      "TestCollectionUniqueID": "3ccac3f0382b5933443604a5fe804934a6274698a81d82473430a77318718bd7",
+      "TestClassUniqueID": "db2b85aa52e14b19bbe9219cc5c2fc1c3f59ab13b53c7a5ccd5b9b57c66d0b6a",
+      "TestMethodUniqueID": "9b2b0ce64d87bfa615023653f85893428698a30f6e9ad14094ba041c872fbfd5",
+      "TestCaseUniqueID": "44496035d84d41006186e069bc43b410af4c4d8741167fbc88f18ff4f23158f5",
+      "TestUniqueID": "9563ef95d81e2256d23a2652a4cf3257163c4511f175c56ca959b06730f937f4",
+      "ExecutionTime": 0.057,
+      "FinishTime": "2026-12-07T15:03:01.0319257+00:00",
+      "Output": "stencil=True; dpi=144; visits=39184; wrong=0\n"
+    },
+    {
+      "$type": "test-failed",
+      "AssemblyUniqueID": "9e87678faf5ef740c14862a130216e14e8fa8ca87045c49253113b9a13aca3ad",
+      "TestCollectionUniqueID": "3ccac3f0382b5933443604a5fe804934a6274698a81d82473430a77318718bd7",
+      "TestClassUniqueID": "db2b85aa52e14b19bbe9219cc5c2fc1c3f59ab13b53c7a5ccd5b9b57c66d0b6a",
+      "TestMethodUniqueID": "9b2b0ce64d87bfa615023653f85893428698a30f6e9ad14094ba041c872fbfd5",
+      "TestCaseUniqueID": "c48d8307e89b79451248efbe545cb565c4a964b743a8a6414ae6ec9eb86a065c",
+      "TestUniqueID": "5267f9d0a43998a37b53037d29dcdc05c8763fc89db0ab20af3f3886a348541c",
+      "ExecutionTime": 0.053,
+      "FinishTime": "2026-12-07T15:03:01.0859460+00:00",
+      "Output": "stencil=False; dpi=144; visits=39184; wrong=1600\n",
+      "Cause": "Assertion",
+      "ExceptionParentIndices": [
+        -1
+      ],
+      "ExceptionTypes": [
+        "Xunit.Sdk.EqualException"
+      ],
+      "Messages": [
+        "Assert.Equal() Failure: Values differ\nExpected: Tuple (0, 39184)\nActual:   Tuple (1600, 39184)"
+      ],
+      "StackTraces": [
+        "   at Xunit.Assert.Equal[T](T expected, T actual, IEqualityComparer`1 comparer) in /_/src/xunit.v3.assert/Asserts/EqualityAsserts.cs:line 103\n   at Xunit.Assert.Equal[T](T expected, T actual) in /_/src/xunit.v3.assert/Asserts/EqualityAsserts.cs:line 37\n   at OneImage.Pdf.Tests.ImageCallerSoftMaskTests.ImageMaskSelectionPreservesTheCallerForFollowingPaint(Boolean stencil, Int32 dpi) in /tmp/oneimage-caller-mask-fix-pvidxxeh/ImageCallerSoftMaskTests.cs:line 63\n   at InvokeStub_ImageCallerSoftMaskTests.ImageMaskSelectionPreservesTheCallerForFollowingPaint(Object, Span`1)\n   at System.Reflection.MethodBaseInvoker.InvokeWithFewArgs(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)"
+      ]
+    },
+    {
+      "$type": "test-passed",
+      "AssemblyUniqueID": "9e87678faf5ef740c14862a130216e14e8fa8ca87045c49253113b9a13aca3ad",
+      "TestCollectionUniqueID": "3ccac3f0382b5933443604a5fe804934a6274698a81d82473430a77318718bd7",
+      "TestClassUniqueID": "db2b85aa52e14b19bbe9219cc5c2fc1c3f59ab13b53c7a5ccd5b9b57c66d0b6a",
+      "TestMethodUniqueID": "d109b4fd6d25a47e81c686833198fb02ebf61ce52aa763f97ebf9308573d0ff9",
+      "TestCaseUniqueID": "ef3a8d9f7fda24a08e895331dcc3eb5d395fddd08e1f87310177b0d29dc11f69",
+      "TestUniqueID": "8759a31b2ac1e30e9440d52659538612d2d61d35429222227864ee8da1fe66b3",
+      "ExecutionTime": 0.004,
+      "FinishTime": "2026-12-07T15:03:01.0936335+00:00",
+      "Output": "Image alpha is the authored soft mask; plain image has no alpha; each following fill retains its caller mask.\n"
+    }
+  ],
+  "finish": {
+    "$type": "test-assembly-finished",
+    "AssemblyUniqueID": "9e87678faf5ef740c14862a130216e14e8fa8ca87045c49253113b9a13aca3ad",
+    "ExecutionTime": 0.537,
+    "FinishTime": "2026-12-07T15:03:01.1043041+00:00",
+    "TestsFailed": 2,
+    "TestsNotRun": 0,
+    "TestsSkipped": 0,
+    "TestsTotal": 5
+  },
+  "loadedPins": [
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OneImage",
+      "path": "/tmp/oneimage-caller-mask-fix-pvidxxeh/baseline/OneImage.dll",
+      "sha256": "6e4477940a37751a8455e0a54304221b6d16fc796137c1d56b2e4591f8bd2118",
+      "version": "1.11.1+6882e774ac702b3937c9749340c6bc9866c2dd8f",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OneImage.Pdf",
+      "path": "/tmp/oneimage-caller-mask-fix-pvidxxeh/baseline/OneImage.Pdf.dll",
+      "sha256": "b8f1717c316ff3292a99b2272022b2dfdeed6dc39deec0601f6457000a4d7a75",
+      "version": "1.11.1+6882e774ac702b3937c9749340c6bc9866c2dd8f",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OnePdf",
+      "path": "/tmp/oneimage-caller-mask-fix-pvidxxeh/baseline/OnePdf.dll",
+      "sha256": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce",
+      "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OnePdf.Fonts",
+      "path": "/tmp/oneimage-caller-mask-fix-pvidxxeh/baseline/OnePdf.Fonts.dll",
+      "sha256": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17",
+      "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "framework": ".NET 10.0.14"
+    }
+  ]
+}

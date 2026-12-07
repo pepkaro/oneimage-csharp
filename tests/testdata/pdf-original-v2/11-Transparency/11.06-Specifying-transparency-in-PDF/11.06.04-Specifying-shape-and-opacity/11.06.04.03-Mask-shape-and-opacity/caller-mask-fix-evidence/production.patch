@@ -1,0 +1,17 @@
+--- a/src/OneImage.Pdf/Render/CanvasDevice.Images.cs
++++ b/src/OneImage.Pdf/Render/CanvasDevice.Images.cs
+@@ -73,7 +73,13 @@
+         }
+ 
+         var brush = new PixelBrush(raster, placement, nearest: magnified, stencil);
+-        PaintBrush(brush, quad, IntersectionRule.NonZero, state.FillAlpha, state);
++        // 11.6.4.3: an image-specific mask overrides the graphics-state soft mask.
++        // Stencil alpha is intrinsic shape, so it still uses the caller's mask.
++        // Change only this paint call; following objects retain the caller state.
++        PdfGraphicsState paintState = !data.IsStencil && data.Alpha is not null
++            ? state with { SoftMaskId = 0 }
++            : state;
++        PaintBrush(brush, quad, IntersectionRule.NonZero, state.FillAlpha, paintState);
+     }
+ 
+     private static readonly PdfPath UnitSquare = new(

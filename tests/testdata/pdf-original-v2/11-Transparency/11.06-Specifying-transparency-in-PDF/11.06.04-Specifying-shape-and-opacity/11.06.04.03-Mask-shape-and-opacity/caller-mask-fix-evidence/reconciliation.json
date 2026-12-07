@@ -1,0 +1,289 @@
+{
+  "schema": 1,
+  "date": "2026-12-07",
+  "canonicalFixPR": 103,
+  "supersedesPR": 26,
+  "mergeHold": true,
+  "currentReconciledSourceHasBeenCompiled": false,
+  "currentReconciledSourceHasBeenExecuted": false,
+  "base": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+  "parent": "2d87b3d5090bedd44a4b3f63e8659f44c18ecf8b",
+  "implementation": {
+    "owner": "OneImage.Pdf",
+    "productionFiles": [
+      "src/OneImage.Pdf/Render/CanvasDevice.Images.cs"
+    ],
+    "path": "src/OneImage.Pdf/Render/CanvasDevice.Images.cs",
+    "sha256": "5213d2f824490695270cab1f2fba6c365ed248bb8a1df4d2049b908afd6c81c8",
+    "gitBlobSha": "d490357fab6853e405a02014c95bb2d1ed46c169",
+    "rule": "Clear SoftMaskId only for this image paint when caller mask is active, image is not stencil, decoded alpha exists, and image dictionary contains SMask stream or Mask stream/array.",
+    "borrowedFrom26": "Dictionary-mask predicate and non-inlined image-local state-copy helper only.",
+    "notPorted": [
+      "ImageClipPath and AA clip-elision changes from the historical base",
+      "SmoothMagnifiedImages behavior",
+      "pattern stencil ShapeShadow coverage changes",
+      "sampling-grid API, package, parser or core production changes"
+    ],
+    "statePreserved": [
+      "FillAlpha/constant alpha",
+      "blend mode",
+      "current clip",
+      "caller mask on following paths and ordinary images"
+    ],
+    "timingClaim": false
+  },
+  "testPort": {
+    "source": "606562c29ca5280ae278d8fae03398968722fda6",
+    "path": "tests/OneImage.Pdf.Tests/ImageMaskPrecedenceTests.cs",
+    "sha256": "1baa37e25cc4a26e1a040fb87c548f34a0954c6565261a42aeb4ae392217ddb9",
+    "gitBlobSha": "00d95f9b1580add7348205b4842046bc50b42ee4",
+    "onlySourceAdaptation": "Replace absent TestPaths.RepoRoot helper with existing test assembly RepoRoot metadata; add System.Reflection using.",
+    "projectChange": false,
+    "fixtureBytesChanged": false,
+    "oracleBytesChanged": false,
+    "portedRows": 17,
+    "retainedRows": 5,
+    "plannedDistinctRows": 22,
+    "plannedRasterRows": 21,
+    "plannedSemanticBoundaryRows": 1,
+    "executionAccounting": "17 rows each render serial and independent degree-4 graphs, 34 renders; four endpoint/stencil DPI rows render once each; boundary row does not rasterize. 38 planned product renders per lane, not 38 coverage rows."
+  },
+  "semantics": [
+    {
+      "input": "Image SMask stream + decoded alpha",
+      "action": "Image mask replaces caller mask for this paint",
+      "testGroups": [
+        "26 opaque/partial/constant-alpha/blend/clip/following controls",
+        "103 endpoint image plus following vector controls"
+      ],
+      "status": "Historical sources tested separately; combined current head pending"
+    },
+    {
+      "input": "Explicit Mask stream or color-key Mask array + decoded alpha",
+      "action": "Image mask replaces caller mask for this paint",
+      "testGroups": [
+        "26 explicit-zero-state",
+        "26 key-zero-state",
+        "26 smask-over-key-zero-state"
+      ],
+      "referenceLimit": "PDF.js support and literal ISO oracle are retained; PDFium/MuPDF disagreements from #26 remain held, not all-engine matches."
+    },
+    {
+      "input": "Plain image without image alpha",
+      "action": "Caller mask applies",
+      "testGroups": [
+        "26 plain-zero/half state",
+        "103 plain-image control"
+      ]
+    },
+    {
+      "input": "Stencil ImageMask shape coverage",
+      "action": "Caller mask still applies; do not classify stencil alpha as image-owned mask",
+      "testGroups": [
+        "26 stencil-zero/half state",
+        "103 stencil guard at 72/144"
+      ]
+    },
+    {
+      "input": "Embedded JPX alpha without dictionary SMask/Mask",
+      "action": "Preserve pre-fix behavior; broad data.Alpha-only override is removed",
+      "testGroups": [
+        "26 active JPX alpha with NO caller mask",
+        "26 ignored SMaskInData=0 alpha with zero caller mask"
+      ],
+      "status": "These controls do not prove active JPX plus active caller-mask precedence"
+    },
+    {
+      "input": "Active nonzero SMaskInData JPX alpha plus active caller mask",
+      "action": "No new implementation or enabled assertion in this reconciliation",
+      "status": "Unresolved reference-route diagnostic; held and uncredited",
+      "normativeNote": "ISO-approved PDF Association issue 215 explicitly discusses embedded-mask override; leaving this route unchanged is scope control, not a claim its current output is conforming."
+    },
+    {
+      "input": "Separately passing SMask versus explicit Mask STREAM",
+      "action": "Keep separate; not included as a fix regression",
+      "status": "Exact saved archive still queued for separate test-only publication"
+    }
+  ],
+  "historicalEvidence": [
+    {
+      "pr": 26,
+      "commit": "eae8bdeba4b5f7dcef12386948f0f669f4aa1034",
+      "base": "e43ee264954a177ff01a16584625a3dea79244fa",
+      "sourceTree": "80fefbd2bd270ea56643504b32ae7d8e070a591a",
+      "claim": "Pushed receipt records 17 regression passes (7 baseline failures), 652 full PDF passes, zero skips/failures and zero solution build warnings/errors on historical source. Not run or transferred to the reconciled source.",
+      "publicEvidenceCommit": "999e8268864f815437dc5e47605dbec88f7a768e",
+      "referenceAudit": "37 passes / 14 retained failures across 51 renders; not all-engine parity.",
+      "pushedReceipt": {
+        "commit": "999e8268864f815437dc5e47605dbec88f7a768e",
+        "path": "docs/pdf-evidence/2026-11-15/image-mask-precedence/verification.json",
+        "gitBlobSha": "f72a002146e5614fa1b74573f78132acdfbf469e",
+        "checks": {
+          "newTests": 17,
+          "baselineFailed": 7,
+          "fixedPassed": 17,
+          "fullPdfPassed": 652,
+          "fullPdfFailed": 0,
+          "fullPdfSkipped": 0,
+          "solutionBuildWarnings": 0,
+          "solutionBuildErrors": 0
+        }
+      }
+    },
+    {
+      "pr": 103,
+      "commit": "2d87b3d5090bedd44a4b3f63e8659f44c18ecf8b",
+      "claim": "Historical 5-row focused fixed pass, 15 selected stock rows pass, 5-row clean replay; baseline original fails 400/1600 probe pixels. The tested predicate was broader than the reconciled one.",
+      "source": "Existing immutable validation.json/compiler receipts and before/after captures in caller-mask-fix-evidence belong to this old commit.",
+      "currentValidation": false
+    }
+  ],
+  "original26Files": [
+    {
+      "path": "testdata/pdf/image-mask-precedence/LICENSE",
+      "gitBlobSha": "d893c7d7fb511c8f045f085a4141f202751b07d5",
+      "sha256": "c497459c358a08a2be5391a6ac61f2a464270673b4634ab1eb5ea38021c9c58c",
+      "bytes": 1069
+    },
+    {
+      "path": "testdata/pdf/image-mask-precedence/explicit-zero-state.pdf",
+      "gitBlobSha": "b9924c104626ed731aef4b5a043053c88fa365e0",
+      "sha256": "6472f4fa4d3a0399fefec501999a01d8417e870a2cb1ab6fbae6a80028fd3f4d",
+      "bytes": 1591
+    },
+    {
+      "path": "testdata/pdf/image-mask-precedence/jpx-alpha-no-state.pdf",
+      "gitBlobSha": "e4b1dbd3982a98dbe8273d554917e8d5177a6fff",
+      "sha256": "7a892021277926a2f7b77ea353abbf3a160c403e0815d31077730af963878cd5",
+      "bytes": 1856
+    },
+    {
+      "path": "testdata/pdf/image-mask-precedence/jpx-ignored-alpha-zero-state.pdf",
+      "gitBlobSha": "f7432cdd885368e236606e4349a3ed0e21839973",
+      "sha256": "d10ac32779a78ea4cdb9beddbae41767d891bd2b58897d9cff58820e2bfa44bb",
+      "bytes": 1892
+    },
+    {
+      "path": "testdata/pdf/image-mask-precedence/key-zero-state.pdf",
+      "gitBlobSha": "689ea8a845e0d13dfda112b9924c9316b6d98559",
+      "sha256": "d3d2ef32c0a4d0b7949f62cfa051a0188e8c360cb383af8146aa464390283c0c",
+      "bytes": 1618
+    },
+    {
+      "path": "testdata/pdf/image-mask-precedence/manifest.json",
+      "gitBlobSha": "183d90f6b842f189d9f79888cc1c97012dbbee06",
+      "sha256": "148fe19672856ae80af2599ee2653f786b954af9dc48ebaa370152511321ec3b",
+      "bytes": 40325
+    },
+    {
+      "path": "testdata/pdf/image-mask-precedence/plain-half-state.pdf",
+      "gitBlobSha": "11d5583d0d4f70b754067e74210810da2577c409",
+      "sha256": "8a5492bb89ca095ce0228c11d01ec392aecf3442c2f253da0f8f4aaf2f8ccd22",
+      "bytes": 1593
+    },
+    {
+      "path": "testdata/pdf/image-mask-precedence/plain-zero-state.pdf",
+      "gitBlobSha": "1a9953e64f0194b92b12aa25d2d3bac909f6188e",
+      "sha256": "ecfb3441dacb5e0310c3356b805e815d6fd4b8fea1edd4ab20802344607e420c",
+      "bytes": 1591
+    },
+    {
+      "path": "testdata/pdf/image-mask-precedence/smask-opaque-zero-state.pdf",
+      "gitBlobSha": "f272e66897c8e2a03ed0a7923021764a39a8524b",
+      "sha256": "7a79bb9a30834aadcafa26de7d84f3b1c38456302edc502073e9fe9467d41090",
+      "bytes": 1603
+    },
+    {
+      "path": "testdata/pdf/image-mask-precedence/smask-over-key-zero-state.pdf",
+      "gitBlobSha": "78bcb97637ad1db2beea5aab9708d47bc581b199",
+      "sha256": "47ec3128f72663a3487792612bef857683a3cbf8773ac2cd1882a4c8721b04ce",
+      "bytes": 1631
+    },
+    {
+      "path": "testdata/pdf/image-mask-precedence/smask-partial-half-state-multiply-clip.pdf",
+      "gitBlobSha": "c5ef31701ec8cc50403afae8c184cd4aecebe01a",
+      "sha256": "04e9739be48b835e1bd51a7477adb5ee01685dae714e46b9adf862dd1d51b2f9",
+      "bytes": 1627
+    },
+    {
+      "path": "testdata/pdf/image-mask-precedence/smask-partial-half-state-screen.pdf",
+      "gitBlobSha": "32a0256f0b2887138c02595132259ab6852ce284",
+      "sha256": "a1721bc7399fae2912ecb55f4dc26795954bf7b1222a3dd182104797cf8e67a7",
+      "bytes": 1605
+    },
+    {
+      "path": "testdata/pdf/image-mask-precedence/smask-partial-no-state-multiply.pdf",
+      "gitBlobSha": "d2cde2079421f22120e9ded615f6820eed4f0c9a",
+      "sha256": "bc694243de44c52ecf5c37ae5d2c3b1962ef1a243a89b49d3870f1a4a4ffc28c",
+      "bytes": 1589
+    },
+    {
+      "path": "testdata/pdf/image-mask-precedence/smask-partial-no-state-screen.pdf",
+      "gitBlobSha": "6c06878c7bd212dedefe1c17c58dfec11761d0ce",
+      "sha256": "546b5b9d2b5e819650f6a2a6aa551c6479de947f8a45fc0f4c5c9e7efc69f437",
+      "bytes": 1567
+    },
+    {
+      "path": "testdata/pdf/image-mask-precedence/smask-partial-no-state.pdf",
+      "gitBlobSha": "69131b24a9ed4d626693148801aa28999c2c4fa2",
+      "sha256": "3eb99cfba7d3e5f55e71babc6e916624add25235c730b9d2d2f04faf97facdfe",
+      "bytes": 1567
+    },
+    {
+      "path": "testdata/pdf/image-mask-precedence/smask-partial-zero-state.pdf",
+      "gitBlobSha": "2ccc5a2b0d76810c3becba014455b502444d5839",
+      "sha256": "d8fa915a295dfbfa0703180fa311e30b27150ba8c012b1b9c3918e898aaa8732",
+      "bytes": 1603
+    },
+    {
+      "path": "testdata/pdf/image-mask-precedence/smask-zero-constant-alpha.pdf",
+      "gitBlobSha": "7b37a88748f61d50b82a51c19edf26bbf1edae21",
+      "sha256": "b6882c2990290777d18f4037d8699bb29205245810841db8e6e2106dfa4a5697",
+      "bytes": 1601
+    },
+    {
+      "path": "testdata/pdf/image-mask-precedence/stencil-half-state.pdf",
+      "gitBlobSha": "90e67099e6bc068b4f70a47e68803e3615e73f8b",
+      "sha256": "9f9bf5a885d2c5e95d1248980b48af95ac3bd290f61893fda3ee53f8d747f957",
+      "bytes": 1574
+    },
+    {
+      "path": "testdata/pdf/image-mask-precedence/stencil-zero-state.pdf",
+      "gitBlobSha": "a1bdbc3235b430e84d1bfa3de9f6bd7e2f2501b3",
+      "sha256": "06d2f7e87fd6284478098e9f956b083d05cff8feb119a138366b464b62f14b36",
+      "bytes": 1572
+    },
+    {
+      "path": "tests/OneImage.Pdf.Tests/ImageMaskPrecedenceTests.cs",
+      "gitBlobSha": "606562c29ca5280ae278d8fae03398968722fda6",
+      "sha256": "651ff05a47d1be20685e5a8bd0155089650d2b2218761fec5b96b35078096177",
+      "bytes": 3113
+    },
+    {
+      "path": "tools/image-mask-precedence/README.md",
+      "gitBlobSha": "34c0bf5f387328a501b2250eba42697a462f01d7",
+      "sha256": "09b0e23d6a628972b5174f266a1ba011bbe4ee312c0820f604d1fc9d009bb4c0",
+      "bytes": 3984
+    },
+    {
+      "path": "tools/image-mask-precedence/generate.py",
+      "gitBlobSha": "1b629bee79ced6fc38731c317eb6fb19adda04a8",
+      "sha256": "da9b402d62bd462d471de827dde212215e0894c85e86d99eb4f5744b8dd32bee",
+      "bytes": 7531
+    }
+  ],
+  "mergeGates": [
+    "Restore approved pinned runner; verify exact new remote source/fixture/manifest hashes and dependency pins.",
+    "Build normal OneImage.Pdf test project with repository analyzer settings; record any infrastructure failure separately, not as execution success.",
+    "Discover and run exactly ImageMaskPrecedenceTests (17 rows) plus ImageCallerSoftMaskTests (5 rows), record unique rows and actual serial/parallel image calls; characterize baseline failures rather than assume their count.",
+    "Run the selected existing stencil, image alpha, soft-mask reset/restore and blend/constant-alpha regressions on the reconciled binary.",
+    "Recheck no-state active JPX and ignored-alpha caller-mask controls; keep active-JPX/caller-mask reference hold separate and do not silently widen this patch.",
+    "Perform clean-source replay on the reconciled exact commit; inspect actual normal CI status before lifting draft/merge hold."
+  ],
+  "credit": {
+    "newFixtureCredit": 0,
+    "newExecutedRows": 0,
+    "newReferenceCaptures": 0,
+    "newParityCredit": 0
+  }
+}

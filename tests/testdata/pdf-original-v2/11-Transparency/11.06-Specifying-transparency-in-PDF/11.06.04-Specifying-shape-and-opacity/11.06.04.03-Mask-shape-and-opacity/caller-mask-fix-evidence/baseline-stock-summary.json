@@ -1,0 +1,252 @@
+{
+  "lane": "baseline",
+  "command": [
+    "/tmp/onepdf-actualtext-iclhb3yq/dotnet/dotnet",
+    "/tmp/oneimage-caller-mask-fix-pvidxxeh/baseline-stock/OneImage.Pdf.Tests.dll",
+    "-preEnumerateTheories",
+    "-automated",
+    "async",
+    "-noLogo",
+    "-noColor",
+    "-method",
+    "OneImage.Pdf.Tests.SpecTruth.ImageTests.ImageMaskPaintsWithTheFillColor",
+    "-method",
+    "OneImage.Pdf.Tests.SpecTruth.ImageTests.ImageMaskHonoursConstantAlpha",
+    "-method",
+    "OneImage.Pdf.Tests.SpecTruth.ImageTests.ExplicitMaskOfAnotherResolution",
+    "-method",
+    "OneImage.Pdf.Tests.SpecTruth.ImageTests.SoftMaskedImage",
+    "-method",
+    "OneImage.Pdf.Tests.SpecTruth.ImageTests.SoftMaskWithDecodeInverted",
+    "-method",
+    "OneImage.Pdf.Tests.SpecTruth.ImageTests.ColorKeyMask",
+    "-method",
+    "OneImage.Pdf.Tests.SpecTruth.ImageTests.ImageWithConstantAlpha",
+    "-method",
+    "OneImage.Pdf.Tests.SpecTruth.ImageTests.InlineImageMask",
+    "-method",
+    "OneImage.Pdf.Tests.SpecTruth.TransparencyTests.AlphaMaskIsGroupOpacity",
+    "-method",
+    "OneImage.Pdf.Tests.SpecTruth.TransparencyTests.SoftMaskMultipliesWithConstantAlpha",
+    "-method",
+    "OneImage.Pdf.Tests.SpecTruth.TransparencyTests.SoftMaskNoneResets",
+    "-method",
+    "OneImage.Pdf.Tests.SpecTruth.TransparencyTests.SoftMaskRestoredByQ"
+  ],
+  "exitCode": 0,
+  "uniqueRows": 15,
+  "actualExecutions": 15,
+  "passed": 15,
+  "failed": 0,
+  "rows": [
+    {
+      "$type": "test-passed",
+      "AssemblyUniqueID": "96d09cd8882024b72215717e2f4c6c06b66669993eac09de2a783fabd0c729e3",
+      "TestCollectionUniqueID": "b96ee5792eab358d1d608939bacb050bfd8697527603dbbe47095be797c26f7c",
+      "TestClassUniqueID": "c618e4fea3a693248ee33f5e66db3d22ce6c5b994c9563bf184f398007920e57",
+      "TestMethodUniqueID": "30b0403346b9128cb9f80b7e3b119a9a50b80ea2f5cfcee98b4f7de017965ae4",
+      "TestCaseUniqueID": "a84975c31f4458a0c5121811e10b67ce2c5a1c20adcd68e7736d7d179bef709d",
+      "TestUniqueID": "3b07a42576371818d3e49ebe8bdc496011eecccff5216cd459dc8cbab11dde5d",
+      "ExecutionTime": 0.18,
+      "FinishTime": "2026-12-07T15:02:55.6395657+00:00"
+    },
+    {
+      "$type": "test-passed",
+      "AssemblyUniqueID": "96d09cd8882024b72215717e2f4c6c06b66669993eac09de2a783fabd0c729e3",
+      "TestCollectionUniqueID": "b19fde414c5be2b8b333d1c7baee2708bf3cf346c2890f998202c9c4736b4598",
+      "TestClassUniqueID": "b2d0d1f19c2b877257f886eaad60fc0dcdf42273dccf846f268a1af392e7733c",
+      "TestMethodUniqueID": "451f693c0a5db153a9af9487856dfce033cc13fd0d1541fa7577b0511ceb8ebd",
+      "TestCaseUniqueID": "b82d8cefa219441fb672ac67c042497d2b7da6134e1543a04fc4e558903ec555",
+      "TestUniqueID": "3130ad8b1b2b416f8e53d061edc4b95d20d55d05d302e084c745f1f0ac2c2602",
+      "ExecutionTime": 0.186,
+      "FinishTime": "2026-12-07T15:02:55.6409750+00:00"
+    },
+    {
+      "$type": "test-passed",
+      "AssemblyUniqueID": "96d09cd8882024b72215717e2f4c6c06b66669993eac09de2a783fabd0c729e3",
+      "TestCollectionUniqueID": "b96ee5792eab358d1d608939bacb050bfd8697527603dbbe47095be797c26f7c",
+      "TestClassUniqueID": "c618e4fea3a693248ee33f5e66db3d22ce6c5b994c9563bf184f398007920e57",
+      "TestMethodUniqueID": "3bb3555ecf0723c98db730f54aac7434c03e05db0b50dfe0c05fe19f338b27cf",
+      "TestCaseUniqueID": "4b924a540792df316c82f640fc67c5dbe18f93cb333393109f34e1150afbd5af",
+      "TestUniqueID": "319124273b709bdada667d754e75e05027dbb0f64a9b238b5fb8b528abc2dd4a",
+      "ExecutionTime": 0.002,
+      "FinishTime": "2026-12-07T15:02:55.6491954+00:00"
+    },
+    {
+      "$type": "test-passed",
+      "AssemblyUniqueID": "96d09cd8882024b72215717e2f4c6c06b66669993eac09de2a783fabd0c729e3",
+      "TestCollectionUniqueID": "b96ee5792eab358d1d608939bacb050bfd8697527603dbbe47095be797c26f7c",
+      "TestClassUniqueID": "c618e4fea3a693248ee33f5e66db3d22ce6c5b994c9563bf184f398007920e57",
+      "TestMethodUniqueID": "94dee86068edb5b52ef8e5a3614b16ad0ea4f3d3fb0ad09cf1f2c9a412203a0b",
+      "TestCaseUniqueID": "24ac0355b3d52b9ccd67b076ec98e25d533b0d7e76a97e6d0f881e2b63ecdd2d",
+      "TestUniqueID": "a41ac537883c6c7ecbbf2758656752c510935ec9c5cdd849457b5086d45fc3c8",
+      "ExecutionTime": 0.001,
+      "FinishTime": "2026-12-07T15:02:55.6514136+00:00"
+    },
+    {
+      "$type": "test-passed",
+      "AssemblyUniqueID": "96d09cd8882024b72215717e2f4c6c06b66669993eac09de2a783fabd0c729e3",
+      "TestCollectionUniqueID": "b19fde414c5be2b8b333d1c7baee2708bf3cf346c2890f998202c9c4736b4598",
+      "TestClassUniqueID": "b2d0d1f19c2b877257f886eaad60fc0dcdf42273dccf846f268a1af392e7733c",
+      "TestMethodUniqueID": "6f300f3a5a2f8ae8d1f557f265cf4c920ca884a6b850936e777e52b285ecb831",
+      "TestCaseUniqueID": "f7963df00eaffaed75256f006f2f8eda6022b9acc836e6328c57c6596f4d026c",
+      "TestUniqueID": "a0db621e482b934fc7187e5983caf8d5981248e950f687235164921427bb9c07",
+      "ExecutionTime": 0.005,
+      "FinishTime": "2026-12-07T15:02:55.6528085+00:00"
+    },
+    {
+      "$type": "test-passed",
+      "AssemblyUniqueID": "96d09cd8882024b72215717e2f4c6c06b66669993eac09de2a783fabd0c729e3",
+      "TestCollectionUniqueID": "b19fde414c5be2b8b333d1c7baee2708bf3cf346c2890f998202c9c4736b4598",
+      "TestClassUniqueID": "b2d0d1f19c2b877257f886eaad60fc0dcdf42273dccf846f268a1af392e7733c",
+      "TestMethodUniqueID": "765396a73653f06a36165ad05c9e74d3e932fad9971558ef73ce796dc11d0775",
+      "TestCaseUniqueID": "2e06b1f5485324de7c027a97d1d6d3b6240da8b2b5d073c82b3806f5af34ebd1",
+      "TestUniqueID": "4ef718820ca071f36b458627490bfc09df27344eeed840937363ff74eceb6a8d",
+      "ExecutionTime": 0.001,
+      "FinishTime": "2026-12-07T15:02:55.6541115+00:00"
+    },
+    {
+      "$type": "test-passed",
+      "AssemblyUniqueID": "96d09cd8882024b72215717e2f4c6c06b66669993eac09de2a783fabd0c729e3",
+      "TestCollectionUniqueID": "b96ee5792eab358d1d608939bacb050bfd8697527603dbbe47095be797c26f7c",
+      "TestClassUniqueID": "c618e4fea3a693248ee33f5e66db3d22ce6c5b994c9563bf184f398007920e57",
+      "TestMethodUniqueID": "96bd6d06e6c581ca7caec67b7ffaf11cb141b3e5da140f785457f8fceb0b1374",
+      "TestCaseUniqueID": "53305dc517adc652fac4fc1ecdc7aaf24ae48206dd1dcdaebf7d48e3e6ad168c",
+      "TestUniqueID": "9ed13e14be32f86bdbde946470c4fb2643e50f400ed72dbd17799957687be1c7",
+      "ExecutionTime": 0.002,
+      "FinishTime": "2026-12-07T15:02:55.6547444+00:00"
+    },
+    {
+      "$type": "test-passed",
+      "AssemblyUniqueID": "96d09cd8882024b72215717e2f4c6c06b66669993eac09de2a783fabd0c729e3",
+      "TestCollectionUniqueID": "b19fde414c5be2b8b333d1c7baee2708bf3cf346c2890f998202c9c4736b4598",
+      "TestClassUniqueID": "b2d0d1f19c2b877257f886eaad60fc0dcdf42273dccf846f268a1af392e7733c",
+      "TestMethodUniqueID": "c7bf8f0532e957e1d2cb1561dfbc83cdf93fd752b646be6144752e610688c584",
+      "TestCaseUniqueID": "e6f5cf7233cf60acdfdce9799754f50e960856077b7270497bcfe8683b644512",
+      "TestUniqueID": "d326bd6a975491e74cd566334d29ddf8c5520ff8f8ec148243124cd39aee4557",
+      "ExecutionTime": 0.001,
+      "FinishTime": "2026-12-07T15:02:55.6553795+00:00"
+    },
+    {
+      "$type": "test-passed",
+      "AssemblyUniqueID": "96d09cd8882024b72215717e2f4c6c06b66669993eac09de2a783fabd0c729e3",
+      "TestCollectionUniqueID": "b96ee5792eab358d1d608939bacb050bfd8697527603dbbe47095be797c26f7c",
+      "TestClassUniqueID": "c618e4fea3a693248ee33f5e66db3d22ce6c5b994c9563bf184f398007920e57",
+      "TestMethodUniqueID": "96bd6d06e6c581ca7caec67b7ffaf11cb141b3e5da140f785457f8fceb0b1374",
+      "TestCaseUniqueID": "9d76bf867ededfed71908f7baa02513c95eed45cfa2db7b1793e40bd181708a2",
+      "TestUniqueID": "a38bc30efb8196c0360b9c5f10e1208624734dbf036627e6880d5535562f7554",
+      "ExecutionTime": 0.001,
+      "FinishTime": "2026-12-07T15:02:55.6563749+00:00"
+    },
+    {
+      "$type": "test-passed",
+      "AssemblyUniqueID": "96d09cd8882024b72215717e2f4c6c06b66669993eac09de2a783fabd0c729e3",
+      "TestCollectionUniqueID": "b96ee5792eab358d1d608939bacb050bfd8697527603dbbe47095be797c26f7c",
+      "TestClassUniqueID": "c618e4fea3a693248ee33f5e66db3d22ce6c5b994c9563bf184f398007920e57",
+      "TestMethodUniqueID": "bed3383bca5a4db65017f27e49c0e32530295c718ab29e8db051298a8e934ae4",
+      "TestCaseUniqueID": "7302d4cfaaa2c23838560efeddfd524e5c6bf9565d17bfb124825319a01cfaab",
+      "TestUniqueID": "eae281dd58a4d7002ac456afe341fdc71cb1d4e460efa02b195eff4ff1238187",
+      "ExecutionTime": 0.005,
+      "FinishTime": "2026-12-07T15:02:55.6626024+00:00"
+    },
+    {
+      "$type": "test-passed",
+      "AssemblyUniqueID": "96d09cd8882024b72215717e2f4c6c06b66669993eac09de2a783fabd0c729e3",
+      "TestCollectionUniqueID": "b96ee5792eab358d1d608939bacb050bfd8697527603dbbe47095be797c26f7c",
+      "TestClassUniqueID": "c618e4fea3a693248ee33f5e66db3d22ce6c5b994c9563bf184f398007920e57",
+      "TestMethodUniqueID": "c2af2a0346b76c907d0b8468f92365d23afc4da6020b11e7a705313d7014c805",
+      "TestCaseUniqueID": "55885b889ad0a7b6dc48e4dbb23e774e7e988225b01a76eedcddf83730bb6fd8",
+      "TestUniqueID": "ce18870cd0d0a234a3b610f7ec419f87dcac368d95363e1058e497a5065b203b",
+      "ExecutionTime": 0.001,
+      "FinishTime": "2026-12-07T15:02:55.6647107+00:00"
+    },
+    {
+      "$type": "test-passed",
+      "AssemblyUniqueID": "96d09cd8882024b72215717e2f4c6c06b66669993eac09de2a783fabd0c729e3",
+      "TestCollectionUniqueID": "b96ee5792eab358d1d608939bacb050bfd8697527603dbbe47095be797c26f7c",
+      "TestClassUniqueID": "c618e4fea3a693248ee33f5e66db3d22ce6c5b994c9563bf184f398007920e57",
+      "TestMethodUniqueID": "c2af2a0346b76c907d0b8468f92365d23afc4da6020b11e7a705313d7014c805",
+      "TestCaseUniqueID": "92aebf69a5027ec6d79b5ae3b40f7e29d9439a82b54ce1243e81fa856984fb8d",
+      "TestUniqueID": "3847042640a29652e40e3030723400fd47aaf7347202aa5690a0d2cfd8e64256",
+      "ExecutionTime": 0.001,
+      "FinishTime": "2026-12-07T15:02:55.6660863+00:00"
+    },
+    {
+      "$type": "test-passed",
+      "AssemblyUniqueID": "96d09cd8882024b72215717e2f4c6c06b66669993eac09de2a783fabd0c729e3",
+      "TestCollectionUniqueID": "b96ee5792eab358d1d608939bacb050bfd8697527603dbbe47095be797c26f7c",
+      "TestClassUniqueID": "c618e4fea3a693248ee33f5e66db3d22ce6c5b994c9563bf184f398007920e57",
+      "TestMethodUniqueID": "c2af2a0346b76c907d0b8468f92365d23afc4da6020b11e7a705313d7014c805",
+      "TestCaseUniqueID": "a9d84b6ebff323a1ca5b9faa5919abe87b90bb969a664b23315fce1135449f6c",
+      "TestUniqueID": "b6f5090a016972e9c0d6b99f4a117ac160b65cc0a03dbb6cee76eea42ee5dfec",
+      "ExecutionTime": 0.001,
+      "FinishTime": "2026-12-07T15:02:55.6672788+00:00"
+    },
+    {
+      "$type": "test-passed",
+      "AssemblyUniqueID": "96d09cd8882024b72215717e2f4c6c06b66669993eac09de2a783fabd0c729e3",
+      "TestCollectionUniqueID": "b96ee5792eab358d1d608939bacb050bfd8697527603dbbe47095be797c26f7c",
+      "TestClassUniqueID": "c618e4fea3a693248ee33f5e66db3d22ce6c5b994c9563bf184f398007920e57",
+      "TestMethodUniqueID": "c4e981cfe10f2993c56e7e32f606e37175457e8bdd727deba8a30aaf549ea03b",
+      "TestCaseUniqueID": "c3ef6d645b4dccd8de0b37566155476d428c595741602ac208cc229cc83f266e",
+      "TestUniqueID": "fb43e1b4fae87ac3800595c94330969e0075014d4b615d397f617f081e590c45",
+      "ExecutionTime": 0.007,
+      "FinishTime": "2026-12-07T15:02:55.6752501+00:00"
+    },
+    {
+      "$type": "test-passed",
+      "AssemblyUniqueID": "96d09cd8882024b72215717e2f4c6c06b66669993eac09de2a783fabd0c729e3",
+      "TestCollectionUniqueID": "b96ee5792eab358d1d608939bacb050bfd8697527603dbbe47095be797c26f7c",
+      "TestClassUniqueID": "c618e4fea3a693248ee33f5e66db3d22ce6c5b994c9563bf184f398007920e57",
+      "TestMethodUniqueID": "cc0e16f2fc876db4cc16d99567334654d110ab916b58172ad02bddc3f011a7bf",
+      "TestCaseUniqueID": "e95e4ee45deb786e19a84ff7a544a5af3bd556e6855d08fe53b6833cea19a76f",
+      "TestUniqueID": "d94a7459cb91b16901978e0b917956fbe2265e2d07f054eb572bfd99e736c22a",
+      "ExecutionTime": 0.001,
+      "FinishTime": "2026-12-07T15:02:55.6769414+00:00"
+    }
+  ],
+  "finish": {
+    "$type": "test-assembly-finished",
+    "AssemblyUniqueID": "96d09cd8882024b72215717e2f4c6c06b66669993eac09de2a783fabd0c729e3",
+    "ExecutionTime": 0.378,
+    "FinishTime": "2026-12-07T15:02:55.6799839+00:00",
+    "TestsFailed": 0,
+    "TestsNotRun": 0,
+    "TestsSkipped": 0,
+    "TestsTotal": 15
+  },
+  "loadedPins": [
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OneImage",
+      "path": "/tmp/oneimage-caller-mask-fix-pvidxxeh/baseline-stock/OneImage.dll",
+      "sha256": "6e4477940a37751a8455e0a54304221b6d16fc796137c1d56b2e4591f8bd2118",
+      "version": "1.11.1+6882e774ac702b3937c9749340c6bc9866c2dd8f",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OneImage.Pdf",
+      "path": "/tmp/oneimage-caller-mask-fix-pvidxxeh/baseline-stock/OneImage.Pdf.dll",
+      "sha256": "b8f1717c316ff3292a99b2272022b2dfdeed6dc39deec0601f6457000a4d7a75",
+      "version": "1.11.1+6882e774ac702b3937c9749340c6bc9866c2dd8f",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OnePdf",
+      "path": "/tmp/oneimage-caller-mask-fix-pvidxxeh/baseline-stock/OnePdf.dll",
+      "sha256": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce",
+      "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OnePdf.Fonts",
+      "path": "/tmp/oneimage-caller-mask-fix-pvidxxeh/baseline-stock/OnePdf.Fonts.dll",
+      "sha256": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17",
+      "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "framework": ".NET 10.0.14"
+    }
+  ]
+}
