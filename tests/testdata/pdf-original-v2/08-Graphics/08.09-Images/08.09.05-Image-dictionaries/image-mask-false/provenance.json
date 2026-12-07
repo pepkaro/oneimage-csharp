@@ -1,0 +1,63 @@
+{
+  "id": "ISO-IMAGE-MASK-FALSE-01",
+  "license": "MIT",
+  "authorship": "Newly authored numeric RGB samples and flat geometry, with no external assets.",
+  "clauses": [
+    "ISO 32000-1:2008 8.9.2",
+    "8.9.5 Table89"
+  ],
+  "pdfSha256": "272561646819a8c0849a5a051b0b7ed52f44be8c949b52dc4b5fbd7cd86a2c3f",
+  "oracleSha256": "d84026dfa48f6750702ae9f095a264208150e5273be1676d3677d6826a6cfeb9",
+  "testSha256": "2f67401ac32c522dbc7a0fb47f139d3df9bf1da1a606f6df07ba43a48f85bbbe",
+  "originalPdfs": 1,
+  "selectedExpectedImages": 2,
+  "referenceCaptures": 6,
+  "productUniqueRows": 2,
+  "actualProductExecutions": 4,
+  "fullCi": "Pending; focused standalone compile/execution only",
+  "expectedImageSource": "Exact PDFium captures after frozen-interior consensus. Product frames separate.",
+  "settings": {
+    "page": 0,
+    "pageBox": "CropBox fallback",
+    "background": "opaque white",
+    "intent": "display",
+    "annotations": "view; none present",
+    "dpis": [
+      72,
+      144
+    ],
+    "dimensions": [
+      [
+        336,
+        144
+      ],
+      [
+        672,
+        288
+      ]
+    ]
+  },
+  "wrongModel": {
+    "72": {
+      "literal": {
+        "visits": 4804,
+        "wrong": 0
+      },
+      "flag-presence-is-stencil": {
+        "visits": 4804,
+        "wrong": 1024
+      }
+    },
+    "144": {
+      "literal": {
+        "visits": 19216,
+        "wrong": 0
+      },
+      "flag-presence-is-stencil": {
+        "visits": 19216,
+        "wrong": 4096
+      }
+    }
+  },
+  "coverageScope": "Only explicit false versus omitted default for normal opaque RGB image mode, independent of caller nonstroking color. Not new decoding, transform, stencil-polarity, interpolation or upstream-parity coverage."
+}

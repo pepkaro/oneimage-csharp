@@ -1,0 +1,88 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Original PDF corpus contributors
+using System;
+using System.IO;
+using System.Security.Cryptography;
+using System.Text.Json;
+using OneImage;
+using OneImage.Pdf;
+using Xunit;
+
+namespace OneImage.Pdf.Tests;
+
+// ISO 32000-1:2008 8.9.2 / 8.9.5 Table 89: ImageMask false selects normal image color samples.
+// Exact opaque RGB interior probes; independent RGB flat controls; no external assets.
+public sealed class ImageMaskFalseTests
+{
+    private const string Pdf = "JVBERi0xLjcKJSBPcmlnaW5hbCBNSVQgZXhwbGljaXQtZmFsc2UgaW1hZ2UtbWFzayBmbGFnIGZpeHR1cmUKMSAwIG9iago8PCAvVHlwZSAvQ2F0YWxvZyAvUGFnZXMgMiAwIFIgPj4KZW5kb2JqCjIgMCBvYmoKPDwgL1R5cGUgL1BhZ2VzIC9Db3VudCAxIC9LaWRzIFszIDAgUl0gPj4KZW5kb2JqCjMgMCBvYmoKPDwgL1R5cGUgL1BhZ2UgL1BhcmVudCAyIDAgUiAvTWVkaWFCb3ggWzAgMCAzMzYgMTQ0XSAvUmVzb3VyY2VzIDw8IC9YT2JqZWN0IDw8IC9FeHBsaWNpdCA0IDAgUiAvT21pdHRlZCA1IDAgUiA+PiA+PiAvQ29udGVudHMgNiAwIFIgPj4KZW5kb2JqCjQgMCBvYmoKPDwgL1R5cGUgL1hPYmplY3QgL1N1YnR5cGUgL0ltYWdlIC9XaWR0aCAyIC9IZWlnaHQgMiAvQ29sb3JTcGFjZSAvRGV2aWNlUkdCIC9CaXRzUGVyQ29tcG9uZW50IDggL0ludGVycG9sYXRlIGZhbHNlIC9JbWFnZU1hc2sgZmFsc2UgL0xlbmd0aCAxMiA+PgpzdHJlYW0K/wAAAAD/////AAAACmVuZHN0cmVhbQplbmRvYmoKNSAwIG9iago8PCAvVHlwZSAvWE9iamVjdCAvU3VidHlwZSAvSW1hZ2UgL1dpZHRoIDIgL0hlaWdodCAyIC9Db2xvclNwYWNlIC9EZXZpY2VSR0IgL0JpdHNQZXJDb21wb25lbnQgOCAvSW50ZXJwb2xhdGUgZmFsc2UgL0xlbmd0aCAxMiA+PgpzdHJlYW0K/wAAAAD/////AAAACmVuZHN0cmVhbQplbmRvYmoKNiAwIG9iago8PCAgL0xlbmd0aCAyOTYgPj4Kc3RyZWFtCnEKMCBnIDMyNCAxMCA2IDYgcmUgZgpxIDAgMSAwIHJnIDIwIDQwIDcyIDcyIHJlIGYKcSA2NCAwIDAgNjQgMjQgNDQgY20gL0V4cGxpY2l0IERvIFEKUQpxIDAgMSAwIHJnIDEzMiA0MCA3MiA3MiByZSBmCnEgNjQgMCAwIDY0IDEzNiA0NCBjbSAvT21pdHRlZCBEbyBRClEKcSAwIDEgMCByZyAyNDQgNDAgNzIgNzIgcmUgZgoxIDAgMCByZyAyNDggNzYgMzIgMzIgcmUgZgowIDAgMSByZyAyODAgNzYgMzIgMzIgcmUgZgoxIDEgMSByZyAyNDggNDQgMzIgMzIgcmUgZgowIDAgMCByZyAyODAgNDQgMzIgMzIgcmUgZgpRClEKCmVuZHN0cmVhbQplbmRvYmoKeHJlZgowIDcKMDAwMDAwMDAwMCA2NTUzNSBmIAowMDAwMDAwMDYzIDAwMDAwIG4gCjAwMDAwMDAxMTIgMDAwMDAgbiAKMDAwMDAwMDE2OSAwMDAwMCBuIAowMDAwMDAwMzE5IDAwMDAwIG4gCjAwMDAwMDA1MTAgMDAwMDAgbiAKMDAwMDAwMDY4NCAwMDAwMCBuIAp0cmFpbGVyCjw8IC9TaXplIDcgL1Jvb3QgMSAwIFIgPj4Kc3RhcnR4cmVmCjEwMzIKJSVFT0YK";
+    private const string Oracle = "ewogICJpZCI6ICJJU08tSU1BR0UtTUFTSy1GQUxTRS0wMSIsCiAgImxpY2Vuc2UiOiAiTUlUIiwKICAiY2xhdXNlIjogIklTTyAzMjAwMC0xOjIwMDggOC45LjI7IDguOS41IFRhYmxlIDg5IEltYWdlTWFzayIsCiAgIndpZHRoIjogMzM2LAogICJoZWlnaHQiOiAxNDQsCiAgImNvb3JkaW5hdGVzIjogIlBERiBwb2ludHMgYm90dG9tLWxlZnQiLAogICJyZWdpb25zIjogWwogICAgewogICAgICAiaWQiOiAicGFnZS1tYXJrZXIiLAogICAgICAicmVjdCI6IFsKICAgICAgICAzMjYsCiAgICAgICAgMTIsCiAgICAgICAgMiwKICAgICAgICAyCiAgICAgIF0sCiAgICAgICJyZ2IiOiBbCiAgICAgICAgMCwKICAgICAgICAwLAogICAgICAgIDAKICAgICAgXQogICAgfSwKICAgIHsKICAgICAgImlkIjogImV4cGxpY2l0LWZhbHNlL3JlZCIsCiAgICAgICJyZWN0IjogWwogICAgICAgIDMyLAogICAgICAgIDg0LAogICAgICAgIDE2LAogICAgICAgIDE2CiAgICAgIF0sCiAgICAgICJyZ2IiOiBbCiAgICAgICAgMjU1LAogICAgICAgIDAsCiAgICAgICAgMAogICAgICBdCiAgICB9LAogICAgewogICAgICAiaWQiOiAiZXhwbGljaXQtZmFsc2UvYmx1ZSIsCiAgICAgICJyZWN0IjogWwogICAgICAgIDY0LAogICAgICAgIDg0LAogICAgICAgIDE2LAogICAgICAgIDE2CiAgICAgIF0sCiAgICAgICJyZ2IiOiBbCiAgICAgICAgMCwKICAgICAgICAwLAogICAgICAgIDI1NQogICAgICBdCiAgICB9LAogICAgewogICAgICAiaWQiOiAiZXhwbGljaXQtZmFsc2Uvd2hpdGUtb3BhcXVlIiwKICAgICAgInJlY3QiOiBbCiAgICAgICAgMzIsCiAgICAgICAgNTIsCiAgICAgICAgMTYsCiAgICAgICAgMTYKICAgICAgXSwKICAgICAgInJnYiI6IFsKICAgICAgICAyNTUsCiAgICAgICAgMjU1LAogICAgICAgIDI1NQogICAgICBdCiAgICB9LAogICAgewogICAgICAiaWQiOiAiZXhwbGljaXQtZmFsc2UvYmxhY2siLAogICAgICAicmVjdCI6IFsKICAgICAgICA2NCwKICAgICAgICA1MiwKICAgICAgICAxNiwKICAgICAgICAxNgogICAgICBdLAogICAgICAicmdiIjogWwogICAgICAgIDAsCiAgICAgICAgMCwKICAgICAgICAwCiAgICAgIF0KICAgIH0sCiAgICB7CiAgICAgICJpZCI6ICJleHBsaWNpdC1mYWxzZS9ncmVlbi1sZWZ0IiwKICAgICAgInJlY3QiOiBbCiAgICAgICAgMjEsCiAgICAgICAgNTIsCiAgICAgICAgMiwKICAgICAgICA0OAogICAgICBdLAogICAgICAicmdiIjogWwogICAgICAgIDAsCiAgICAgICAgMjU1LAogICAgICAgIDAKICAgICAgXQogICAgfSwKICAgIHsKICAgICAgImlkIjogImV4cGxpY2l0LWZhbHNlL2dyZWVuLXJpZ2h0IiwKICAgICAgInJlY3QiOiBbCiAgICAgICAgODksCiAgICAgICAgNTIsCiAgICAgICAgMiwKICAgICAgICA0OAogICAgICBdLAogICAgICAicmdiIjogWwogICAgICAgIDAsCiAgICAgICAgMjU1LAogICAgICAgIDAKICAgICAgXQogICAgfSwKICAgIHsKICAgICAgImlkIjogImV4cGxpY2l0LWZhbHNlL2dyZWVuLWJlbG93IiwKICAgICAgInJlY3QiOiBbCiAgICAgICAgMzIsCiAgICAgICAgNDEsCiAgICAgICAgNDgsCiAgICAgICAgMgogICAgICBdLAogICAgICAicmdiIjogWwogICAgICAgIDAsCiAgICAgICAgMjU1LAogICAgICAgIDAKICAgICAgXQogICAgfSwKICAgIHsKICAgICAgImlkIjogImV4cGxpY2l0LWZhbHNlL2dyZWVuLWFib3ZlIiwKICAgICAgInJlY3QiOiBbCiAgICAgICAgMzIsCiAgICAgICAgMTA5LAogICAgICAgIDQ4LAogICAgICAgIDIKICAgICAgXSwKICAgICAgInJnYiI6IFsKICAgICAgICAwLAogICAgICAgIDI1NSwKICAgICAgICAwCiAgICAgIF0KICAgIH0sCiAgICB7CiAgICAgICJpZCI6ICJleHBsaWNpdC1mYWxzZS93aGl0ZS1sZWZ0IiwKICAgICAgInJlY3QiOiBbCiAgICAgICAgMTYsCiAgICAgICAgNTIsCiAgICAgICAgMiwKICAgICAgICA0OAogICAgICBdLAogICAgICAicmdiIjogWwogICAgICAgIDI1NSwKICAgICAgICAyNTUsCiAgICAgICAgMjU1CiAgICAgIF0KICAgIH0sCiAgICB7CiAgICAgICJpZCI6ICJleHBsaWNpdC1mYWxzZS93aGl0ZS1hYm92ZSIsCiAgICAgICJyZWN0IjogWwogICAgICAgIDMyLAogICAgICAgIDExOCwKICAgICAgICA0OCwKICAgICAgICAyCiAgICAgIF0sCiAgICAgICJyZ2IiOiBbCiAgICAgICAgMjU1LAogICAgICAgIDI1NSwKICAgICAgICAyNTUKICAgICAgXQogICAgfSwKICAgIHsKICAgICAgImlkIjogIm9taXR0ZWQvcmVkIiwKICAgICAgInJlY3QiOiBbCiAgICAgICAgMTQ0LAogICAgICAgIDg0LAogICAgICAgIDE2LAogICAgICAgIDE2CiAgICAgIF0sCiAgICAgICJyZ2IiOiBbCiAgICAgICAgMjU1LAogICAgICAgIDAsCiAgICAgICAgMAogICAgICBdCiAgICB9LAogICAgewogICAgICAiaWQiOiAib21pdHRlZC9ibHVlIiwKICAgICAgInJlY3QiOiBbCiAgICAgICAgMTc2LAogICAgICAgIDg0LAogICAgICAgIDE2LAogICAgICAgIDE2CiAgICAgIF0sCiAgICAgICJyZ2IiOiBbCiAgICAgICAgMCwKICAgICAgICAwLAogICAgICAgIDI1NQogICAgICBdCiAgICB9LAogICAgewogICAgICAiaWQiOiAib21pdHRlZC93aGl0ZS1vcGFxdWUiLAogICAgICAicmVjdCI6IFsKICAgICAgICAxNDQsCiAgICAgICAgNTIsCiAgICAgICAgMTYsCiAgICAgICAgMTYKICAgICAgXSwKICAgICAgInJnYiI6IFsKICAgICAgICAyNTUsCiAgICAgICAgMjU1LAogICAgICAgIDI1NQogICAgICBdCiAgICB9LAogICAgewogICAgICAiaWQiOiAib21pdHRlZC9ibGFjayIsCiAgICAgICJyZWN0IjogWwogICAgICAgIDE3NiwKICAgICAgICA1MiwKICAgICAgICAxNiwKICAgICAgICAxNgogICAgICBdLAogICAgICAicmdiIjogWwogICAgICAgIDAsCiAgICAgICAgMCwKICAgICAgICAwCiAgICAgIF0KICAgIH0sCiAgICB7CiAgICAgICJpZCI6ICJvbWl0dGVkL2dyZWVuLWxlZnQiLAogICAgICAicmVjdCI6IFsKICAgICAgICAxMzMsCiAgICAgICAgNTIsCiAgICAgICAgMiwKICAgICAgICA0OAogICAgICBdLAogICAgICAicmdiIjogWwogICAgICAgIDAsCiAgICAgICAgMjU1LAogICAgICAgIDAKICAgICAgXQogICAgfSwKICAgIHsKICAgICAgImlkIjogIm9taXR0ZWQvZ3JlZW4tcmlnaHQiLAogICAgICAicmVjdCI6IFsKICAgICAgICAyMDEsCiAgICAgICAgNTIsCiAgICAgICAgMiwKICAgICAgICA0OAogICAgICBdLAogICAgICAicmdiIjogWwogICAgICAgIDAsCiAgICAgICAgMjU1LAogICAgICAgIDAKICAgICAgXQogICAgfSwKICAgIHsKICAgICAgImlkIjogIm9taXR0ZWQvZ3JlZW4tYmVsb3ciLAogICAgICAicmVjdCI6IFsKICAgICAgICAxNDQsCiAgICAgICAgNDEsCiAgICAgICAgNDgsCiAgICAgICAgMgogICAgICBdLAogICAgICAicmdiIjogWwogICAgICAgIDAsCiAgICAgICAgMjU1LAogICAgICAgIDAKICAgICAgXQogICAgfSwKICAgIHsKICAgICAgImlkIjogIm9taXR0ZWQvZ3JlZW4tYWJvdmUiLAogICAgICAicmVjdCI6IFsKICAgICAgICAxNDQsCiAgICAgICAgMTA5LAogICAgICAgIDQ4LAogICAgICAgIDIKICAgICAgXSwKICAgICAgInJnYiI6IFsKICAgICAgICAwLAogICAgICAgIDI1NSwKICAgICAgICAwCiAgICAgIF0KICAgIH0sCiAgICB7CiAgICAgICJpZCI6ICJvbWl0dGVkL3doaXRlLWxlZnQiLAogICAgICAicmVjdCI6IFsKICAgICAgICAxMjgsCiAgICAgICAgNTIsCiAgICAgICAgMiwKICAgICAgICA0OAogICAgICBdLAogICAgICAicmdiIjogWwogICAgICAgIDI1NSwKICAgICAgICAyNTUsCiAgICAgICAgMjU1CiAgICAgIF0KICAgIH0sCiAgICB7CiAgICAgICJpZCI6ICJvbWl0dGVkL3doaXRlLWFib3ZlIiwKICAgICAgInJlY3QiOiBbCiAgICAgICAgMTQ0LAogICAgICAgIDExOCwKICAgICAgICA0OCwKICAgICAgICAyCiAgICAgIF0sCiAgICAgICJyZ2IiOiBbCiAgICAgICAgMjU1LAogICAgICAgIDI1NSwKICAgICAgICAyNTUKICAgICAgXQogICAgfSwKICAgIHsKICAgICAgImlkIjogImZsYXQvcmVkIiwKICAgICAgInJlY3QiOiBbCiAgICAgICAgMjU2LAogICAgICAgIDg0LAogICAgICAgIDE2LAogICAgICAgIDE2CiAgICAgIF0sCiAgICAgICJyZ2IiOiBbCiAgICAgICAgMjU1LAogICAgICAgIDAsCiAgICAgICAgMAogICAgICBdCiAgICB9LAogICAgewogICAgICAiaWQiOiAiZmxhdC9ibHVlIiwKICAgICAgInJlY3QiOiBbCiAgICAgICAgMjg4LAogICAgICAgIDg0LAogICAgICAgIDE2LAogICAgICAgIDE2CiAgICAgIF0sCiAgICAgICJyZ2IiOiBbCiAgICAgICAgMCwKICAgICAgICAwLAogICAgICAgIDI1NQogICAgICBdCiAgICB9LAogICAgewogICAgICAiaWQiOiAiZmxhdC93aGl0ZS1vcGFxdWUiLAogICAgICAicmVjdCI6IFsKICAgICAgICAyNTYsCiAgICAgICAgNTIsCiAgICAgICAgMTYsCiAgICAgICAgMTYKICAgICAgXSwKICAgICAgInJnYiI6IFsKICAgICAgICAyNTUsCiAgICAgICAgMjU1LAogICAgICAgIDI1NQogICAgICBdCiAgICB9LAogICAgewogICAgICAiaWQiOiAiZmxhdC9ibGFjayIsCiAgICAgICJyZWN0IjogWwogICAgICAgIDI4OCwKICAgICAgICA1MiwKICAgICAgICAxNiwKICAgICAgICAxNgogICAgICBdLAogICAgICAicmdiIjogWwogICAgICAgIDAsCiAgICAgICAgMCwKICAgICAgICAwCiAgICAgIF0KICAgIH0sCiAgICB7CiAgICAgICJpZCI6ICJmbGF0L2dyZWVuLWxlZnQiLAogICAgICAicmVjdCI6IFsKICAgICAgICAyNDUsCiAgICAgICAgNTIsCiAgICAgICAgMiwKICAgICAgICA0OAogICAgICBdLAogICAgICAicmdiIjogWwogICAgICAgIDAsCiAgICAgICAgMjU1LAogICAgICAgIDAKICAgICAgXQogICAgfSwKICAgIHsKICAgICAgImlkIjogImZsYXQvZ3JlZW4tcmlnaHQiLAogICAgICAicmVjdCI6IFsKICAgICAgICAzMTMsCiAgICAgICAgNTIsCiAgICAgICAgMiwKICAgICAgICA0OAogICAgICBdLAogICAgICAicmdiIjogWwogICAgICAgIDAsCiAgICAgICAgMjU1LAogICAgICAgIDAKICAgICAgXQogICAgfSwKICAgIHsKICAgICAgImlkIjogImZsYXQvZ3JlZW4tYmVsb3ciLAogICAgICAicmVjdCI6IFsKICAgICAgICAyNTYsCiAgICAgICAgNDEsCiAgICAgICAgNDgsCiAgICAgICAgMgogICAgICBdLAogICAgICAicmdiIjogWwogICAgICAgIDAsCiAgICAgICAgMjU1LAogICAgICAgIDAKICAgICAgXQogICAgfSwKICAgIHsKICAgICAgImlkIjogImZsYXQvZ3JlZW4tYWJvdmUiLAogICAgICAicmVjdCI6IFsKICAgICAgICAyNTYsCiAgICAgICAgMTA5LAogICAgICAgIDQ4LAogICAgICAgIDIKICAgICAgXSwKICAgICAgInJnYiI6IFsKICAgICAgICAwLAogICAgICAgIDI1NSwKICAgICAgICAwCiAgICAgIF0KICAgIH0sCiAgICB7CiAgICAgICJpZCI6ICJmbGF0L3doaXRlLWxlZnQiLAogICAgICAicmVjdCI6IFsKICAgICAgICAyNDAsCiAgICAgICAgNTIsCiAgICAgICAgMiwKICAgICAgICA0OAogICAgICBdLAogICAgICAicmdiIjogWwogICAgICAgIDI1NSwKICAgICAgICAyNTUsCiAgICAgICAgMjU1CiAgICAgIF0KICAgIH0sCiAgICB7CiAgICAgICJpZCI6ICJmbGF0L3doaXRlLWFib3ZlIiwKICAgICAgInJlY3QiOiBbCiAgICAgICAgMjU2LAogICAgICAgIDExOCwKICAgICAgICA0OCwKICAgICAgICAyCiAgICAgIF0sCiAgICAgICJyZ2IiOiBbCiAgICAgICAgMjU1LAogICAgICAgIDI1NSwKICAgICAgICAyNTUKICAgICAgXQogICAgfQogIF0sCiAgIm1vZGVsQ2hlY2tzIjogewogICAgIjcyIjogewogICAgICAibGl0ZXJhbCI6IHsKICAgICAgICAidmlzaXRzIjogNDgwNCwKICAgICAgICAid3JvbmciOiAwCiAgICAgIH0sCiAgICAgICJmbGFnLXByZXNlbmNlLWlzLXN0ZW5jaWwiOiB7CiAgICAgICAgInZpc2l0cyI6IDQ4MDQsCiAgICAgICAgIndyb25nIjogMTAyNAogICAgICB9CiAgICB9LAogICAgIjE0NCI6IHsKICAgICAgImxpdGVyYWwiOiB7CiAgICAgICAgInZpc2l0cyI6IDE5MjE2LAogICAgICAgICJ3cm9uZyI6IDAKICAgICAgfSwKICAgICAgImZsYWctcHJlc2VuY2UtaXMtc3RlbmNpbCI6IHsKICAgICAgICAidmlzaXRzIjogMTkyMTYsCiAgICAgICAgIndyb25nIjogNDA5NgogICAgICB9CiAgICB9CiAgfSwKICAic2FtcGxlc1JHQiI6IFsKICAgIFsKICAgICAgMjU1LAogICAgICAwLAogICAgICAwCiAgICBdLAogICAgWwogICAgICAwLAogICAgICAwLAogICAgICAyNTUKICAgIF0sCiAgICBbCiAgICAgIDI1NSwKICAgICAgMjU1LAogICAgICAyNTUKICAgIF0sCiAgICBbCiAgICAgIDAsCiAgICAgIDAsCiAgICAgIDAKICAgIF0KICBdLAogICJzb3VyY2VJbWFnZVNpemUiOiBbCiAgICAyLAogICAgMgogIF0sCiAgImltYWdlU2l6ZVBvaW50cyI6IFsKICAgIDY0LAogICAgNjQKICBdLAogICJzY29wZSI6ICJPbmx5IGV4cGxpY2l0IGZhbHNlIHZlcnN1cyBvbWl0dGVkIGRlZmF1bHQgZm9yIG5vcm1hbCBvcGFxdWUgUkdCIGltYWdlIG1vZGUsIGluZGVwZW5kZW50IG9mIGNhbGxlciBub25zdHJva2luZyBjb2xvci4gTm90IG5ldyBkZWNvZGluZywgdHJhbnNmb3JtLCBzdGVuY2lsLXBvbGFyaXR5LCBpbnRlcnBvbGF0aW9uIG9yIHVwc3RyZWFtLXBhcml0eSBjb3ZlcmFnZS4iCn0K";
+
+    [Theory]
+    [InlineData(72)]
+    [InlineData(144)]
+    [Trait("Section", "8.9.5")]
+    public void ExplicitFalseMatchesOmissionAndUsesImageColors(int dpi)
+    {
+        byte[] pdf = Decode(Pdf, "272561646819a8c0849a5a051b0b7ed52f44be8c949b52dc4b5fbd7cd86a2c3f");
+        byte[] oracleBytes = Decode(Oracle, "d84026dfa48f6750702ae9f095a264208150e5273be1676d3677d6826a6cfeb9");
+        using JsonDocument oracle = JsonDocument.Parse(oracleBytes);
+        int scale = dpi / 72;
+        var options = new PdfRenderOptions
+        {
+            Dpi = dpi, FirstPage = 0, PageCount = 1, Box = PdfPageBox.CropBox,
+            Annotations = PdfAnnotationRendering.View, GenerateAppearances = false,
+            Background = new Rgba32(255, 255, 255, 255)
+        };
+        var configuration = new ImageConfiguration().Add(new PdfFormat(options));
+        Image image = Image.Load(pdf, new LoadOptions { Configuration = configuration }, TestContext.Current.CancellationToken);
+        Assert.Equal(336 * scale, image.Width);
+        Assert.Equal(144 * scale, image.Height);
+        Rgba32[] pixels = image.ToArray<Rgba32>(maxDegree: 1, cancellationToken: TestContext.Current.CancellationToken);
+        int wrong = 0, visits = 0;
+        foreach (JsonElement probe in oracle.RootElement.GetProperty("regions").EnumerateArray())
+        {
+            JsonElement r = probe.GetProperty("rect"), rgb = probe.GetProperty("rgb");
+            int left = r[0].GetInt32() * scale, bottom = r[1].GetInt32() * scale;
+            int right = left + r[2].GetInt32() * scale, top = bottom + r[3].GetInt32() * scale;
+            for (int y = bottom; y < top; y++)
+            for (int x = left; x < right; x++)
+            {
+                Rgba32 value = pixels[((image.Height - 1 - y) * image.Width) + x];
+                visits++;
+                if (value.R != rgb[0].GetByte() || value.G != rgb[1].GetByte() || value.B != rgb[2].GetByte() || value.A != 255) wrong++;
+            }
+        }
+        int expectedVisits = 4804;
+        Assert.Equal(expectedVisits * scale * scale, visits);
+        TestContext.Current.TestOutputHelper!.WriteLine($"dpi={dpi} probes={visits} wrong={wrong}");
+        Capture(pixels, image.Width, image.Height, dpi);
+        Assert.Equal(0, wrong);
+    }
+
+    private static byte[] Decode(string text, string expectedSha256)
+    {
+        byte[] bytes = Convert.FromBase64String(text);
+        Assert.Equal(expectedSha256, Convert.ToHexStringLower(SHA256.HashData(bytes)));
+        return bytes;
+    }
+
+    private static void Capture(Rgba32[] pixels, int width, int height, int dpi)
+    {
+        string? folder = Environment.GetEnvironmentVariable("ORIGINAL_PDF_CASE_CAPTURE_DIR");
+        if (string.IsNullOrWhiteSpace(folder)) return;
+        Directory.CreateDirectory(folder);
+        byte[] rgba = new byte[pixels.Length * 4];
+        for (int i = 0; i < pixels.Length; i++)
+        {
+            rgba[i * 4] = pixels[i].R; rgba[(i * 4) + 1] = pixels[i].G;
+            rgba[(i * 4) + 2] = pixels[i].B; rgba[(i * 4) + 3] = pixels[i].A;
+        }
+        string name = "image-mask-false" + "-" + dpi.ToString(System.Globalization.CultureInfo.InvariantCulture);
+        File.WriteAllBytes(Path.Combine(folder, name + ".rgba"), rgba);
+        File.WriteAllText(Path.Combine(folder, name + ".json"), JsonSerializer.Serialize(new
+        {
+            width, height, dpi, format = "RGBA8",
+            sha256 = Convert.ToHexStringLower(SHA256.HashData(rgba))
+        }));
+    }
+}
