@@ -1,0 +1,207 @@
+{
+  "lane": "replay",
+  "gate": "stock",
+  "sourceHead": "3e66bd1f12eef0914612b8b9e7bc8c68f2e9bf9b",
+  "executionOnly": true,
+  "normalProjectBuildPassed": false,
+  "normalAnalyzerGatePassed": false,
+  "uniqueRows": 16,
+  "totalTestExecutions": 16,
+  "passed": 16,
+  "failed": 0,
+  "skipped": 0,
+  "exitCode": 0,
+  "loadedRuntimePins": [
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OneImage",
+      "path": "/tmp/oneimage-resume-20261207/replay-execution/execution-out/OneImage.dll",
+      "sha256": "0e8472ee2114ae78b18c45c5369a878d4c014a5bb129eecc684ba3c528948b81",
+      "version": "1.11.1+3e66bd1f12eef0914612b8b9e7bc8c68f2e9bf9b",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OneImage.Pdf",
+      "path": "/tmp/oneimage-resume-20261207/replay-execution/execution-out/OneImage.Pdf.dll",
+      "sha256": "f177e41e7aa623a78111461e52df19fd1dd2fca421b46f92b8a96d4e0d6be56d",
+      "version": "1.11.1+3e66bd1f12eef0914612b8b9e7bc8c68f2e9bf9b",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OnePdf",
+      "path": "/tmp/oneimage-resume-20261207/replay-execution/execution-out/OnePdf.dll",
+      "sha256": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce",
+      "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OnePdf.Fonts",
+      "path": "/tmp/oneimage-resume-20261207/replay-execution/execution-out/OnePdf.Fonts.dll",
+      "sha256": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17",
+      "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "framework": ".NET 10.0.14"
+    }
+  ],
+  "rows": [
+    {
+      "name": "OneImage.Pdf.Tests.SpecTruth.ImageTests.ImageMaskHonoursConstantAlpha",
+      "caseId": "40f0c7cf0bb86a1fafa9b6d8b06b8716bed3e71215980d4cff6bab96e9dacf24",
+      "testId": "bb39851d760c2478e5ffeac143e31602d3f8669630acbe211a4b099c7e61aaec",
+      "result": "test-passed",
+      "failures": null
+    },
+    {
+      "name": "OneImage.Pdf.Tests.SpecTruth.TransparencyTests.AlphaRestoredByQ",
+      "caseId": "510a3217025034b0e1692e146b50aa3674d381b01e198c4ed549074c5ce4d40f",
+      "testId": "d7d377d74585d2cf95001127965c363ba00bf6556636ecf31b57169878191494",
+      "result": "test-passed",
+      "failures": null
+    },
+    {
+      "name": "OneImage.Pdf.Tests.SpecTruth.TransparencyTests.GsKeepsUnnamedParameters",
+      "caseId": "cbeb91556138f178fc18c8cc687b6a52cdf84657461ee725a10a05146d111097",
+      "testId": "cef57f580ebb64b11f6536526ebaa1f20c85d768d45f2b90aaf418afd449d8f5",
+      "result": "test-passed",
+      "failures": null
+    },
+    {
+      "name": "OneImage.Pdf.Tests.SpecTruth.ImageTests.ImageMaskPaintsWithTheFillColor(decode: \"/Decode [1 0]\", paintedBit: 1)",
+      "caseId": "8e4486e9e2d1bd97213e9fbb2899c44d8a516267fe835532817fa219fda4ab97",
+      "testId": "3dbf3f984a052c601c4a1d85476b7627fcd81242535883f1a937c36b15646471",
+      "result": "test-passed",
+      "failures": null
+    },
+    {
+      "name": "OneImage.Pdf.Tests.SpecTruth.ImageTests.ImageMaskPaintsWithTheFillColor(decode: \"/Decode [0 1]\", paintedBit: 0)",
+      "caseId": "a888fce37bdd0864989c27c9a6686415112165e76cb071795c6fcaaa320490c4",
+      "testId": "db0084f1c40b2fe894d16397b255c56b131c472e4b74e343adbf731d9f241825",
+      "result": "test-passed",
+      "failures": null
+    },
+    {
+      "name": "OneImage.Pdf.Tests.SpecTruth.ImageTests.ImageMaskPaintsWithTheFillColor(decode: \"\", paintedBit: 0)",
+      "caseId": "bdb1b8aabe3adbbb9901f6f7a4546195346aa0938ec1c926c1df7013c313cb2d",
+      "testId": "ba23625ad89da391b40c8ea8322152e0c691e7139f89150a51e13879b19e8a68",
+      "result": "test-passed",
+      "failures": null
+    },
+    {
+      "name": "OneImage.Pdf.Tests.SpecTruth.TransparencyTests.SoftMaskRestoredByQ",
+      "caseId": "c5090ea9b918a9ea61da75ca60ab930ab581203e92f4a765511ee223e5d3131e",
+      "testId": "085863712bed781a48daef87eb3d5f8bddcfcc3b619c8a041b397ca7910df6ff",
+      "result": "test-passed",
+      "failures": null
+    },
+    {
+      "name": "OneImage.Pdf.Tests.SpecTruth.ImageTests.SoftMaskWithDecodeInverted",
+      "caseId": "aa2b61c68d5e4130ae69711f77be2b6638cfab659508683bf0226f056b55451f",
+      "testId": "3306e47b1b8f388b3b41bda642193d9aacc61ef3e8c0e3cd34f91f05d3010cb1",
+      "result": "test-passed",
+      "failures": null
+    },
+    {
+      "name": "OneImage.Pdf.Tests.SpecTruth.ImageTests.InlineImageMask",
+      "caseId": "ce9ae88abd82458e8d9e1be30101f68fea0e457e7d931a3cdeec60d593cb9ab7",
+      "testId": "3ec75ef01c729d734a253431501fdb78b5ab86e7969b822ea5fd2ddae66ad74f",
+      "result": "test-passed",
+      "failures": null
+    },
+    {
+      "name": "OneImage.Pdf.Tests.SpecTruth.ImageTests.ColorKeyMask",
+      "caseId": "ca1969521e5f98c0a14fd5cb0ac5ec93efaa4ec08a98bd4e52a1f021a1f929d1",
+      "testId": "e729cf8cd90e09cb0e7fdb0e02c054cc23ac653c9fcc6ad42e2adb0e637c2a4c",
+      "result": "test-passed",
+      "failures": null
+    },
+    {
+      "name": "OneImage.Pdf.Tests.SpecTruth.ImageTests.ExplicitMaskOfAnotherResolution(decode: \"/Decode [1 0]\")",
+      "caseId": "ad9c3851cd7ab10f2696575f90bac019cdf72a9cb2f62ae995d039705e685fa2",
+      "testId": "75755a092ee3c7463d9e033a05d06c1a155524ed29f4919c903bbd06aecfe93f",
+      "result": "test-passed",
+      "failures": null
+    },
+    {
+      "name": "OneImage.Pdf.Tests.SpecTruth.ImageTests.ExplicitMaskOfAnotherResolution(decode: \"\")",
+      "caseId": "b482c70baee04be7c88aa99bba1114a5ba420c0a4abd4df2b19c9bf5a90f29ef",
+      "testId": "ba195a69b9b8a7c78747b774939912597e935d65f44c172528b5d0b6edc4ff0f",
+      "result": "test-passed",
+      "failures": null
+    },
+    {
+      "name": "OneImage.Pdf.Tests.SpecTruth.ImageTests.ImageWithConstantAlpha",
+      "caseId": "e53017e21981b13ea6db2f85504b9722842c4d91c618560c6ce8011e1da08795",
+      "testId": "f9dda0a0df4aa2e6a6c878cd4ec0f0511c77787d6e8bdbc20240febde4d8788e",
+      "result": "test-passed",
+      "failures": null
+    },
+    {
+      "name": "OneImage.Pdf.Tests.SpecTruth.TransparencyTests.SoftMaskMultipliesWithConstantAlpha",
+      "caseId": "dc1391f20dbe64d66a7791ecbde9c3f1988896f25d50c63114355e5473005b6c",
+      "testId": "9e35e471af12c3b34980c374af3639415aa89bd0bafd9b88a337d8ad91d2aa46",
+      "result": "test-passed",
+      "failures": null
+    },
+    {
+      "name": "OneImage.Pdf.Tests.SpecTruth.TransparencyTests.SoftMaskNoneResets",
+      "caseId": "60ffde8fff5ce8a99a6b7bbd967d8b8e8446d199a77d395396d87c7cc4379ad5",
+      "testId": "320a9619d40fdef96802f5c5cc0c7823c368dbbdce1b7e2ab6b7045e44772285",
+      "result": "test-passed",
+      "failures": null
+    },
+    {
+      "name": "OneImage.Pdf.Tests.SpecTruth.ImageTests.SoftMaskedImage",
+      "caseId": "3b55b5da40ec271b85fab376fdc0749051d40cd5517ad50abd6ed4b91fc70fb0",
+      "testId": "ba440a1a59a2607dd59f0f6c5bc24a50754809ab53cb02a005fc0ecd9aff3c36",
+      "result": "test-passed",
+      "failures": null
+    }
+  ],
+  "command": [
+    "/tmp/oneimage-resume-20261207/dotnet/dotnet",
+    "/tmp/oneimage-resume-20261207/replay-execution/execution-out/OneImage.Pdf.Tests.dll",
+    "-preEnumerateTheories",
+    "-automated",
+    "async",
+    "-noLogo",
+    "-noColor",
+    "-method",
+    "OneImage.Pdf.Tests.SpecTruth.ImageTests.ImageMaskPaintsWithTheFillColor",
+    "-method",
+    "OneImage.Pdf.Tests.SpecTruth.ImageTests.ImageMaskHonoursConstantAlpha",
+    "-method",
+    "OneImage.Pdf.Tests.SpecTruth.ImageTests.ExplicitMaskOfAnotherResolution",
+    "-method",
+    "OneImage.Pdf.Tests.SpecTruth.ImageTests.SoftMaskedImage",
+    "-method",
+    "OneImage.Pdf.Tests.SpecTruth.ImageTests.SoftMaskWithDecodeInverted",
+    "-method",
+    "OneImage.Pdf.Tests.SpecTruth.ImageTests.ColorKeyMask",
+    "-method",
+    "OneImage.Pdf.Tests.SpecTruth.ImageTests.ImageWithConstantAlpha",
+    "-method",
+    "OneImage.Pdf.Tests.SpecTruth.ImageTests.InlineImageMask",
+    "-method",
+    "OneImage.Pdf.Tests.SpecTruth.TransparencyTests.AlphaRestoredByQ",
+    "-method",
+    "OneImage.Pdf.Tests.SpecTruth.TransparencyTests.GsKeepsUnnamedParameters",
+    "-method",
+    "OneImage.Pdf.Tests.SpecTruth.TransparencyTests.SoftMaskNoneResets",
+    "-method",
+    "OneImage.Pdf.Tests.SpecTruth.TransparencyTests.SoftMaskRestoredByQ",
+    "-method",
+    "OneImage.Pdf.Tests.SpecTruth.TransparencyTests.SoftMaskMultipliesWithConstantAlpha"
+  ],
+  "assemblyFinish": {
+    "$type": "test-assembly-finished",
+    "AssemblyUniqueID": "75fd2222c38556c55efd52410cc0e9b3e8c8285ddaa4ae6e3ec6819e9546aeba",
+    "ExecutionTime": 0.322,
+    "FinishTime": "2026-12-07T17:00:35.4097450+00:00",
+    "TestsFailed": 0,
+    "TestsNotRun": 0,
+    "TestsSkipped": 0,
+    "TestsTotal": 16
+  }
+}

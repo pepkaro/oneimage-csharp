@@ -1,0 +1,118 @@
+{
+  "candidateHead": "3e66bd1f12eef0914612b8b9e7bc8c68f2e9bf9b",
+  "baselineHead": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+  "fixtures": [
+    {
+      "id": "smask-opaque-zero-state",
+      "file": "testdata/pdf/image-mask-precedence/smask-opaque-zero-state.pdf",
+      "sha256": "7a79bb9a30834aadcafa26de7d84f3b1c38456302edc502073e9fe9467d41090"
+    },
+    {
+      "id": "smask-partial-zero-state",
+      "file": "testdata/pdf/image-mask-precedence/smask-partial-zero-state.pdf",
+      "sha256": "d8fa915a295dfbfa0703180fa311e30b27150ba8c012b1b9c3918e898aaa8732"
+    },
+    {
+      "id": "smask-partial-half-state-multiply-clip",
+      "file": "testdata/pdf/image-mask-precedence/smask-partial-half-state-multiply-clip.pdf",
+      "sha256": "04e9739be48b835e1bd51a7477adb5ee01685dae714e46b9adf862dd1d51b2f9"
+    },
+    {
+      "id": "smask-partial-half-state-screen",
+      "file": "testdata/pdf/image-mask-precedence/smask-partial-half-state-screen.pdf",
+      "sha256": "a1721bc7399fae2912ecb55f4dc26795954bf7b1222a3dd182104797cf8e67a7"
+    },
+    {
+      "id": "smask-partial-no-state",
+      "file": "testdata/pdf/image-mask-precedence/smask-partial-no-state.pdf",
+      "sha256": "3eb99cfba7d3e5f55e71babc6e916624add25235c730b9d2d2f04faf97facdfe"
+    },
+    {
+      "id": "smask-partial-no-state-multiply",
+      "file": "testdata/pdf/image-mask-precedence/smask-partial-no-state-multiply.pdf",
+      "sha256": "bc694243de44c52ecf5c37ae5d2c3b1962ef1a243a89b49d3870f1a4a4ffc28c"
+    },
+    {
+      "id": "smask-partial-no-state-screen",
+      "file": "testdata/pdf/image-mask-precedence/smask-partial-no-state-screen.pdf",
+      "sha256": "546b5b9d2b5e819650f6a2a6aa551c6479de947f8a45fc0f4c5c9e7efc69f437"
+    },
+    {
+      "id": "smask-zero-constant-alpha",
+      "file": "testdata/pdf/image-mask-precedence/smask-zero-constant-alpha.pdf",
+      "sha256": "b6882c2990290777d18f4037d8699bb29205245810841db8e6e2106dfa4a5697"
+    },
+    {
+      "id": "smask-over-key-zero-state",
+      "file": "testdata/pdf/image-mask-precedence/smask-over-key-zero-state.pdf",
+      "sha256": "47ec3128f72663a3487792612bef857683a3cbf8773ac2cd1882a4c8721b04ce"
+    },
+    {
+      "id": "explicit-zero-state",
+      "file": "testdata/pdf/image-mask-precedence/explicit-zero-state.pdf",
+      "sha256": "6472f4fa4d3a0399fefec501999a01d8417e870a2cb1ab6fbae6a80028fd3f4d"
+    },
+    {
+      "id": "key-zero-state",
+      "file": "testdata/pdf/image-mask-precedence/key-zero-state.pdf",
+      "sha256": "d3d2ef32c0a4d0b7949f62cfa051a0188e8c360cb383af8146aa464390283c0c"
+    },
+    {
+      "id": "plain-zero-state",
+      "file": "testdata/pdf/image-mask-precedence/plain-zero-state.pdf",
+      "sha256": "ecfb3441dacb5e0310c3356b805e815d6fd4b8fea1edd4ab20802344607e420c"
+    },
+    {
+      "id": "plain-half-state",
+      "file": "testdata/pdf/image-mask-precedence/plain-half-state.pdf",
+      "sha256": "8a5492bb89ca095ce0228c11d01ec392aecf3442c2f253da0f8f4aaf2f8ccd22"
+    },
+    {
+      "id": "stencil-zero-state",
+      "file": "testdata/pdf/image-mask-precedence/stencil-zero-state.pdf",
+      "sha256": "06d2f7e87fd6284478098e9f956b083d05cff8feb119a138366b464b62f14b36"
+    },
+    {
+      "id": "stencil-half-state",
+      "file": "testdata/pdf/image-mask-precedence/stencil-half-state.pdf",
+      "sha256": "9f9bf5a885d2c5e95d1248980b48af95ac3bd290f61893fda3ee53f8d747f957"
+    },
+    {
+      "id": "jpx-alpha-no-state",
+      "file": "testdata/pdf/image-mask-precedence/jpx-alpha-no-state.pdf",
+      "sha256": "7a892021277926a2f7b77ea353abbf3a160c403e0815d31077730af963878cd5"
+    },
+    {
+      "id": "jpx-ignored-alpha-zero-state",
+      "file": "testdata/pdf/image-mask-precedence/jpx-ignored-alpha-zero-state.pdf",
+      "sha256": "d10ac32779a78ea4cdb9beddbae41767d891bd2b58897d9cff58820e2bfa44bb"
+    }
+  ],
+  "sourceFiles": [
+    {
+      "file": "src/OneImage.Pdf/Render/CanvasDevice.Images.cs",
+      "sha256": "5213d2f824490695270cab1f2fba6c365ed248bb8a1df4d2049b908afd6c81c8",
+      "bytes": 6607
+    },
+    {
+      "file": "tests/OneImage.Pdf.Tests/ImageMaskPrecedenceTests.cs",
+      "sha256": "1baa37e25cc4a26e1a040fb87c548f34a0954c6565261a42aeb4ae392217ddb9",
+      "bytes": 3296
+    },
+    {
+      "file": "tests/OneImage.Pdf.Tests/ImageCallerSoftMaskTests.cs",
+      "sha256": "ca34737152d57e7ac3ccd688397e8a773c58f6bd81fa0bea45721d298e1336f4",
+      "bytes": 13568
+    }
+  ],
+  "packages": [
+    {
+      "file": "/tmp/oneimage-resume-20261207/nuget/recursiveai.onepdf/1.18.0/lib/net10.0/OnePdf.dll",
+      "sha256": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce"
+    },
+    {
+      "file": "/tmp/oneimage-resume-20261207/nuget/recursiveai.onepdf.fonts/1.18.0/lib/net10.0/OnePdf.Fonts.dll",
+      "sha256": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17"
+    }
+  ]
+}

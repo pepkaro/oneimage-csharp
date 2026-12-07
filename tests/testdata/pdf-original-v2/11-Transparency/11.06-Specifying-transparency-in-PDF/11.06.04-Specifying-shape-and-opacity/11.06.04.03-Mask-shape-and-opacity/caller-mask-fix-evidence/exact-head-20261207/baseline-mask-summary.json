@@ -1,0 +1,245 @@
+{
+  "lane": "baseline",
+  "gate": "mask",
+  "sourceHead": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+  "executionOnly": true,
+  "normalProjectBuildPassed": false,
+  "normalAnalyzerGatePassed": false,
+  "uniqueRows": 22,
+  "totalTestExecutions": 22,
+  "passed": 13,
+  "failed": 9,
+  "skipped": 0,
+  "exitCode": 1,
+  "loadedRuntimePins": [
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OneImage",
+      "path": "/tmp/oneimage-resume-20261207/baseline-execution/execution-out/OneImage.dll",
+      "sha256": "27da9db1ace8d5bdfd7467e4117d8b7e29755178f7e66c85e144a2218a1115a5",
+      "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OneImage.Pdf",
+      "path": "/tmp/oneimage-resume-20261207/baseline-execution/execution-out/OneImage.Pdf.dll",
+      "sha256": "861cffeeee8bdf0e41840a54127db63fd644d563adbfda1a7efcb8ac06204d63",
+      "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OnePdf",
+      "path": "/tmp/oneimage-resume-20261207/baseline-execution/execution-out/OnePdf.dll",
+      "sha256": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce",
+      "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OnePdf.Fonts",
+      "path": "/tmp/oneimage-resume-20261207/baseline-execution/execution-out/OnePdf.Fonts.dll",
+      "sha256": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17",
+      "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "framework": ".NET 10.0.14"
+    }
+  ],
+  "rows": [
+    {
+      "name": "OneImage.Pdf.Tests.ImageCallerSoftMaskTests.OnePdfSuppliesImageAlphaAndRetainsCallerState",
+      "caseId": "500de8c73cdb1a7e69c5812225934c71bde32a4897cfa1af8076020761a3b5d3",
+      "testId": "10871f1528679ff97763546b249ba1445b737010301ad8948f60cc6683f1e115",
+      "result": "test-passed",
+      "failures": null
+    },
+    {
+      "name": "OneImage.Pdf.Tests.ImageMaskPrecedenceTests.ImageMasksOverrideStateOnlyForTheirOwnPaint(id: \"smask-partial-no-state-screen\")",
+      "caseId": "28b314e36a3497ab1b29b6d1f4100c37a8844d7632bfa9d644b8b782ad63898a",
+      "testId": "c98ba69f38c6be5e1bafa762489f3e9b5e45f4ab0352d14677fbad5608eb2b8a",
+      "result": "test-passed",
+      "failures": null
+    },
+    {
+      "name": "OneImage.Pdf.Tests.ImageCallerSoftMaskTests.ImageMaskSelectionPreservesTheCallerForFollowingPaint(stencil: True, dpi: 72)",
+      "caseId": "230b102ff8c7fd7f4979bfe40f68cc05c18cec9b0677b0e803351a762619c8f0",
+      "testId": "703064647ec97a61db8f6d6306e24c4a87b62cfcf03883df0eda459c81421ec8",
+      "result": "test-passed",
+      "failures": null
+    },
+    {
+      "name": "OneImage.Pdf.Tests.ImageMaskPrecedenceTests.ImageMasksOverrideStateOnlyForTheirOwnPaint(id: \"jpx-alpha-no-state\")",
+      "caseId": "3e258dcb0fd02321cad1e6191f2df0486d6e82e6794cc40fc270161e42c29170",
+      "testId": "202cbab6f93a1c53eb1d1ab4f9fdbebc9981b45676bdd167c66f8e28534c5987",
+      "result": "test-passed",
+      "failures": null
+    },
+    {
+      "name": "OneImage.Pdf.Tests.ImageCallerSoftMaskTests.ImageMaskSelectionPreservesTheCallerForFollowingPaint(stencil: False, dpi: 144)",
+      "caseId": "bb2798919c2152e25d86a11f66ec3e4b6802261ef43d1e119ef83b2f1213b716",
+      "testId": "13963280c28ebf23c84d7eb23b3e21adb8c7d0ee736dd590706fd80e44e222a3",
+      "result": "test-failed",
+      "failures": [
+        "Assert.Equal() Failure: Values differ\nExpected: Tuple (0, 39184)\nActual:   Tuple (1600, 39184)"
+      ]
+    },
+    {
+      "name": "OneImage.Pdf.Tests.ImageMaskPrecedenceTests.ImageMasksOverrideStateOnlyForTheirOwnPaint(id: \"key-zero-state\")",
+      "caseId": "4ea36fee4a33acb44ca161726b7dfd7b7243a9d265533e1a8b01b501120fbd51",
+      "testId": "686b3ee76c24696db3d14ac301e4a071ead4187e0e4a6804a76c1790a837c221",
+      "result": "test-failed",
+      "failures": [
+        "key-zero-state: image band 1 (60,52), expected (140.500,77.000,115.000,255) \u00b12, got Rgba32 { R = 51, G = 102, B = 153, A = 255 }"
+      ]
+    },
+    {
+      "name": "OneImage.Pdf.Tests.ImageMaskPrecedenceTests.ImageMasksOverrideStateOnlyForTheirOwnPaint(id: \"smask-zero-constant-alpha\")",
+      "caseId": "54b446cc800d3d768c7ec11c770eefb000f6769901693102892719cb8f76d6d0",
+      "testId": "09797becf4dd1e7e4aa3002181fb0642f0abb63dd603f66b56dd341c6cf93317",
+      "result": "test-passed",
+      "failures": null
+    },
+    {
+      "name": "OneImage.Pdf.Tests.ImageCallerSoftMaskTests.ImageMaskSelectionPreservesTheCallerForFollowingPaint(stencil: True, dpi: 144)",
+      "caseId": "da7dcfbe8ef13a65f1bdf3539aa48b14da07f9f75ef53eabd2f6ffbdef52ad75",
+      "testId": "fa07488d2d2361634cdf156096f607aedaccf580bfdc7893dbb381f65cc5362d",
+      "result": "test-passed",
+      "failures": null
+    },
+    {
+      "name": "OneImage.Pdf.Tests.ImageCallerSoftMaskTests.ImageMaskSelectionPreservesTheCallerForFollowingPaint(stencil: False, dpi: 72)",
+      "caseId": "fc75f4de94ddbfac1a0637bc13a6d9218a5b447c6245521c2fa2784ddc64dca4",
+      "testId": "3e459893a0c4a32edb15b3952f4555b976f930ae2e4df3af5b0bc2009bcd82da",
+      "result": "test-failed",
+      "failures": [
+        "Assert.Equal() Failure: Values differ\nExpected: Tuple (0, 9796)\nActual:   Tuple (400, 9796)"
+      ]
+    },
+    {
+      "name": "OneImage.Pdf.Tests.ImageMaskPrecedenceTests.ImageMasksOverrideStateOnlyForTheirOwnPaint(id: \"smask-opaque-zero-state\")",
+      "caseId": "58ea7a02b28d66a0fb9881ff0a4eabd0a691e7477237651641c8387926b4b395",
+      "testId": "8605d2c43f9e8b1de04b735013698db9c4db779cc049fb8e40804fcb2ba788b2",
+      "result": "test-failed",
+      "failures": [
+        "smask-opaque-zero-state: image band 0 (20,52), expected (140.500,77.000,114.500,255) \u00b12, got Rgba32 { R = 51, G = 102, B = 153, A = 255 }"
+      ]
+    },
+    {
+      "name": "OneImage.Pdf.Tests.ImageMaskPrecedenceTests.ImageMasksOverrideStateOnlyForTheirOwnPaint(id: \"smask-partial-no-state\")",
+      "caseId": "58f0e71db785c3e434ef1bc26fecb6652be1ae1e95dcf4c9103c0760084d9c4b",
+      "testId": "9a660feca80775d63393235c498a6ff85e3c6b44719598e099551fc750793a44",
+      "result": "test-passed",
+      "failures": null
+    },
+    {
+      "name": "OneImage.Pdf.Tests.ImageMaskPrecedenceTests.ImageMasksOverrideStateOnlyForTheirOwnPaint(id: \"explicit-zero-state\")",
+      "caseId": "5b5557269654b7fe360ecbc36cbcb3b07cda067c59c21779155bdff5ddb3b1fa",
+      "testId": "85e72a64dac2bb4ce7bdd7985449fd174d86d8934ad27a7221e5176e1db7e8bc",
+      "result": "test-failed",
+      "failures": [
+        "explicit-zero-state: image band 0 (20,52), expected (140.500,77.000,114.500,255) \u00b12, got Rgba32 { R = 51, G = 102, B = 153, A = 255 }"
+      ]
+    },
+    {
+      "name": "OneImage.Pdf.Tests.ImageMaskPrecedenceTests.ImageMasksOverrideStateOnlyForTheirOwnPaint(id: \"jpx-ignored-alpha-zero-state\")",
+      "caseId": "795d8866d3266e2c6244ab017bf234ac8e0ac097ae0951c1585a5249667c0656",
+      "testId": "4560f2d4f7b9cd46414aef18350f5b072067499838a85153247d1f27a223d0f5",
+      "result": "test-passed",
+      "failures": null
+    },
+    {
+      "name": "OneImage.Pdf.Tests.ImageMaskPrecedenceTests.ImageMasksOverrideStateOnlyForTheirOwnPaint(id: \"plain-zero-state\")",
+      "caseId": "7b659adb696ae4e6044fa173409274d4c309a7e7a02fe513182522c07e342796",
+      "testId": "56b2e4ad98a4b88736b8002d00708f1f237e849b6f25bb41d167665a50fb61af",
+      "result": "test-passed",
+      "failures": null
+    },
+    {
+      "name": "OneImage.Pdf.Tests.ImageMaskPrecedenceTests.ImageMasksOverrideStateOnlyForTheirOwnPaint(id: \"smask-partial-half-state-multiply-clip\")",
+      "caseId": "a06a1270aee8bc4c7b159146da42af20219bec2c4aa04cc96b318ba5568c1a87",
+      "testId": "f4a7a1769a453fbf62223f63211e16c11b5ddc6fdd6855802105bc54f51ca17e",
+      "result": "test-failed",
+      "failures": [
+        "smask-partial-half-state-multiply-clip: image band 1 (60,52), expected (50.373,91.810,139.522,255) \u00b12, got Rgba32 { R = 51, G = 97, B = 146, A = 255 }"
+      ]
+    },
+    {
+      "name": "OneImage.Pdf.Tests.ImageMaskPrecedenceTests.ImageMasksOverrideStateOnlyForTheirOwnPaint(id: \"smask-partial-no-state-multiply\")",
+      "caseId": "a0fbcbd97da8012d5fd90a8db20daeabbefcea2bfb889fea291bbb5675a6d67f",
+      "testId": "202cabc354eb684d2a83611f86bdad3c40428808e88673a0bf5ae42707e4e63c",
+      "result": "test-passed",
+      "failures": null
+    },
+    {
+      "name": "OneImage.Pdf.Tests.ImageMaskPrecedenceTests.ImageMasksOverrideStateOnlyForTheirOwnPaint(id: \"plain-half-state\")",
+      "caseId": "ae4cfb519831339b872978c1d19b043b8e1aeb178229a82aa8e606d170618713",
+      "testId": "af00ce5f8cf1621230ad5f3fc6bfcc6421a3a9adb80614f7fab2632f3492c4e7",
+      "result": "test-passed",
+      "failures": null
+    },
+    {
+      "name": "OneImage.Pdf.Tests.ImageMaskPrecedenceTests.ImageMasksOverrideStateOnlyForTheirOwnPaint(id: \"stencil-zero-state\")",
+      "caseId": "bb6d3809c68a22cafedafb6b750aa6556cb0d2b1110410963a65d8fc0dd96a32",
+      "testId": "d21790a7ff19b5c310d941b37076136455f55e65f901e5de698ee1093295b72a",
+      "result": "test-passed",
+      "failures": null
+    },
+    {
+      "name": "OneImage.Pdf.Tests.ImageMaskPrecedenceTests.ImageMasksOverrideStateOnlyForTheirOwnPaint(id: \"smask-partial-zero-state\")",
+      "caseId": "d14aaad74dfa27f1b8bf0b6ffcc4b52994409e0c257e81b6f271ac07acaa0603",
+      "testId": "2f489f2e156d4ffdad563a6d44fb55e29ef93da77921489abbf0dcd06874e288",
+      "result": "test-failed",
+      "failures": [
+        "smask-partial-zero-state: image band 1 (60,52), expected (73.463,95.725,143.337,255) \u00b12, got Rgba32 { R = 51, G = 102, B = 153, A = 255 }"
+      ]
+    },
+    {
+      "name": "OneImage.Pdf.Tests.ImageMaskPrecedenceTests.ImageMasksOverrideStateOnlyForTheirOwnPaint(id: \"smask-over-key-zero-state\")",
+      "caseId": "e0d68ce6fdb2c2e40cd6f7b89261e7163b55495a27268b9899e3734e1b57509a",
+      "testId": "2bc45d9421ea0bc2d2a746e2bee04f40248446986f561ea73d6108214d936417",
+      "result": "test-failed",
+      "failures": [
+        "smask-over-key-zero-state: image band 1 (60,52), expected (73.463,95.725,143.337,255) \u00b12, got Rgba32 { R = 51, G = 102, B = 153, A = 255 }"
+      ]
+    },
+    {
+      "name": "OneImage.Pdf.Tests.ImageMaskPrecedenceTests.ImageMasksOverrideStateOnlyForTheirOwnPaint(id: \"smask-partial-half-state-screen\")",
+      "caseId": "e5a19db6fdc64ec1f4059e98edda33dc9d88c76a3a698b2ea0a27a6ada4d6242",
+      "testId": "b74dc1c8b8aeeb362754a3dd250e5de63c7a1049bcf0084fbfd0054433321c84",
+      "result": "test-failed",
+      "failures": [
+        "smask-partial-half-state-screen: image band 1 (60,52), expected (74.090,105.915,156.815,255) \u00b12, got Rgba32 { R = 63, G = 104, B = 155, A = 255 }"
+      ]
+    },
+    {
+      "name": "OneImage.Pdf.Tests.ImageMaskPrecedenceTests.ImageMasksOverrideStateOnlyForTheirOwnPaint(id: \"stencil-half-state\")",
+      "caseId": "eb5550109f2c1fa416d6dd9d4ff794cf484846219a62592984189fa5e052044b",
+      "testId": "b6ed03e2151208d2b21e9ee585f8cc3d27e958feb215cae7caae52a89e6daaf4",
+      "result": "test-passed",
+      "failures": null
+    }
+  ],
+  "command": [
+    "/tmp/oneimage-resume-20261207/dotnet/dotnet",
+    "/tmp/oneimage-resume-20261207/baseline-execution/execution-out/OneImage.Pdf.Tests.dll",
+    "-preEnumerateTheories",
+    "-automated",
+    "async",
+    "-noLogo",
+    "-noColor",
+    "-class",
+    "OneImage.Pdf.Tests.ImageMaskPrecedenceTests",
+    "-class",
+    "OneImage.Pdf.Tests.ImageCallerSoftMaskTests"
+  ],
+  "assemblyFinish": {
+    "$type": "test-assembly-finished",
+    "AssemblyUniqueID": "af9937d4975865bc0342514aa882f08ab3524d73b39cf6f65d3de5593b8dccdf",
+    "ExecutionTime": 1.503,
+    "FinishTime": "2026-12-07T16:59:21.1563552+00:00",
+    "TestsFailed": 9,
+    "TestsNotRun": 0,
+    "TestsSkipped": 0,
+    "TestsTotal": 22
+  }
+}
