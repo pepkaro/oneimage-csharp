@@ -1,0 +1,75 @@
+{
+  "id": "ISO-TILING-SIGNED-STEPS-01",
+  "license": "MIT",
+  "authorship": "Newly authored numeric PDF geometry, with no third-party PDF/image/font input.",
+  "clause": "ISO 32000-1:2008 8.7.3.1 Table 75",
+  "pdfSha256": "65db76c6fc7d2138d1a4fd436023800a3c0f1861b3920d2860b442f1ab518f78",
+  "oracleSha256": "49610e014991274b37a5c9529f1b1ba0126e7339e16fe0ad6069b69a25747041",
+  "testSha256": "ae3d6a5a44447a434d8a1da71159fd82213754dc513232110583ae181ba0137c",
+  "referenceCaptures": 6,
+  "productUniqueRows": 2,
+  "productExecutions": 2,
+  "normalProjectCi": "Pending; not a full project build or CI pass",
+  "expectedImageSource": "Exact PDFium captures selected only after all three reference engines passed the frozen interiors; product frames are separate.",
+  "settings": {
+    "page": 0,
+    "box": "CropBox falling back to MediaBox",
+    "annotations": "view; none present",
+    "intent": "display",
+    "background": [
+      255,
+      255,
+      255,
+      255
+    ],
+    "dpis": [
+      72,
+      144
+    ],
+    "dimensions": [
+      [
+        512,
+        128
+      ],
+      [
+        1024,
+        256
+      ]
+    ]
+  },
+  "independentControls": [
+    "Positive XStep/YStep",
+    "Explicit flat L polygons in sixteen cells",
+    "White interior/gap/exterior guards"
+  ],
+  "wrongModels": {
+    "72": {
+      "literal": {
+        "visits": 660,
+        "wrong": 0
+      },
+      "reflect": {
+        "visits": 660,
+        "wrong": 112
+      },
+      "bbox-step": {
+        "visits": 660,
+        "wrong": 70
+      }
+    },
+    "144": {
+      "literal": {
+        "visits": 2640,
+        "wrong": 0
+      },
+      "reflect": {
+        "visits": 2640,
+        "wrong": 448
+      },
+      "bbox-step": {
+        "visits": 2640,
+        "wrong": 280
+      }
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "files": {
+    "author.py": {
+      "bytes": 4203,
+      "sha256": "a19f5bf5188a051bf7c12cd9570eec01797332dd8b8b4396929f3cdace1da84d"
+    },
+    "original.pdf": {
+      "bytes": 1920,
+      "sha256": "65db76c6fc7d2138d1a4fd436023800a3c0f1861b3920d2860b442f1ab518f78"
+    },
+    "oracle.json": {
+      "bytes": 14960,
+      "sha256": "49610e014991274b37a5c9529f1b1ba0126e7339e16fe0ad6069b69a25747041"
+    },
+    "manifest.json": {
+      "bytes": 237,
+      "sha256": "61db1277e7541a055c24311056912b831d3b3aae21f67c66b7a5540a22cc062c"
+    }
+  },
+  "modelChecks": {
+    "72": {
+      "literal": {
+        "visits": 660,
+        "wrong": 0
+      },
+      "reflect": {
+        "visits": 660,
+        "wrong": 112
+      },
+      "bbox-step": {
+        "visits": 660,
+        "wrong": 70
+      }
+    },
+    "144": {
+      "literal": {
+        "visits": 2640,
+        "wrong": 0
+      },
+      "reflect": {
+        "visits": 2640,
+        "wrong": 448
+      },
+      "bbox-step": {
+        "visits": 2640,
+        "wrong": 280
+      }
+    }
+  },
+  "referenceCaptures": 0,
+  "productExecutions": 0
+}

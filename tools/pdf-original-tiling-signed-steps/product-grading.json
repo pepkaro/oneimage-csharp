@@ -1,0 +1,76 @@
+{
+  "uniqueRows": 2,
+  "actualTestExecutions": 2,
+  "passed": 2,
+  "failed": 0,
+  "compilerDiagnostics": 0,
+  "analyzerDiagnostics": 0,
+  "analyzerCount": 5,
+  "loadedAssemblies": [
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OneImage",
+      "path": "/tmp/oneimage-negative-tiling-mo2ndfm_/product/OneImage.dll",
+      "sha256": "27da9db1ace8d5bdfd7467e4117d8b7e29755178f7e66c85e144a2218a1115a5",
+      "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OneImage.Pdf",
+      "path": "/tmp/oneimage-negative-tiling-mo2ndfm_/product/OneImage.Pdf.dll",
+      "sha256": "861cffeeee8bdf0e41840a54127db63fd644d563adbfda1a7efcb8ac06204d63",
+      "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OnePdf",
+      "path": "/tmp/oneimage-negative-tiling-mo2ndfm_/product/OnePdf.dll",
+      "sha256": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce",
+      "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OnePdf.Fonts",
+      "path": "/tmp/oneimage-negative-tiling-mo2ndfm_/product/OnePdf.Fonts.dll",
+      "sha256": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17",
+      "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "framework": ".NET 10.0.14"
+    }
+  ],
+  "tests": [
+    {
+      "name": "OneImage.Pdf.Tests.TilingSignedStepTests.NegativeStepsPreserveCellGeometryAndSpacing(dpi: 72)",
+      "uniqueId": "8d3869bcfb7e90b0572b9d695d53add42d4ec43ae4bcc6f2399854c3d7dba5d9",
+      "caseId": "789bfb66bc2de5c87dfea4f4108983a233b964dde0ca5505f6f27358351e40a2",
+      "output": "dpi=72 probes=660 wrong=0\n"
+    },
+    {
+      "name": "OneImage.Pdf.Tests.TilingSignedStepTests.NegativeStepsPreserveCellGeometryAndSpacing(dpi: 144)",
+      "uniqueId": "1b6ee368f7cd2e8630444eddb90877b1a0348e804eda884e6e46707482443ca0",
+      "caseId": "ecbb0d880006d54d0e2b7314a0394a447d8512c093b6f4a59fa9823c36c7eff6",
+      "output": "dpi=144 probes=2640 wrong=0\n"
+    }
+  ],
+  "grades": [
+    {
+      "dpi": 72,
+      "visits": 660,
+      "wrong": 0,
+      "rgbaSha256": "99e771b6b3f64cbd79488d771e25e6d55c8493522430f24b5703a429e2ddab3c",
+      "pngSha256": "7446489e298345b3d9249fc264fe90c37f724e33f73e39c6edf2d18dfc2dd857",
+      "png": "product-captures/tiling-signed-steps-72.png"
+    },
+    {
+      "dpi": 144,
+      "visits": 2640,
+      "wrong": 0,
+      "rgbaSha256": "8ccad6f2eaa8caffe230ebba4a5124cbd52f915f574cd7fb24c91a44426faa61",
+      "pngSha256": "d636cd90e208ea1c7f8ec0c1ae9e336d6f6e155137c190f4cfd0ec313ac597de",
+      "png": "product-captures/tiling-signed-steps-144.png"
+    }
+  ],
+  "normalProjectBuild": "Not rerun: existing full project/analyzer CI hold remains. Focused standalone compiler only."
+}
