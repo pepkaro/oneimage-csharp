@@ -1,0 +1,539 @@
+{
+  "schema": 1,
+  "id": "form-sheared-bbox-clip",
+  "license": "MIT",
+  "sourceHead": "437f10e504259e984e29073702d8340b6b9509c6",
+  "pdf": {
+    "file": "fixture.pdf",
+    "bytes": 767,
+    "sha256": "c71de83eadaee05d858a6f8a53618167247f2fdd5d3d3019445870144b5af1c1",
+    "original": "Exact independently authored fixture bytes already embedded in the linked C# assertion."
+  },
+  "standard": "ISO 32000-1:2008",
+  "sourceDeclaredClauses": [
+    "8.10.1",
+    "8.10.2"
+  ],
+  "associationLimit": "Organizational source-comment association only; no new canonical or exact upstream-suite credit.",
+  "assertion": {
+    "repositoryPath": "tests/OneImage.Pdf.Tests/FormShearedBBoxClipTests.cs",
+    "method": "FormBBoxRemainsAShearedPolygonAndCallerClipReturns",
+    "line": 16,
+    "sha256": "74b9771c17618c4bde20c3085405ec7d7b02a74ef65558ce99ad8e9d24496ebc",
+    "gitBlobSha1": "71d497abcd9a7c21aac1ecc80f78b74a8e020fd9",
+    "url": "https://github.com/pepkaro/oneimage-csharp/blob/437f10e504259e984e29073702d8340b6b9509c6/tests/OneImage.Pdf.Tests/FormShearedBBoxClipTests.cs#L16"
+  },
+  "settings": {
+    "page": 0,
+    "dpis": [
+      72,
+      144
+    ],
+    "pageBox": "CropBox, falling back to MediaBox",
+    "rotation": 0,
+    "background": [
+      255,
+      255,
+      255
+    ],
+    "annotations": false,
+    "origin": "top-left",
+    "widthPoints": 192,
+    "heightPoints": 96
+  },
+  "oracle": {
+    "scope": "Exact literal RGB interiors from the existing C# assertion; other pixels are unscored. Output opacity is a capture setting, not new RGB24 coverage.",
+    "coordinateSystem": "PDF points, bottom-left origin",
+    "regions": [
+      {
+        "rect": [
+          20,
+          24,
+          2,
+          2
+        ],
+        "rgb": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "rect": [
+          46,
+          46,
+          2,
+          2
+        ],
+        "rgb": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "rect": [
+          26,
+          36,
+          2,
+          2
+        ],
+        "rgb": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "rect": [
+          40,
+          34,
+          2,
+          2
+        ],
+        "rgb": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "rect": [
+          30,
+          32,
+          8,
+          8
+        ],
+        "rgb": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "rect": [
+          50,
+          20,
+          4,
+          4
+        ],
+        "rgb": [
+          255,
+          255,
+          255
+        ]
+      },
+      {
+        "rect": [
+          14,
+          48,
+          4,
+          4
+        ],
+        "rgb": [
+          255,
+          255,
+          255
+        ]
+      },
+      {
+        "rect": [
+          4,
+          20,
+          4,
+          32
+        ],
+        "rgb": [
+          255,
+          255,
+          255
+        ]
+      },
+      {
+        "rect": [
+          60,
+          20,
+          4,
+          32
+        ],
+        "rgb": [
+          255,
+          255,
+          255
+        ]
+      },
+      {
+        "rect": [
+          16,
+          8,
+          40,
+          4
+        ],
+        "rgb": [
+          255,
+          255,
+          255
+        ]
+      },
+      {
+        "rect": [
+          16,
+          60,
+          40,
+          4
+        ],
+        "rgb": [
+          255,
+          255,
+          255
+        ]
+      },
+      {
+        "rect": [
+          10,
+          74,
+          48,
+          4
+        ],
+        "rgb": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "rect": [
+          10,
+          84,
+          48,
+          2
+        ],
+        "rgb": [
+          255,
+          255,
+          255
+        ]
+      },
+      {
+        "rect": [
+          116,
+          24,
+          2,
+          2
+        ],
+        "rgb": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "rect": [
+          142,
+          46,
+          2,
+          2
+        ],
+        "rgb": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "rect": [
+          122,
+          36,
+          2,
+          2
+        ],
+        "rgb": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "rect": [
+          136,
+          34,
+          2,
+          2
+        ],
+        "rgb": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "rect": [
+          126,
+          32,
+          8,
+          8
+        ],
+        "rgb": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "rect": [
+          146,
+          20,
+          4,
+          4
+        ],
+        "rgb": [
+          255,
+          255,
+          255
+        ]
+      },
+      {
+        "rect": [
+          110,
+          48,
+          4,
+          4
+        ],
+        "rgb": [
+          255,
+          255,
+          255
+        ]
+      },
+      {
+        "rect": [
+          100,
+          20,
+          4,
+          32
+        ],
+        "rgb": [
+          255,
+          255,
+          255
+        ]
+      },
+      {
+        "rect": [
+          156,
+          20,
+          4,
+          32
+        ],
+        "rgb": [
+          255,
+          255,
+          255
+        ]
+      },
+      {
+        "rect": [
+          112,
+          8,
+          40,
+          4
+        ],
+        "rgb": [
+          255,
+          255,
+          255
+        ]
+      },
+      {
+        "rect": [
+          112,
+          60,
+          40,
+          4
+        ],
+        "rgb": [
+          255,
+          255,
+          255
+        ]
+      },
+      {
+        "rect": [
+          106,
+          74,
+          48,
+          4
+        ],
+        "rgb": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "rect": [
+          106,
+          84,
+          48,
+          2
+        ],
+        "rgb": [
+          255,
+          255,
+          255
+        ]
+      },
+      {
+        "rect": [
+          4,
+          2,
+          184,
+          4
+        ],
+        "rgb": [
+          255,
+          255,
+          255
+        ]
+      },
+      {
+        "rect": [
+          4,
+          90,
+          184,
+          4
+        ],
+        "rgb": [
+          255,
+          255,
+          255
+        ]
+      }
+    ]
+  },
+  "engines": {
+    "pdfium": {
+      "version": "153.0.7999.0",
+      "binding": "pypdfium2 5.13.0",
+      "runtimeSha256": "224f8ece41f7e35891f11c10073b7b7062d7a18e9ef870586162a85c46130f7d"
+    },
+    "mupdf": {
+      "version": "1.26.11",
+      "binding": "PyMuPDF 1.26.6",
+      "runtimeSha256": "2802c2bfedc5b2f4381d93dc2367c9987fa307fabc45c7a041d819c950cc5791"
+    },
+    "pdfjs": {
+      "version": "6.5.438",
+      "build": "0a4153349",
+      "route": "Node 24.22.3 / @napi-rs/canvas 1.1.1",
+      "runtimeSha256": "2792b7c390ad6d5f4245d326b70deebbc990fa4bcac691412f6df886abb9e867",
+      "workerSha256": "8336aabf764cb08c818555a2fd2545e4fed10837146de927564875c93b3c4f83",
+      "canvasNativeSha256": "ef8a8b0c32ad747561d52d1a5961601ed8587b62eff30f4790afe749fc47d625"
+    }
+  },
+  "referenceViews": [
+    {
+      "engine": "pdfium",
+      "dpi": 72,
+      "page": 0,
+      "width": 192,
+      "height": 96,
+      "pngSha256": "5696d919334a9491fef56f05c8953e2da42b3d0e490f731798464cfaa9bd74f4",
+      "rgbaSha256": "e69c10f11980de26b82df1e03a1f0248d0aaf356ec8711b484ee2d6eb2dc447e",
+      "checkedPixels": 3424,
+      "rgbFailures": 0,
+      "status": "reference-agreed-on-declared-interiors"
+    },
+    {
+      "engine": "pdfium",
+      "dpi": 144,
+      "page": 0,
+      "width": 384,
+      "height": 192,
+      "pngSha256": "57666ad6baa7d1c27164d9cbd2cbf6cbec1a7c2758ce5ac68529507bfa81ff0f",
+      "rgbaSha256": "984e7a46c289a765be4a7b86dc14a20bd02b5de400c95720f71546f974dfaf5e",
+      "checkedPixels": 13696,
+      "rgbFailures": 0,
+      "status": "reference-agreed-on-declared-interiors"
+    },
+    {
+      "engine": "pdfjs",
+      "dpi": 72,
+      "page": 0,
+      "width": 192,
+      "height": 96,
+      "pngSha256": "206724da6afbfa68159cfc1843057186b0fa58a9e2dc1145b804c5bfd1dd8e73",
+      "rgbaSha256": "21a1ab637cdf6c511bd35f982a39cd59b360c025c0221729ca097dd4358c5a78",
+      "checkedPixels": 3424,
+      "rgbFailures": 0,
+      "status": "reference-agreed-on-declared-interiors"
+    },
+    {
+      "engine": "pdfjs",
+      "dpi": 144,
+      "page": 0,
+      "width": 384,
+      "height": 192,
+      "pngSha256": "347e2a0dd62451b130650407c1bb6401aecad71975ccba42943e92806c64c205",
+      "rgbaSha256": "17d43841464fef9590b8052215da85fd3fcc447f95a6fef564a1235379648d83",
+      "checkedPixels": 13696,
+      "rgbFailures": 0,
+      "status": "reference-agreed-on-declared-interiors"
+    },
+    {
+      "engine": "mupdf",
+      "dpi": 72,
+      "page": 0,
+      "width": 192,
+      "height": 96,
+      "pngSha256": "726b936d6ef4bed3cdbf68c23607edd2bfc0e2ffeab85d8e3add03ca641b2588",
+      "rgbaSha256": "d46efbaaaaa7d8d5dd8df4c80974a38f7f1341860505b758c46db4393907a6e8",
+      "checkedPixels": 3424,
+      "rgbFailures": 0,
+      "status": "reference-agreed-on-declared-interiors"
+    },
+    {
+      "engine": "mupdf",
+      "dpi": 144,
+      "page": 0,
+      "width": 384,
+      "height": 192,
+      "pngSha256": "cc4506242048a8d92a661bb9b00645726036b7a5963552a3287e842e254be7b9",
+      "rgbaSha256": "3ec9be18b788c474238a6f8c75e6affda548b8a3954f5430bbf7650418e3a3ba",
+      "checkedPixels": 13696,
+      "rgbFailures": 0,
+      "status": "reference-agreed-on-declared-interiors"
+    }
+  ],
+  "selectedExpectedImages": [
+    {
+      "file": "expected-72.png",
+      "dpi": 72,
+      "engine": "pdfium",
+      "bytes": 732,
+      "sha256": "5696d919334a9491fef56f05c8953e2da42b3d0e490f731798464cfaa9bd74f4",
+      "checkedPixels": 3424
+    },
+    {
+      "file": "expected-144.png",
+      "dpi": 144,
+      "engine": "pdfium",
+      "bytes": 1367,
+      "sha256": "57666ad6baa7d1c27164d9cbd2cbf6cbec1a7c2758ce5ac68529507bfa81ff0f",
+      "checkedPixels": 13696
+    }
+  ],
+  "selectionRule": "The exact measured PDFium PNG at each DPI, selected after all three engines match the independently frozen literal interior oracle. Whole-image equality is not claimed.",
+  "recoveryArchive": {
+    "name": "oneimage-pr95-form-reference-captures.zip",
+    "bytes": 44033,
+    "sha256": "7520a760da4050b1b8a2577970a21e8ef4504077652435e7694d0eff09493d17"
+  },
+  "validationLimits": {
+    "newProductRuns": 0,
+    "newCiRuns": 0,
+    "earlierFocusedProductEvidence": "See PR95 historical focused compiler/xUnit receipt; not rerun for this asset publication.",
+    "normalProjectCi": "pending",
+    "heldCases": "unchanged and excluded"
+  }
+}

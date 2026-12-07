@@ -1,0 +1,383 @@
+{
+  "schema": 1,
+  "id": "constant-soft-mask-decode",
+  "license": "MIT",
+  "sourceHead": "437f10e504259e984e29073702d8340b6b9509c6",
+  "pdf": {
+    "file": "fixture.pdf",
+    "bytes": 1565,
+    "sha256": "ec1c598183d112a435ea8e35748a62fbb46308953a7b6cec9b1d1f7707229cb9",
+    "original": "Exact independently authored fixture bytes already embedded in the linked C# assertion."
+  },
+  "standard": "ISO 32000-1:2008",
+  "sourceDeclaredClauses": [
+    "8.9.5.2",
+    "11.6.5.3"
+  ],
+  "associationLimit": "Organizational source-comment association only; no new canonical or exact upstream-suite credit.",
+  "assertion": {
+    "repositoryPath": "tests/OneImage.Pdf.Tests/ReconstructedConstantSoftMaskDecodeTests.cs",
+    "method": "ConstantDecodeOverridesEverySoftMaskSample",
+    "line": 17,
+    "sha256": "66b5b7a6ac114e746e030883e53a7c2c97a86b0e915836f91444aefdebbb350c",
+    "gitBlobSha1": "9a2fb90f93f974755aa706287d93c787a7f6d33a",
+    "url": "https://github.com/pepkaro/oneimage-csharp/blob/437f10e504259e984e29073702d8340b6b9509c6/tests/OneImage.Pdf.Tests/ReconstructedConstantSoftMaskDecodeTests.cs#L17"
+  },
+  "settings": {
+    "page": 0,
+    "dpis": [
+      72,
+      144
+    ],
+    "pageBox": "CropBox, falling back to MediaBox",
+    "rotation": 0,
+    "background": [
+      255,
+      255,
+      255
+    ],
+    "annotations": false,
+    "origin": "top-left",
+    "widthPoints": 176,
+    "heightPoints": 64
+  },
+  "oracle": {
+    "scope": "Exact literal RGB interiors from the existing C# assertion; other pixels are unscored. Output opacity is a capture setting, not new RGB24 coverage.",
+    "coordinateSystem": "PDF points, bottom-left origin",
+    "regions": [
+      {
+        "rect": [
+          10,
+          26,
+          12,
+          12
+        ],
+        "rgb": [
+          255,
+          255,
+          0
+        ]
+      },
+      {
+        "rect": [
+          26,
+          26,
+          12,
+          12
+        ],
+        "rgb": [
+          255,
+          255,
+          0
+        ]
+      },
+      {
+        "rect": [
+          10,
+          10,
+          12,
+          12
+        ],
+        "rgb": [
+          255,
+          255,
+          0
+        ]
+      },
+      {
+        "rect": [
+          26,
+          10,
+          12,
+          12
+        ],
+        "rgb": [
+          255,
+          255,
+          0
+        ]
+      },
+      {
+        "rect": [
+          50,
+          26,
+          12,
+          12
+        ],
+        "rgb": [
+          255,
+          0,
+          0
+        ]
+      },
+      {
+        "rect": [
+          66,
+          26,
+          12,
+          12
+        ],
+        "rgb": [
+          0,
+          255,
+          0
+        ]
+      },
+      {
+        "rect": [
+          50,
+          10,
+          12,
+          12
+        ],
+        "rgb": [
+          0,
+          0,
+          255
+        ]
+      },
+      {
+        "rect": [
+          66,
+          10,
+          12,
+          12
+        ],
+        "rgb": [
+          255,
+          255,
+          255
+        ]
+      },
+      {
+        "rect": [
+          90,
+          26,
+          12,
+          12
+        ],
+        "rgb": [
+          255,
+          255,
+          0
+        ]
+      },
+      {
+        "rect": [
+          106,
+          26,
+          12,
+          12
+        ],
+        "rgb": [
+          255,
+          255,
+          0
+        ]
+      },
+      {
+        "rect": [
+          90,
+          10,
+          12,
+          12
+        ],
+        "rgb": [
+          255,
+          255,
+          0
+        ]
+      },
+      {
+        "rect": [
+          106,
+          10,
+          12,
+          12
+        ],
+        "rgb": [
+          255,
+          255,
+          0
+        ]
+      },
+      {
+        "rect": [
+          130,
+          26,
+          12,
+          12
+        ],
+        "rgb": [
+          255,
+          0,
+          0
+        ]
+      },
+      {
+        "rect": [
+          146,
+          26,
+          12,
+          12
+        ],
+        "rgb": [
+          0,
+          255,
+          0
+        ]
+      },
+      {
+        "rect": [
+          130,
+          10,
+          12,
+          12
+        ],
+        "rgb": [
+          0,
+          0,
+          255
+        ]
+      },
+      {
+        "rect": [
+          146,
+          10,
+          12,
+          12
+        ],
+        "rgb": [
+          255,
+          255,
+          255
+        ]
+      }
+    ]
+  },
+  "engines": {
+    "pdfium": {
+      "version": "153.0.7999.0",
+      "binding": "pypdfium2 5.13.0",
+      "runtimeSha256": "224f8ece41f7e35891f11c10073b7b7062d7a18e9ef870586162a85c46130f7d"
+    },
+    "mupdf": {
+      "version": "1.26.11",
+      "binding": "PyMuPDF 1.26.6",
+      "runtimeSha256": "2802c2bfedc5b2f4381d93dc2367c9987fa307fabc45c7a041d819c950cc5791"
+    },
+    "pdfjs": {
+      "version": "6.5.438",
+      "build": "0a4153349",
+      "route": "Node 24.22.3 / @napi-rs/canvas 1.1.1",
+      "runtimeSha256": "2792b7c390ad6d5f4245d326b70deebbc990fa4bcac691412f6df886abb9e867",
+      "workerSha256": "8336aabf764cb08c818555a2fd2545e4fed10837146de927564875c93b3c4f83",
+      "canvasNativeSha256": "ef8a8b0c32ad747561d52d1a5961601ed8587b62eff30f4790afe749fc47d625"
+    }
+  },
+  "referenceViews": [
+    {
+      "engine": "pdfium",
+      "dpi": 72,
+      "page": 0,
+      "width": 176,
+      "height": 64,
+      "pngSha256": "b11762000591f708cf8469343a6fa5f36d7f775a4a795ec25a3619c0440ace8c",
+      "rgbaSha256": "8b9eb5161d9ff3f09c447be33eb09e56efedef40b5477620c23a4341fb38e542",
+      "checkedPixels": 2304,
+      "rgbFailures": 0,
+      "status": "reference-agreed-on-declared-interiors"
+    },
+    {
+      "engine": "mupdf",
+      "dpi": 72,
+      "page": 0,
+      "width": 176,
+      "height": 64,
+      "pngSha256": "4b28d5e91d5d51558db11c7554f2e697433dc95f38095bf64d896ed51c23d078",
+      "rgbaSha256": "8b9eb5161d9ff3f09c447be33eb09e56efedef40b5477620c23a4341fb38e542",
+      "checkedPixels": 2304,
+      "rgbFailures": 0,
+      "status": "reference-agreed-on-declared-interiors"
+    },
+    {
+      "engine": "pdfjs",
+      "dpi": 72,
+      "page": 0,
+      "width": 176,
+      "height": 64,
+      "pngSha256": "cfc4c856525809eca4f05b20128009bfbd2d28f2179c9e9c12162d5b55a5b6dd",
+      "rgbaSha256": "8b9eb5161d9ff3f09c447be33eb09e56efedef40b5477620c23a4341fb38e542",
+      "checkedPixels": 2304,
+      "rgbFailures": 0,
+      "status": "reference-agreed-on-declared-interiors"
+    },
+    {
+      "engine": "pdfium",
+      "dpi": 144,
+      "page": 0,
+      "width": 352,
+      "height": 128,
+      "pngSha256": "e7c5b1fb6ff0e6ef94bbc983f6c45dcb6c197a489fae04ab2fc797e86cafb640",
+      "rgbaSha256": "4cf45cb0634cb3b96b4b4ee8407d6a307007e0392ffe1f0cc775dd9ba1e84ecc",
+      "checkedPixels": 9216,
+      "rgbFailures": 0,
+      "status": "reference-agreed-on-declared-interiors"
+    },
+    {
+      "engine": "mupdf",
+      "dpi": 144,
+      "page": 0,
+      "width": 352,
+      "height": 128,
+      "pngSha256": "122b52b83abbaa137cfa0e841eaaf3c68d79b8344fb35e85eefec0351aea6faf",
+      "rgbaSha256": "4cf45cb0634cb3b96b4b4ee8407d6a307007e0392ffe1f0cc775dd9ba1e84ecc",
+      "checkedPixels": 9216,
+      "rgbFailures": 0,
+      "status": "reference-agreed-on-declared-interiors"
+    },
+    {
+      "engine": "pdfjs",
+      "dpi": 144,
+      "page": 0,
+      "width": 352,
+      "height": 128,
+      "pngSha256": "a774c413a35d9f369039e3ce9e401be075db771dd7171f125ef58a68c42daa77",
+      "rgbaSha256": "4cf45cb0634cb3b96b4b4ee8407d6a307007e0392ffe1f0cc775dd9ba1e84ecc",
+      "checkedPixels": 9216,
+      "rgbFailures": 0,
+      "status": "reference-agreed-on-declared-interiors"
+    }
+  ],
+  "selectedExpectedImages": [
+    {
+      "file": "expected-72.png",
+      "dpi": 72,
+      "engine": "pdfium",
+      "bytes": 273,
+      "sha256": "b11762000591f708cf8469343a6fa5f36d7f775a4a795ec25a3619c0440ace8c",
+      "checkedPixels": 2304
+    },
+    {
+      "file": "expected-144.png",
+      "dpi": 144,
+      "engine": "pdfium",
+      "bytes": 508,
+      "sha256": "e7c5b1fb6ff0e6ef94bbc983f6c45dcb6c197a489fae04ab2fc797e86cafb640",
+      "checkedPixels": 9216
+    }
+  ],
+  "selectionRule": "The exact measured PDFium PNG at each DPI, selected after all three engines match the independently frozen literal interior oracle. Whole-image equality is not claimed.",
+  "recoveryArchive": {
+    "name": "oneimage-pr95-final-four-reference-captures.zip",
+    "bytes": 55528,
+    "sha256": "1f70be4a7995d37532cbd4bda356be0f2eb11a7b3f435fa0c16a05923f1bb79e"
+  },
+  "validationLimits": {
+    "newProductRuns": 0,
+    "newCiRuns": 0,
+    "earlierFocusedProductEvidence": "See PR95 historical focused compiler/xUnit receipt; not rerun for this asset publication.",
+    "normalProjectCi": "pending",
+    "heldCases": "unchanged and excluded"
+  }
+}
