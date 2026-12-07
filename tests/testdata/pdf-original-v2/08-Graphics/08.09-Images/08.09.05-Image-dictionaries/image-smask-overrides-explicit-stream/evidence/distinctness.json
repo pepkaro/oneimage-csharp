@@ -1,0 +1,33 @@
+{
+  "scope": "Passing supplemental test-only publication, zero new canonical/ISO/upstream novelty credit.",
+  "main": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+  "inspected": [
+    {
+      "path": "tests/OneImage.Pdf.Tests/SpecTruth/ImageTests.cs",
+      "blob": "376ebb255fbeb59940587774adf36e9031b7791b",
+      "relatedAssertions": [
+        "ExplicitMaskOfAnotherResolution",
+        "SoftMaskedImage",
+        "SoftMaskWithDecodeInverted",
+        "ColorKeyMask"
+      ],
+      "distinction": "Separate mask types; not conflicting image-owned SMask and Mask stream on one image."
+    },
+    {
+      "pr": 103,
+      "head": "c51a11b53bfa687e43e3ac35c83946059fee78a8",
+      "path": "testdata/pdf/image-mask-precedence/manifest.json",
+      "blob": "183d90f6b842f189d9f79888cc1c97012dbbee06",
+      "distinction": "Caller graphics-state mask composition and an SMask-over-color-key array row; neither is an image-owned explicit Mask stream."
+    }
+  ],
+  "historicalSourceSha256": "73f86a39f4a0953d4082a61727e1eb36800772a8e709cca8dd16cd478fdb1644",
+  "publishedSourceSha256": "c295d30db325dcb29e3078b93739df0405d132c266016f2738ba12aeab94a004",
+  "scopeChange": "Rename class/method; remove caller-GS PDF/oracle constants and both true theory rows. Preserve explicit PDF/oracle, scorer and negative-model assertions. No production change.",
+  "sourceRecoveryArchive": {
+    "bytes": 10238880,
+    "sha256": "579224385e05e48991ab0c52c19b4bf66913d47bdf91cf8e8bfc34ab459440c0",
+    "payloadMembersVerified": 126
+  },
+  "onePdfDecodedAlpha": "A separate historical OnePDF1.22 decoded-alpha row passed. It is not published/executed here or used as a new renderer result."
+}

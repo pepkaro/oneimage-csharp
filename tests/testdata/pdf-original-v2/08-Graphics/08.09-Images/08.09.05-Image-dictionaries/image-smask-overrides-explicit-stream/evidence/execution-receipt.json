@@ -1,0 +1,82 @@
+{
+  "id": "ISO-IMAGE-SMASK-EXPLICIT-STREAM-01",
+  "sourcePin": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+  "command": [
+    "/tmp/oneimage-resume-20261207/dotnet/dotnet",
+    "/tmp/oneimage-explicit-mask-recovery-n8xqkpld/case/focused-out/OneImage.Pdf.Tests.dll",
+    "-preEnumerateTheories",
+    "-automated",
+    "async",
+    "-noLogo",
+    "-noColor",
+    "-class",
+    "OneImage.Pdf.Tests.ImageSoftMaskExplicitStreamTests"
+  ],
+  "uniqueRows": 2,
+  "actualExecutions": 2,
+  "passed": 2,
+  "failed": 0,
+  "exitCode": 0,
+  "loadedRuntimePins": [
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OneImage",
+      "path": "/tmp/oneimage-explicit-mask-recovery-n8xqkpld/case/focused-out/OneImage.dll",
+      "sha256": "27da9db1ace8d5bdfd7467e4117d8b7e29755178f7e66c85e144a2218a1115a5",
+      "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OneImage.Pdf",
+      "path": "/tmp/oneimage-explicit-mask-recovery-n8xqkpld/case/focused-out/OneImage.Pdf.dll",
+      "sha256": "861cffeeee8bdf0e41840a54127db63fd644d563adbfda1a7efcb8ac06204d63",
+      "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OnePdf",
+      "path": "/tmp/oneimage-explicit-mask-recovery-n8xqkpld/case/focused-out/OnePdf.dll",
+      "sha256": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce",
+      "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OnePdf.Fonts",
+      "path": "/tmp/oneimage-explicit-mask-recovery-n8xqkpld/case/focused-out/OnePdf.Fonts.dll",
+      "sha256": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17",
+      "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "framework": ".NET 10.0.14"
+    }
+  ],
+  "sourceSha256": "c295d30db325dcb29e3078b93739df0405d132c266016f2738ba12aeab94a004",
+  "rows": [
+    {
+      "name": "OneImage.Pdf.Tests.ImageSoftMaskExplicitStreamTests.ImageSoftMaskOverridesConflictingExplicitStream(dpi: 144)",
+      "caseId": "4c30561af72168ac4ec642ea8fa1acc6ab6acf68b7334cc560dc252cae9ba332",
+      "testId": "9773d102412820705922017b741eee3ab4bcc4e2e3d172e1f622de2f7321f5b9",
+      "result": "test-passed",
+      "output": "DIMENSIONS gs=False dpi=144 actual=640x256\nGRADED gs=False dpi=144 visits=32784 wrong=0\n",
+      "messages": null
+    },
+    {
+      "name": "OneImage.Pdf.Tests.ImageSoftMaskExplicitStreamTests.ImageSoftMaskOverridesConflictingExplicitStream(dpi: 72)",
+      "caseId": "79fb6f159bc16ebf43bf996f3e5af9f6ef5e502642222386a0bd180bdb74d982",
+      "testId": "5e4a9beac19f87e4a11e92b73a14b86d4d296ecb8858e044b11c2040cdd8fd26",
+      "result": "test-passed",
+      "output": "DIMENSIONS gs=False dpi=72 actual=320x128\nGRADED gs=False dpi=72 visits=8196 wrong=0\n",
+      "messages": null
+    }
+  ],
+  "newReferenceCaptures": 0,
+  "newCorpusCredit": 0,
+  "testAnalyzerGate": {
+    "diagnostics": 0,
+    "analyzers": 5,
+    "warningsAsErrors": true,
+    "scope": "Scoped test and harness only"
+  },
+  "normalBuildCI": "Unqualified; prior nested GetTargetFrameworks failure remains held; no unchanged retry."
+}

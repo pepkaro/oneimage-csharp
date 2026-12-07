@@ -1,0 +1,62 @@
+{
+  "scope": "Scoped test and harness compiled against exact main product binaries; no normal project/core analyzer or full CI clearance.",
+  "command": [
+    "/tmp/oneimage-resume-20261207/dotnet/dotnet",
+    "exec",
+    "/tmp/oneimage-resume-20261207/dotnet/sdk/10.0.403/Roslyn/bincore/csc.dll",
+    "/noconfig",
+    "@/tmp/oneimage-explicit-mask-recovery-n8xqkpld/case/focused.rsp"
+  ],
+  "exitCode": 0,
+  "sourceSha256": "c295d30db325dcb29e3078b93739df0405d132c266016f2738ba12aeab94a004",
+  "warningsAsErrors": true,
+  "suppressedDiagnostics": [
+    "CS1701",
+    "CS1702"
+  ],
+  "analysisConfigurationSha256": "e12982fbdfe40ca25d782f67e9d9b094d9fa1b89ab83e0ad1b4b116a0783643a",
+  "analyzers": [
+    {
+      "file": "Microsoft.CodeAnalysis.CSharp.NetAnalyzers.dll",
+      "sha256": "8237bee387127c2666b4eee7841f0501f3f7543855fb2eab36ce65952316c774"
+    },
+    {
+      "file": "Microsoft.CodeAnalysis.NetAnalyzers.dll",
+      "sha256": "584d6dd702c0cd6cb224a534a35d1b75514d25297e22e54f077c12cd692a7611"
+    },
+    {
+      "file": "System.Text.Json.SourceGeneration.dll",
+      "sha256": "b43a11e2c5c5a8f09d53430387089c84a37442431ebbec5a63e381ce05ee7c27"
+    },
+    {
+      "file": "System.Text.RegularExpressions.Generator.dll",
+      "sha256": "fd3e72f57400296a842685b28f40b700a86b5fd98dde56b4a6cb2e351b3f3858"
+    },
+    {
+      "file": "xunit.analyzers.dll",
+      "sha256": "866342de0fb9304d29a168912a5eba2682e572276b5248b694fdf04a4388c0b1"
+    }
+  ],
+  "productFiles": [
+    {
+      "file": "OneImage.Pdf.Tests.dll",
+      "sha256": "84902c328b56564e71283e9e2783302eb69281572df1c391aecb3dfb20647430"
+    },
+    {
+      "file": "OneImage.dll",
+      "sha256": "27da9db1ace8d5bdfd7467e4117d8b7e29755178f7e66c85e144a2218a1115a5"
+    },
+    {
+      "file": "OneImage.Pdf.dll",
+      "sha256": "861cffeeee8bdf0e41840a54127db63fd644d563adbfda1a7efcb8ac06204d63"
+    },
+    {
+      "file": "OnePdf.dll",
+      "sha256": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce"
+    },
+    {
+      "file": "OnePdf.Fonts.dll",
+      "sha256": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17"
+    }
+  ]
+}
