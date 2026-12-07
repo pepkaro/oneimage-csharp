@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "head": "6882e774ac702b3937c9749340c6bc9866c2dd8f",
+  "lane": "Fresh exact recovered tests, direct focused analyzer-enabled compile against available head; not historical baseline/candidate or normal project CI",
+  "uniqueRows": 4,
+  "totalTestExecutions": 4,
+  "successfulTestInvocations": 1,
+  "exitCode": 0,
+  "passed": 4,
+  "failed": 0,
+  "skipped": 0,
+  "notRun": 0,
+  "assemblyFinish": {
+    "$type": "test-assembly-finished",
+    "AssemblyUniqueID": "bb2c8d4239fa54efb13ecb02c71dc2d6a44f7a836d73c1e3e3c959a465e18d67",
+    "ExecutionTime": 0.473,
+    "FinishTime": "2026-12-07T11:29:54.0554764+00:00",
+    "TestsFailed": 0,
+    "TestsNotRun": 0,
+    "TestsSkipped": 0,
+    "TestsTotal": 4
+  },
+  "loadedRuntimePins": [
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OneImage",
+      "path": "/tmp/oneimage-jpeg49-50-xr30_yxs/product/OneImage.dll",
+      "sha256": "6e4477940a37751a8455e0a54304221b6d16fc796137c1d56b2e4591f8bd2118",
+      "version": "1.11.1+6882e774ac702b3937c9749340c6bc9866c2dd8f",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OneImage.Pdf",
+      "path": "/tmp/oneimage-jpeg49-50-xr30_yxs/product/OneImage.Pdf.dll",
+      "sha256": "b8f1717c316ff3292a99b2272022b2dfdeed6dc39deec0601f6457000a4d7a75",
+      "version": "1.11.1+6882e774ac702b3937c9749340c6bc9866c2dd8f",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OnePdf",
+      "path": "/tmp/oneimage-jpeg49-50-xr30_yxs/product/OnePdf.dll",
+      "sha256": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce",
+      "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OnePdf.Fonts",
+      "path": "/tmp/oneimage-jpeg49-50-xr30_yxs/product/OnePdf.Fonts.dll",
+      "sha256": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17",
+      "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "framework": ".NET 10.0.14"
+    }
+  ],
+  "rows": [
+    {
+      "name": "OneImage.Pdf.Tests.JpegExplicitMaskTests.ExplicitMaskPreservesTheFrozenJpegInteriors(dpi: 144)",
+      "caseId": "cad7ed943c8e8dd727c499e7c9bf73f0c50459ce212480f2e678b5c64023bd07",
+      "testId": "3298f211cac7bb82e7cf548e11d447dbf296a1293ce48ecaad3af5ce91179796",
+      "result": "test-passed",
+      "failures": null
+    },
+    {
+      "name": "OneImage.Pdf.Tests.App14PrecedenceTests.AdobeMarkerOverridesTheOpposingDictionary(dpi: 72)",
+      "caseId": "16c7ab6fc4faa7cc660af2b17a71702d6d814e3ecfa231539f6be2c345479a3b",
+      "testId": "c1095f46eabcea8a31927a111350d0c1f4f966afcae23d82f75ec04a2c869570",
+      "result": "test-passed",
+      "failures": null
+    },
+    {
+      "name": "OneImage.Pdf.Tests.JpegExplicitMaskTests.ExplicitMaskPreservesTheFrozenJpegInteriors(dpi: 72)",
+      "caseId": "f1a962e0407ac3cbad005b7d42e3129c021ccb204b9fe5e19a460bca8f4f675d",
+      "testId": "b1636362b1eca770b71110933d21fa254c3992eea04f2e067ea689f3c6838d15",
+      "result": "test-passed",
+      "failures": null
+    },
+    {
+      "name": "OneImage.Pdf.Tests.App14PrecedenceTests.AdobeMarkerOverridesTheOpposingDictionary(dpi: 144)",
+      "caseId": "32883a6ca8c84a83a47d5ec0bfa74cd75a086216c34470acd1221ded451b53e5",
+      "testId": "d6f5b06e26b7d07fbf9dcade7c3537e4fbaff5d731c688ff70a8cda6c93332e8",
+      "result": "test-passed",
+      "failures": null
+    }
+  ],
+  "referenceCapturesThisRun": 0,
+  "normalProjectBuildPassed": false,
+  "normalAnalyzerGatePassed": false,
+  "githubWrites": 0,
+  "focusedTestAnalyzerGatePassed": true,
+  "productAssembliesAnalyzerRebuildThisRun": false,
+  "historicalBaselineCandidateRerun": false,
+  "historicalPinAvailability": {
+    "baseline": "Historical binary hashes not present; source object absent from sparse checkout. Read-only git object lookup tried implicit local object materialization and failed, no retry.",
+    "candidate": "Historical binaries not present; source ref23db582214a75ec6e05ce25d21855646a98427e1 not available from remote, no retry."
+  },
+  "testAssemblySha256": "78eb649764cd394118f2c1de66a3a0698650f676b7ec181dbe55956aa54b7363"
+}
