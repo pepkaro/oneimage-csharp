@@ -1,0 +1,112 @@
+{
+  "head": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+  "lane": "Direct compiler, execution-only; no analyzer-clean claim. Normal project failure is preserved separately.",
+  "compiles": [
+    {
+      "assembly": "OneImage",
+      "sourceFiles": 291,
+      "exitCode": 0,
+      "analyzersEnabled": false,
+      "compilerWarningsAsErrors": true,
+      "rsp": "OneImage.execution.rsp"
+    },
+    {
+      "assembly": "OneImage.Pdf",
+      "sourceFiles": 19,
+      "exitCode": 0,
+      "analyzersEnabled": false,
+      "compilerWarningsAsErrors": true,
+      "rsp": "OneImage.Pdf.execution.rsp"
+    },
+    {
+      "assembly": "OneImage.Pdf.Tests",
+      "sourceFiles": 12,
+      "exitCode": 0,
+      "analyzersEnabled": false,
+      "compilerWarningsAsErrors": true,
+      "rsp": "OneImage.Pdf.Tests.execution.rsp"
+    }
+  ],
+  "classes": [
+    "ImageMaskPrecedenceTests",
+    "ImageCallerSoftMaskTests",
+    "CropBoxAncestryTests"
+  ],
+  "runtimeFiles": [
+    {
+      "file": "Microsoft.Bcl.AsyncInterfaces.dll",
+      "bytes": 16000,
+      "sha256": "5705d245072d3eb78400547b32147dbb6e2c8b02ba8bda76729798f5efdeaecb"
+    },
+    {
+      "file": "OneImage.Pdf.Tests.dll",
+      "bytes": 162304,
+      "sha256": "25045075e3568e537f015a5f9ab510e933f1c8829a7dd6636385657cad8fe2f1"
+    },
+    {
+      "file": "OneImage.Pdf.Tests.pdb",
+      "bytes": 24836,
+      "sha256": "b76ccda8c415ac7f903bef549778fbb36d089aedd9e731003f0d274093187529"
+    },
+    {
+      "file": "OneImage.Pdf.Tests.runtimeconfig.json",
+      "bytes": 221,
+      "sha256": "72b968bd70b4b926ac17a4aaffc06f9e78d3a902da11d302626835ba6a6aa700"
+    },
+    {
+      "file": "OneImage.Pdf.dll",
+      "bytes": 85504,
+      "sha256": "861cffeeee8bdf0e41840a54127db63fd644d563adbfda1a7efcb8ac06204d63"
+    },
+    {
+      "file": "OneImage.Pdf.pdb",
+      "bytes": 37196,
+      "sha256": "f1cf7c8db6773b5023acf2c9080780a22cab21b12e699f75432768fcd57f0bd1"
+    },
+    {
+      "file": "OneImage.dll",
+      "bytes": 1913856,
+      "sha256": "27da9db1ace8d5bdfd7467e4117d8b7e29755178f7e66c85e144a2218a1115a5"
+    },
+    {
+      "file": "OneImage.pdb",
+      "bytes": 569844,
+      "sha256": "538780bd4a70510df322b744c9fb769525910c070fb45576e6bd3501819686e7"
+    },
+    {
+      "file": "OnePdf.Fonts.dll",
+      "bytes": 5872128,
+      "sha256": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17"
+    },
+    {
+      "file": "OnePdf.dll",
+      "bytes": 2977792,
+      "sha256": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce"
+    },
+    {
+      "file": "xunit.v3.assert.dll",
+      "bytes": 217864,
+      "sha256": "ba29b691b762dbb1cd5597e8eea036a8e40b51848626b8d63131f935d41ec1f4"
+    },
+    {
+      "file": "xunit.v3.common.dll",
+      "bytes": 201480,
+      "sha256": "9cf3cd23eefabd397c0eb86e705a8e620f459715e2b3e0428db07ff68e53bf39"
+    },
+    {
+      "file": "xunit.v3.core.dll",
+      "bytes": 649992,
+      "sha256": "ac165a05487a95a1d5c163bb08e81ae15b4f51c7d7fbb23f1c5fd55254b7e056"
+    },
+    {
+      "file": "xunit.v3.runner.common.dll",
+      "bytes": 1091336,
+      "sha256": "4070293988b67cb44ac29647abb68188b528e1b29ab846f0223cdaff9c12a789"
+    },
+    {
+      "file": "xunit.v3.runner.inproc.console.dll",
+      "bytes": 82184,
+      "sha256": "19daaa378a3c0eea354434ca6dc3a38a91cc9b88507ae18b6c1e7ae7bc38a480"
+    }
+  ]
+}

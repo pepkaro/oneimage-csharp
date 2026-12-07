@@ -1,0 +1,75 @@
+{
+  "stage": "Source-audit snapshot made before captures. See qualification-receipt.json for fresh final results.",
+  "license": "MIT",
+  "main": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+  "corpus": "e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd",
+  "inspected": [
+    {
+      "path": "tests/OneImage.Pdf.Tests/SpecTruth/ImageTests.cs",
+      "blob": "376ebb255fbeb59940587774adf36e9031b7791b",
+      "assertions": "GrayDepths lines 107-129 uses k*4369 (0x1111 multiples) for 16-bit samples. RgbDepths lines 132-150 uses zero and 0xFFFF/0x6666/0x9999/0xCCCC. None changes under a per-word byte swap. RgbDepths tests only 8 and 16 bits per component; 1/2/4-bit cases are Gray. InlineImage is RGB8. Independent per-channel Decode is already covered and receives no new credit."
+    },
+    {
+      "path": "tools/pdf-original-corpus-v2/images/generate.py",
+      "blob": "0a8770744cc94eeb489ece96cfd6b75d02390371",
+      "assertions": "img-rgb16-big-endian multiplies every 8-bit component by 257, making both bytes identical. The other RGB cases use 8 bits; packed 2/4-bit cases are Gray or Indexed."
+    },
+    {
+      "path": "tools/pdf-original-corpus-v2/predictors/generate.py",
+      "blob": "80ced4a678e65a9d5affc7145fd12a5714ab2658",
+      "assertions": "Four predictor variants all use RGB8; neither proposed sample-layout witness is asserted."
+    },
+    {
+      "path": "tools/pdf-original-corpus-v2/filters/generate.py",
+      "blob": "4d6123548d735165868b11674d97f8a8c7c3e643",
+      "assertions": "Raw/Flate/RunLength equivalence uses RGB8; neither proposed sample-layout witness is asserted."
+    },
+    {
+      "path": "tests/OneImage.Pdf.Tests/PngSubPredictorBpcGroupingSupplementTests.cs",
+      "revision": "a3c501fa2b5a22c86f1238ba35ee0b58cb237b09",
+      "blob": "d60e57ffeec95125d7d5e531107870c3eb9f57b1",
+      "assertions": "The published predictor bit-depth control paints grayscale samples; it does not assert RGB component interleaving."
+    },
+    {
+      "path": "tests/OneImage.Pdf.Tests/IndirectFlateUpDecodeParmsSupplementTests.cs",
+      "revision": "a3c501fa2b5a22c86f1238ba35ee0b58cb237b09",
+      "blob": "764101cb88e14bb4f8ba1af3d8ce57072945e4e1",
+      "assertions": "The published indirect-parameter control paints grayscale samples; it does not assert either proposed RGB sample-layout obligation."
+    }
+  ],
+  "noveltyLimit": "Narrow missing witnesses in the inspectedcurrent/published sources only; no claim about unavailable historical assertions, entireISO coverage, upstream fixture equivalence or new passingcase credit.",
+  "normativeSources": [
+    {
+      "edition": "ISO32000-1:2008",
+      "clauses": [
+        "8.9.3",
+        "8.9.5.1",
+        "8.9.5.2"
+      ],
+      "primary": "https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf",
+      "inspectedMirror": "https://hellowac.github.io/pdf-std-zh-cn/iso32000/c8/s9/",
+      "scope": "16-bit units use most-significant byte first; rows begin on byte boundaries with ignored padding; RGB components are interleaved sample by sample. One and sixteen bits are allowed for these ordinary ASCIIHex images. Decode endpoints may lie outside the component range, with mapped values adjusted to the nearest allowed endpoint."
+    }
+  ],
+  "caseScopes": [
+    {
+      "id": "ISO-RGB16-UNEQUAL-BYTE-ORDER-01",
+      "contract": "Unequal high and low bytes must retain 16-bit RGB word order. Legal Decode [-1 2] maps source words 0x00FF and 0xFF00 beyond the permitted component range into exact black/white endpoints. Byte swapping reverses those endpoints; probes avoid quantization decisions.",
+      "controls": "The same eight-cell grid using symmetric 16-bit endpoint words and default Decode, an independent RGB8 stream, a flat-path grid, paper guards and a marker.",
+      "notClaimed": "Full sixteen-bit precision, global historical novelty, or new independent per-component Decode coverage."
+    },
+    {
+      "id": "ISO-RGB1-INTERLEAVED-SAMPLES-01",
+      "contract": "One-bit RGB components remain interleaved across byte boundaries and each row restarts on a byte boundary. Three pixels times three components requires nine data bits and two bytes per row.",
+      "controls": "A second stream changes only the seven padding bits per row to ones; independent RGB8 and flat-path controls, paper guards and a marker.",
+      "notClaimed": "New basic row-padding coverage. The target is the previously unasserted packed RGB1 component sequence in the inspected sources."
+    }
+  ],
+  "heldIndexed": {
+    "tracker": "https://github.com/pepkaro/oneimage-csharp/issues/41#issuecomment-7492353837",
+    "status": "Both cases remain reference-held; zero OneImage executions or passing credit.",
+    "evidenceArchiveSha256": "83461e20ff989a3ccdac0684a61d09eaf8069005b2b3f1c17d809be56c15bcee"
+  },
+  "hostedChecks": "Hosted JavaScript SHA-256 checked against empty text, abc and the known 27259-byte prior C# source. All seven object xref offsets and four stream lengths were checked per new PDF. Analytic wrong-result models were scored at both DPIs. The Python replay recipe, Python model checker, C# source and reference renderers have not executed for these new files.",
+  "runtimeBlocker": "The selected managed computer is reported unavailable; no attach or unchanged failed route was retried."
+}
