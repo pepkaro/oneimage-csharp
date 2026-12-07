@@ -1,0 +1,66 @@
+{
+  "unique_rows": 2,
+  "total_executions": 2,
+  "passed": 2,
+  "failed": 0,
+  "analyzers": 5,
+  "compiler_diagnostics": 0,
+  "source_sha256": "650d5a41d07c1806e42366dbe8c77c476d58d8352639beb2b4cc77e0ef50af8f",
+  "source_embedded_bytes_verified": true,
+  "loaded": [
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OneImage",
+      "path": "/tmp/oneimage-sh-bbox-restore-ogpmusdf/product/OneImage.dll",
+      "sha256": "27da9db1ace8d5bdfd7467e4117d8b7e29755178f7e66c85e144a2218a1115a5",
+      "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OneImage.Pdf",
+      "path": "/tmp/oneimage-sh-bbox-restore-ogpmusdf/product/OneImage.Pdf.dll",
+      "sha256": "861cffeeee8bdf0e41840a54127db63fd644d563adbfda1a7efcb8ac06204d63",
+      "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OnePdf",
+      "path": "/tmp/oneimage-sh-bbox-restore-ogpmusdf/product/OnePdf.dll",
+      "sha256": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce",
+      "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OnePdf.Fonts",
+      "path": "/tmp/oneimage-sh-bbox-restore-ogpmusdf/product/OnePdf.Fonts.dll",
+      "sha256": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17",
+      "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "framework": ".NET 10.0.14"
+    }
+  ],
+  "rows": [
+    {
+      "dpi": 72,
+      "width": 416,
+      "height": 160,
+      "visits": 13648,
+      "wrong": 0,
+      "rgba_sha256": "6178821c75a9a4fdf12e3d84e369461287efa7697e4c0641f5692787fa850cb5",
+      "png_sha256": "7a9fc59989e3fc968f932092e935973c49d9361a0eac6379dfc6d03d1dc3e39d"
+    },
+    {
+      "dpi": 144,
+      "width": 832,
+      "height": 320,
+      "visits": 54592,
+      "wrong": 0,
+      "rgba_sha256": "20d44bb70c8ffef8653ab907550d106fc5be91ec5eab2de13410801b5a38dd86",
+      "png_sha256": "00148d05c697a89731233b963c27716c7bf72054688e7521267e83bc9b86b259"
+    }
+  ],
+  "normal_project_build": "Not run; existing full-project CI hold unchanged. Focused compilation only.",
+  "coverage": "One direct-sh temporary-BBox prior-clip restoration behavior, two DPI rows; no alpha/pattern-opacity result, upstream equivalence or separate OnePDF semantic credit."
+}

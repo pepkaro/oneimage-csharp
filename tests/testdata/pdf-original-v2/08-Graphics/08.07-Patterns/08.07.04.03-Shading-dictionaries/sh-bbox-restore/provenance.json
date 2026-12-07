@@ -1,0 +1,109 @@
+{
+  "id": "ISO-SH-BBOX-RESTORE-01",
+  "license": "MIT",
+  "provenance": "Independently authored PDF bytes, geometry and oracle; no upstream PDF, font or image asset.",
+  "clause": "ISO 32000-1:2008 8.7.4.3 Table78 BBox; 8.7.4.2",
+  "contract": "Direct shading BBox is temporary. Later ordinary fills/strokes retain the preexisting page clip, neither the smaller shading BBox nor the full page.",
+  "not_new": "Basic shading bounds and ordinary path clip behavior are controls; only restoration after sh is asserted as the new interaction.",
+  "reference_captures": 6,
+  "qualifying_reference_captures": 6,
+  "selected_reference": "PDFium153.0.7999.0/pypdfium2 5.13.0 after all three engines agree on the declared interiors",
+  "page": 0,
+  "dimensions_points": [
+    416,
+    160
+  ],
+  "dpis": [
+    72,
+    144
+  ],
+  "settings": {
+    "box": "CropBox",
+    "background": "opaque white",
+    "annotations": "view; fixture has none",
+    "rotation": 0
+  },
+  "regions": 30,
+  "visits": {
+    "72": 13648,
+    "144": 54592
+  },
+  "wrong_models": {
+    "permanent_bbox": {
+      "72": 2608,
+      "144": 10432
+    },
+    "restore_full_page": {
+      "72": 208,
+      "144": 832
+    }
+  },
+  "product": {
+    "unique_rows": 2,
+    "actual_executions": 2,
+    "passed": 2,
+    "compiler_invocations": 1,
+    "analyzers": 5,
+    "diagnostics": 0,
+    "OneImage": "1.11.1 at eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+    "OnePDF": "Bundled raster-path dependency 1.18.0 at 7dfb0e36ef830358c9d854328564e4e7cdd4a924; no separate fork semantic grade",
+    "normal_project_CI": "Pending; not rerun"
+  },
+  "frozen": {
+    "status": "frozen before any reference capture",
+    "files": {
+      "original.pdf": {
+        "bytes": 956,
+        "sha256": "2a0c5c7e673af1ae3e66696009ddc53f9375eb35288ad1c5a37785697e59aabd"
+      },
+      "oracle.json": {
+        "bytes": 6246,
+        "sha256": "1436aa1d34d46bdc95d9c01ae16ccebd7d6c85bd31e8b35ee1db99115b0e39a3"
+      },
+      "author.py": {
+        "bytes": 4371,
+        "sha256": "5d79cfd927c3b2d05170aab77d68622190b04d97b7202b0f5e2dbf92fc73d52b"
+      },
+      "manifest.json": {
+        "bytes": 308,
+        "sha256": "e2231bc526fc5bb957b264035b29ff3e44edb70ae825b128b718f909b4e17798"
+      },
+      "source-audit.json": {
+        "bytes": 2523,
+        "sha256": "801c7e2d0a8d787fc133b92a32cb2c829d5aa91a5e6f47c4c4b25205366b4559"
+      },
+      "ShadingBBoxClipRestoreTests.cs": {
+        "bytes": 13657,
+        "sha256": "650d5a41d07c1806e42366dbe8c77c476d58d8352639beb2b4cc77e0ef50af8f"
+      },
+      "verify-captures.py": {
+        "bytes": 1638,
+        "sha256": "c31ca9c13dc9450acabcd93e9a913292faf63bc3e68f6114b8cdaac8aeda5659"
+      },
+      "references.py": {
+        "bytes": 2564,
+        "sha256": "9f4aaab00cc894ac02432a77336f985f22675f10cd9f757da4a0c726f73c5bde"
+      },
+      "render-pdfjs.mjs": {
+        "bytes": 2198,
+        "sha256": "ab1d2ec18697613b803b40bd1dbab096ae5173bbb748df6633ca9db4924d41f6"
+      }
+    }
+  },
+  "hashes": {
+    "original.pdf": {
+      "bytes": 956,
+      "sha256": "2a0c5c7e673af1ae3e66696009ddc53f9375eb35288ad1c5a37785697e59aabd"
+    },
+    "oracle.json": {
+      "bytes": 6246,
+      "sha256": "1436aa1d34d46bdc95d9c01ae16ccebd7d6c85bd31e8b35ee1db99115b0e39a3"
+    },
+    "ShadingBBoxClipRestoreTests.cs": {
+      "bytes": 13657,
+      "sha256": "650d5a41d07c1806e42366dbe8c77c476d58d8352639beb2b4cc77e0ef50af8f"
+    }
+  },
+  "upstream_equivalence": null,
+  "unrelated_holds": "Unchanged and excluded"
+}

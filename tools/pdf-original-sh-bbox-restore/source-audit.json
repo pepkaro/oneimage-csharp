@@ -1,0 +1,41 @@
+{
+  "id": "ISO-SH-BBOX-RESTORE-01",
+  "scope": "Bounded exact-source assertion audit; no claim of unseen historical absence or upstream equivalence.",
+  "sources": [
+    {
+      "path": "tests/OneImage.Pdf.Tests/SpecTruth/ShadingTests.cs",
+      "pin": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "blob": "3d3d10cf27ae8c1e0270cfb7ba35d190b6464c8f",
+      "finding": "ShHonorsTheShadingBBox asserts clipping during one sh paint only. No following path tests prior-clip restoration."
+    },
+    {
+      "path": "tests/OneImage.Pdf.Tests/ShadingPreservesCallerColorsTests.cs",
+      "pin": "a387907bb344a334236d2749789176d5f3b35886",
+      "blob": "6f534a0abcc11d777a26e54cb551241f87da97db",
+      "finding": "Exact embedded prior fixture BBox is [16 104 224 152]; following red fill and blue stroke are inside it. A Q precedes later flat controls, so this does not assert temporary BBox restoration."
+    },
+    {
+      "path": "tests/OnePdf.Tests/Shading/ShadingEvaluatorTests.cs",
+      "pin": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+      "blob": "656be8e4370c1ad0aa349fabf3175c235c03ca50",
+      "finding": "BackgroundBoxAndAntiAliasAreData checks the BBox data; TheShOperatorDeliversTheShadingWithTheCtm checks CTM and shared identity, not later paint clipping."
+    },
+    {
+      "path": "tests/OnePdf.Tests/Shading/ShadingSnapshotTests.cs",
+      "pin": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+      "blob": "874a1a247d58ad39096ed7e78ee8356fc2ab1f8e",
+      "finding": "Functional generator wraps each sh in q/Q; no subsequent fill/stroke before Q distinguishes restoration."
+    }
+  ],
+  "standard": {
+    "url": "https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf",
+    "sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+    "pdf_page": 191,
+    "printed_page": 183,
+    "clause": "8.7.4.3 Table78 BBox",
+    "contract": "The shading BBox is an additional temporary clipping boundary while shading is painted; later page paints retain the original clipping path."
+  },
+  "new_obligation": "After direct sh, later fill/stroke/vertical rectangle outside its BBox but inside an existing page clip must paint; later geometry outside the existing page clip must remain unpainted.",
+  "not_new": "Basic shading bounds and generic path clipping already covered; no new alpha, color, pattern, mesh, gradient-precision or upstream credit.",
+  "existing_opacity_hold": "Recorded separately in tracker #6 comment7498536405; unchanged, no product grade."
+}
