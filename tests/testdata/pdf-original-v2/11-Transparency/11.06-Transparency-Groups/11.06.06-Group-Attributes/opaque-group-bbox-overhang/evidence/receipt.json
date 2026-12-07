@@ -1,0 +1,265 @@
+{
+  "actual_discovered_names": [
+    "OneImage.Pdf.Tests.OpaqueGroupBBoxTests.OpaqueGroupClipsOverhangingPaintAndRestoresCallerClip(dpi: 144)",
+    "OneImage.Pdf.Tests.OpaqueGroupBBoxTests.OpaqueGroupClipsOverhangingPaintAndRestoresCallerClip(dpi: 72)"
+  ],
+  "actual_xunit_executions": 8,
+  "analyzers": [
+    {
+      "path": "/workspace/scratch/ee1a2fb9052d/issue92-rebuild-20261116b/sdk/sdk/10.0.404/Sdks/Microsoft.NET.Sdk/analyzers/Microsoft.CodeAnalysis.NetAnalyzers.dll",
+      "sha256": "67c7162dd981b909ced26f6e155c1346f0f8a70053590c742335975b9882c6e5"
+    },
+    {
+      "path": "/workspace/scratch/ee1a2fb9052d/issue92-rebuild-20261116b/sdk/sdk/10.0.404/Sdks/Microsoft.NET.Sdk/analyzers/Microsoft.CodeAnalysis.CSharp.NetAnalyzers.dll",
+      "sha256": "ed70a970d44a2913e0b851cf3fa93b5d0b171d84fe8d3d23785cc4fb8e4d3a6b"
+    },
+    {
+      "path": "/workspace/scratch/ee1a2fb9052d/pdf-checkpoint-20261123/nuget/xunit.analyzers/2.2.0/analyzers/dotnet/cs/xunit.analyzers.dll",
+      "sha256": "866342de0fb9304d29a168912a5eba2682e572276b5248b694fdf04a4388c0b1"
+    },
+    {
+      "path": "/workspace/scratch/ee1a2fb9052d/issue92-rebuild-20261116b/sdk/packs/Microsoft.NETCore.App.Ref/10.0.15/analyzers/dotnet/cs/System.Text.Json.SourceGeneration.dll",
+      "sha256": "39f9ef1932ab0014af65ce996c8d920e1853dbcd72a4b530797994ad5653177d"
+    },
+    {
+      "path": "/workspace/scratch/ee1a2fb9052d/issue92-rebuild-20261116b/sdk/packs/Microsoft.NETCore.App.Ref/10.0.15/analyzers/dotnet/cs/System.Text.RegularExpressions.Generator.dll",
+      "sha256": "7c15bca81306861c5d6ccdc464d5006a77b12b056b2b5d845e09ffa84bee47b3"
+    }
+  ],
+  "build_runs": [
+    {
+      "assembly_sha256": "c1484389b2bbfc98a944635575b50aef857f2b97806d0f6931ed4cfe0c4d5b99",
+      "build": "baseline",
+      "compiler_exit": 0,
+      "fresh_copy": false,
+      "summary": {
+        "errors": "0",
+        "failed": "0",
+        "passed": "2",
+        "skipped": "0",
+        "total": "2"
+      },
+      "test_exit": 0,
+      "xml_sha256": "d9367152a7710da47a2ff9f9eaf9cc45422b03531c11ad8f2fa33f4e67d94f8e"
+    },
+    {
+      "assembly_sha256": "c1484389b2bbfc98a944635575b50aef857f2b97806d0f6931ed4cfe0c4d5b99",
+      "build": "candidate",
+      "compiler_exit": 0,
+      "fresh_copy": false,
+      "summary": {
+        "errors": "0",
+        "failed": "0",
+        "passed": "2",
+        "skipped": "0",
+        "total": "2"
+      },
+      "test_exit": 0,
+      "xml_sha256": "4ed03ac78b25876b6f0c7117f77c6ab72c425493b06bb190c45478851cf08ea5"
+    },
+    {
+      "assembly_sha256": "c1484389b2bbfc98a944635575b50aef857f2b97806d0f6931ed4cfe0c4d5b99",
+      "build": "baseline",
+      "compiler_exit": 0,
+      "fresh_copy": true,
+      "summary": {
+        "errors": "0",
+        "failed": "0",
+        "passed": "2",
+        "skipped": "0",
+        "total": "2"
+      },
+      "test_exit": 0,
+      "xml_sha256": "8a5febb21159833a4a3cf13edaf40c546a7ecc3c3b81e4d9c9b570f3f2a06e82"
+    },
+    {
+      "assembly_sha256": "c1484389b2bbfc98a944635575b50aef857f2b97806d0f6931ed4cfe0c4d5b99",
+      "build": "candidate",
+      "compiler_exit": 0,
+      "fresh_copy": true,
+      "summary": {
+        "errors": "0",
+        "failed": "0",
+        "passed": "2",
+        "skipped": "0",
+        "total": "2"
+      },
+      "test_exit": 0,
+      "xml_sha256": "8bb74abe8dec5b1d300abfdd1c49ddc30ad76ac53b950195fb7f0c544b02eaee"
+    }
+  ],
+  "case": "ISO-GROUP-OPAQUE-BBOX-OVERHANG-01",
+  "compiler_diagnostics": 0,
+  "compiler_sha256": "1c70425ebcac3cff69b46f93b2e46ce8f4367ab57559e9678fe8f54afe925b08",
+  "focused_driver_sha256": "29814b6c9570cfc59fe01568e3561bcaae6fe965b639c96b595006f9672ab3bf",
+  "focused_full_receipt_sha256": "19859aa70bfe8979d6f8535bbd6d0b15f85ce397813bac93850d18ba977c5598",
+  "framework_refs_sha256": "ea48545433f1defdac36356ff8a0b4fc4c617f55a92a1f758b759263453e35c3",
+  "freeze": {
+    "ISO": [
+      "ISO32000-1:2008 8.10.1 invocation steps a-e",
+      "8.10.2/Table95",
+      "11.6.6/Table147"
+    ],
+    "association": {
+      "id": "issue16742",
+      "pin": "d4da7f6542bfdf7f256db30f28fa7057c9006ca3",
+      "row": 1239,
+      "scope": "opaque isolated group BBox sub-obligation; no full upstream parity"
+    },
+    "audit": {
+      "difference": "Prior group child paint stays inside BBox, while plain FormBBoxClips has no Group. Here the group child crosses all four bounds; following witness is before caller outer Q.",
+      "groupisolation_generator_sha256": "53bf57ef6332168b3361b426d30a8745a6b649f94da1028b5b9a8481498a0d78",
+      "groupknockout_generator_sha256": "571a08b46b60a5a6e8b075f33af233de0522ae2881c316c15a17d53cff2cef0a",
+      "transparency_tests_sha256": "62ad72b5836c4fb2730f1fb0beaae688080f09cacbb07b48736d19f38788f1d2"
+    },
+    "case": "ISO-GROUP-OPAQUE-BBOX-OVERHANG-01",
+    "generator_sha256": "3639d58379768aaf1c3ef926d37d7382c6a95c34b64e14d0497c5f1b9f5347ff",
+    "negative_model_wrong_pixels": {
+      "144": {
+        "group-clip-leaks": 128,
+        "ignore-group-bbox": 1408,
+        "omit-group": 2240
+      },
+      "72": {
+        "group-clip-leaks": 32,
+        "ignore-group-bbox": 352,
+        "omit-group": 560
+      }
+    },
+    "oracle_sha256": "e18e929d0af69f75cda26a280e37c9558b82ff95519681e2259afc2bc94f9819",
+    "pdf_bytes": 1098,
+    "pdf_sha256": "3b1063c54db0a3d5d1842f6d061121e43c9e2d1aff24d05e05aa1fdeceff573a",
+    "regions": 19,
+    "sample_visits": {
+      "144": 15040,
+      "72": 3760
+    },
+    "stage": "frozen before all captures",
+    "standard_sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff"
+  },
+  "fresh_source_product_replay_grades": 4,
+  "initial_product_build_dpi_grades": 4,
+  "loaded_pins_verified_tests": 8,
+  "negative_checks_per_execution": 3,
+  "notices": [
+    "Pillow scorer getdata deprecation",
+    "xUnit -parallel deprecation; no compiler/analyzer diagnostics"
+  ],
+  "original_license": "MIT",
+  "outcome": "qualified-local-pass",
+  "product_pins": {
+    "baseline": {
+      "OneImage.Pdf.dll": "ad064f8f5f12a84ba9ba244cfd87c3596f6501dc065fe9ed2f574b85e8684c80",
+      "OneImage.dll": "a6e596e05b8d75ded039d1a4c90fa45751bdb08dadd22a6b1530c7e6cdc84dac",
+      "OnePdf.Fonts.dll": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17",
+      "OnePdf.dll": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce"
+    },
+    "candidate": {
+      "OneImage.Pdf.dll": "f0f6c6a416d4527a9079c6497c983df59b949c68c236fef086f99f1ee80ddf1e",
+      "OneImage.dll": "251664571ad0353856cb3e232d901ceef3eb05190ff730ea9bff4ef15a0821a9",
+      "OnePdf.Fonts.dll": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17",
+      "OnePdf.dll": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce"
+    }
+  },
+  "product_sources": {
+    "baseline": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+    "candidate": "23db582214a75ec6e05ce25d21855646a98427e1"
+  },
+  "proposed_path": "tests/OneImage.Pdf.Tests/OpaqueGroupBBoxTests.cs",
+  "recovery": "This compact packet contains the complete standalone C# with embedded exact PDF and oracle, plus this review receipt. External project/runtime dependencies are not bundled.",
+  "reference_calls_initial": 6,
+  "reference_calls_replay": 6,
+  "reference_replay_hash_matches": 6,
+  "reference_replay_results_sha256": "b7322fcae109b5be949cea70b652d8d9fef0f27239dacae2162d1cbe5b99e95b",
+  "reference_results_sha256": "b7322fcae109b5be949cea70b652d8d9fef0f27239dacae2162d1cbe5b99e95b",
+  "reference_versions": {
+    "MuPDF": "1.26.11",
+    "NapiCanvas": "1.1.1",
+    "PDFjs": "6.5.438",
+    "PDFjs_build": "0a4153349",
+    "PyMuPDF": "1.26.6",
+    "node": "24.22.3",
+    "pdfium": "153.0.7999.0",
+    "pypdfium2": "5.13.0"
+  },
+  "references": [
+    {
+      "dpi": 72,
+      "engine": "pdfium",
+      "png_sha256": "929e7b6336d1f16c1e6d89494f9b1508e988f922ca7d069c0e419ea7b9e3c00b",
+      "samples": 3760,
+      "wrong": 0
+    },
+    {
+      "dpi": 72,
+      "engine": "pdfjs",
+      "png_sha256": "01df0d34a591955467775553a43b430a63940c93da74203d8c09a7ab784efb4c",
+      "samples": 3760,
+      "wrong": 0
+    },
+    {
+      "dpi": 72,
+      "engine": "mupdf",
+      "png_sha256": "b3c8ccea2bade060cf97d435d19dcc58ea684ce190bb8a1f9bef7a352c29f115",
+      "samples": 3760,
+      "wrong": 0
+    },
+    {
+      "dpi": 144,
+      "engine": "pdfium",
+      "png_sha256": "50ba04e24877f8a5700c7048bd5a3e0796f0adfd692f653aa1250bc678f61df8",
+      "samples": 15040,
+      "wrong": 0
+    },
+    {
+      "dpi": 144,
+      "engine": "pdfjs",
+      "png_sha256": "433686563d2f846585a8354cfa46461b1fb5d20d72ea590ff1f83e0b5b349ec9",
+      "samples": 15040,
+      "wrong": 0
+    },
+    {
+      "dpi": 144,
+      "engine": "mupdf",
+      "png_sha256": "5a61f1f7e0c69a5a8b275174706f966ac8343c26d01d53c4f7f5288c8f4cc3d7",
+      "samples": 15040,
+      "wrong": 0
+    }
+  ],
+  "scope": {
+    "MSBuild_invocations": 0,
+    "association": "row1239 issue16742 opaque-group BBox sub-obligation only",
+    "canonical_additions": 0,
+    "durable_free": 104968192,
+    "exact_upstream_parity": 0,
+    "full_CI": false,
+    "inventory_next": 1265,
+    "local_total": 51,
+    "new_local_cases": 1,
+    "normal_MTP_project_gate": "pending; not attempted",
+    "publication": 0,
+    "published_total": 8,
+    "reference_holds": "unchanged",
+    "remote_writes": 0,
+    "repository_writes": 0,
+    "row1167_hold": "unchanged"
+  },
+  "settings": {
+    "annotations": false,
+    "background": "opaque white",
+    "bounds": [
+      0,
+      0,
+      240,
+      112
+    ],
+    "fonts": 0,
+    "group": "opaque isolated DeviceRGB Normal; no soft masks or fractional alpha",
+    "page": 0,
+    "pdfjs_backend": "Node Canvas, no DOM"
+  },
+  "source_bytes": 7527,
+  "source_replay": "Exact C# copied and hash-checked in each of four isolated builds; compact export independently decoded and PDF/oracle bytes verified",
+  "source_sha256": "fafe7af4c3d4971657416a13594ca0a2e2e10d5bcf2282b97db009bd20a7dc5a",
+  "unique_theory_rows": 2
+}

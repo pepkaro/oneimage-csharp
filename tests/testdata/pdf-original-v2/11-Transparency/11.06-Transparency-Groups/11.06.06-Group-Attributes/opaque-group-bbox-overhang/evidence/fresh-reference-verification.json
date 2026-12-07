@@ -1,0 +1,197 @@
+{
+  "id": "ISO-GROUP-OPAQUE-BBOX-OVERHANG-01",
+  "scope": "Fresh qualification of exact recovered case51 opaque isolated transparency-group bounds; not fractional alpha or soft-mask holds",
+  "referenceCaptures": 6,
+  "uniquePdfInputs": 1,
+  "rows": [
+    {
+      "dpi": 72,
+      "engine": "pdfium",
+      "image": "references/ISO-GROUP-OPAQUE-BBOX-OVERHANG-01-72-pdfium.png",
+      "sha256": "929e7b6336d1f16c1e6d89494f9b1508e988f922ca7d069c0e419ea7b9e3c00b",
+      "rgb_sha256": "d904d0ebb419fd8576f1fea9e0bf513554e705f50b8619f7322010b1a6c5ac50",
+      "historicalPngEqual": true,
+      "visits": 3760,
+      "wrong": 0,
+      "failures": []
+    },
+    {
+      "dpi": 72,
+      "engine": "mupdf",
+      "image": "references/ISO-GROUP-OPAQUE-BBOX-OVERHANG-01-72-mupdf.png",
+      "sha256": "b3c8ccea2bade060cf97d435d19dcc58ea684ce190bb8a1f9bef7a352c29f115",
+      "rgb_sha256": "d904d0ebb419fd8576f1fea9e0bf513554e705f50b8619f7322010b1a6c5ac50",
+      "historicalPngEqual": true,
+      "visits": 3760,
+      "wrong": 0,
+      "failures": []
+    },
+    {
+      "dpi": 72,
+      "engine": "pdfjs",
+      "image": "references/ISO-GROUP-OPAQUE-BBOX-OVERHANG-01-72-pdfjs.png",
+      "sha256": "01df0d34a591955467775553a43b430a63940c93da74203d8c09a7ab784efb4c",
+      "rgb_sha256": "d904d0ebb419fd8576f1fea9e0bf513554e705f50b8619f7322010b1a6c5ac50",
+      "historicalPngEqual": true,
+      "visits": 3760,
+      "wrong": 0,
+      "failures": []
+    },
+    {
+      "dpi": 144,
+      "engine": "pdfium",
+      "image": "references/ISO-GROUP-OPAQUE-BBOX-OVERHANG-01-144-pdfium.png",
+      "sha256": "50ba04e24877f8a5700c7048bd5a3e0796f0adfd692f653aa1250bc678f61df8",
+      "rgb_sha256": "8f5778cdda21bda9497314178ab3cbd9487b3cc502204c642ead457ad2d4ae91",
+      "historicalPngEqual": true,
+      "visits": 15040,
+      "wrong": 0,
+      "failures": []
+    },
+    {
+      "dpi": 144,
+      "engine": "mupdf",
+      "image": "references/ISO-GROUP-OPAQUE-BBOX-OVERHANG-01-144-mupdf.png",
+      "sha256": "5a61f1f7e0c69a5a8b275174706f966ac8343c26d01d53c4f7f5288c8f4cc3d7",
+      "rgb_sha256": "8f5778cdda21bda9497314178ab3cbd9487b3cc502204c642ead457ad2d4ae91",
+      "historicalPngEqual": true,
+      "visits": 15040,
+      "wrong": 0,
+      "failures": []
+    },
+    {
+      "dpi": 144,
+      "engine": "pdfjs",
+      "image": "references/ISO-GROUP-OPAQUE-BBOX-OVERHANG-01-144-pdfjs.png",
+      "sha256": "433686563d2f846585a8354cfa46461b1fb5d20d72ea590ff1f83e0b5b349ec9",
+      "rgb_sha256": "8f5778cdda21bda9497314178ab3cbd9487b3cc502204c642ead457ad2d4ae91",
+      "historicalPngEqual": true,
+      "visits": 15040,
+      "wrong": 0,
+      "failures": []
+    }
+  ],
+  "controlChecks": [
+    {
+      "model": "flat",
+      "dpi": 72,
+      "expectedWrong": 0,
+      "visits": 3760,
+      "wrong": 0,
+      "failures": []
+    },
+    {
+      "model": "ignore-group-bbox",
+      "dpi": 72,
+      "expectedWrong": 352,
+      "visits": 3760,
+      "wrong": 352,
+      "failures": [
+        {
+          "id": "group/left",
+          "wrong": 64
+        },
+        {
+          "id": "group/right",
+          "wrong": 96
+        },
+        {
+          "id": "group/below",
+          "wrong": 96
+        },
+        {
+          "id": "group/above",
+          "wrong": 96
+        }
+      ]
+    },
+    {
+      "model": "group-clip-leaks",
+      "dpi": 72,
+      "expectedWrong": 32,
+      "visits": 3760,
+      "wrong": 32,
+      "failures": [
+        {
+          "id": "group/following",
+          "wrong": 32
+        }
+      ]
+    },
+    {
+      "model": "omit-group",
+      "dpi": 72,
+      "expectedWrong": 560,
+      "visits": 3760,
+      "wrong": 560,
+      "failures": [
+        {
+          "id": "group/core",
+          "wrong": 560
+        }
+      ]
+    },
+    {
+      "model": "flat",
+      "dpi": 144,
+      "expectedWrong": 0,
+      "visits": 15040,
+      "wrong": 0,
+      "failures": []
+    },
+    {
+      "model": "ignore-group-bbox",
+      "dpi": 144,
+      "expectedWrong": 1408,
+      "visits": 15040,
+      "wrong": 1408,
+      "failures": [
+        {
+          "id": "group/left",
+          "wrong": 256
+        },
+        {
+          "id": "group/right",
+          "wrong": 384
+        },
+        {
+          "id": "group/below",
+          "wrong": 384
+        },
+        {
+          "id": "group/above",
+          "wrong": 384
+        }
+      ]
+    },
+    {
+      "model": "group-clip-leaks",
+      "dpi": 144,
+      "expectedWrong": 128,
+      "visits": 15040,
+      "wrong": 128,
+      "failures": [
+        {
+          "id": "group/following",
+          "wrong": 128
+        }
+      ]
+    },
+    {
+      "model": "omit-group",
+      "dpi": 144,
+      "expectedWrong": 2240,
+      "visits": 15040,
+      "wrong": 2240,
+      "failures": [
+        {
+          "id": "group/core",
+          "wrong": 2240
+        }
+      ]
+    }
+  ],
+  "probeVisits": 56400,
+  "wrong": 0,
+  "newFixtureOrCoverageCredit": 0
+}
