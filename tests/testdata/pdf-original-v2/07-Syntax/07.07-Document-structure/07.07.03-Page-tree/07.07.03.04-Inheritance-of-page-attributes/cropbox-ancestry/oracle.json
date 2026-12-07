@@ -1,0 +1,500 @@
+{
+  "id": "ISO-CROPBOX-ANCESTRY-01",
+  "license": "MIT",
+  "frozenBeforeCaptures": true,
+  "status": "Source/oracle frozen; no renderer, OnePDF parser, product, compiler or CI execution",
+  "clauses": [
+    "ISO 32000-1:2008 7.7.3.3 Table 30 CropBox",
+    "ISO 32000-1:2008 7.7.3.4"
+  ],
+  "settings": {
+    "pageIndices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "dpis": [
+      72,
+      144
+    ],
+    "background": [
+      255,
+      255,
+      255,
+      255
+    ],
+    "annotations": "none",
+    "rotation": 0,
+    "userUnit": 1,
+    "pageBox": "CropBox with MediaBox fallback"
+  },
+  "subjectMediaBox": [
+    0,
+    0,
+    240,
+    160
+  ],
+  "coordinateSystem": "PDF points; oracle rectangles left,bottom,width,height; PNG/RGBA rows top-down; scale=dpi/72",
+  "pages": [
+    {
+      "page": 0,
+      "case": "root inheritance before",
+      "expectedSubjectCropBox": [
+        20,
+        20,
+        180,
+        120
+      ],
+      "expectedControlCropBox": [
+        0,
+        0,
+        160,
+        100
+      ],
+      "expected72Dimensions": [
+        160,
+        100
+      ],
+      "expected144Dimensions": [
+        320,
+        200
+      ],
+      "flatBlackRectangles": [
+        [
+          52,
+          36,
+          16,
+          12
+        ],
+        [
+          4,
+          4,
+          8,
+          8
+        ],
+        [
+          104,
+          74,
+          8,
+          4
+        ]
+      ],
+      "regions": [
+        [
+          "common-marker",
+          54,
+          38,
+          12,
+          8,
+          0
+        ],
+        [
+          "secondary-0",
+          6,
+          6,
+          4,
+          4,
+          0
+        ],
+        [
+          "secondary-1",
+          105,
+          75,
+          6,
+          2,
+          0
+        ],
+        [
+          "paper-upper-left",
+          2,
+          94,
+          4,
+          4,
+          255
+        ],
+        [
+          "paper-lower-right",
+          154,
+          2,
+          4,
+          4,
+          255
+        ],
+        [
+          "common-left-gap",
+          46,
+          39,
+          3,
+          4,
+          255
+        ],
+        [
+          "common-right-gap",
+          71,
+          39,
+          3,
+          4,
+          255
+        ],
+        [
+          "common-lower-gap",
+          55,
+          30,
+          4,
+          3,
+          255
+        ],
+        [
+          "common-upper-gap",
+          55,
+          51,
+          4,
+          3,
+          255
+        ]
+      ]
+    },
+    {
+      "page": 1,
+      "case": "nearest ancestor replaces root",
+      "expectedSubjectCropBox": [
+        40,
+        10,
+        200,
+        90
+      ],
+      "expectedControlCropBox": [
+        0,
+        0,
+        160,
+        80
+      ],
+      "expected72Dimensions": [
+        160,
+        80
+      ],
+      "expected144Dimensions": [
+        320,
+        160
+      ],
+      "flatBlackRectangles": [
+        [
+          32,
+          46,
+          16,
+          12
+        ],
+        [
+          144,
+          6,
+          8,
+          8
+        ]
+      ],
+      "regions": [
+        [
+          "common-marker",
+          34,
+          48,
+          12,
+          8,
+          0
+        ],
+        [
+          "secondary-0",
+          146,
+          8,
+          4,
+          4,
+          0
+        ],
+        [
+          "paper-upper-left",
+          2,
+          74,
+          4,
+          4,
+          255
+        ],
+        [
+          "paper-lower-right",
+          154,
+          2,
+          4,
+          4,
+          255
+        ],
+        [
+          "common-left-gap",
+          26,
+          49,
+          3,
+          4,
+          255
+        ],
+        [
+          "common-right-gap",
+          51,
+          49,
+          3,
+          4,
+          255
+        ],
+        [
+          "common-lower-gap",
+          35,
+          40,
+          4,
+          3,
+          255
+        ],
+        [
+          "common-upper-gap",
+          35,
+          61,
+          4,
+          3,
+          255
+        ]
+      ]
+    },
+    {
+      "page": 2,
+      "case": "leaf override replaces ancestor",
+      "expectedSubjectCropBox": [
+        60,
+        30,
+        140,
+        100
+      ],
+      "expectedControlCropBox": [
+        0,
+        0,
+        80,
+        70
+      ],
+      "expected72Dimensions": [
+        80,
+        70
+      ],
+      "expected144Dimensions": [
+        160,
+        140
+      ],
+      "flatBlackRectangles": [
+        [
+          12,
+          26,
+          16,
+          12
+        ],
+        [
+          64,
+          64,
+          8,
+          4
+        ]
+      ],
+      "regions": [
+        [
+          "common-marker",
+          14,
+          28,
+          12,
+          8,
+          0
+        ],
+        [
+          "secondary-0",
+          65,
+          65,
+          6,
+          2,
+          0
+        ],
+        [
+          "paper-upper-left",
+          2,
+          64,
+          4,
+          4,
+          255
+        ],
+        [
+          "paper-lower-right",
+          74,
+          2,
+          4,
+          4,
+          255
+        ],
+        [
+          "common-left-gap",
+          6,
+          29,
+          3,
+          4,
+          255
+        ],
+        [
+          "common-right-gap",
+          31,
+          29,
+          3,
+          4,
+          255
+        ],
+        [
+          "common-lower-gap",
+          15,
+          20,
+          4,
+          3,
+          255
+        ],
+        [
+          "common-upper-gap",
+          15,
+          41,
+          4,
+          3,
+          255
+        ]
+      ]
+    },
+    {
+      "page": 3,
+      "case": "root sibling after",
+      "expectedSubjectCropBox": [
+        20,
+        20,
+        180,
+        120
+      ],
+      "expectedControlCropBox": [
+        0,
+        0,
+        160,
+        100
+      ],
+      "expected72Dimensions": [
+        160,
+        100
+      ],
+      "expected144Dimensions": [
+        320,
+        200
+      ],
+      "flatBlackRectangles": [
+        [
+          52,
+          36,
+          16,
+          12
+        ],
+        [
+          4,
+          4,
+          8,
+          8
+        ],
+        [
+          104,
+          74,
+          8,
+          4
+        ]
+      ],
+      "regions": [
+        [
+          "common-marker",
+          54,
+          38,
+          12,
+          8,
+          0
+        ],
+        [
+          "secondary-0",
+          6,
+          6,
+          4,
+          4,
+          0
+        ],
+        [
+          "secondary-1",
+          105,
+          75,
+          6,
+          2,
+          0
+        ],
+        [
+          "paper-upper-left",
+          2,
+          94,
+          4,
+          4,
+          255
+        ],
+        [
+          "paper-lower-right",
+          154,
+          2,
+          4,
+          4,
+          255
+        ],
+        [
+          "common-left-gap",
+          46,
+          39,
+          3,
+          4,
+          255
+        ],
+        [
+          "common-right-gap",
+          71,
+          39,
+          3,
+          4,
+          255
+        ],
+        [
+          "common-lower-gap",
+          55,
+          30,
+          4,
+          3,
+          255
+        ],
+        [
+          "common-upper-gap",
+          55,
+          51,
+          4,
+          3,
+          255
+        ]
+      ]
+    }
+  ],
+  "wrongModels": [
+    "omit-paint",
+    "paint-origin-shift-plus8x",
+    "use-root-box-for-every-page",
+    "intersect-all-ancestor-cropboxes",
+    "leak-leaf-box-to-root-sibling"
+  ],
+  "credits": {
+    "qualifiedFixtures": 0,
+    "referenceCaptures": 0,
+    "productRows": 0,
+    "OnePdfSemanticRows": 0,
+    "canonicalOrUpstreamCredit": 0
+  },
+  "authorship": "Wholly original vector rectangles, page hierarchy, normalized flat controls and numeric oracle authored for Robert L Pepka. No external fonts, artwork, upstream PDF inputs or private assets."
+}

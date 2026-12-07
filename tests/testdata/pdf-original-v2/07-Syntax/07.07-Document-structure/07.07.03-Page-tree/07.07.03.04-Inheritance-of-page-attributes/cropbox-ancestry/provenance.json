@@ -1,0 +1,49 @@
+{
+  "id": "ISO-CROPBOX-ANCESTRY-01",
+  "license": "MIT",
+  "authorship": "Original page tree, rectangles, flat controls and independently frozen literal oracle authored for Robert L Pepka; no external artwork/fonts or upstream PDF assets.",
+  "clauses": [
+    "ISO 32000-1:2008 7.7.3.3 Table 30 CropBox",
+    "ISO 32000-1:2008 7.7.3.4",
+    "ISO 32000 14.11.2.1"
+  ],
+  "test": "tests/OneImage.Pdf.Tests/CropBoxAncestryTests.cs",
+  "testSha256": "729f5b8115c2c0271d2762ef1af71b8e326475d562d87522b60f7917b66fd5e1",
+  "originalPdfSha256": "a7b07a4ef8f6256ddf74cab80a25ced2c32e2273f70740f5fd92de70306abd27",
+  "controlPdfSha256": "8a9b40b1d2fbfbad2113ea738c5aa9adeb52391f8114fe475aaa77408c9493b5",
+  "oracleSha256": "50124611b6117d14cb07f18d77fc19d6ed0267ac772a201f17ba76bc23fcf21b",
+  "selectedExpectedEngine": "PDFium 153.0.7999.0",
+  "references": {
+    "captures": 48,
+    "passed": 48,
+    "wrongInteriorSamples": 0,
+    "visits": 23640,
+    "pdfium": "153.0.7999.0",
+    "pypdfium2": "5.13.0",
+    "pdfjs": "6.5.438",
+    "pdfjsBuild": "0a4153349",
+    "canvas": "1.1.1",
+    "mupdf": "1.26.11",
+    "pymupdf": "1.26.6"
+  },
+  "settings": {
+    "dpis": [
+      72,
+      144
+    ],
+    "pageIndices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "pageBox": "visible CropBox",
+    "background": "opaque white",
+    "annotations": false
+  },
+  "productResults": "9/9 baseline, 9/9 mask candidate and 9/9 clean replay: eight raster rows plus one OnePDF 1.18 semantic row; 27 executions of nine distinct rows.",
+  "normalBuild": "Failed separately. No analyzer-clean/full CI claim.",
+  "upstreamEquivalence": null,
+  "canonicalCoverageCredit": 0,
+  "recoveryArchiveSha256": "eb5179d9525ddc5092fe6e7d5236fb3d56da029d8b17c9761bc68c013de2d339"
+}
