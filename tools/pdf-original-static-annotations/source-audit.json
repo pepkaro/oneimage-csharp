@@ -1,0 +1,79 @@
+{
+  "stage": "Historical source audit frozen before captures; qualification-receipt.json records actual final validation.",
+  "license": "MIT",
+  "main": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+  "inspected": [
+    {
+      "revision": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "path": "tests/OneImage.Pdf.Tests/SpecTruth/StructureTests.cs",
+      "blob": "4358860e445cf8243fb6ea73543526075f7bf70d",
+      "lines": "157-193",
+      "assertions": "AppearanceStateSelectsTheStream covers AS On/Off. AnnotationRectWithReversedCorners covers normalized Rect. AnnotationFlagsDecideVisibility covers only F0/F4 in View and Print. These do not assert NoView or interaction-only flag paint."
+    },
+    {
+      "revision": "fc96ef968267bbdbcffc4d2ab638c4d20264ebdc",
+      "path": "tools/mit-pdf-corpus/generate.py",
+      "blob": "2bec22ea083ea4eb6a54f64335e581bf1f3b813f",
+      "lines": "83-87",
+      "assertions": "Original 40-case source authors annotation-visible F4 and annotation-hidden F6, plus explicit button AP state. Hidden is already covered and excluded as a new obligation."
+    },
+    {
+      "revision": "e43ea392966d5117aff924fd3208f9e06feafc13",
+      "path": "tests/OneImage.Pdf.Tests/FreeTextAppearancePrecedenceTests.cs",
+      "blob": "7a89f43c70029391927e81b9401f931b04b020f4",
+      "assertions": "FreeText AP-over-DA compares View/None and conflicts in default colours. It does not assert these Stamp display flags. The route is related calibration only, not behavioral equivalence."
+    },
+    {
+      "revision": "e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd",
+      "path": "tools/pdf-original-corpus-v2/resources/generator.py",
+      "blob": "7ee7d6a5c2c4f49be5491fc3096256bf6971f615",
+      "assertions": "Plain Form resource binding; no annotation flag contract."
+    },
+    {
+      "revision": "e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd",
+      "path": "tools/pdf-original-corpus-v2/resources2/generator.py",
+      "blob": "632ab82ab7b0af7bd31a7281588e39d231f95dec",
+      "assertions": "ColorSpace/XObject category resource scope; no annotation flag contract."
+    },
+    {
+      "revision": "e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd",
+      "path": "tools/pdf-original-corpus-v2/resources3/generator.py",
+      "blob": "7396a38feec527bede88ac102ec156946c33e7af",
+      "assertions": "Page-tree resource inheritance; no annotation flag contract."
+    },
+    {
+      "revision": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "path": "src/OneImage.Pdf/Render/PageRender.cs",
+      "blob": "ac660554ee048f6877d16c843ee7f8bd69656357",
+      "lines": "79-83",
+      "assertions": "Public options route View/Print/None to corresponding OnePDF annotation modes. This establishes intended API scope only, not a runtime pass or attribution of a defect."
+    }
+  ],
+  "normative": {
+    "edition": "ISO 32000-1:2008",
+    "clause": "12.5.3",
+    "table": "165",
+    "primary": "https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf",
+    "inspectedText": "https://hellowac.github.io/pdf-std-zh-cn/iso32000/c12/s5/",
+    "rules": "NoView suppresses screen display independent of Print eligibility. ReadOnly limits interaction for this non-Widget Stamp; Locked and LockedContents limit editing/deletion, not the explicit static paint. Hidden already has an original witness. Flags use only defined bits."
+  },
+  "route": {
+    "intent": "display",
+    "layer": "Explicit static normal AP of standard Stamp annotations; no DOM overlay, interactive event, print, NoZoom or NoRotate claim.",
+    "pythonBaseBlob": "0b7985550b33b6a0573c70a517a15f33a26e153c",
+    "jsBaseBlob": "6f7b802f537e0b45f5ce31bf3929e63ca50cee46",
+    "changes": "Vetted page-raster drivers changed only to enable annotations and declare display intent. PDFium draw_annots=True without printing flag; MuPDF annots=True on default page-pixmap display route; PDF.js ENABLE with intent display. All have positive visible AP witnesses which must pass before grading.",
+    "calibration": "Unexecuted. Any inability to observe the same static layer is a route hold; do not substitute annotation-free, print, or browser output."
+  },
+  "noveltyLimit": "Narrow missing assertions in exact inspected current/published originals only; unavailable historical coverage is not assumed absent. No upstream ID or suite equivalence is assigned.",
+  "authoringChecks": "Hosted JavaScript SHA-256 checked against empty, abc and the known 27200-byte final source from draft106. All object offsets and two stream lengths checked per PDF. Independently authored flat polygons differ from the AP rectangle-union representation. Negative visibility models fail frozen interior probes at both planned DPIs. Python recipe/checker and C# draft remain unexecuted.",
+  "runtime": "Selected managed cloud computer verified offline by environment list. No attach retry or different computer used.",
+  "priorHolds": "Indexed endpoint, NoRotate/NoZoom and previous transparency/color holds remain unchanged; no held fixture rerendered.",
+  "counts": {
+    "newOriginalPDFsAuthored": 2,
+    "referenceCaptures": 0,
+    "productExecutions": 0,
+    "passingFixtures": 0,
+    "upstreamCredit": 0
+  }
+}

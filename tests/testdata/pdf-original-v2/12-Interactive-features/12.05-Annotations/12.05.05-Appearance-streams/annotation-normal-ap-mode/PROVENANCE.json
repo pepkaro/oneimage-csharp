@@ -1,0 +1,60 @@
+{
+  "id": "ISO-ANNOT-NORMAL-AP-MODE-01",
+  "license": "MIT",
+  "origin": "Independently authored standard Stamp annotations and black/white geometry, with no upstream or private inputs.",
+  "governingEdition": "ISO32000-1:2008",
+  "clause": "12.5.5",
+  "pdfSha256": "5971f253e9344a4935ea9924cf341554470bee1fc3669d2e6219c8c42d52d7f8",
+  "oracleSha256": "bdfac252cfe607c29896070850ad68484f17be55dcc60d16372f77fdf1ef9e2a",
+  "expected": {
+    "72": {
+      "engine": "PDFium153.0.7999.0",
+      "sha256": "5770c4846fd1f3cbcad01e6fdfda87a4732e38b4e75102efca51b609f535ba95",
+      "size": [
+        320,
+        128
+      ]
+    },
+    "144": {
+      "engine": "PDFium153.0.7999.0",
+      "sha256": "d2dbd8c3756aa39f4831e20e98f9a39bd6c16efa70d8f12c7c2736c030a84a51",
+      "size": [
+        640,
+        256
+      ]
+    }
+  },
+  "settings": {
+    "page": 0,
+    "dpis": [
+      72,
+      144
+    ],
+    "annotations": "view",
+    "intent": "display",
+    "pageBox": "CropBox",
+    "rotation": 0,
+    "userUnit": 1,
+    "background": [
+      255,
+      255,
+      255,
+      255
+    ],
+    "physicalScale": "dpi/72",
+    "generateAppearances": false
+  },
+  "test": {
+    "path": "tests/OneImage.Pdf.Tests/AnnotationNormalAppearanceModeTests.cs",
+    "sha256": "1424f471c8c6e8e52b2a5695723728459ca2bef6c23120437b3ba415fcb43b83",
+    "isNoView": null,
+    "dpis": [
+      72,
+      144
+    ]
+  },
+  "referenceScope": "All three engines pass exact declared opaque interior probes. Other pixels are unscored.",
+  "receipt": "tools/pdf-original-static-annotations/qualification-receipt.json",
+  "sourceFreeze": "freeze.json is the unchanged pre-capture authoring record; actual results are in the measured receipt.",
+  "limitations": "Static display intent; no interactive/print/platform/full-CI/upstream equivalence claim."
+}
