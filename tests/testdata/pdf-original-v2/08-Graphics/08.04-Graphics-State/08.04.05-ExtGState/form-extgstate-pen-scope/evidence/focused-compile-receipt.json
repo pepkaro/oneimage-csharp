@@ -1,0 +1,39 @@
+{
+  "scope": "Fresh exact-source focused compile against same available product build used for JPEG49/50, not historical pins or normal CI",
+  "sourceHead": "6882e774ac702b3937c9749340c6bc9866c2dd8f",
+  "sdk": "10.0.403",
+  "runtime": "10.0.14",
+  "command": [
+    "/tmp/onepdf-actualtext-iclhb3yq/dotnet/dotnet",
+    "exec",
+    "/tmp/onepdf-actualtext-iclhb3yq/dotnet/sdk/10.0.403/Roslyn/bincore/csc.dll",
+    "/noconfig",
+    "@/tmp/oneimage-case53-lx_0b9bu/focused-analyzer-compile.rsp"
+  ],
+  "exitCode": 0,
+  "sourceSha256": "2341fa29925fb86f1581487954948fc58bb51b0571e1b7a1bac974722c9dd1c9",
+  "responseSha256": "05e271728d56ccd35d6ecea9a28a971a6b18425b22f2e74a262c4480b874f16e",
+  "analyzers": [
+    {
+      "file": "/tmp/onepdf-actualtext-iclhb3yq/dotnet/sdk/10.0.403/Sdks/Microsoft.NET.Sdk/analyzers/Microsoft.CodeAnalysis.NetAnalyzers.dll",
+      "sha256": "584d6dd702c0cd6cb224a534a35d1b75514d25297e22e54f077c12cd692a7611"
+    },
+    {
+      "file": "/tmp/onepdf-actualtext-iclhb3yq/dotnet/sdk/10.0.403/Sdks/Microsoft.NET.Sdk/analyzers/Microsoft.CodeAnalysis.CSharp.NetAnalyzers.dll",
+      "sha256": "8237bee387127c2666b4eee7841f0501f3f7543855fb2eab36ce65952316c774"
+    },
+    {
+      "file": "/tmp/oneimage-pr95-product-e2frql1n/nuget/xunit.analyzers/2.2.0/analyzers/dotnet/cs/xunit.analyzers.dll",
+      "sha256": "866342de0fb9304d29a168912a5eba2682e572276b5248b694fdf04a4388c0b1"
+    },
+    {
+      "file": "/tmp/onepdf-actualtext-iclhb3yq/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.14/analyzers/dotnet/cs/System.Text.Json.SourceGeneration.dll",
+      "sha256": "b43a11e2c5c5a8f09d53430387089c84a37442431ebbec5a63e381ce05ee7c27"
+    },
+    {
+      "file": "/tmp/onepdf-actualtext-iclhb3yq/dotnet/packs/Microsoft.NETCore.App.Ref/10.0.14/analyzers/dotnet/cs/System.Text.RegularExpressions.Generator.dll",
+      "sha256": "fd3e72f57400296a842685b28f40b700a86b5fd98dde56b4a6cb2e351b3f3858"
+    }
+  ],
+  "warningsAsErrors": true
+}

@@ -1,0 +1,292 @@
+{
+  "id": "ISO-FORM-EXTGSTATE-PEN-SCOPE-01",
+  "scope": "Fresh reference qualification of exact byte-recovered historical case53; no new fixture or coverage",
+  "views": 6,
+  "rows": [
+    {
+      "engine": "pdfium",
+      "dpi": 72,
+      "image": "references/ISO-FORM-EXTGSTATE-PEN-SCOPE-01-72-pdfium.png",
+      "sha256": "b82336bdc9a20c3015aad2cc835a8af8ee1771ab420830b70a6e40d8d94abd87",
+      "rgb_sha256": "867b45dc07dfce5aa7eeda8a4d0731ec6951b161fde1b714c270f852f87d785e",
+      "historicalRgbEqual": true,
+      "visits": 6096,
+      "wrong": 0,
+      "failures": []
+    },
+    {
+      "engine": "mupdf",
+      "dpi": 72,
+      "image": "references/ISO-FORM-EXTGSTATE-PEN-SCOPE-01-72-mupdf.png",
+      "sha256": "a7faf7ee338791315f60dc7b565892d5aa6c83f756b92718da95031ead1eb4de",
+      "rgb_sha256": "867b45dc07dfce5aa7eeda8a4d0731ec6951b161fde1b714c270f852f87d785e",
+      "historicalRgbEqual": true,
+      "visits": 6096,
+      "wrong": 0,
+      "failures": []
+    },
+    {
+      "engine": "pdfjs",
+      "dpi": 72,
+      "image": "references/ISO-FORM-EXTGSTATE-PEN-SCOPE-01-72-pdfjs.png",
+      "sha256": "11422280e7b65f119045d43746aa91ec5bce7b02a174a9dd15c5a257c7b5e34c",
+      "rgb_sha256": "867b45dc07dfce5aa7eeda8a4d0731ec6951b161fde1b714c270f852f87d785e",
+      "historicalRgbEqual": true,
+      "visits": 6096,
+      "wrong": 0,
+      "failures": []
+    },
+    {
+      "engine": "pdfium",
+      "dpi": 144,
+      "image": "references/ISO-FORM-EXTGSTATE-PEN-SCOPE-01-144-pdfium.png",
+      "sha256": "3f29eeb274f62359ba3ac4292eca05eda186b56bcc1d15828f1226e633160566",
+      "rgb_sha256": "161c5451e8104a59b895deac755840a0e226bc076235a536044db83b4a2859fb",
+      "historicalRgbEqual": true,
+      "visits": 24384,
+      "wrong": 0,
+      "failures": []
+    },
+    {
+      "engine": "mupdf",
+      "dpi": 144,
+      "image": "references/ISO-FORM-EXTGSTATE-PEN-SCOPE-01-144-mupdf.png",
+      "sha256": "148a3182b174840a1c4d0fa2f635a3a2e674466f0b4774d5b0884bac24868fea",
+      "rgb_sha256": "161c5451e8104a59b895deac755840a0e226bc076235a536044db83b4a2859fb",
+      "historicalRgbEqual": true,
+      "visits": 24384,
+      "wrong": 0,
+      "failures": []
+    },
+    {
+      "engine": "pdfjs",
+      "dpi": 144,
+      "image": "references/ISO-FORM-EXTGSTATE-PEN-SCOPE-01-144-pdfjs.png",
+      "sha256": "1745021412d039d9103ece5592fa0da513d763d6f3b4812bfc2442f16c18308a",
+      "rgb_sha256": "161c5451e8104a59b895deac755840a0e226bc076235a536044db83b4a2859fb",
+      "historicalRgbEqual": true,
+      "visits": 24384,
+      "wrong": 0,
+      "failures": []
+    }
+  ],
+  "controlChecks": [
+    {
+      "model": "flat",
+      "dpi": 72,
+      "expectedWrong": 0,
+      "visits": 6096,
+      "wrong": 0,
+      "failures": []
+    },
+    {
+      "model": "B-binding-stale-after-B",
+      "dpi": 72,
+      "expectedWrong": 408,
+      "visits": 6096,
+      "wrong": 408,
+      "failures": [
+        {
+          "id": "A-again-actual-inner-upper",
+          "wrong": 68
+        },
+        {
+          "id": "A-again-actual-inner-lower",
+          "wrong": 68
+        },
+        {
+          "id": "A-again-actual-outer-upper",
+          "wrong": 68
+        },
+        {
+          "id": "A-again-actual-outer-lower",
+          "wrong": 68
+        },
+        {
+          "id": "page-actual-outer-upper",
+          "wrong": 68
+        },
+        {
+          "id": "page-actual-outer-lower",
+          "wrong": 68
+        }
+      ]
+    },
+    {
+      "model": "first-binding-captured",
+      "dpi": 72,
+      "expectedWrong": 408,
+      "visits": 6096,
+      "wrong": 408,
+      "failures": [
+        {
+          "id": "B-actual-inner-upper",
+          "wrong": 68
+        },
+        {
+          "id": "B-actual-inner-lower",
+          "wrong": 68
+        },
+        {
+          "id": "B-actual-outer-upper",
+          "wrong": 68
+        },
+        {
+          "id": "B-actual-outer-lower",
+          "wrong": 68
+        },
+        {
+          "id": "page-actual-inner-upper",
+          "wrong": 68
+        },
+        {
+          "id": "page-actual-inner-lower",
+          "wrong": 68
+        }
+      ]
+    },
+    {
+      "model": "page-binding-for-all",
+      "dpi": 72,
+      "expectedWrong": 408,
+      "visits": 6096,
+      "wrong": 408,
+      "failures": [
+        {
+          "id": "A-first-actual-inner-upper",
+          "wrong": 68
+        },
+        {
+          "id": "A-first-actual-inner-lower",
+          "wrong": 68
+        },
+        {
+          "id": "B-actual-outer-upper",
+          "wrong": 68
+        },
+        {
+          "id": "B-actual-outer-lower",
+          "wrong": 68
+        },
+        {
+          "id": "A-again-actual-inner-upper",
+          "wrong": 68
+        },
+        {
+          "id": "A-again-actual-inner-lower",
+          "wrong": 68
+        }
+      ]
+    },
+    {
+      "model": "flat",
+      "dpi": 144,
+      "expectedWrong": 0,
+      "visits": 24384,
+      "wrong": 0,
+      "failures": []
+    },
+    {
+      "model": "B-binding-stale-after-B",
+      "dpi": 144,
+      "expectedWrong": 1632,
+      "visits": 24384,
+      "wrong": 1632,
+      "failures": [
+        {
+          "id": "A-again-actual-inner-upper",
+          "wrong": 272
+        },
+        {
+          "id": "A-again-actual-inner-lower",
+          "wrong": 272
+        },
+        {
+          "id": "A-again-actual-outer-upper",
+          "wrong": 272
+        },
+        {
+          "id": "A-again-actual-outer-lower",
+          "wrong": 272
+        },
+        {
+          "id": "page-actual-outer-upper",
+          "wrong": 272
+        },
+        {
+          "id": "page-actual-outer-lower",
+          "wrong": 272
+        }
+      ]
+    },
+    {
+      "model": "first-binding-captured",
+      "dpi": 144,
+      "expectedWrong": 1632,
+      "visits": 24384,
+      "wrong": 1632,
+      "failures": [
+        {
+          "id": "B-actual-inner-upper",
+          "wrong": 272
+        },
+        {
+          "id": "B-actual-inner-lower",
+          "wrong": 272
+        },
+        {
+          "id": "B-actual-outer-upper",
+          "wrong": 272
+        },
+        {
+          "id": "B-actual-outer-lower",
+          "wrong": 272
+        },
+        {
+          "id": "page-actual-inner-upper",
+          "wrong": 272
+        },
+        {
+          "id": "page-actual-inner-lower",
+          "wrong": 272
+        }
+      ]
+    },
+    {
+      "model": "page-binding-for-all",
+      "dpi": 144,
+      "expectedWrong": 1632,
+      "visits": 24384,
+      "wrong": 1632,
+      "failures": [
+        {
+          "id": "A-first-actual-inner-upper",
+          "wrong": 272
+        },
+        {
+          "id": "A-first-actual-inner-lower",
+          "wrong": 272
+        },
+        {
+          "id": "B-actual-outer-upper",
+          "wrong": 272
+        },
+        {
+          "id": "B-actual-outer-lower",
+          "wrong": 272
+        },
+        {
+          "id": "A-again-actual-inner-upper",
+          "wrong": 272
+        },
+        {
+          "id": "A-again-actual-inner-lower",
+          "wrong": 272
+        }
+      ]
+    }
+  ],
+  "probeVisits": 91440,
+  "wrong": 0,
+  "historicalEvidenceSeparate": true
+}

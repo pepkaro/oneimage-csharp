@@ -1,0 +1,86 @@
+{
+  "scope": "Fresh case53 exact standalone regression on same available product build as JPEG49/50; historical baseline/candidate results not rerun",
+  "head": "6882e774ac702b3937c9749340c6bc9866c2dd8f",
+  "uniqueRows": 2,
+  "totalTestExecutions": 2,
+  "testInvocations": 1,
+  "exitCode": 0,
+  "assemblyFinish": {
+    "$type": "test-assembly-finished",
+    "AssemblyUniqueID": "e89121942a33a0faaa5765d2f4570869cb853c089949aa095ed80e9be7ee421d",
+    "ExecutionTime": 0.409,
+    "FinishTime": "2026-12-07T12:41:11.4541941+00:00",
+    "TestsFailed": 0,
+    "TestsNotRun": 0,
+    "TestsSkipped": 0,
+    "TestsTotal": 2
+  },
+  "rows": [
+    {
+      "$type": "test-passed",
+      "AssemblyUniqueID": "e89121942a33a0faaa5765d2f4570869cb853c089949aa095ed80e9be7ee421d",
+      "TestCollectionUniqueID": "15181a350c9a8e9affc3965bd0c7bc0ac5d64601966ccbeb641a04a2866a655b",
+      "TestClassUniqueID": "f6b1712338b2b77c6d944bf9c1d41bb5f0e1ef9f2f0ff26175981dd0db0c8a9f",
+      "TestMethodUniqueID": "8e05528c5c62c0bfcfef93b529e78411395168085bc57b5078d0d08e0d60ebf5",
+      "TestCaseUniqueID": "ea8914b27c639653d46018794038f14d894af41f2f277d45cbbe5b4aedccddeb",
+      "TestUniqueID": "15bca17dc6ee814f6d97d6501f195e13f0896567a52749cdb335dad560a42def",
+      "ExecutionTime": 0.226,
+      "FinishTime": "2026-12-07T12:41:11.3917750+00:00",
+      "Output": "LOADED OneImage 6e4477940a37751a8455e0a54304221b6d16fc796137c1d56b2e4591f8bd2118\nLOADED OneImage.Pdf b8f1717c316ff3292a99b2272022b2dfdeed6dc39deec0601f6457000a4d7a75\nLOADED OnePdf f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce\nLOADED OnePdf.Fonts 7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17\nSCORED 72 6096 NEGATIVE 408,408,408\n"
+    },
+    {
+      "$type": "test-passed",
+      "AssemblyUniqueID": "e89121942a33a0faaa5765d2f4570869cb853c089949aa095ed80e9be7ee421d",
+      "TestCollectionUniqueID": "15181a350c9a8e9affc3965bd0c7bc0ac5d64601966ccbeb641a04a2866a655b",
+      "TestClassUniqueID": "f6b1712338b2b77c6d944bf9c1d41bb5f0e1ef9f2f0ff26175981dd0db0c8a9f",
+      "TestMethodUniqueID": "8e05528c5c62c0bfcfef93b529e78411395168085bc57b5078d0d08e0d60ebf5",
+      "TestCaseUniqueID": "fbcdd542766276d59012644d15c62f7da30212503999d7faa4b8ef4a50c0bb31",
+      "TestUniqueID": "c8427ebe241932d6b3f7f892b3fb60646caa3b03560da4ded65625193b76fa74",
+      "ExecutionTime": 0.045,
+      "FinishTime": "2026-12-07T12:41:11.4417544+00:00",
+      "Output": "LOADED OneImage 6e4477940a37751a8455e0a54304221b6d16fc796137c1d56b2e4591f8bd2118\nLOADED OneImage.Pdf b8f1717c316ff3292a99b2272022b2dfdeed6dc39deec0601f6457000a4d7a75\nLOADED OnePdf f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce\nLOADED OnePdf.Fonts 7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17\nSCORED 144 24384 NEGATIVE 1632,1632,1632\n"
+    }
+  ],
+  "loadedRuntimePins": [
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OneImage",
+      "path": "/tmp/oneimage-case53-lx_0b9bu/product/OneImage.dll",
+      "sha256": "6e4477940a37751a8455e0a54304221b6d16fc796137c1d56b2e4591f8bd2118",
+      "version": "1.11.1+6882e774ac702b3937c9749340c6bc9866c2dd8f",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OneImage.Pdf",
+      "path": "/tmp/oneimage-case53-lx_0b9bu/product/OneImage.Pdf.dll",
+      "sha256": "b8f1717c316ff3292a99b2272022b2dfdeed6dc39deec0601f6457000a4d7a75",
+      "version": "1.11.1+6882e774ac702b3937c9749340c6bc9866c2dd8f",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OnePdf",
+      "path": "/tmp/oneimage-case53-lx_0b9bu/product/OnePdf.dll",
+      "sha256": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce",
+      "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OnePdf.Fonts",
+      "path": "/tmp/oneimage-case53-lx_0b9bu/product/OnePdf.Fonts.dll",
+      "sha256": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17",
+      "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "framework": ".NET 10.0.14"
+    }
+  ],
+  "historicalPinsAvailability": "Prior JPEG receipt records both historical baseline and candidate binaries unavailable; no new search or substitution",
+  "normalBuildRerun": false,
+  "normalCIQualified": false,
+  "focusedCompilePassed": true,
+  "testAssemblySha256": "9fd509bef99205bea9f29013222e4ebb7b8c49a557894526d8fa5924b8c0b2c2",
+  "newFixtures": 0,
+  "newCoverageCredit": 0,
+  "repositoryWrites": 0
+}
