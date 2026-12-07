@@ -1,0 +1,195 @@
+{
+  "case": "indirect-up",
+  "license": "MIT",
+  "source": "tests/OneImage.Pdf.Tests/IndirectFlateUpDecodeParmsSupplementTests.cs",
+  "originalAuthorship": "Original numeric samples, PDF construction and vector flat controls; no external image/font assets.",
+  "referenceSettings": {
+    "engines": {
+      "PDFium": "153.0.7999.0",
+      "pypdfium2": "5.13.0",
+      "MuPDF": "1.26.11",
+      "PyMuPDF": "1.26.6",
+      "PDFjs": "6.5.438",
+      "PDFjs_build": "0a4153349",
+      "Canvas": "1.1.1",
+      "Node": "24.22.3"
+    },
+    "settings": {
+      "page": 0,
+      "background": "white",
+      "annotations": "none",
+      "rotation": 0,
+      "page_box": "CropBox=MediaBox"
+    }
+  },
+  "selectedEngine": "pdfium",
+  "fullReferenceRecords": [
+    {
+      "id": "SUPP-FLATE-UP-INDIRECT-DECODEPARMS-20261207-01",
+      "engine": "pdfium",
+      "dpi": 72,
+      "page": 0,
+      "settings": {
+        "background": "white",
+        "annotations": "none",
+        "page_box": "CropBox falling back to MediaBox",
+        "physical_scale": "dpi/72 with declared page transform"
+      },
+      "input_sha256": "3be017757ce62f4fc866d65ffda9a0ae010aac39fdc7d96d3f6b73a21403b124",
+      "output": "references/SUPP-FLATE-UP-INDIRECT-DECODEPARMS-20261207-01-72-pdfium.png",
+      "sha256": "2cc883dc93a5cddf8ca149b68729518034a4acdab8926fe8a7a4640b0f32fc3d",
+      "metadata": {
+        "engine": "PDFium",
+        "version": "153.0.7999.0",
+        "binding": "5.13.0",
+        "width": 240,
+        "height": 96,
+        "rotation": "page-declared",
+        "pixels_per_canvas_unit": 1.0,
+        "authored_user_unit": 1
+      }
+    },
+    {
+      "id": "SUPP-FLATE-UP-INDIRECT-DECODEPARMS-20261207-01",
+      "engine": "mupdf",
+      "dpi": 72,
+      "page": 0,
+      "settings": {
+        "background": "white",
+        "annotations": "none",
+        "page_box": "CropBox falling back to MediaBox",
+        "physical_scale": "dpi/72 with declared page transform"
+      },
+      "input_sha256": "3be017757ce62f4fc866d65ffda9a0ae010aac39fdc7d96d3f6b73a21403b124",
+      "output": "references/SUPP-FLATE-UP-INDIRECT-DECODEPARMS-20261207-01-72-mupdf.png",
+      "sha256": "a24d03452ac7569304afb260c6493a92ad255d1109ce7dcca8541f6fc81886d2",
+      "metadata": {
+        "engine": "MuPDF",
+        "version": "1.26.11",
+        "binding": "1.26.6",
+        "width": 240,
+        "height": 96,
+        "rotation": "page-declared"
+      }
+    },
+    {
+      "id": "SUPP-FLATE-UP-INDIRECT-DECODEPARMS-20261207-01",
+      "engine": "pdfjs",
+      "dpi": 72,
+      "page": 0,
+      "settings": {
+        "background": "white",
+        "annotations": "none",
+        "page_box": "CropBox falling back to MediaBox",
+        "physical_scale": "dpi/72 with declared page transform"
+      },
+      "input_sha256": "3be017757ce62f4fc866d65ffda9a0ae010aac39fdc7d96d3f6b73a21403b124",
+      "output": "references/SUPP-FLATE-UP-INDIRECT-DECODEPARMS-20261207-01-72-pdfjs.png",
+      "sha256": "d9979e6aafda614e2faec8c35cd98bd56ec31baf1b35fa72ed3e674490393978",
+      "metadata": {
+        "engine": "PDF.js",
+        "version": "6.5.438",
+        "build": "0a4153349",
+        "canvas": "@napi-rs/canvas1.1.1",
+        "runtime": "v24.22.3",
+        "backend": "Node Canvas, not native browser",
+        "width": 240,
+        "height": 96,
+        "dpi": 72,
+        "page": 0,
+        "annotations": "none",
+        "background": "white",
+        "rotation": "page-declared",
+        "systemFonts": false,
+        "xfa": false,
+        "eval": false
+      }
+    },
+    {
+      "id": "SUPP-FLATE-UP-INDIRECT-DECODEPARMS-20261207-01",
+      "engine": "pdfium",
+      "dpi": 144,
+      "page": 0,
+      "settings": {
+        "background": "white",
+        "annotations": "none",
+        "page_box": "CropBox falling back to MediaBox",
+        "physical_scale": "dpi/72 with declared page transform"
+      },
+      "input_sha256": "3be017757ce62f4fc866d65ffda9a0ae010aac39fdc7d96d3f6b73a21403b124",
+      "output": "references/SUPP-FLATE-UP-INDIRECT-DECODEPARMS-20261207-01-144-pdfium.png",
+      "sha256": "c4c7718eca338c4e334f412788f3e988690d7a0a1edb9cd4295b716982438f8e",
+      "metadata": {
+        "engine": "PDFium",
+        "version": "153.0.7999.0",
+        "binding": "5.13.0",
+        "width": 480,
+        "height": 192,
+        "rotation": "page-declared",
+        "pixels_per_canvas_unit": 2.0,
+        "authored_user_unit": 1
+      }
+    },
+    {
+      "id": "SUPP-FLATE-UP-INDIRECT-DECODEPARMS-20261207-01",
+      "engine": "mupdf",
+      "dpi": 144,
+      "page": 0,
+      "settings": {
+        "background": "white",
+        "annotations": "none",
+        "page_box": "CropBox falling back to MediaBox",
+        "physical_scale": "dpi/72 with declared page transform"
+      },
+      "input_sha256": "3be017757ce62f4fc866d65ffda9a0ae010aac39fdc7d96d3f6b73a21403b124",
+      "output": "references/SUPP-FLATE-UP-INDIRECT-DECODEPARMS-20261207-01-144-mupdf.png",
+      "sha256": "5e08e65710761e69ae6ad75168602708fdb30779036de4af41db909987624ed0",
+      "metadata": {
+        "engine": "MuPDF",
+        "version": "1.26.11",
+        "binding": "1.26.6",
+        "width": 480,
+        "height": 192,
+        "rotation": "page-declared"
+      }
+    },
+    {
+      "id": "SUPP-FLATE-UP-INDIRECT-DECODEPARMS-20261207-01",
+      "engine": "pdfjs",
+      "dpi": 144,
+      "page": 0,
+      "settings": {
+        "background": "white",
+        "annotations": "none",
+        "page_box": "CropBox falling back to MediaBox",
+        "physical_scale": "dpi/72 with declared page transform"
+      },
+      "input_sha256": "3be017757ce62f4fc866d65ffda9a0ae010aac39fdc7d96d3f6b73a21403b124",
+      "output": "references/SUPP-FLATE-UP-INDIRECT-DECODEPARMS-20261207-01-144-pdfjs.png",
+      "sha256": "a17a2bee79c1a0c7406b50dcf60c5981dd6a4dcd196823e024df00406d072634",
+      "metadata": {
+        "engine": "PDF.js",
+        "version": "6.5.438",
+        "build": "0a4153349",
+        "canvas": "@napi-rs/canvas1.1.1",
+        "runtime": "v24.22.3",
+        "backend": "Node Canvas, not native browser",
+        "width": 480,
+        "height": 192,
+        "dpi": 144,
+        "page": 0,
+        "annotations": "none",
+        "background": "white",
+        "rotation": "page-declared",
+        "systemFonts": false,
+        "xfa": false,
+        "eval": false
+      }
+    }
+  ],
+  "acceptance": "Declared exact opaque black/white interior rectangles only; not whole-image byte equivalence.",
+  "productEvidence": "tests/testdata/pdf-original-v2/decoder-supplements-evidence-20261207/product-execution-summary.json",
+  "coverageCredit": "Supplemental; no historical, canonical, upstream or parity credit",
+  "referenceEvidence": "tests/testdata/pdf-original-v2/decoder-supplements-evidence-20261207/reference-evidence.json",
+  "validationTiming": "Measured before publication; pre-publication counters retained."
+}

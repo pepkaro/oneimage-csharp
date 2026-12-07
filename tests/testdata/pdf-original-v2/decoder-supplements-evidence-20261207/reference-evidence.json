@@ -1,0 +1,1082 @@
+{
+  "indirect-up": {
+    "manifest": {
+      "cases": [
+        {
+          "id": "SUPP-FLATE-UP-INDIRECT-DECODEPARMS-20261207-01",
+          "file": "inputs/original.pdf",
+          "sha256": "3be017757ce62f4fc866d65ffda9a0ae010aac39fdc7d96d3f6b73a21403b124",
+          "width": 240,
+          "height": 96,
+          "dpis": [
+            72,
+            144
+          ]
+        }
+      ],
+      "render_contract": {
+        "engines": {
+          "PDFium": "153.0.7999.0",
+          "pypdfium2": "5.13.0",
+          "MuPDF": "1.26.11",
+          "PyMuPDF": "1.26.6",
+          "PDFjs": "6.5.438",
+          "PDFjs_build": "0a4153349",
+          "Canvas": "1.1.1",
+          "Node": "24.22.3"
+        },
+        "settings": {
+          "page": 0,
+          "background": "white",
+          "annotations": "none",
+          "rotation": 0,
+          "page_box": "CropBox=MediaBox"
+        }
+      }
+    },
+    "renders": {
+      "render_count": 6,
+      "records": [
+        {
+          "id": "SUPP-FLATE-UP-INDIRECT-DECODEPARMS-20261207-01",
+          "engine": "pdfium",
+          "dpi": 72,
+          "page": 0,
+          "settings": {
+            "background": "white",
+            "annotations": "none",
+            "page_box": "CropBox falling back to MediaBox",
+            "physical_scale": "dpi/72 with declared page transform"
+          },
+          "input_sha256": "3be017757ce62f4fc866d65ffda9a0ae010aac39fdc7d96d3f6b73a21403b124",
+          "output": "references/SUPP-FLATE-UP-INDIRECT-DECODEPARMS-20261207-01-72-pdfium.png",
+          "sha256": "2cc883dc93a5cddf8ca149b68729518034a4acdab8926fe8a7a4640b0f32fc3d",
+          "metadata": {
+            "engine": "PDFium",
+            "version": "153.0.7999.0",
+            "binding": "5.13.0",
+            "width": 240,
+            "height": 96,
+            "rotation": "page-declared",
+            "pixels_per_canvas_unit": 1.0,
+            "authored_user_unit": 1
+          }
+        },
+        {
+          "id": "SUPP-FLATE-UP-INDIRECT-DECODEPARMS-20261207-01",
+          "engine": "mupdf",
+          "dpi": 72,
+          "page": 0,
+          "settings": {
+            "background": "white",
+            "annotations": "none",
+            "page_box": "CropBox falling back to MediaBox",
+            "physical_scale": "dpi/72 with declared page transform"
+          },
+          "input_sha256": "3be017757ce62f4fc866d65ffda9a0ae010aac39fdc7d96d3f6b73a21403b124",
+          "output": "references/SUPP-FLATE-UP-INDIRECT-DECODEPARMS-20261207-01-72-mupdf.png",
+          "sha256": "a24d03452ac7569304afb260c6493a92ad255d1109ce7dcca8541f6fc81886d2",
+          "metadata": {
+            "engine": "MuPDF",
+            "version": "1.26.11",
+            "binding": "1.26.6",
+            "width": 240,
+            "height": 96,
+            "rotation": "page-declared"
+          }
+        },
+        {
+          "id": "SUPP-FLATE-UP-INDIRECT-DECODEPARMS-20261207-01",
+          "engine": "pdfjs",
+          "dpi": 72,
+          "page": 0,
+          "settings": {
+            "background": "white",
+            "annotations": "none",
+            "page_box": "CropBox falling back to MediaBox",
+            "physical_scale": "dpi/72 with declared page transform"
+          },
+          "input_sha256": "3be017757ce62f4fc866d65ffda9a0ae010aac39fdc7d96d3f6b73a21403b124",
+          "output": "references/SUPP-FLATE-UP-INDIRECT-DECODEPARMS-20261207-01-72-pdfjs.png",
+          "sha256": "d9979e6aafda614e2faec8c35cd98bd56ec31baf1b35fa72ed3e674490393978",
+          "metadata": {
+            "engine": "PDF.js",
+            "version": "6.5.438",
+            "build": "0a4153349",
+            "canvas": "@napi-rs/canvas1.1.1",
+            "runtime": "v24.22.3",
+            "backend": "Node Canvas, not native browser",
+            "width": 240,
+            "height": 96,
+            "dpi": 72,
+            "page": 0,
+            "annotations": "none",
+            "background": "white",
+            "rotation": "page-declared",
+            "systemFonts": false,
+            "xfa": false,
+            "eval": false
+          }
+        },
+        {
+          "id": "SUPP-FLATE-UP-INDIRECT-DECODEPARMS-20261207-01",
+          "engine": "pdfium",
+          "dpi": 144,
+          "page": 0,
+          "settings": {
+            "background": "white",
+            "annotations": "none",
+            "page_box": "CropBox falling back to MediaBox",
+            "physical_scale": "dpi/72 with declared page transform"
+          },
+          "input_sha256": "3be017757ce62f4fc866d65ffda9a0ae010aac39fdc7d96d3f6b73a21403b124",
+          "output": "references/SUPP-FLATE-UP-INDIRECT-DECODEPARMS-20261207-01-144-pdfium.png",
+          "sha256": "c4c7718eca338c4e334f412788f3e988690d7a0a1edb9cd4295b716982438f8e",
+          "metadata": {
+            "engine": "PDFium",
+            "version": "153.0.7999.0",
+            "binding": "5.13.0",
+            "width": 480,
+            "height": 192,
+            "rotation": "page-declared",
+            "pixels_per_canvas_unit": 2.0,
+            "authored_user_unit": 1
+          }
+        },
+        {
+          "id": "SUPP-FLATE-UP-INDIRECT-DECODEPARMS-20261207-01",
+          "engine": "mupdf",
+          "dpi": 144,
+          "page": 0,
+          "settings": {
+            "background": "white",
+            "annotations": "none",
+            "page_box": "CropBox falling back to MediaBox",
+            "physical_scale": "dpi/72 with declared page transform"
+          },
+          "input_sha256": "3be017757ce62f4fc866d65ffda9a0ae010aac39fdc7d96d3f6b73a21403b124",
+          "output": "references/SUPP-FLATE-UP-INDIRECT-DECODEPARMS-20261207-01-144-mupdf.png",
+          "sha256": "5e08e65710761e69ae6ad75168602708fdb30779036de4af41db909987624ed0",
+          "metadata": {
+            "engine": "MuPDF",
+            "version": "1.26.11",
+            "binding": "1.26.6",
+            "width": 480,
+            "height": 192,
+            "rotation": "page-declared"
+          }
+        },
+        {
+          "id": "SUPP-FLATE-UP-INDIRECT-DECODEPARMS-20261207-01",
+          "engine": "pdfjs",
+          "dpi": 144,
+          "page": 0,
+          "settings": {
+            "background": "white",
+            "annotations": "none",
+            "page_box": "CropBox falling back to MediaBox",
+            "physical_scale": "dpi/72 with declared page transform"
+          },
+          "input_sha256": "3be017757ce62f4fc866d65ffda9a0ae010aac39fdc7d96d3f6b73a21403b124",
+          "output": "references/SUPP-FLATE-UP-INDIRECT-DECODEPARMS-20261207-01-144-pdfjs.png",
+          "sha256": "a17a2bee79c1a0c7406b50dcf60c5981dd6a4dcd196823e024df00406d072634",
+          "metadata": {
+            "engine": "PDF.js",
+            "version": "6.5.438",
+            "build": "0a4153349",
+            "canvas": "@napi-rs/canvas1.1.1",
+            "runtime": "v24.22.3",
+            "backend": "Node Canvas, not native browser",
+            "width": 480,
+            "height": 192,
+            "dpi": 144,
+            "page": 0,
+            "annotations": "none",
+            "background": "white",
+            "rotation": "page-declared",
+            "systemFonts": false,
+            "xfa": false,
+            "eval": false
+          }
+        }
+      ]
+    },
+    "verification": {
+      "id": "SUPP-FLATE-UP-INDIRECT-DECODEPARMS-20261207-01",
+      "scope": "Fresh new supplemental original; not recovered case47 or historical novelty credit",
+      "referenceCaptures": 6,
+      "rows": [
+        {
+          "dpi": 72,
+          "engine": "pdfium",
+          "image": "references/SUPP-FLATE-UP-INDIRECT-DECODEPARMS-20261207-01-72-pdfium.png",
+          "sha256": "2cc883dc93a5cddf8ca149b68729518034a4acdab8926fe8a7a4640b0f32fc3d",
+          "rgb_sha256": "d60b1e66c6921518ddeeeebb7b5c0a67bbc419f3cac93ae229708b85a5410afc",
+          "visits": 5620,
+          "wrong": 0,
+          "failures": []
+        },
+        {
+          "dpi": 72,
+          "engine": "mupdf",
+          "image": "references/SUPP-FLATE-UP-INDIRECT-DECODEPARMS-20261207-01-72-mupdf.png",
+          "sha256": "a24d03452ac7569304afb260c6493a92ad255d1109ce7dcca8541f6fc81886d2",
+          "rgb_sha256": "d60b1e66c6921518ddeeeebb7b5c0a67bbc419f3cac93ae229708b85a5410afc",
+          "visits": 5620,
+          "wrong": 0,
+          "failures": []
+        },
+        {
+          "dpi": 72,
+          "engine": "pdfjs",
+          "image": "references/SUPP-FLATE-UP-INDIRECT-DECODEPARMS-20261207-01-72-pdfjs.png",
+          "sha256": "d9979e6aafda614e2faec8c35cd98bd56ec31baf1b35fa72ed3e674490393978",
+          "rgb_sha256": "d60b1e66c6921518ddeeeebb7b5c0a67bbc419f3cac93ae229708b85a5410afc",
+          "visits": 5620,
+          "wrong": 0,
+          "failures": []
+        },
+        {
+          "dpi": 144,
+          "engine": "pdfium",
+          "image": "references/SUPP-FLATE-UP-INDIRECT-DECODEPARMS-20261207-01-144-pdfium.png",
+          "sha256": "c4c7718eca338c4e334f412788f3e988690d7a0a1edb9cd4295b716982438f8e",
+          "rgb_sha256": "5c9d61c14da529896ceeadfde04ae457c17c728cb92aec2b7ad6534d62575897",
+          "visits": 22480,
+          "wrong": 0,
+          "failures": []
+        },
+        {
+          "dpi": 144,
+          "engine": "mupdf",
+          "image": "references/SUPP-FLATE-UP-INDIRECT-DECODEPARMS-20261207-01-144-mupdf.png",
+          "sha256": "5e08e65710761e69ae6ad75168602708fdb30779036de4af41db909987624ed0",
+          "rgb_sha256": "5c9d61c14da529896ceeadfde04ae457c17c728cb92aec2b7ad6534d62575897",
+          "visits": 22480,
+          "wrong": 0,
+          "failures": []
+        },
+        {
+          "dpi": 144,
+          "engine": "pdfjs",
+          "image": "references/SUPP-FLATE-UP-INDIRECT-DECODEPARMS-20261207-01-144-pdfjs.png",
+          "sha256": "a17a2bee79c1a0c7406b50dcf60c5981dd6a4dcd196823e024df00406d072634",
+          "rgb_sha256": "5c9d61c14da529896ceeadfde04ae457c17c728cb92aec2b7ad6534d62575897",
+          "visits": 22480,
+          "wrong": 0,
+          "failures": []
+        }
+      ],
+      "controlChecks": [
+        {
+          "dpi": 72,
+          "model": "flat",
+          "expectedWrong": 0,
+          "visits": 5620,
+          "wrong": 0,
+          "failures": []
+        },
+        {
+          "dpi": 72,
+          "model": "ignore-indirect-parameters",
+          "expectedWrong": 396,
+          "visits": 5620,
+          "wrong": 396,
+          "failures": [
+            {
+              "id": "indirect/r0c0",
+              "wrong": 36
+            },
+            {
+              "id": "indirect/r0c1",
+              "wrong": 36
+            },
+            {
+              "id": "indirect/r0c3",
+              "wrong": 36
+            },
+            {
+              "id": "indirect/r0c4",
+              "wrong": 36
+            },
+            {
+              "id": "indirect/r1c1",
+              "wrong": 36
+            },
+            {
+              "id": "indirect/r1c3",
+              "wrong": 36
+            },
+            {
+              "id": "indirect/r2c0",
+              "wrong": 36
+            },
+            {
+              "id": "indirect/r2c1",
+              "wrong": 36
+            },
+            {
+              "id": "indirect/r2c2",
+              "wrong": 36
+            },
+            {
+              "id": "indirect/r2c3",
+              "wrong": 36
+            },
+            {
+              "id": "indirect/r2c4",
+              "wrong": 36
+            }
+          ]
+        },
+        {
+          "dpi": 72,
+          "model": "omit-indirect-image",
+          "expectedWrong": 252,
+          "visits": 5620,
+          "wrong": 252,
+          "failures": [
+            {
+              "id": "indirect/r0c0",
+              "wrong": 36
+            },
+            {
+              "id": "indirect/r0c3",
+              "wrong": 36
+            },
+            {
+              "id": "indirect/r1c1",
+              "wrong": 36
+            },
+            {
+              "id": "indirect/r1c4",
+              "wrong": 36
+            },
+            {
+              "id": "indirect/r2c0",
+              "wrong": 36
+            },
+            {
+              "id": "indirect/r2c1",
+              "wrong": 36
+            },
+            {
+              "id": "indirect/r2c3",
+              "wrong": 36
+            }
+          ]
+        },
+        {
+          "dpi": 144,
+          "model": "flat",
+          "expectedWrong": 0,
+          "visits": 22480,
+          "wrong": 0,
+          "failures": []
+        },
+        {
+          "dpi": 144,
+          "model": "ignore-indirect-parameters",
+          "expectedWrong": 1584,
+          "visits": 22480,
+          "wrong": 1584,
+          "failures": [
+            {
+              "id": "indirect/r0c0",
+              "wrong": 144
+            },
+            {
+              "id": "indirect/r0c1",
+              "wrong": 144
+            },
+            {
+              "id": "indirect/r0c3",
+              "wrong": 144
+            },
+            {
+              "id": "indirect/r0c4",
+              "wrong": 144
+            },
+            {
+              "id": "indirect/r1c1",
+              "wrong": 144
+            },
+            {
+              "id": "indirect/r1c3",
+              "wrong": 144
+            },
+            {
+              "id": "indirect/r2c0",
+              "wrong": 144
+            },
+            {
+              "id": "indirect/r2c1",
+              "wrong": 144
+            },
+            {
+              "id": "indirect/r2c2",
+              "wrong": 144
+            },
+            {
+              "id": "indirect/r2c3",
+              "wrong": 144
+            },
+            {
+              "id": "indirect/r2c4",
+              "wrong": 144
+            }
+          ]
+        },
+        {
+          "dpi": 144,
+          "model": "omit-indirect-image",
+          "expectedWrong": 1008,
+          "visits": 22480,
+          "wrong": 1008,
+          "failures": [
+            {
+              "id": "indirect/r0c0",
+              "wrong": 144
+            },
+            {
+              "id": "indirect/r0c3",
+              "wrong": 144
+            },
+            {
+              "id": "indirect/r1c1",
+              "wrong": 144
+            },
+            {
+              "id": "indirect/r1c4",
+              "wrong": 144
+            },
+            {
+              "id": "indirect/r2c0",
+              "wrong": 144
+            },
+            {
+              "id": "indirect/r2c1",
+              "wrong": 144
+            },
+            {
+              "id": "indirect/r2c3",
+              "wrong": 144
+            }
+          ]
+        }
+      ],
+      "probeVisits": 84300,
+      "wrong": 0,
+      "historicalCase47Credit": 0,
+      "canonicalOrUpstreamCredit": 0
+    },
+    "runtime": {
+      "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+      "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+      "node": "v24.22.3",
+      "PDFJS_ROOT": "/tmp/oneimage-form-reference-wunjdqp6/node/node_modules/pdfjs-dist",
+      "versions": {
+        "PDFium": "153.0.7999.0",
+        "pypdfium2": "5.13.0",
+        "MuPDF": "1.26.11",
+        "PyMuPDF": "1.26.6",
+        "PDFjs": "6.5.438",
+        "PDFjs_build": "0a4153349",
+        "Canvas": "1.1.1",
+        "Node": "24.22.3"
+      },
+      "runtimeArtifacts": [
+        {
+          "path": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/pypdfium2_raw/libpdfium.so",
+          "bytes": 7669256,
+          "sha256": "224f8ece41f7e35891f11c10073b7b7062d7a18e9ef870586162a85c46130f7d"
+        },
+        {
+          "path": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/pymupdf/libmupdf.so.26.11",
+          "bytes": 34263192,
+          "sha256": "2802c2bfedc5b2f4381d93dc2367c9987fa307fabc45c7a041d819c950cc5791"
+        },
+        {
+          "path": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/pymupdf/libmupdfcpp.so.26.11",
+          "bytes": 2842312,
+          "sha256": "1d81a51e193fa549e30ca7fdfba3402ad44bf17c5a7f9966e3298de995168789"
+        },
+        {
+          "path": "/tmp/oneimage-form-reference-wunjdqp6/node/node_modules/pdfjs-dist/legacy/build/pdf.mjs",
+          "bytes": 1098939,
+          "sha256": "2792b7c390ad6d5f4245d326b70deebbc990fa4bcac691412f6df886abb9e867"
+        },
+        {
+          "path": "/tmp/oneimage-form-reference-wunjdqp6/node/node_modules/pdfjs-dist/legacy/build/pdf.worker.mjs",
+          "bytes": 2436164,
+          "sha256": "8336aabf764cb08c818555a2fd2545e4fed10837146de927564875c93b3c4f83"
+        },
+        {
+          "path": "/tmp/oneimage-form-reference-wunjdqp6/node/node_modules/@napi-rs/canvas/index.js",
+          "bytes": 29245,
+          "sha256": "e5eb3b4212c48956f7e5657497753bd9de8100b1b5dd085a201fb09aac6c5e89"
+        },
+        {
+          "path": "/tmp/oneimage-form-reference-wunjdqp6/node/node_modules/@napi-rs/canvas-linux-x64-gnu/skia.linux-x64-gnu.node",
+          "bytes": 35666112,
+          "sha256": "ef8a8b0c32ad747561d52d1a5961601ed8587b62eff30f4790afe749fc47d625"
+        },
+        {
+          "path": "/tmp/oneimage-form-reference-wunjdqp6/node/package-lock.json",
+          "bytes": 8649,
+          "sha256": "8e73c71c477a7912a684f00d9271309d49d90dab41b5cf6ea192ebca7083288a"
+        },
+        {
+          "path": "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+          "bytes": 126951512,
+          "sha256": "acbe4b8d9153b841ed0697cbfc4f93e767386620edb745ab9358306c0a6f31aa"
+        }
+      ]
+    },
+    "loadedNative": [
+      {
+        "path": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/pymupdf/libmupdf.so.26.11",
+        "sha256": "2802c2bfedc5b2f4381d93dc2367c9987fa307fabc45c7a041d819c950cc5791"
+      },
+      {
+        "path": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/pymupdf/libmupdfcpp.so.26.11",
+        "sha256": "1d81a51e193fa549e30ca7fdfba3402ad44bf17c5a7f9966e3298de995168789"
+      },
+      {
+        "path": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/pypdfium2_raw/libpdfium.so",
+        "sha256": "224f8ece41f7e35891f11c10073b7b7062d7a18e9ef870586162a85c46130f7d"
+      }
+    ]
+  },
+  "bpc-grouping": {
+    "manifest": {
+      "cases": [
+        {
+          "id": "SUPP-PNG-SUB-PREDICTOR-BPC-GROUPING-20261207-02",
+          "file": "inputs/original.pdf",
+          "sha256": "2fc7c0455d397dfe8d95f59f481bdd7b89e1864051fc27f11afdd62a74e67c56",
+          "width": 240,
+          "height": 96,
+          "dpis": [
+            72,
+            144
+          ]
+        }
+      ],
+      "render_contract": {
+        "engines": {
+          "PDFium": "153.0.7999.0",
+          "pypdfium2": "5.13.0",
+          "MuPDF": "1.26.11",
+          "PyMuPDF": "1.26.6",
+          "PDFjs": "6.5.438",
+          "PDFjs_build": "0a4153349",
+          "Canvas": "1.1.1",
+          "Node": "24.22.3"
+        },
+        "settings": {
+          "page": 0,
+          "background": "white",
+          "annotations": "none",
+          "rotation": 0,
+          "page_box": "CropBox=MediaBox"
+        }
+      }
+    },
+    "renders": {
+      "render_count": 6,
+      "records": [
+        {
+          "id": "SUPP-PNG-SUB-PREDICTOR-BPC-GROUPING-20261207-02",
+          "engine": "pdfium",
+          "dpi": 72,
+          "page": 0,
+          "settings": {
+            "background": "white",
+            "annotations": "none",
+            "page_box": "CropBox falling back to MediaBox",
+            "physical_scale": "dpi/72 with declared page transform"
+          },
+          "input_sha256": "2fc7c0455d397dfe8d95f59f481bdd7b89e1864051fc27f11afdd62a74e67c56",
+          "output": "references/SUPP-PNG-SUB-PREDICTOR-BPC-GROUPING-20261207-02-72-pdfium.png",
+          "sha256": "40655a5fe6341066ebbee0f5b5977b5165ea7fe14115bc59232cef5386777ebd",
+          "metadata": {
+            "engine": "PDFium",
+            "version": "153.0.7999.0",
+            "binding": "5.13.0",
+            "width": 240,
+            "height": 96,
+            "rotation": "page-declared",
+            "pixels_per_canvas_unit": 1.0,
+            "authored_user_unit": 1
+          }
+        },
+        {
+          "id": "SUPP-PNG-SUB-PREDICTOR-BPC-GROUPING-20261207-02",
+          "engine": "mupdf",
+          "dpi": 72,
+          "page": 0,
+          "settings": {
+            "background": "white",
+            "annotations": "none",
+            "page_box": "CropBox falling back to MediaBox",
+            "physical_scale": "dpi/72 with declared page transform"
+          },
+          "input_sha256": "2fc7c0455d397dfe8d95f59f481bdd7b89e1864051fc27f11afdd62a74e67c56",
+          "output": "references/SUPP-PNG-SUB-PREDICTOR-BPC-GROUPING-20261207-02-72-mupdf.png",
+          "sha256": "4c6c9b5ca82d71b86e736175f25e47f183221b765305caed118eb2d23390f4e1",
+          "metadata": {
+            "engine": "MuPDF",
+            "version": "1.26.11",
+            "binding": "1.26.6",
+            "width": 240,
+            "height": 96,
+            "rotation": "page-declared"
+          }
+        },
+        {
+          "id": "SUPP-PNG-SUB-PREDICTOR-BPC-GROUPING-20261207-02",
+          "engine": "pdfjs",
+          "dpi": 72,
+          "page": 0,
+          "settings": {
+            "background": "white",
+            "annotations": "none",
+            "page_box": "CropBox falling back to MediaBox",
+            "physical_scale": "dpi/72 with declared page transform"
+          },
+          "input_sha256": "2fc7c0455d397dfe8d95f59f481bdd7b89e1864051fc27f11afdd62a74e67c56",
+          "output": "references/SUPP-PNG-SUB-PREDICTOR-BPC-GROUPING-20261207-02-72-pdfjs.png",
+          "sha256": "9de6e06237108611b864f588b9212e6f261fd987427fda4375524a639bac9b48",
+          "metadata": {
+            "engine": "PDF.js",
+            "version": "6.5.438",
+            "build": "0a4153349",
+            "canvas": "@napi-rs/canvas1.1.1",
+            "runtime": "v24.22.3",
+            "backend": "Node Canvas, not native browser",
+            "width": 240,
+            "height": 96,
+            "dpi": 72,
+            "page": 0,
+            "annotations": "none",
+            "background": "white",
+            "rotation": "page-declared",
+            "systemFonts": false,
+            "xfa": false,
+            "eval": false
+          }
+        },
+        {
+          "id": "SUPP-PNG-SUB-PREDICTOR-BPC-GROUPING-20261207-02",
+          "engine": "pdfium",
+          "dpi": 144,
+          "page": 0,
+          "settings": {
+            "background": "white",
+            "annotations": "none",
+            "page_box": "CropBox falling back to MediaBox",
+            "physical_scale": "dpi/72 with declared page transform"
+          },
+          "input_sha256": "2fc7c0455d397dfe8d95f59f481bdd7b89e1864051fc27f11afdd62a74e67c56",
+          "output": "references/SUPP-PNG-SUB-PREDICTOR-BPC-GROUPING-20261207-02-144-pdfium.png",
+          "sha256": "87b0a4cd940bf2f05eb40758c695ccc0e298270568accb41e4575125411019cd",
+          "metadata": {
+            "engine": "PDFium",
+            "version": "153.0.7999.0",
+            "binding": "5.13.0",
+            "width": 480,
+            "height": 192,
+            "rotation": "page-declared",
+            "pixels_per_canvas_unit": 2.0,
+            "authored_user_unit": 1
+          }
+        },
+        {
+          "id": "SUPP-PNG-SUB-PREDICTOR-BPC-GROUPING-20261207-02",
+          "engine": "mupdf",
+          "dpi": 144,
+          "page": 0,
+          "settings": {
+            "background": "white",
+            "annotations": "none",
+            "page_box": "CropBox falling back to MediaBox",
+            "physical_scale": "dpi/72 with declared page transform"
+          },
+          "input_sha256": "2fc7c0455d397dfe8d95f59f481bdd7b89e1864051fc27f11afdd62a74e67c56",
+          "output": "references/SUPP-PNG-SUB-PREDICTOR-BPC-GROUPING-20261207-02-144-mupdf.png",
+          "sha256": "8308add8802a4de6901219a108011006cdd1444989080f3bfd74717ab885a558",
+          "metadata": {
+            "engine": "MuPDF",
+            "version": "1.26.11",
+            "binding": "1.26.6",
+            "width": 480,
+            "height": 192,
+            "rotation": "page-declared"
+          }
+        },
+        {
+          "id": "SUPP-PNG-SUB-PREDICTOR-BPC-GROUPING-20261207-02",
+          "engine": "pdfjs",
+          "dpi": 144,
+          "page": 0,
+          "settings": {
+            "background": "white",
+            "annotations": "none",
+            "page_box": "CropBox falling back to MediaBox",
+            "physical_scale": "dpi/72 with declared page transform"
+          },
+          "input_sha256": "2fc7c0455d397dfe8d95f59f481bdd7b89e1864051fc27f11afdd62a74e67c56",
+          "output": "references/SUPP-PNG-SUB-PREDICTOR-BPC-GROUPING-20261207-02-144-pdfjs.png",
+          "sha256": "10b59be4d75d36d1a48ca8ccaa25bca7b755db6452cff07cfb246c8351d2aaa0",
+          "metadata": {
+            "engine": "PDF.js",
+            "version": "6.5.438",
+            "build": "0a4153349",
+            "canvas": "@napi-rs/canvas1.1.1",
+            "runtime": "v24.22.3",
+            "backend": "Node Canvas, not native browser",
+            "width": 480,
+            "height": 192,
+            "dpi": 144,
+            "page": 0,
+            "annotations": "none",
+            "background": "white",
+            "rotation": "page-declared",
+            "systemFonts": false,
+            "xfa": false,
+            "eval": false
+          }
+        }
+      ]
+    },
+    "verification": {
+      "id": "SUPP-PNG-SUB-PREDICTOR-BPC-GROUPING-20261207-02",
+      "scope": "Supplemental original; no historical/canonical/upstream credit",
+      "referenceCaptures": 6,
+      "rows": [
+        {
+          "dpi": 72,
+          "engine": "pdfium",
+          "image": "references/SUPP-PNG-SUB-PREDICTOR-BPC-GROUPING-20261207-02-72-pdfium.png",
+          "sha256": "40655a5fe6341066ebbee0f5b5977b5165ea7fe14115bc59232cef5386777ebd",
+          "rgb_sha256": "948431ba32a615e60bc41bfd3f63a6e3e772b8adacb684cd008b68d5f369e51c",
+          "visits": 6308,
+          "wrong": 0,
+          "failures": []
+        },
+        {
+          "dpi": 72,
+          "engine": "mupdf",
+          "image": "references/SUPP-PNG-SUB-PREDICTOR-BPC-GROUPING-20261207-02-72-mupdf.png",
+          "sha256": "4c6c9b5ca82d71b86e736175f25e47f183221b765305caed118eb2d23390f4e1",
+          "rgb_sha256": "948431ba32a615e60bc41bfd3f63a6e3e772b8adacb684cd008b68d5f369e51c",
+          "visits": 6308,
+          "wrong": 0,
+          "failures": []
+        },
+        {
+          "dpi": 72,
+          "engine": "pdfjs",
+          "image": "references/SUPP-PNG-SUB-PREDICTOR-BPC-GROUPING-20261207-02-72-pdfjs.png",
+          "sha256": "9de6e06237108611b864f588b9212e6f261fd987427fda4375524a639bac9b48",
+          "rgb_sha256": "948431ba32a615e60bc41bfd3f63a6e3e772b8adacb684cd008b68d5f369e51c",
+          "visits": 6308,
+          "wrong": 0,
+          "failures": []
+        },
+        {
+          "dpi": 144,
+          "engine": "pdfium",
+          "image": "references/SUPP-PNG-SUB-PREDICTOR-BPC-GROUPING-20261207-02-144-pdfium.png",
+          "sha256": "87b0a4cd940bf2f05eb40758c695ccc0e298270568accb41e4575125411019cd",
+          "rgb_sha256": "284936b9d941bfa369e1c77efe7c114e42096f6dd55fa40ca57eb605c8f0ab5c",
+          "visits": 25232,
+          "wrong": 0,
+          "failures": []
+        },
+        {
+          "dpi": 144,
+          "engine": "mupdf",
+          "image": "references/SUPP-PNG-SUB-PREDICTOR-BPC-GROUPING-20261207-02-144-mupdf.png",
+          "sha256": "8308add8802a4de6901219a108011006cdd1444989080f3bfd74717ab885a558",
+          "rgb_sha256": "284936b9d941bfa369e1c77efe7c114e42096f6dd55fa40ca57eb605c8f0ab5c",
+          "visits": 25232,
+          "wrong": 0,
+          "failures": []
+        },
+        {
+          "dpi": 144,
+          "engine": "pdfjs",
+          "image": "references/SUPP-PNG-SUB-PREDICTOR-BPC-GROUPING-20261207-02-144-pdfjs.png",
+          "sha256": "10b59be4d75d36d1a48ca8ccaa25bca7b755db6452cff07cfb246c8351d2aaa0",
+          "rgb_sha256": "284936b9d941bfa369e1c77efe7c114e42096f6dd55fa40ca57eb605c8f0ab5c",
+          "visits": 25232,
+          "wrong": 0,
+          "failures": []
+        }
+      ],
+      "controlChecks": [
+        {
+          "dpi": 72,
+          "model": "flat",
+          "expectedWrong": 0,
+          "visits": 6308,
+          "wrong": 0,
+          "failures": []
+        },
+        {
+          "dpi": 72,
+          "model": "wrong-byte-grouping",
+          "expectedWrong": 252,
+          "visits": 6308,
+          "wrong": 252,
+          "failures": [
+            {
+              "id": "predictor16/r0c2",
+              "wrong": 36
+            },
+            {
+              "id": "predictor16/r0c5",
+              "wrong": 36
+            },
+            {
+              "id": "predictor16/r1c1",
+              "wrong": 36
+            },
+            {
+              "id": "predictor16/r1c4",
+              "wrong": 36
+            },
+            {
+              "id": "predictor16/r1c5",
+              "wrong": 36
+            },
+            {
+              "id": "predictor16/r2c3",
+              "wrong": 36
+            },
+            {
+              "id": "predictor16/r2c4",
+              "wrong": 36
+            }
+          ]
+        },
+        {
+          "dpi": 72,
+          "model": "omit-image",
+          "expectedWrong": 324,
+          "visits": 6308,
+          "wrong": 324,
+          "failures": [
+            {
+              "id": "predictor16/r0c0",
+              "wrong": 36
+            },
+            {
+              "id": "predictor16/r0c2",
+              "wrong": 36
+            },
+            {
+              "id": "predictor16/r0c3",
+              "wrong": 36
+            },
+            {
+              "id": "predictor16/r1c1",
+              "wrong": 36
+            },
+            {
+              "id": "predictor16/r1c2",
+              "wrong": 36
+            },
+            {
+              "id": "predictor16/r1c5",
+              "wrong": 36
+            },
+            {
+              "id": "predictor16/r2c0",
+              "wrong": 36
+            },
+            {
+              "id": "predictor16/r2c1",
+              "wrong": 36
+            },
+            {
+              "id": "predictor16/r2c4",
+              "wrong": 36
+            }
+          ]
+        },
+        {
+          "dpi": 144,
+          "model": "flat",
+          "expectedWrong": 0,
+          "visits": 25232,
+          "wrong": 0,
+          "failures": []
+        },
+        {
+          "dpi": 144,
+          "model": "wrong-byte-grouping",
+          "expectedWrong": 1008,
+          "visits": 25232,
+          "wrong": 1008,
+          "failures": [
+            {
+              "id": "predictor16/r0c2",
+              "wrong": 144
+            },
+            {
+              "id": "predictor16/r0c5",
+              "wrong": 144
+            },
+            {
+              "id": "predictor16/r1c1",
+              "wrong": 144
+            },
+            {
+              "id": "predictor16/r1c4",
+              "wrong": 144
+            },
+            {
+              "id": "predictor16/r1c5",
+              "wrong": 144
+            },
+            {
+              "id": "predictor16/r2c3",
+              "wrong": 144
+            },
+            {
+              "id": "predictor16/r2c4",
+              "wrong": 144
+            }
+          ]
+        },
+        {
+          "dpi": 144,
+          "model": "omit-image",
+          "expectedWrong": 1296,
+          "visits": 25232,
+          "wrong": 1296,
+          "failures": [
+            {
+              "id": "predictor16/r0c0",
+              "wrong": 144
+            },
+            {
+              "id": "predictor16/r0c2",
+              "wrong": 144
+            },
+            {
+              "id": "predictor16/r0c3",
+              "wrong": 144
+            },
+            {
+              "id": "predictor16/r1c1",
+              "wrong": 144
+            },
+            {
+              "id": "predictor16/r1c2",
+              "wrong": 144
+            },
+            {
+              "id": "predictor16/r1c5",
+              "wrong": 144
+            },
+            {
+              "id": "predictor16/r2c0",
+              "wrong": 144
+            },
+            {
+              "id": "predictor16/r2c1",
+              "wrong": 144
+            },
+            {
+              "id": "predictor16/r2c4",
+              "wrong": 144
+            }
+          ]
+        }
+      ],
+      "probeVisits": 94620,
+      "wrong": 0
+    },
+    "runtime": {
+      "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+      "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+      "node": "v24.22.3",
+      "PDFJS_ROOT": "/tmp/oneimage-form-reference-wunjdqp6/node/node_modules/pdfjs-dist",
+      "versions": {
+        "PDFium": "153.0.7999.0",
+        "pypdfium2": "5.13.0",
+        "MuPDF": "1.26.11",
+        "PyMuPDF": "1.26.6",
+        "PDFjs": "6.5.438",
+        "PDFjs_build": "0a4153349",
+        "Canvas": "1.1.1",
+        "Node": "24.22.3"
+      },
+      "runtimeArtifacts": [
+        {
+          "path": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/pypdfium2_raw/libpdfium.so",
+          "bytes": 7669256,
+          "sha256": "224f8ece41f7e35891f11c10073b7b7062d7a18e9ef870586162a85c46130f7d"
+        },
+        {
+          "path": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/pymupdf/libmupdf.so.26.11",
+          "bytes": 34263192,
+          "sha256": "2802c2bfedc5b2f4381d93dc2367c9987fa307fabc45c7a041d819c950cc5791"
+        },
+        {
+          "path": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/pymupdf/libmupdfcpp.so.26.11",
+          "bytes": 2842312,
+          "sha256": "1d81a51e193fa549e30ca7fdfba3402ad44bf17c5a7f9966e3298de995168789"
+        },
+        {
+          "path": "/tmp/oneimage-form-reference-wunjdqp6/node/node_modules/pdfjs-dist/legacy/build/pdf.mjs",
+          "bytes": 1098939,
+          "sha256": "2792b7c390ad6d5f4245d326b70deebbc990fa4bcac691412f6df886abb9e867"
+        },
+        {
+          "path": "/tmp/oneimage-form-reference-wunjdqp6/node/node_modules/pdfjs-dist/legacy/build/pdf.worker.mjs",
+          "bytes": 2436164,
+          "sha256": "8336aabf764cb08c818555a2fd2545e4fed10837146de927564875c93b3c4f83"
+        },
+        {
+          "path": "/tmp/oneimage-form-reference-wunjdqp6/node/node_modules/@napi-rs/canvas/index.js",
+          "bytes": 29245,
+          "sha256": "e5eb3b4212c48956f7e5657497753bd9de8100b1b5dd085a201fb09aac6c5e89"
+        },
+        {
+          "path": "/tmp/oneimage-form-reference-wunjdqp6/node/node_modules/@napi-rs/canvas-linux-x64-gnu/skia.linux-x64-gnu.node",
+          "bytes": 35666112,
+          "sha256": "ef8a8b0c32ad747561d52d1a5961601ed8587b62eff30f4790afe749fc47d625"
+        },
+        {
+          "path": "/tmp/oneimage-form-reference-wunjdqp6/node/package-lock.json",
+          "bytes": 8649,
+          "sha256": "8e73c71c477a7912a684f00d9271309d49d90dab41b5cf6ea192ebca7083288a"
+        },
+        {
+          "path": "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+          "bytes": 126951512,
+          "sha256": "acbe4b8d9153b841ed0697cbfc4f93e767386620edb745ab9358306c0a6f31aa"
+        }
+      ]
+    },
+    "loadedNative": [
+      {
+        "path": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/pymupdf/libmupdf.so.26.11",
+        "sha256": "2802c2bfedc5b2f4381d93dc2367c9987fa307fabc45c7a041d819c950cc5791"
+      },
+      {
+        "path": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/pymupdf/libmupdfcpp.so.26.11",
+        "sha256": "1d81a51e193fa549e30ca7fdfba3402ad44bf17c5a7f9966e3298de995168789"
+      },
+      {
+        "path": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/pypdfium2_raw/libpdfium.so",
+        "sha256": "224f8ece41f7e35891f11c10073b7b7062d7a18e9ef870586162a85c46130f7d"
+      }
+    ]
+  }
+}
