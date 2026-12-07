@@ -1,0 +1,154 @@
+{
+  "id": "ISO-INDEXED-LOOKUP-STREAMS-01",
+  "stage": "Frozen new original before first reference capture",
+  "license": "MIT",
+  "iso": "ISO 32000-1:2008 8.6.6.3; 7.4.4",
+  "canonicalPlannedPath": "tests/testdata/pdf-original-v2/08-Graphics/08.06-Color-spaces/08.06.06.03-Indexed/lookup-streams",
+  "pdfFile": "original.pdf",
+  "pdfBytes": 1786,
+  "pdfSha256": "38c69d02bab2f1f30c0783bc4d1a5207ceda728969af757382daa045504ffd53",
+  "oracleFile": "oracle.json",
+  "oracleSha256": "5a8d2452f15328f65760a77d872842f4a10c746ce7d447e8ccb1d8772c7ceff7",
+  "sourceFile": "IndexedLookupStreamTests.cs",
+  "sourceSha256": "f77963f5a93fb6303297dda5585fe359a1f31ca172d80ca4a7aab61e47512024",
+  "authorFile": "author.py",
+  "authorSha256": "ba8602f3925227e8221a83f8a5e5c957f1d398f79961cebb68f780ff30c341e9",
+  "dpis": [
+    72,
+    144
+  ],
+  "sizes": {
+    "72": [
+      400,
+      96
+    ],
+    "144": [
+      800,
+      192
+    ]
+  },
+  "referenceVersions": {
+    "pdfium": "153.0.7999.0",
+    "pypdfium2": "5.13.0",
+    "pdfjs": "6.5.438",
+    "pdfjsBuild": "0a4153349",
+    "canvas": "1.1.1",
+    "node": "24.22.3",
+    "mupdf": "1.26.11",
+    "pymupdf": "1.26.6"
+  },
+  "settings": {
+    "page": 0,
+    "pageBox": "CropBox",
+    "annotations": "view",
+    "intent": "display",
+    "generateAppearances": false,
+    "background": [
+      255,
+      255,
+      255,
+      255
+    ],
+    "scale": "dpi/72",
+    "rotation": 0
+  },
+  "productPins": {
+    "main": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+    "OneImage": "27da9db1ace8d5bdfd7467e4117d8b7e29755178f7e66c85e144a2218a1115a5",
+    "OneImagePdf": "861cffeeee8bdf0e41840a54127db63fd644d563adbfda1a7efcb8ac06204d63",
+    "bundledOnePdf": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce"
+  },
+  "sourceAudit": {
+    "iso": "ISO 32000-1:2008 8.6.6.3 lookup byte string or stream, with 7.4.4 stream filtering",
+    "source": "https://hellowac.github.io/pdf-std-zh-cn/iso32000/c8/s6/",
+    "inspected": [
+      {
+        "pin": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+        "path": "tests/OneImage.Pdf.Tests/SpecTruth/ImageTests.cs",
+        "gitBlob": "376ebb255fbeb59940587774adf36e9031b7791b",
+        "scope": "IndexedImage uses a direct hex palette; Gray/RGB depths and packed bit order are already covered and not re-credited."
+      },
+      {
+        "pin": "e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd",
+        "path": "tools/pdf-original-corpus-v2/images/generate.py",
+        "gitBlob": "0a8770744cc94eeb489ece96cfd6b75d02390371",
+        "scope": "Indexed2 lookup padding and Indexed4 reversed Decode use direct hex-string palettes; not lookup stream decoding."
+      },
+      {
+        "pin": "e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd",
+        "path": "tools/pdf-original-corpus-v2/resources/generator.py",
+        "gitBlob": "7ee7d6a5c2c4f49be5491fc3096256bf6971f615",
+        "scope": "No Indexed palette stream assertion in these exact resource generators."
+      },
+      {
+        "pin": "e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd",
+        "path": "tools/pdf-original-corpus-v2/resources2/generator.py",
+        "gitBlob": "632ab82ab7b0af7bd31a7281588e39d231f95dec",
+        "scope": "No Indexed palette stream assertion in these exact resource generators."
+      },
+      {
+        "pin": "e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd",
+        "path": "tools/pdf-original-corpus-v2/resources3/generator.py",
+        "gitBlob": "7396a38feec527bede88ac102ec156946c33e7af",
+        "scope": "No Indexed palette stream assertion in these exact resource generators."
+      }
+    ],
+    "heldIndexedCases": "Earlier out-of-range index/clamp comparisons remain separate and unchanged; all indices in this case are 0..3, no rounding/clamping obligation.",
+    "noveltyScope": "Exact inspected-source distinction only; no inaccessible-history absence or upstream suite equivalence claim."
+  },
+  "noveltyScope": "Lookup stream identity/filtering in exact inspected sources; no new credit for bit packing, Decode, clamp or historical unknowns.",
+  "analyticExecution": {
+    "runtime": "Original Python generator and literal cell/negative palette models",
+    "models": {
+      "72": {
+        "literal": {
+          "visits": 3440,
+          "wrong": 0
+        },
+        "omit-raw-stream": {
+          "visits": 3440,
+          "wrong": 256
+        },
+        "omit-flate-stream": {
+          "visits": 3440,
+          "wrong": 256
+        },
+        "reverse-stream-palettes": {
+          "visits": 3440,
+          "wrong": 1024
+        },
+        "use-encoded-Flate-bytes": {
+          "visits": 3440,
+          "wrong": 512
+        }
+      },
+      "144": {
+        "literal": {
+          "visits": 13760,
+          "wrong": 0
+        },
+        "omit-raw-stream": {
+          "visits": 13760,
+          "wrong": 1024
+        },
+        "omit-flate-stream": {
+          "visits": 13760,
+          "wrong": 1024
+        },
+        "reverse-stream-palettes": {
+          "visits": 13760,
+          "wrong": 4096
+        },
+        "use-encoded-Flate-bytes": {
+          "visits": 13760,
+          "wrong": 2048
+        }
+      }
+    }
+  },
+  "referenceCaptures": 0,
+  "productRowsExecuted": 0,
+  "expectedPngs": 0,
+  "githubWritesThisBatch": 0,
+  "blocker": null
+}

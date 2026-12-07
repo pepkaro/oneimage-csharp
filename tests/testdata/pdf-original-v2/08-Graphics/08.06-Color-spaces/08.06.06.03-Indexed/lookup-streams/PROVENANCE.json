@@ -1,0 +1,61 @@
+{
+  "id": "ISO-INDEXED-LOOKUP-STREAMS-01",
+  "license": "MIT; see repository LICENSE-original-line-and-palette.txt",
+  "independentlyAuthored": true,
+  "originalPdf": {
+    "file": "original.pdf",
+    "bytes": 1786,
+    "sha256": "38c69d02bab2f1f30c0783bc4d1a5207ceda728969af757382daa045504ffd53"
+  },
+  "oracle": {
+    "file": "oracle.json",
+    "sha256": "5a8d2452f15328f65760a77d872842f4a10c746ce7d447e8ccb1d8772c7ceff7"
+  },
+  "testSource": "tests/OneImage.Pdf.Tests/IndexedLookupStreamTests.cs",
+  "testSourceSha256": "f77963f5a93fb6303297dda5585fe359a1f31ca172d80ca4a7aab61e47512024",
+  "selectedExpectedImages": [
+    {
+      "dpi": 72,
+      "file": "expected-72.png",
+      "engine": "pdfium",
+      "sha256": "246451e6593419bfeb932273179ea1298f9dd1b5f9e08857713641a6bb033851"
+    },
+    {
+      "dpi": 144,
+      "file": "expected-144.png",
+      "engine": "pdfium",
+      "sha256": "d4b1fa7888f667565906454e5d792d1825d162ea3b0a4f8b32a5ed4dc93c739a"
+    }
+  ],
+  "referenceCaptures": 6,
+  "referenceAcceptance": "Exact declared opaque interiors, not whole-PNG equality",
+  "settings": {
+    "page": 0,
+    "pageBox": "CropBox",
+    "annotations": "view",
+    "intent": "display",
+    "generateAppearances": false,
+    "background": [
+      255,
+      255,
+      255,
+      255
+    ],
+    "scale": "dpi/72",
+    "rotation": 0
+  },
+  "referenceVersions": {
+    "pdfium": "153.0.7999.0",
+    "pypdfium2": "5.13.0",
+    "pdfjs": "6.5.438",
+    "pdfjsBuild": "0a4153349",
+    "canvas": "1.1.1",
+    "node": "24.22.3",
+    "mupdf": "1.26.11",
+    "pymupdf": "1.26.6"
+  },
+  "runtimeReceipt": "tools/pdf-original-line-and-palette/reference-runtime-pins.json",
+  "measuredReceipt": "tools/pdf-original-line-and-palette/palette/qualification-receipt.json",
+  "scope": "Indexed lookup stream/string resource identity; no new credit for covered bit packing or prior reference-held clamp behavior.",
+  "normalProjectCI": "Not run; focused path only; existing full-project hold unchanged."
+}

@@ -1,0 +1,61 @@
+{
+  "id": "ISO-ANNOT-LINE-AP-PRECEDENCE-01",
+  "license": "MIT; see repository LICENSE-original-line-and-palette.txt",
+  "independentlyAuthored": true,
+  "originalPdf": {
+    "file": "original.pdf",
+    "bytes": 1401,
+    "sha256": "d3c5b78013c281f60737db2611b518621bfa88a646340ad2687175c4f072a5e9"
+  },
+  "oracle": {
+    "file": "oracle.json",
+    "sha256": "219426716d40a0998ddd734d45f2bfd22c468e32be2122552d1b9df31ca7b9d6"
+  },
+  "testSource": "tests/OneImage.Pdf.Tests/AnnotationLineAppearancePrecedenceTests.cs",
+  "testSourceSha256": "a97a4c5e3c8cf91e94f61fa446154a860362bc69834baf447e2a863c747ece88",
+  "selectedExpectedImages": [
+    {
+      "dpi": 72,
+      "file": "expected-72.png",
+      "engine": "pdfium",
+      "sha256": "c0926c702f9cef9b316d148e94e684f87b1b2a29575b40946c8565cf4afed99d"
+    },
+    {
+      "dpi": 144,
+      "file": "expected-144.png",
+      "engine": "pdfium",
+      "sha256": "5f0f999ae5fd91ede0f364405aeeedb01c0f384ff5e938bdbe518820f38a7b79"
+    }
+  ],
+  "referenceCaptures": 6,
+  "referenceAcceptance": "Exact declared opaque interiors, not whole-PNG equality",
+  "settings": {
+    "page": 0,
+    "pageBox": "CropBox",
+    "annotations": "view",
+    "intent": "display",
+    "generateAppearances": false,
+    "background": [
+      255,
+      255,
+      255,
+      255
+    ],
+    "scale": "dpi/72",
+    "rotation": 0
+  },
+  "referenceVersions": {
+    "pdfium": "153.0.7999.0",
+    "pypdfium2": "5.13.0",
+    "pdfjs": "6.5.438",
+    "pdfjsBuild": "0a4153349",
+    "canvas": "1.1.1",
+    "node": "24.22.3",
+    "mupdf": "1.26.11",
+    "pymupdf": "1.26.6"
+  },
+  "runtimeReceipt": "tools/pdf-original-line-and-palette/reference-runtime-pins.json",
+  "measuredReceipt": "tools/pdf-original-line-and-palette/line/qualification-receipt.json",
+  "scope": "Original ordinary MIT Line AP over L/BS; no upstream parity; no current OnePDF-fork semantic extraction result",
+  "normalProjectCI": "Not run; existing separate full project build hold remains."
+}

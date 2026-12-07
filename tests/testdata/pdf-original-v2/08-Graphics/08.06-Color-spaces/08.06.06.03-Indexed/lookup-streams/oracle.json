@@ -1,0 +1,856 @@
+{
+  "id": "ISO-INDEXED-LOOKUP-STREAMS-01",
+  "license": "MIT",
+  "pageWidth": 400,
+  "pageHeight": 96,
+  "clauses": [
+    "ISO 32000-1:2008 8.6.6.3 Indexed lookup stream or string",
+    "7.4.4 FlateDecode"
+  ],
+  "regions": [
+    {
+      "id": "string/r0c0",
+      "rect": [
+        20,
+        52,
+        8,
+        8
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "index": 0,
+      "cell": "string"
+    },
+    {
+      "id": "string/r0c1",
+      "rect": [
+        36,
+        52,
+        8,
+        8
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "index": 1,
+      "cell": "string"
+    },
+    {
+      "id": "string/r0c2",
+      "rect": [
+        52,
+        52,
+        8,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "index": 2,
+      "cell": "string"
+    },
+    {
+      "id": "string/r0c3",
+      "rect": [
+        68,
+        52,
+        8,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "index": 3,
+      "cell": "string"
+    },
+    {
+      "id": "string/r1c0",
+      "rect": [
+        20,
+        36,
+        8,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "index": 3,
+      "cell": "string"
+    },
+    {
+      "id": "string/r1c1",
+      "rect": [
+        36,
+        36,
+        8,
+        8
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "index": 0,
+      "cell": "string"
+    },
+    {
+      "id": "string/r1c2",
+      "rect": [
+        52,
+        36,
+        8,
+        8
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "index": 1,
+      "cell": "string"
+    },
+    {
+      "id": "string/r1c3",
+      "rect": [
+        68,
+        36,
+        8,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "index": 2,
+      "cell": "string"
+    },
+    {
+      "id": "string/left",
+      "rect": [
+        8,
+        40,
+        4,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "cell": "paper"
+    },
+    {
+      "id": "string/right",
+      "rect": [
+        84,
+        40,
+        4,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "cell": "paper"
+    },
+    {
+      "id": "string/below",
+      "rect": [
+        32,
+        24,
+        32,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "cell": "paper"
+    },
+    {
+      "id": "string/above",
+      "rect": [
+        32,
+        68,
+        32,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "cell": "paper"
+    },
+    {
+      "id": "raw-stream/r0c0",
+      "rect": [
+        116,
+        52,
+        8,
+        8
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "index": 0,
+      "cell": "raw-stream"
+    },
+    {
+      "id": "raw-stream/r0c1",
+      "rect": [
+        132,
+        52,
+        8,
+        8
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "index": 1,
+      "cell": "raw-stream"
+    },
+    {
+      "id": "raw-stream/r0c2",
+      "rect": [
+        148,
+        52,
+        8,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "index": 2,
+      "cell": "raw-stream"
+    },
+    {
+      "id": "raw-stream/r0c3",
+      "rect": [
+        164,
+        52,
+        8,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "index": 3,
+      "cell": "raw-stream"
+    },
+    {
+      "id": "raw-stream/r1c0",
+      "rect": [
+        116,
+        36,
+        8,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "index": 3,
+      "cell": "raw-stream"
+    },
+    {
+      "id": "raw-stream/r1c1",
+      "rect": [
+        132,
+        36,
+        8,
+        8
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "index": 0,
+      "cell": "raw-stream"
+    },
+    {
+      "id": "raw-stream/r1c2",
+      "rect": [
+        148,
+        36,
+        8,
+        8
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "index": 1,
+      "cell": "raw-stream"
+    },
+    {
+      "id": "raw-stream/r1c3",
+      "rect": [
+        164,
+        36,
+        8,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "index": 2,
+      "cell": "raw-stream"
+    },
+    {
+      "id": "raw-stream/left",
+      "rect": [
+        104,
+        40,
+        4,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "cell": "paper"
+    },
+    {
+      "id": "raw-stream/right",
+      "rect": [
+        180,
+        40,
+        4,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "cell": "paper"
+    },
+    {
+      "id": "raw-stream/below",
+      "rect": [
+        128,
+        24,
+        32,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "cell": "paper"
+    },
+    {
+      "id": "raw-stream/above",
+      "rect": [
+        128,
+        68,
+        32,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "cell": "paper"
+    },
+    {
+      "id": "flate-stream/r0c0",
+      "rect": [
+        212,
+        52,
+        8,
+        8
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "index": 0,
+      "cell": "flate-stream"
+    },
+    {
+      "id": "flate-stream/r0c1",
+      "rect": [
+        228,
+        52,
+        8,
+        8
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "index": 1,
+      "cell": "flate-stream"
+    },
+    {
+      "id": "flate-stream/r0c2",
+      "rect": [
+        244,
+        52,
+        8,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "index": 2,
+      "cell": "flate-stream"
+    },
+    {
+      "id": "flate-stream/r0c3",
+      "rect": [
+        260,
+        52,
+        8,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "index": 3,
+      "cell": "flate-stream"
+    },
+    {
+      "id": "flate-stream/r1c0",
+      "rect": [
+        212,
+        36,
+        8,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "index": 3,
+      "cell": "flate-stream"
+    },
+    {
+      "id": "flate-stream/r1c1",
+      "rect": [
+        228,
+        36,
+        8,
+        8
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "index": 0,
+      "cell": "flate-stream"
+    },
+    {
+      "id": "flate-stream/r1c2",
+      "rect": [
+        244,
+        36,
+        8,
+        8
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "index": 1,
+      "cell": "flate-stream"
+    },
+    {
+      "id": "flate-stream/r1c3",
+      "rect": [
+        260,
+        36,
+        8,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "index": 2,
+      "cell": "flate-stream"
+    },
+    {
+      "id": "flate-stream/left",
+      "rect": [
+        200,
+        40,
+        4,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "cell": "paper"
+    },
+    {
+      "id": "flate-stream/right",
+      "rect": [
+        276,
+        40,
+        4,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "cell": "paper"
+    },
+    {
+      "id": "flate-stream/below",
+      "rect": [
+        224,
+        24,
+        32,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "cell": "paper"
+    },
+    {
+      "id": "flate-stream/above",
+      "rect": [
+        224,
+        68,
+        32,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "cell": "paper"
+    },
+    {
+      "id": "flat/r0c0",
+      "rect": [
+        308,
+        52,
+        8,
+        8
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "index": 0,
+      "cell": "flat"
+    },
+    {
+      "id": "flat/r0c1",
+      "rect": [
+        324,
+        52,
+        8,
+        8
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "index": 1,
+      "cell": "flat"
+    },
+    {
+      "id": "flat/r0c2",
+      "rect": [
+        340,
+        52,
+        8,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "index": 2,
+      "cell": "flat"
+    },
+    {
+      "id": "flat/r0c3",
+      "rect": [
+        356,
+        52,
+        8,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "index": 3,
+      "cell": "flat"
+    },
+    {
+      "id": "flat/r1c0",
+      "rect": [
+        308,
+        36,
+        8,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "index": 3,
+      "cell": "flat"
+    },
+    {
+      "id": "flat/r1c1",
+      "rect": [
+        324,
+        36,
+        8,
+        8
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "index": 0,
+      "cell": "flat"
+    },
+    {
+      "id": "flat/r1c2",
+      "rect": [
+        340,
+        36,
+        8,
+        8
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "index": 1,
+      "cell": "flat"
+    },
+    {
+      "id": "flat/r1c3",
+      "rect": [
+        356,
+        36,
+        8,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "index": 2,
+      "cell": "flat"
+    },
+    {
+      "id": "flat/left",
+      "rect": [
+        296,
+        40,
+        4,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "cell": "paper"
+    },
+    {
+      "id": "flat/right",
+      "rect": [
+        372,
+        40,
+        4,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "cell": "paper"
+    },
+    {
+      "id": "flat/below",
+      "rect": [
+        320,
+        24,
+        32,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "cell": "paper"
+    },
+    {
+      "id": "flat/above",
+      "rect": [
+        320,
+        68,
+        32,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "cell": "paper"
+    },
+    {
+      "id": "marker",
+      "rect": [
+        388,
+        8,
+        4,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "cell": "marker"
+    },
+    {
+      "id": "paper",
+      "rect": [
+        376,
+        80,
+        12,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "cell": "paper"
+    }
+  ],
+  "modelChecks": {
+    "72": {
+      "literal": {
+        "visits": 3440,
+        "wrong": 0
+      },
+      "omit-raw-stream": {
+        "visits": 3440,
+        "wrong": 256
+      },
+      "omit-flate-stream": {
+        "visits": 3440,
+        "wrong": 256
+      },
+      "reverse-stream-palettes": {
+        "visits": 3440,
+        "wrong": 1024
+      },
+      "use-encoded-Flate-bytes": {
+        "visits": 3440,
+        "wrong": 512
+      }
+    },
+    "144": {
+      "literal": {
+        "visits": 13760,
+        "wrong": 0
+      },
+      "omit-raw-stream": {
+        "visits": 13760,
+        "wrong": 1024
+      },
+      "omit-flate-stream": {
+        "visits": 13760,
+        "wrong": 1024
+      },
+      "reverse-stream-palettes": {
+        "visits": 13760,
+        "wrong": 4096
+      },
+      "use-encoded-Flate-bytes": {
+        "visits": 13760,
+        "wrong": 2048
+      }
+    }
+  },
+  "indices": [
+    [
+      0,
+      1,
+      2,
+      3
+    ],
+    [
+      3,
+      0,
+      1,
+      2
+    ]
+  ],
+  "paletteHex": "0000ffff",
+  "decodedPaletteBytes": 4
+}
