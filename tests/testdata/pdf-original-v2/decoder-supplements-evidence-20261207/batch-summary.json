@@ -1,0 +1,62 @@
+{
+  "batch": "DECODER-SUPPLEMENT-20261207",
+  "cases": [
+    {
+      "case": "indirect-up",
+      "source": "IndirectFlateUpDecodeParmsSupplementTests.cs",
+      "sourceSha256": "5b825813b5c2ad79017dfffb53b36bb0df8c8d27241a92f24d4583ca862f2760",
+      "pdfSha256": "3be017757ce62f4fc866d65ffda9a0ae010aac39fdc7d96d3f6b73a21403b124",
+      "oracleSha256": "006293f15b7c170541a92492ba6eccad66d0121f22ec95044ca658e02dfba343",
+      "referenceViews": 6,
+      "referenceProbeVisits": 84300,
+      "referenceWrong": 0,
+      "testRows": 2,
+      "status": "Reference-qualified and final combined focused product pass",
+      "reviewFolder": "tests/testdata/pdf-original-v2/07-Syntax/07.04-Filters/07.04.04-LZWDecode-and-FlateDecode-filters/07.04.04.03-LZWDecode-and-FlateDecode-parameters/indirect-png-up-decodeparms"
+    },
+    {
+      "case": "bpc-grouping",
+      "source": "PngSubPredictorBpcGroupingSupplementTests.cs",
+      "sourceSha256": "5612865b6a5636e7342461d8d631d974a19f2634d563bcfd47dd8f5fbd677409",
+      "pdfSha256": "2fc7c0455d397dfe8d95f59f481bdd7b89e1864051fc27f11afdd62a74e67c56",
+      "oracleSha256": "c42427364f276cc6fa8df29ee2fe14c805c1a997963a5f3e7b5990ee99eaf60a",
+      "referenceViews": 6,
+      "referenceProbeVisits": 94620,
+      "referenceWrong": 0,
+      "testRows": 2,
+      "status": "Reference-qualified and final combined focused product pass",
+      "reviewFolder": "tests/testdata/pdf-original-v2/07-Syntax/07.04-Filters/07.04.04-LZWDecode-and-FlateDecode-filters/07.04.04.03-LZWDecode-and-FlateDecode-parameters/png-sub-predictor-bpc-grouping"
+    }
+  ],
+  "fixtures": 2,
+  "referenceViews": 12,
+  "newReferenceViewsThisTurn": 6,
+  "referenceProbeVisits": 178920,
+  "referenceWrong": 0,
+  "uniqueTestRows": 4,
+  "finalTestExecutions": 4,
+  "finalPassed": 4,
+  "allBatchAttempts": {
+    "uniqueRows": 4,
+    "testInvocations": 2,
+    "totalTestExecutions": 8,
+    "passedExecutions": 6,
+    "failedDraftControlExecutions": 2,
+    "finalRunPassed": 4,
+    "newFixtureProductRenderReachedOnAttempt1": false
+  },
+  "finalProductProbeVisits": 59640,
+  "productHead": "6882e774ac702b3937c9749340c6bc9866c2dd8f",
+  "testAssemblySha256": "5ffa8eb6577d50ea6c12476e597ac62015925fe367ce680b4ff7199484d9c9d0",
+  "analyzers": 5,
+  "normalCI": "Not run or qualified; focused compiler/analyzer run only",
+  "historicalBaselineCandidate": "Exact historical binaries unavailable; no new search or substituted result",
+  "holds": {
+    "referenceHolds": [],
+    "historical47and48": "Unchanged, not searched or reopened"
+  },
+  "canonicalLocalPublishedCounts": "Unchanged; supplemental verification only",
+  "repositoryWrites": 0,
+  "draftsOpened": 0,
+  "nextReviewAction": "One coherent test-only draft after explicit publication instruction and current base/collision check"
+}
