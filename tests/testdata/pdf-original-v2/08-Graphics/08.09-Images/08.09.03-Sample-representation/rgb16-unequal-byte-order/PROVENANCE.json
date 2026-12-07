@@ -1,0 +1,58 @@
+{
+  "id": "ISO-RGB16-UNEQUAL-BYTE-ORDER-01",
+  "license": "MIT",
+  "origin": "Wholly original authored numeric image data and vector geometry; no external or borrowed inputs.",
+  "governingEdition": "ISO 32000-1:2008",
+  "clauses": [
+    "8.9.3",
+    "8.9.5.1",
+    "8.9.5.2"
+  ],
+  "originalPdfSha256": "91f715c00f84102c5341ac63a76f9f8734d5004c2f67ad77f144d43aac293ade",
+  "oracleSha256": "05a6935960110c76385741238f3ad57d638050ca6d3e38cd9db31510f3a1416b",
+  "expected": {
+    "72": {
+      "engine": "PDFium153.0.7999.0",
+      "pngSha256": "fb2ff26c106378811382ee95f278783f4fb2e8910221934bafa2e36a29d66c63",
+      "dimensions": [
+        320,
+        128
+      ]
+    },
+    "144": {
+      "engine": "PDFium153.0.7999.0",
+      "pngSha256": "091b85508956d93cbe79722e125b8157f840a6518c0db15380a2365929881a8a",
+      "dimensions": [
+        640,
+        256
+      ]
+    }
+  },
+  "referenceAgreement": "All three engines pass frozen literal RGB/opaque-alpha interiors; outside probe regions unscored.",
+  "test": {
+    "path": "tests/OneImage.Pdf.Tests/ImageSampleRepresentationInteriorTests.cs",
+    "sha256": "89d148d217eb9912b61f2e56b6dc349eef28dbe2fd03cad540611eae1558f0e8",
+    "method": "ImageSamplesRespectByteAndComponentOrder",
+    "isSixteen": true,
+    "dpis": [
+      72,
+      144
+    ]
+  },
+  "settings": {
+    "page": 0,
+    "pageBox": "CropBox",
+    "rotation": 0,
+    "annotations": "none",
+    "background": [
+      255,
+      255,
+      255,
+      255
+    ],
+    "physicalScale": "dpi/72",
+    "interpolate": false
+  },
+  "receipt": "tools/pdf-original-image-sample-layout/qualification-receipt.json",
+  "scope": "Original ISO-only assertion; no exact upstream mapping or parity claim; no increase of frozen canonical baseline count."
+}

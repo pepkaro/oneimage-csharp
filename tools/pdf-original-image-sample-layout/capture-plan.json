@@ -1,0 +1,79 @@
+{
+  "stage": "Both original cases qualified; final test source has only a status-comment update.",
+  "license": "MIT",
+  "width": 320,
+  "height": 128,
+  "dpis": [
+    72,
+    144
+  ],
+  "settings": {
+    "page": 0,
+    "pageBox": "CropBox",
+    "rotation": 0,
+    "annotations": "none",
+    "background": [
+      255,
+      255,
+      255,
+      255
+    ],
+    "physicalScale": "dpi/72",
+    "interpolate": false
+  },
+  "engineVersions": {
+    "pdfium": "153.0.7999.0",
+    "pdfjs": "6.5.438",
+    "mupdf": "1.26.11"
+  },
+  "pdfjsBuild": "0a4153349",
+  "canvas": "1.1.1",
+  "node": "24.22.3",
+  "cases": [
+    {
+      "id": "ISO-RGB16-UNEQUAL-BYTE-ORDER-01",
+      "pdfFile": "../../tests/testdata/pdf-original-v2/08-Graphics/08.09-Images/08.09.03-Sample-representation/rgb16-unequal-byte-order/original.pdf",
+      "pdfBytes": 1787,
+      "pdfSha256": "91f715c00f84102c5341ac63a76f9f8734d5004c2f67ad77f144d43aac293ade",
+      "oracleFile": "../../tests/testdata/pdf-original-v2/08-Graphics/08.09-Images/08.09.03-Sample-representation/rgb16-unequal-byte-order/oracle.json",
+      "oracleSha256": "05a6935960110c76385741238f3ad57d638050ca6d3e38cd9db31510f3a1416b",
+      "bpc": 16,
+      "imageWidth": 4,
+      "sourceBytesHex": "FF0000FF00FF00FFFF0000FF00FF00FFFF00FF00FF0000FF00FFFF00FF00FF0000FFFF0000FF00FF00FFFF00FF00FF00"
+    },
+    {
+      "id": "ISO-RGB1-INTERLEAVED-SAMPLES-01",
+      "pdfFile": "../../tests/testdata/pdf-original-v2/08-Graphics/08.09-Images/08.09.03-Sample-representation/rgb1-interleaved/original.pdf",
+      "pdfBytes": 1519,
+      "pdfSha256": "064388faa4549ef4522f1bdba065dd622d325a7b6715f2573fbbfaf28932f5df",
+      "oracleFile": "../../tests/testdata/pdf-original-v2/08-Graphics/08.09-Images/08.09.03-Sample-representation/rgb1-interleaved/oracle.json",
+      "oracleSha256": "50c7cef6477bf9918a3a978658c776240b7d1718ea13923073a5c84e70da5272",
+      "bpc": 1,
+      "imageWidth": 3,
+      "sourceBytesHex": "8C80D500"
+    }
+  ],
+  "requirement": "All12 fresh captures must pass frozen literal interiors before either fixture is graded on OneImage; preserve disagreement without changing oracle.",
+  "productPin": {
+    "source": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+    "OneImage": "27da9db1ace8d5bdfd7467e4117d8b7e29755178f7e66c85e144a2218a1115a5",
+    "OneImagePdf": "861cffeeee8bdf0e41840a54127db63fd644d563adbfda1a7efcb8ac06204d63",
+    "bundledOnePdfVersion": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+    "OnePdf": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce",
+    "OnePdfFonts": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17",
+    "availability": "Not checked/restored in this offline turn. Missing exact pin is a hold, not permission to silently substitute."
+  },
+  "normalCI": "separate; no build blocker retry",
+  "expectedReferencePNGs": 12,
+  "expectedProductRows": 4,
+  "testSource": "../../tests/OneImage.Pdf.Tests/ImageSampleRepresentationInteriorTests.cs",
+  "testSha256": "89d148d217eb9912b61f2e56b6dc349eef28dbe2fd03cad540611eae1558f0e8",
+  "testCompileStatus": "Unexecuted",
+  "counts": {
+    "referencesAcquired": 12,
+    "distinctProductRows": 4,
+    "totalProductExecutions": 8,
+    "passingFixtures": 2,
+    "upstreamEquivalenceCredit": 0
+  }
+}
