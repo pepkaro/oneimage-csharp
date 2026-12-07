@@ -1,0 +1,51 @@
+{
+  "id": "ISO-INDEXED-BYTE-LOOKUP-01",
+  "scope": "Bounded exact-source audit of available pinned assertions; no claim about unavailable historical sources or full-suite equivalence.",
+  "sources": [
+    {
+      "path": "tests/OneImage.Pdf.Tests/SpecTruth/ImageTests.cs",
+      "pin": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "blob": "376ebb255fbeb59940587774adf36e9031b7791b",
+      "finding": "IndexedImage tests default/reversed Decode using FF0000... RGB palette, not a binary lookup beginning FE FF."
+    },
+    {
+      "path": "tests/OneImage.Pdf.Tests/IndexedLookupStreamTests.cs",
+      "pin": "43d744983271ced27f0ee50e3236d5fb98741d3a",
+      "blob": "2d2eec980a2e6b01bac8058ad9bbae9625ead671",
+      "finding": "Raw/filtered lookup streams compare to the literal DeviceGray palette 0000FFFF. No FE FF prefix and no byte-string versus text-string distinction."
+    },
+    {
+      "path": "tools/pdf-original-line-and-palette/palette/author.py",
+      "pin": "43d744983271ced27f0ee50e3236d5fb98741d3a",
+      "blob": "b814576b2bcb846f6cecbe3f19554368f5fcd13a",
+      "finding": "Exactly four DeviceGray palette bytes 00 00 FF FF; does not exercise raw FE FF prefix."
+    },
+    {
+      "path": "tests/OnePdf.Tests/Images/ImageSemanticsTests.cs",
+      "pin": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+      "blob": "761807bc6ca218d04cdd2c73837d57ae6890572b",
+      "finding": "Ordinary Indexed sample expansion checks FF000000FF00 and 0080FF palettes. They do not start FE FF. Nonconforming/stress tests excluded from audit targets and no assets retrieved."
+    },
+    {
+      "path": "src/OnePdf/ColorSpaces/ColorSpaceResolver.cs",
+      "pin": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+      "blob": "9b71e9e8d9f116403ccb21ac39b16787b52f9278",
+      "finding": "Indexed obtains PdfString.Bytes, separately from stream decoding. This supports a legitimate raw byte-string route; no defect is inferred."
+    }
+  ],
+  "standard": {
+    "url": "https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf",
+    "sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+    "clauses": [
+      "7.9.2.4",
+      "8.6.6.3"
+    ],
+    "pdf_pages": [
+      95,
+      164
+    ],
+    "contract": "Indexed lookup is a byte string of m*(hival+1) unsigned bytes, with components in consecutive order. Byte strings may contain any 8-bit value. UTF-16 BOM interpretation belongs to text strings, not this binary palette."
+  },
+  "candidate": "Four valid DeviceRGB entries beginning FE FF 00; ordinary indexed image with indices in 0..3, exact 12-byte lookup, raw RGB image and independently painted flat controls. No font, text object, compressed decoder, malformed palette, or repair behavior.",
+  "novelty": "The FE FF prefix remains two ordinary component bytes, not a text marker. This narrow visible assertion is distinct from the audited Decode/clamp and lookup stream variants. No upstream mapping claimed."
+}
