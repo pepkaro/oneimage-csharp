@@ -1,0 +1,134 @@
+{
+  "lane": "baseline",
+  "gate": "crop",
+  "sourceHead": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+  "executionOnly": true,
+  "normalProjectBuildPassed": false,
+  "normalAnalyzerGatePassed": false,
+  "uniqueRows": 9,
+  "totalTestExecutions": 9,
+  "passed": 9,
+  "failed": 0,
+  "skipped": 0,
+  "exitCode": 0,
+  "loadedRuntimePins": [
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OneImage",
+      "path": "/tmp/oneimage-resume-20261207/baseline-execution/execution-out/OneImage.dll",
+      "sha256": "27da9db1ace8d5bdfd7467e4117d8b7e29755178f7e66c85e144a2218a1115a5",
+      "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OneImage.Pdf",
+      "path": "/tmp/oneimage-resume-20261207/baseline-execution/execution-out/OneImage.Pdf.dll",
+      "sha256": "861cffeeee8bdf0e41840a54127db63fd644d563adbfda1a7efcb8ac06204d63",
+      "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OnePdf",
+      "path": "/tmp/oneimage-resume-20261207/baseline-execution/execution-out/OnePdf.dll",
+      "sha256": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce",
+      "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OnePdf.Fonts",
+      "path": "/tmp/oneimage-resume-20261207/baseline-execution/execution-out/OnePdf.Fonts.dll",
+      "sha256": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17",
+      "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "framework": ".NET 10.0.14"
+    }
+  ],
+  "rows": [
+    {
+      "name": "OneImage.Pdf.Tests.CropBoxAncestryTests.OnePdfExposesNearestBoxesOnEachLeaf",
+      "caseId": "b0ecd4999b3f5e9bdd0eb5bf22bf0a4bfb218df6c016a237cb75283085d6618e",
+      "testId": "fb47da9c17501cc0795e943c738d20d35589b424656c552a0baec7dbd331e07c",
+      "result": "test-passed",
+      "failures": null
+    },
+    {
+      "name": "OneImage.Pdf.Tests.CropBoxAncestryTests.NearestCropBoxReplacesAncestorsWithoutLeakingToSibling(pageIndex: 1, dpi: 144)",
+      "caseId": "20d7faa5017fa1eabf8327d0fbd558178ea9e8004ba5b0cf96f4e06d20db11ad",
+      "testId": "c734995b78e30d4e9077234a89c9c295662d94dbef07b54fc3369ddc39ab721b",
+      "result": "test-passed",
+      "failures": null
+    },
+    {
+      "name": "OneImage.Pdf.Tests.CropBoxAncestryTests.NearestCropBoxReplacesAncestorsWithoutLeakingToSibling(pageIndex: 0, dpi: 144)",
+      "caseId": "37aded60b4d0d878e7601e273024b688dba160d0d4ad34f987a9bd3463d28413",
+      "testId": "d3bda7d18aa4efcfb349cee5977a1e5fb224b4391b8acd82aaf3bbe317225930",
+      "result": "test-passed",
+      "failures": null
+    },
+    {
+      "name": "OneImage.Pdf.Tests.CropBoxAncestryTests.NearestCropBoxReplacesAncestorsWithoutLeakingToSibling(pageIndex: 2, dpi: 144)",
+      "caseId": "8008a4dc88ed5e687549a4915ef4f7a79d93541ae4007ee1834e51425b409cdd",
+      "testId": "89173b6f9fac646433eea2f5d3493f5c685014ce6c7283ca0809f2462d367e86",
+      "result": "test-passed",
+      "failures": null
+    },
+    {
+      "name": "OneImage.Pdf.Tests.CropBoxAncestryTests.NearestCropBoxReplacesAncestorsWithoutLeakingToSibling(pageIndex: 0, dpi: 72)",
+      "caseId": "92ac9cf95e65205b18eaae63140fd1b52d37af0ad9e9c9033613a04251265c8c",
+      "testId": "91150e13dab287ed6142a4445e4707a7186d928b2a325973713766a1ecc13038",
+      "result": "test-passed",
+      "failures": null
+    },
+    {
+      "name": "OneImage.Pdf.Tests.CropBoxAncestryTests.NearestCropBoxReplacesAncestorsWithoutLeakingToSibling(pageIndex: 1, dpi: 72)",
+      "caseId": "98855c74963fa5ef562f2b2601396933b86e47c3e03f1b126942e4270f2696fd",
+      "testId": "84c57bbde2e2cf23f7e0c9c6ba7e756e7e7349486a9858b3c3cb9b79b60ff875",
+      "result": "test-passed",
+      "failures": null
+    },
+    {
+      "name": "OneImage.Pdf.Tests.CropBoxAncestryTests.NearestCropBoxReplacesAncestorsWithoutLeakingToSibling(pageIndex: 2, dpi: 72)",
+      "caseId": "af42b2779aec6fac04c10e0b4a7549b1bfbf1be5d37eab73de2223e03e0c0c24",
+      "testId": "82b22209558308c66946ac39903e96df53ed644ad098249521efcf49c64fc7ff",
+      "result": "test-passed",
+      "failures": null
+    },
+    {
+      "name": "OneImage.Pdf.Tests.CropBoxAncestryTests.NearestCropBoxReplacesAncestorsWithoutLeakingToSibling(pageIndex: 3, dpi: 144)",
+      "caseId": "c168d48fbcfc395ba2eaa51472f26f9691b49e63c09235b8d437071a1fea7098",
+      "testId": "3cc5db6cd62029a12d2f673dfc7b2049b58f3235d79469fcbabce50e4555ad40",
+      "result": "test-passed",
+      "failures": null
+    },
+    {
+      "name": "OneImage.Pdf.Tests.CropBoxAncestryTests.NearestCropBoxReplacesAncestorsWithoutLeakingToSibling(pageIndex: 3, dpi: 72)",
+      "caseId": "dcfc135af96052d2291e421bbe6406f60eb7a99eacdd6343e3c0a689120923d6",
+      "testId": "e1e45a54d89156e9bc70ebf492787376e1edece410acb7c4657652d93eb86fb2",
+      "result": "test-passed",
+      "failures": null
+    }
+  ],
+  "command": [
+    "/tmp/oneimage-resume-20261207/dotnet/dotnet",
+    "/tmp/oneimage-resume-20261207/baseline-execution/execution-out/OneImage.Pdf.Tests.dll",
+    "-preEnumerateTheories",
+    "-automated",
+    "async",
+    "-noLogo",
+    "-noColor",
+    "-class",
+    "OneImage.Pdf.Tests.CropBoxAncestryTests"
+  ],
+  "assemblyFinish": {
+    "$type": "test-assembly-finished",
+    "AssemblyUniqueID": "af9937d4975865bc0342514aa882f08ab3524d73b39cf6f65d3de5593b8dccdf",
+    "ExecutionTime": 0.283,
+    "FinishTime": "2026-12-07T16:59:21.9612658+00:00",
+    "TestsFailed": 0,
+    "TestsNotRun": 0,
+    "TestsSkipped": 0,
+    "TestsTotal": 9
+  }
+}
