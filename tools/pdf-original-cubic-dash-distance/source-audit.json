@@ -1,0 +1,48 @@
+{
+  "scope": "Bounded exact assertion audit, not proof that unseen historical work is absent. No upstream equivalence claimed.",
+  "records": [
+    {
+      "path": "tests/OneImage.Tests/Drawing/StrokeImageSharpTests.cs",
+      "pin": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "blob": "449f78af69248adc15f7db79d00a3a12c15bb5b9",
+      "findings": "Curves uses solid cubic and circle; Dashes uses only a polyline.",
+      "sha256": "f4a44ea115f3241d1168612d2cc4288f7bb432a48fe6923ca956e89258a800c3"
+    },
+    {
+      "path": "tests/OneImage.Tests/Drawing/StrokeTests.cs",
+      "pin": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "blob": "6943bc3dcabd4d6380ee6e10d84fc5f70b30551e",
+      "findings": "DashesAndOffsets is straight; dashed caps and closed figure are distinct; Curves is solid.",
+      "sha256": "3ca38ae8a8ae0f64753f6d8ec700393442d1690775c7595e178a95ae620bf067"
+    },
+    {
+      "path": "tests/OneImage.Pdf.Tests/SpecTruth/StrokeTests.cs",
+      "pin": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "blob": "1e847f6bd7c18eabf10a73ae886e765e893d2718",
+      "findings": "DashPattern is straight; scaled dashes/caps don't assert cubic parameter independence.",
+      "sha256": "58cb3cb1983c70596076c5377509fc03169acda6bb97ea7b01d8d0727820b964"
+    },
+    {
+      "path": "tools/pdf-original-corpus-v2/dash/generate.py",
+      "pin": "e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd",
+      "blob": "d50341891fbaed8f05cf7114946faf984680f7c2",
+      "findings": "Three original dash PDFs all use a straight horizontal l segment.",
+      "sha256": "3b87396d1fc753c2c2885292f6ef17292e0a581c7cead9034d95ac3d6cfc1deb"
+    }
+  ],
+  "recent_case": {
+    "pr": 110,
+    "head": "65467b67212619d94fe9d95a348decec7f3f4449",
+    "assertion": "Solid cubic endpoint tangent join; no dash pattern."
+  },
+  "candidate": "A monotone collinear cubic with nonuniform t must have the same user-distance dash positions as a straight line and literal flat rectangles.",
+  "legal_sequence": "q sets black stroke, width12, butt cap, valid [24 16] phase8; m c S; Q. Controls are separate path objects.",
+  "standard": {
+    "8.4.3.6": "Dash array lengths and phase are in user-space units; pattern dispensed along the path including curves.",
+    "8.5.2.2": "Cubic formula; P0=(0,0), P1=(8,0), P2=(24,0), P3=(120,0), x(t)=24t+24t^2+72t^3, strictly monotone.",
+    "urls": [
+      "https://hellowac.github.io/pdf-std-zh-cn/iso32000/c8/s4/",
+      "https://hellowac.github.io/pdf-std-zh-cn/iso32000/c8/s5/"
+    ]
+  }
+}
