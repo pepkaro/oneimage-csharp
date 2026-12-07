@@ -1,0 +1,74 @@
+{
+  "id": "ISO-CUBIC-ENDPOINT-JOIN-01",
+  "oracleRevision": 2,
+  "license": "MIT",
+  "authorship": "Newly authored numeric geometry; no external PDF/font/image input.",
+  "clauses": [
+    "ISO 32000-1:2008 8.5.2.2",
+    "8.5.3.2",
+    "8.4.3.4 Table 55"
+  ],
+  "pdfSha256": "5db3fd231442bc1640e6132cf29a83dadbd308b81cf37f606129cd6470e05369",
+  "oracleSha256": "93570528a46524d9f27b5c74f99c4b2f366282aebc79b069ff7bbe2f9d44a7e4",
+  "testSha256": "02b494b60a256275544b03451eff6b0cd127de2a22344a04bef9b93f2a586518",
+  "originalPdfs": 1,
+  "selectedExpectedImages": 2,
+  "referenceCapturesTotal": 12,
+  "qualifyingReferenceCaptures": 6,
+  "rejectedProbeRevisionCaptures": 6,
+  "productUniqueRows": 2,
+  "productExecutions": 2,
+  "fullCi": "Pending; standalone focused compile/execution only",
+  "expectedImageSource": "Exact PDFium captures after revised frozen interior consensus, independent of product output.",
+  "dimensions": [
+    [
+      648,
+      144
+    ],
+    [
+      1296,
+      288
+    ]
+  ],
+  "settings": {
+    "page": 0,
+    "pageBox": "CropBox falling back to MediaBox",
+    "annotations": "view; no annotations present",
+    "intent": "display",
+    "background": "opaque white",
+    "dpis": [
+      72,
+      144
+    ]
+  },
+  "wrongModels": {
+    "72": {
+      "literal": {
+        "visits": 1034,
+        "wrong": 0
+      },
+      "chord-for-tangent": {
+        "visits": 1034,
+        "wrong": 4
+      },
+      "bevel-for-miter": {
+        "visits": 1034,
+        "wrong": 4
+      }
+    },
+    "144": {
+      "literal": {
+        "visits": 4136,
+        "wrong": 0
+      },
+      "chord-for-tangent": {
+        "visits": 4136,
+        "wrong": 16
+      },
+      "bevel-for-miter": {
+        "visits": 4136,
+        "wrong": 16
+      }
+    }
+  }
+}
