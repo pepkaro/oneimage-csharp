@@ -1,0 +1,96 @@
+{
+  "id": "ISO-SH-COLOR-PRESERVE-01",
+  "license": "MIT",
+  "provenance": "Wholly independently authored original PDF bytes and geometry; no copied external image, font or upstream PDF.",
+  "clause": "ISO 32000-1:2008 8.7.4.2 Table77",
+  "contract": "Direct sh neither uses nor alters the caller current colors: preselected DeviceRGB red fill and blue stroke survive a DeviceGray black shading.",
+  "selected_reference": "PDFium 153.0.7999.0/pypdfium2 5.13.0 after three-engine interior agreement",
+  "qualifying_reference_captures": 6,
+  "total_reference_captures": 12,
+  "ungraded_reference_captures": 6,
+  "attempt_note": "A preparation regex error prevented the complete freeze record, while the shell continued into six captures. These are retained ungraded under pre-freeze-attempt. The PDF and oracle were unchanged. The corrected final source/freeze preceded all six fresh qualifying captures.",
+  "pixel_assertions": "26 exact opaque interior regions; 9552/38208 pixel visits at 72/144; zero mismatches",
+  "product": {
+    "unique_rows": 2,
+    "actual_executions": 2,
+    "passed": 2,
+    "compiler_invocations": 1,
+    "transport_rejected_process_creation_attempts": 1,
+    "analyzers": 5,
+    "compiler_diagnostics": 0,
+    "shipping_runtime": "OneImage/OneImage.Pdf 1.11.1 at eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12 with bundled OnePDF 1.18.0",
+    "full_project_CI": "Pending; not rerun"
+  },
+  "page": 0,
+  "dimensions_points": [
+    256,
+    176
+  ],
+  "dpis": [
+    72,
+    144
+  ],
+  "settings": {
+    "box": "CropBox",
+    "rotation": 0,
+    "background": "opaque white",
+    "annotations": "view; fixture has none"
+  },
+  "frozen": {
+    "status": "frozen before fresh qualifying captures; six earlier ungraded captures retained separately",
+    "files": {
+      "original.pdf": {
+        "bytes": 952,
+        "sha256": "ccc18080bf9229a148d26b01a37cfef9e428ae99735867ac2ff7ec89ab1a6e6d"
+      },
+      "oracle.json": {
+        "bytes": 5484,
+        "sha256": "3d040ff82fe23a8241d1a58e2b1b1d9900be3fb7811a3d6b8252613871a5b5fa"
+      },
+      "author.py": {
+        "bytes": 4036,
+        "sha256": "df148e03173a41fe6758db400f1ccb9ec4f4d5bf51ff3b10a5d3b801387f7fa3"
+      },
+      "manifest.json": {
+        "bytes": 310,
+        "sha256": "691da9a1aa0c2ef8f5c666a28c27374723c37ff43c33c3958d043cd6fc38fa1c"
+      },
+      "source-audit.json": {
+        "bytes": 3012,
+        "sha256": "2bfb6eeaf9afe726bb6f0b3aabffb23ab91677298c5c3c306fc62320e5d76dd1"
+      },
+      "ShadingPreservesCallerColorsTests.cs": {
+        "bytes": 12620,
+        "sha256": "8206a9a4d1df5937c17014046b64bc3d3cc9d94e4cb4e04b50549ef0e41392ae"
+      },
+      "verify-captures.py": {
+        "bytes": 1625,
+        "sha256": "4ea996cadfcf5989cc102baebb524442bfe835a08ff8c159fd74e9765dea697b"
+      },
+      "references.py": {
+        "bytes": 2564,
+        "sha256": "9f4aaab00cc894ac02432a77336f985f22675f10cd9f757da4a0c726f73c5bde"
+      },
+      "render-pdfjs.mjs": {
+        "bytes": 2198,
+        "sha256": "ab1d2ec18697613b803b40bd1dbab096ae5173bbb748df6633ca9db4924d41f6"
+      }
+    }
+  },
+  "upstream_equivalence": null,
+  "unrelated_holds": "Unchanged; no shading-pattern ExtGState or opacity claim",
+  "hashes": {
+    "original.pdf": {
+      "bytes": 952,
+      "sha256": "ccc18080bf9229a148d26b01a37cfef9e428ae99735867ac2ff7ec89ab1a6e6d"
+    },
+    "oracle.json": {
+      "bytes": 5484,
+      "sha256": "3d040ff82fe23a8241d1a58e2b1b1d9900be3fb7811a3d6b8252613871a5b5fa"
+    },
+    "ShadingPreservesCallerColorsTests.cs": {
+      "bytes": 12620,
+      "sha256": "8206a9a4d1df5937c17014046b64bc3d3cc9d94e4cb4e04b50549ef0e41392ae"
+    }
+  }
+}
