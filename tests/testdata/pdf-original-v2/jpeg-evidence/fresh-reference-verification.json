@@ -1,0 +1,259 @@
+{
+  "scope": "Fresh three-reference comparison of exact recovered originals; independent from historical receipts and #95",
+  "views": 12,
+  "probeVisits": 140910,
+  "wrong": 0,
+  "rows": [
+    {
+      "id": "JpegExplicitMaskTests",
+      "dpi": 72,
+      "engine": "pdfium",
+      "image": "references/JpegExplicitMaskTests-72-pdfium.png",
+      "sha256": "02617f08103e4348cf2afc135b0f1b8a961211bff768307c261ced59daea100b",
+      "wrong": 0,
+      "visits": 4249,
+      "failures": []
+    },
+    {
+      "id": "JpegExplicitMaskTests",
+      "dpi": 72,
+      "engine": "mupdf",
+      "image": "references/JpegExplicitMaskTests-72-mupdf.png",
+      "sha256": "75e7be9a9aaea850150fc59eb05710740406280c67cd22469c967ab93763570d",
+      "wrong": 0,
+      "visits": 4249,
+      "failures": []
+    },
+    {
+      "id": "JpegExplicitMaskTests",
+      "dpi": 72,
+      "engine": "pdfjs",
+      "image": "references/JpegExplicitMaskTests-72-pdfjs.png",
+      "sha256": "6b99409eb222556bcb4032d3da04c15de4d9b22d8f105098df9d410c882674ee",
+      "wrong": 0,
+      "visits": 4249,
+      "failures": []
+    },
+    {
+      "id": "JpegExplicitMaskTests",
+      "dpi": 144,
+      "engine": "pdfium",
+      "image": "references/JpegExplicitMaskTests-144-pdfium.png",
+      "sha256": "588c41b1859808f42ec57f3d315353d352fe84875bc0267cfa258901ad3398a6",
+      "wrong": 0,
+      "visits": 16996,
+      "failures": []
+    },
+    {
+      "id": "JpegExplicitMaskTests",
+      "dpi": 144,
+      "engine": "mupdf",
+      "image": "references/JpegExplicitMaskTests-144-mupdf.png",
+      "sha256": "cb7043bb72848850a38db9fd65e988aaa1bdaeed38edbe9a19bb72c1baae0941",
+      "wrong": 0,
+      "visits": 16996,
+      "failures": []
+    },
+    {
+      "id": "JpegExplicitMaskTests",
+      "dpi": 144,
+      "engine": "pdfjs",
+      "image": "references/JpegExplicitMaskTests-144-pdfjs.png",
+      "sha256": "d2c4714c1fc324aefee60c147a37677a8a5d89b855e86a88a6479ec6e520aee5",
+      "wrong": 0,
+      "visits": 16996,
+      "failures": []
+    },
+    {
+      "id": "App14PrecedenceTests",
+      "dpi": 72,
+      "engine": "pdfium",
+      "image": "references/App14PrecedenceTests-72-pdfium.png",
+      "sha256": "b58c4c4fec7e79484afb03e44868266234e916ac35f9d0876c9b087a667ea5fa",
+      "wrong": 0,
+      "visits": 5145,
+      "failures": []
+    },
+    {
+      "id": "App14PrecedenceTests",
+      "dpi": 72,
+      "engine": "mupdf",
+      "image": "references/App14PrecedenceTests-72-mupdf.png",
+      "sha256": "8b579772c25617a92bb6bbb32135d09226d159cac9954891f4d2ed88b44f24a8",
+      "wrong": 0,
+      "visits": 5145,
+      "failures": []
+    },
+    {
+      "id": "App14PrecedenceTests",
+      "dpi": 72,
+      "engine": "pdfjs",
+      "image": "references/App14PrecedenceTests-72-pdfjs.png",
+      "sha256": "2adb6a96949e96e3cd0a21e38a2357cc90d07a9c5921e05366633c1099af2d33",
+      "wrong": 0,
+      "visits": 5145,
+      "failures": []
+    },
+    {
+      "id": "App14PrecedenceTests",
+      "dpi": 144,
+      "engine": "pdfium",
+      "image": "references/App14PrecedenceTests-144-pdfium.png",
+      "sha256": "ae1385aac8d9bee0d872747bf8deaa8120abec7c5c7cc9c710396c6146607780",
+      "wrong": 0,
+      "visits": 20580,
+      "failures": []
+    },
+    {
+      "id": "App14PrecedenceTests",
+      "dpi": 144,
+      "engine": "mupdf",
+      "image": "references/App14PrecedenceTests-144-mupdf.png",
+      "sha256": "652db1266b80879e50128ef3023dff62f039529673c9cc9b3934eafec3ef9c27",
+      "wrong": 0,
+      "visits": 20580,
+      "failures": []
+    },
+    {
+      "id": "App14PrecedenceTests",
+      "dpi": 144,
+      "engine": "pdfjs",
+      "image": "references/App14PrecedenceTests-144-pdfjs.png",
+      "sha256": "62705f220530f22e2a5a7cdbbd3eec6809e69973e2992b90beec310b4a28d7f0",
+      "wrong": 0,
+      "visits": 20580,
+      "failures": []
+    }
+  ],
+  "controlSelfChecks": [
+    {
+      "id": "JpegExplicitMaskTests",
+      "dpi": 72,
+      "model": "flat",
+      "expectedWrong": 0,
+      "wrong": 0,
+      "visits": 4249,
+      "failures": []
+    },
+    {
+      "id": "JpegExplicitMaskTests",
+      "dpi": 72,
+      "model": "omitted-mask",
+      "expectedWrong": 392,
+      "wrong": 392,
+      "visits": 4249,
+      "failures": [
+        {
+          "region": "jpeg-mask/upper-right",
+          "wrong": 196
+        },
+        {
+          "region": "jpeg-mask/lower-left",
+          "wrong": 196
+        }
+      ]
+    },
+    {
+      "id": "JpegExplicitMaskTests",
+      "dpi": 144,
+      "model": "flat",
+      "expectedWrong": 0,
+      "wrong": 0,
+      "visits": 16996,
+      "failures": []
+    },
+    {
+      "id": "JpegExplicitMaskTests",
+      "dpi": 144,
+      "model": "omitted-mask",
+      "expectedWrong": 1568,
+      "wrong": 1568,
+      "visits": 16996,
+      "failures": [
+        {
+          "region": "jpeg-mask/upper-right",
+          "wrong": 784
+        },
+        {
+          "region": "jpeg-mask/lower-left",
+          "wrong": 784
+        }
+      ]
+    },
+    {
+      "id": "App14PrecedenceTests",
+      "dpi": 72,
+      "model": "flat",
+      "expectedWrong": 0,
+      "wrong": 0,
+      "visits": 5145,
+      "failures": []
+    },
+    {
+      "id": "App14PrecedenceTests",
+      "dpi": 72,
+      "model": "dictionary-first",
+      "expectedWrong": 1024,
+      "wrong": 1024,
+      "visits": 5145,
+      "failures": [
+        {
+          "region": "conflict/core",
+          "wrong": 1024
+        }
+      ]
+    },
+    {
+      "id": "App14PrecedenceTests",
+      "dpi": 72,
+      "model": "omitted-image",
+      "expectedWrong": 1024,
+      "wrong": 1024,
+      "visits": 5145,
+      "failures": [
+        {
+          "region": "conflict/core",
+          "wrong": 1024
+        }
+      ]
+    },
+    {
+      "id": "App14PrecedenceTests",
+      "dpi": 144,
+      "model": "flat",
+      "expectedWrong": 0,
+      "wrong": 0,
+      "visits": 20580,
+      "failures": []
+    },
+    {
+      "id": "App14PrecedenceTests",
+      "dpi": 144,
+      "model": "dictionary-first",
+      "expectedWrong": 4096,
+      "wrong": 4096,
+      "visits": 20580,
+      "failures": [
+        {
+          "region": "conflict/core",
+          "wrong": 4096
+        }
+      ]
+    },
+    {
+      "id": "App14PrecedenceTests",
+      "dpi": 144,
+      "model": "omitted-image",
+      "expectedWrong": 4096,
+      "wrong": 4096,
+      "visits": 20580,
+      "failures": [
+        {
+          "region": "conflict/core",
+          "wrong": 4096
+        }
+      ]
+    }
+  ],
+  "newFixtures": 0
+}

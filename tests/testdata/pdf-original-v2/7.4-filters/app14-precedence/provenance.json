@@ -1,0 +1,166 @@
+{
+  "license": "MIT",
+  "originalAuthorship": "Recovered exact independently authored historical original; no fixture or JPEG re-encoding, marker editing or oracle changes",
+  "case": {
+    "id": "App14PrecedenceTests",
+    "case": 50,
+    "pdf": "inputs/App14PrecedenceTests.pdf",
+    "sha256": "a0eabb5388f4233f9f75b945a05710fe0ad249872f89a4ca284aabbbe749f009",
+    "oracle": "inputs/App14PrecedenceTests.oracle.json",
+    "oracle_sha256": "3fc2f0644a88cec3ebae5fa8525f8915d15ebf5d5c3e1624c473f56d1fb9aee9",
+    "source": "historical/case-50/App14PrecedenceTests.cs",
+    "source_sha256": "eb4e54fdc3e9e52474a24f3681b1d53ecddfeeb772b3761894376070a60d653a",
+    "receipt": "historical/case-50/receipt.json",
+    "receipt_sha256": "ab1fb5f71374a74222330df129c610acd2ce5e6b4c7c55d74ff341cd3d49fd9a",
+    "embeddedJpegStreams": [
+      {
+        "object": 5,
+        "bytes": 348,
+        "sha256": "bb75901aa9308dfe287657cccedbbf40534c64e63c98f9668d6515217879dda9",
+        "dictionary": "<< /Type /XObject /Subtype /Image /Width 8 /Height 8 /BitsPerComponent 8 /ColorSpace /DeviceRGB /Interpolate false /Filter /DCTDecode /DecodeParms << /ColorTransform 1 >> /Length 348 >>"
+      },
+      {
+        "object": 6,
+        "bytes": 348,
+        "sha256": "bb75901aa9308dfe287657cccedbbf40534c64e63c98f9668d6515217879dda9",
+        "dictionary": "<< /Type /XObject /Subtype /Image /Width 8 /Height 8 /BitsPerComponent 8 /ColorSpace /DeviceRGB /Interpolate false /Filter /DCTDecode /DecodeParms << /ColorTransform 0 >> /Length 348 >>"
+      }
+    ]
+  },
+  "historicalReceipt": "historical/case-50/receipt.json",
+  "historicalReceiptSha256": "ab1fb5f71374a74222330df129c610acd2ce5e6b4c7c55d74ff341cd3d49fd9a",
+  "sourceDeclaredIsoClauses": [
+    "ISO32000-1:2008 7.4.8/Table13",
+    "8.9.5"
+  ],
+  "freshReferences": {
+    "contract": {
+      "engines": {
+        "pdfium": "153.0.7999.0",
+        "pypdfium2": "5.13.0",
+        "mupdf": "1.26.11",
+        "pymupdf": "1.26.6",
+        "pdfjs": "6.5.438",
+        "pdfjs_build": "0a4153349",
+        "node": "v24.22.3",
+        "canvas": "1.1.1"
+      }
+    },
+    "settings": "page0, CropBox/MediaBox fallback, declared rotation0, opaque white, annotations off; PDF.js Node Canvas, not browser DOM",
+    "rows": [
+      {
+        "id": "App14PrecedenceTests",
+        "dpi": 72,
+        "engine": "pdfium",
+        "image": "references/App14PrecedenceTests-72-pdfium.png",
+        "sha256": "b58c4c4fec7e79484afb03e44868266234e916ac35f9d0876c9b087a667ea5fa",
+        "wrong": 0,
+        "visits": 5145,
+        "failures": []
+      },
+      {
+        "id": "App14PrecedenceTests",
+        "dpi": 72,
+        "engine": "mupdf",
+        "image": "references/App14PrecedenceTests-72-mupdf.png",
+        "sha256": "8b579772c25617a92bb6bbb32135d09226d159cac9954891f4d2ed88b44f24a8",
+        "wrong": 0,
+        "visits": 5145,
+        "failures": []
+      },
+      {
+        "id": "App14PrecedenceTests",
+        "dpi": 72,
+        "engine": "pdfjs",
+        "image": "references/App14PrecedenceTests-72-pdfjs.png",
+        "sha256": "2adb6a96949e96e3cd0a21e38a2357cc90d07a9c5921e05366633c1099af2d33",
+        "wrong": 0,
+        "visits": 5145,
+        "failures": []
+      },
+      {
+        "id": "App14PrecedenceTests",
+        "dpi": 144,
+        "engine": "pdfium",
+        "image": "references/App14PrecedenceTests-144-pdfium.png",
+        "sha256": "ae1385aac8d9bee0d872747bf8deaa8120abec7c5c7cc9c710396c6146607780",
+        "wrong": 0,
+        "visits": 20580,
+        "failures": []
+      },
+      {
+        "id": "App14PrecedenceTests",
+        "dpi": 144,
+        "engine": "mupdf",
+        "image": "references/App14PrecedenceTests-144-mupdf.png",
+        "sha256": "652db1266b80879e50128ef3023dff62f039529673c9cc9b3934eafec3ef9c27",
+        "wrong": 0,
+        "visits": 20580,
+        "failures": []
+      },
+      {
+        "id": "App14PrecedenceTests",
+        "dpi": 144,
+        "engine": "pdfjs",
+        "image": "references/App14PrecedenceTests-144-pdfjs.png",
+        "sha256": "62705f220530f22e2a5a7cdbbd3eec6809e69973e2992b90beec310b4a28d7f0",
+        "wrong": 0,
+        "visits": 20580,
+        "failures": []
+      }
+    ],
+    "selection": "Unmodified fresh PDFium capture at each DPI; all three references passed the exact frozen interiors, not a claim of full-image equality."
+  },
+  "freshProduct": {
+    "head": "6882e774ac702b3937c9749340c6bc9866c2dd8f",
+    "rows": 2,
+    "passed": 2,
+    "testsCompilerAnalyzers": 5,
+    "normalProjectCiPassed": false,
+    "loadedPins": [
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OneImage",
+        "path": "/tmp/oneimage-jpeg49-50-xr30_yxs/product/OneImage.dll",
+        "sha256": "6e4477940a37751a8455e0a54304221b6d16fc796137c1d56b2e4591f8bd2118",
+        "version": "1.11.1+6882e774ac702b3937c9749340c6bc9866c2dd8f",
+        "framework": ".NET 10.0.14"
+      },
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OneImage.Pdf",
+        "path": "/tmp/oneimage-jpeg49-50-xr30_yxs/product/OneImage.Pdf.dll",
+        "sha256": "b8f1717c316ff3292a99b2272022b2dfdeed6dc39deec0601f6457000a4d7a75",
+        "version": "1.11.1+6882e774ac702b3937c9749340c6bc9866c2dd8f",
+        "framework": ".NET 10.0.14"
+      },
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OnePdf",
+        "path": "/tmp/oneimage-jpeg49-50-xr30_yxs/product/OnePdf.dll",
+        "sha256": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce",
+        "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+        "framework": ".NET 10.0.14"
+      },
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OnePdf.Fonts",
+        "path": "/tmp/oneimage-jpeg49-50-xr30_yxs/product/OnePdf.Fonts.dll",
+        "sha256": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17",
+        "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+        "framework": ".NET 10.0.14"
+      }
+    ],
+    "historicalBaselineCandidateRerun": false
+  },
+  "scope": "Separate from published PR95; no new fixture/local/canonical/upstream credit. Narrow historical metadata association only.",
+  "publicEvidence": {
+    "referenceVerification": "../../jpeg-evidence/fresh-reference-verification.json",
+    "captureHashesAndSettings": "../../jpeg-evidence/reference-renders.json",
+    "runtimePins": "../../jpeg-evidence/runtime-preflight.json",
+    "productResult": "../../jpeg-evidence/product-execution-summary.json",
+    "historicalReceipt": "../../jpeg-evidence/historical-case50-receipt.json",
+    "recoveryArchiveSha256": "84ce1ace580cce8da77e9477560ea02064a1324014692cf127b82c648cbf6612",
+    "originPathMeaning": "Existing paths under case and loaded runtime records identify the verified recovery packet or measured runtime; public relative links are listed here."
+  }
+}

@@ -1,0 +1,54 @@
+[
+  {
+    "id": "JpegExplicitMaskTests",
+    "case": 49,
+    "pdf": "inputs/JpegExplicitMaskTests.pdf",
+    "sha256": "f1f1dc7f707945f9faa6e8f2d92d1f96109a152ea427e7fac0c61199bac6a017",
+    "oracle": "inputs/JpegExplicitMaskTests.oracle.json",
+    "oracle_sha256": "df33efa485ef44ef2d55d7f3d7f1fa1e5fd62749ac8321e6a37583383cafab96",
+    "source": "historical/case-49/JpegExplicitMaskTests.cs",
+    "source_sha256": "1e9fbd50216f3513a4604c41ac7dc59c20cc9f5416165f4c9384c9acf3a819b3",
+    "receipt": "historical/case-49/receipt.json",
+    "receipt_sha256": "e141a6ceea49a927c9f751e2ae0c318b826c73d8c1ffb448fc703ca7e7133168",
+    "embeddedJpegStreams": [
+      {
+        "object": 5,
+        "bytes": 333,
+        "sha256": "a3ed3bb0d04b452d877cf8855d3cd2412d45b8c7b07151a27a21e034d1bbc47c",
+        "dictionary": "<< /Type /XObject /Subtype /Image /Width 8 /Height 8 /BitsPerComponent 8 /ColorSpace /DeviceGray /Interpolate false /Filter /DCTDecode /Mask 7 0 R /Length 333 >>"
+      },
+      {
+        "object": 8,
+        "bytes": 333,
+        "sha256": "a3ed3bb0d04b452d877cf8855d3cd2412d45b8c7b07151a27a21e034d1bbc47c",
+        "dictionary": "<< /Type /XObject /Subtype /Image /Width 8 /Height 8 /BitsPerComponent 8 /ColorSpace /DeviceGray /Interpolate false /Filter /DCTDecode /Length 333 >>"
+      }
+    ]
+  },
+  {
+    "id": "App14PrecedenceTests",
+    "case": 50,
+    "pdf": "inputs/App14PrecedenceTests.pdf",
+    "sha256": "a0eabb5388f4233f9f75b945a05710fe0ad249872f89a4ca284aabbbe749f009",
+    "oracle": "inputs/App14PrecedenceTests.oracle.json",
+    "oracle_sha256": "3fc2f0644a88cec3ebae5fa8525f8915d15ebf5d5c3e1624c473f56d1fb9aee9",
+    "source": "historical/case-50/App14PrecedenceTests.cs",
+    "source_sha256": "eb4e54fdc3e9e52474a24f3681b1d53ecddfeeb772b3761894376070a60d653a",
+    "receipt": "historical/case-50/receipt.json",
+    "receipt_sha256": "ab1fb5f71374a74222330df129c610acd2ce5e6b4c7c55d74ff341cd3d49fd9a",
+    "embeddedJpegStreams": [
+      {
+        "object": 5,
+        "bytes": 348,
+        "sha256": "bb75901aa9308dfe287657cccedbbf40534c64e63c98f9668d6515217879dda9",
+        "dictionary": "<< /Type /XObject /Subtype /Image /Width 8 /Height 8 /BitsPerComponent 8 /ColorSpace /DeviceRGB /Interpolate false /Filter /DCTDecode /DecodeParms << /ColorTransform 1 >> /Length 348 >>"
+      },
+      {
+        "object": 6,
+        "bytes": 348,
+        "sha256": "bb75901aa9308dfe287657cccedbbf40534c64e63c98f9668d6515217879dda9",
+        "dictionary": "<< /Type /XObject /Subtype /Image /Width 8 /Height 8 /BitsPerComponent 8 /ColorSpace /DeviceRGB /Interpolate false /Filter /DCTDecode /DecodeParms << /ColorTransform 0 >> /Length 348 >>"
+      }
+    ]
+  }
+]

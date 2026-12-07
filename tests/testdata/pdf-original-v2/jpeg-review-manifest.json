@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "cases": [
+    {
+      "id": "JpegExplicitMaskTests",
+      "case": 49,
+      "source": "tests/OneImage.Pdf.Tests/JpegExplicitMaskTests.cs",
+      "sourceSha256": "1e9fbd50216f3513a4604c41ac7dc59c20cc9f5416165f4c9384c9acf3a819b3",
+      "folder": "tests/testdata/pdf-original-v2/8.9-images/jpeg-explicit-mask",
+      "pdfSha256": "f1f1dc7f707945f9faa6e8f2d92d1f96109a152ea427e7fac0c61199bac6a017",
+      "oracleSha256": "df33efa485ef44ef2d55d7f3d7f1fa1e5fd62749ac8321e6a37583383cafab96",
+      "expected": [
+        {
+          "dpi": 72,
+          "path": "tests/testdata/pdf-original-v2/8.9-images/jpeg-explicit-mask/expected-72.png",
+          "sha256": "02617f08103e4348cf2afc135b0f1b8a961211bff768307c261ced59daea100b"
+        },
+        {
+          "dpi": 144,
+          "path": "tests/testdata/pdf-original-v2/8.9-images/jpeg-explicit-mask/expected-144.png",
+          "sha256": "588c41b1859808f42ec57f3d315353d352fe84875bc0267cfa258901ad3398a6"
+        }
+      ]
+    },
+    {
+      "id": "App14PrecedenceTests",
+      "case": 50,
+      "source": "tests/OneImage.Pdf.Tests/App14PrecedenceTests.cs",
+      "sourceSha256": "eb4e54fdc3e9e52474a24f3681b1d53ecddfeeb772b3761894376070a60d653a",
+      "folder": "tests/testdata/pdf-original-v2/7.4-filters/app14-precedence",
+      "pdfSha256": "a0eabb5388f4233f9f75b945a05710fe0ad249872f89a4ca284aabbbe749f009",
+      "oracleSha256": "3fc2f0644a88cec3ebae5fa8525f8915d15ebf5d5c3e1624c473f56d1fb9aee9",
+      "expected": [
+        {
+          "dpi": 72,
+          "path": "tests/testdata/pdf-original-v2/7.4-filters/app14-precedence/expected-72.png",
+          "sha256": "b58c4c4fec7e79484afb03e44868266234e916ac35f9d0876c9b087a667ea5fa"
+        },
+        {
+          "dpi": 144,
+          "path": "tests/testdata/pdf-original-v2/7.4-filters/app14-precedence/expected-144.png",
+          "sha256": "ae1385aac8d9bee0d872747bf8deaa8120abec7c5c7cc9c710396c6146607780"
+        }
+      ]
+    }
+  ],
+  "recoveryArchive": {
+    "sha256": "84ce1ace580cce8da77e9477560ea02064a1324014692cf127b82c648cbf6612",
+    "bytes": 7325722
+  },
+  "base": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+  "scope": "Separate JPEG49/50 review; test and asset only; normalCI pending"
+}
