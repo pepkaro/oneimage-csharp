@@ -1,0 +1,53 @@
+{
+  "id": "ISO-SH-COLOR-PRESERVE-01",
+  "scope": "Bounded exact-assertion audit, not proof about inaccessible historical tests or upstream suite equivalence.",
+  "sources": [
+    {
+      "path": "tests/OneImage.Pdf.Tests/SpecTruth/ShadingTests.cs",
+      "pin": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "blob": "3d3d10cf27ae8c1e0270cfb7ba35d190b6464c8f",
+      "finding": "The direct sh tests check ramps, extend, clip, BBox, Background, alpha and CTM; none follows sh with fill/stroke using preselected caller colors."
+    },
+    {
+      "path": "tests/OneImage.Pdf.Tests/SpecTruth/GeometryTests.cs",
+      "pin": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "blob": "73db589cb4cbc4031e3fe81fc30a223e97ebe435",
+      "finding": "StrokeAndFillColorsAreIndependent and ColorRestoredByQ do not involve sh."
+    },
+    {
+      "path": "tests/OnePdf.Tests/Shading/ShadingEvaluatorTests.cs",
+      "pin": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+      "blob": "656be8e4370c1ad0aa349fabf3175c235c03ca50",
+      "finding": "TheShOperatorDeliversTheShadingWithTheCtm checks the sh command CTM and shared shading identity, not subsequent caller-color paints."
+    },
+    {
+      "path": "tests/OnePdf.Tests/Shading/ShadingSnapshotTests.cs",
+      "pin": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+      "blob": "874a1a247d58ad39096ed7e78ee8356fc2ab1f8e",
+      "finding": "Functional snapshot uses isolated q/sh/Q sequences, no preselected red/blue post-sh paint; pattern snapshot uses shading patterns, a different route."
+    },
+    {
+      "path": "tests/OnePdf.Tests/Shading/ShadingKit.cs",
+      "pin": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+      "blob": "87f1dfd37e064561891de6e0e2e2887a7c825b78",
+      "finding": "Default content is /S sh; collector can capture states but no caller-color-preservation assertion here."
+    }
+  ],
+  "canonical_catalog": {
+    "pin": "e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd",
+    "path": "tools/pdf-original-corpus-v2/cases.json",
+    "blob": "a9a09eee2bb2ce8d9184cc6e5e3f9003d6f85811",
+    "cases": 102,
+    "finding": "No direct-sh caller-color assertion in this catalog; no claim of entire newer corpus coverage."
+  },
+  "standard": {
+    "url": "https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf",
+    "sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+    "pdf_page": 190,
+    "printed_page": 182,
+    "clause": "8.7.4.2 Table77",
+    "contract": "The sh operator paints its own shading colors without using or altering the current graphics-state color."
+  },
+  "candidate": "Select DeviceRGB red fill and blue stroke before a bounded DeviceGray black shading; without q/Q or color reselection between sh and later paints, require later red fill/blue stroke. Compare independent explicit RGB flat rectangles.",
+  "excluded_overlap": "No new alpha, pattern ExtGState, group, mesh, BBox, basic RGB, or general gradient-accuracy credit. Existing pattern-opacity oracle hold remains unchanged."
+}
