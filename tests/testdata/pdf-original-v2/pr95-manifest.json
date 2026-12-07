@@ -1,0 +1,300 @@
+{
+  "schema": 1,
+  "sourceHead": "437f10e504259e984e29073702d8340b6b9509c6",
+  "scope": "Eight PR95 recovery fixtures only; separate from the PR94 v2 ledger. This file does not replace that ledger or award new corpus credit.",
+  "uniqueOriginalPdfs": 8,
+  "selectedExpectedPngs": 16,
+  "referenceViews": 48,
+  "referenceProbePixelVisits": 284400,
+  "wholeImageEqualityClaimed": false,
+  "newProductRuns": 0,
+  "normalCiRuns": 0,
+  "cases": [
+    {
+      "id": "form-sheared-bbox-clip",
+      "directory": "08-Graphics/08.10-Form-XObjects/form-sheared-bbox-clip",
+      "provenance": "provenance.json",
+      "pdfSha256": "c71de83eadaee05d858a6f8a53618167247f2fdd5d3d3019445870144b5af1c1",
+      "selectedExpectedImages": [
+        {
+          "file": "expected-72.png",
+          "dpi": 72,
+          "engine": "pdfium",
+          "bytes": 732,
+          "sha256": "5696d919334a9491fef56f05c8953e2da42b3d0e490f731798464cfaa9bd74f4",
+          "checkedPixels": 3424
+        },
+        {
+          "file": "expected-144.png",
+          "dpi": 144,
+          "engine": "pdfium",
+          "bytes": 1367,
+          "sha256": "57666ad6baa7d1c27164d9cbd2cbf6cbec1a7c2758ce5ac68529507bfa81ff0f",
+          "checkedPixels": 13696
+        }
+      ],
+      "assertion": {
+        "repositoryPath": "tests/OneImage.Pdf.Tests/FormShearedBBoxClipTests.cs",
+        "method": "FormBBoxRemainsAShearedPolygonAndCallerClipReturns",
+        "line": 16,
+        "sha256": "74b9771c17618c4bde20c3085405ec7d7b02a74ef65558ce99ad8e9d24496ebc",
+        "gitBlobSha1": "71d497abcd9a7c21aac1ecc80f78b74a8e020fd9",
+        "url": "https://github.com/pepkaro/oneimage-csharp/blob/437f10e504259e984e29073702d8340b6b9509c6/tests/OneImage.Pdf.Tests/FormShearedBBoxClipTests.cs#L16"
+      },
+      "clauses": [
+        "8.10.1",
+        "8.10.2"
+      ]
+    },
+    {
+      "id": "form-nonzero-bbox-reflection",
+      "directory": "08-Graphics/08.10-Form-XObjects/form-nonzero-bbox-reflection",
+      "provenance": "provenance.json",
+      "pdfSha256": "f0b20b31b66f846f3b2ea075a1ab86133976031512aa6a9cd14022511d0cd5fb",
+      "selectedExpectedImages": [
+        {
+          "file": "expected-72.png",
+          "dpi": 72,
+          "engine": "pdfium",
+          "bytes": 353,
+          "sha256": "6674fd46d7f68d11b8b730095d1531c0b95dae3837ac95c3e821b3fee7d8c725",
+          "checkedPixels": 832
+        },
+        {
+          "file": "expected-144.png",
+          "dpi": 144,
+          "engine": "pdfium",
+          "bytes": 758,
+          "sha256": "4abc515c4f09e5319bad250f450a363afdf75824f0ecf121412923eb65867045",
+          "checkedPixels": 3328
+        }
+      ],
+      "assertion": {
+        "repositoryPath": "tests/OneImage.Pdf.Tests/NonzeroReflectedFormBBoxTests.cs",
+        "method": "ReflectedNonzeroBBoxClipsInFormSpace",
+        "line": 17,
+        "sha256": "b24c4ff1c1b29221ae6b308097a10bc950dec5f26e860a27305b3ff4cd5d635f",
+        "gitBlobSha1": "f48879e472c42c88fcde5591f67e4780920cb938",
+        "url": "https://github.com/pepkaro/oneimage-csharp/blob/437f10e504259e984e29073702d8340b6b9509c6/tests/OneImage.Pdf.Tests/NonzeroReflectedFormBBoxTests.cs#L17"
+      },
+      "clauses": [
+        "8.10.1",
+        "8.10.2"
+      ]
+    },
+    {
+      "id": "path-lifetime-q",
+      "directory": "08-Graphics/08.05-Path-construction-and-painting/path-lifetime-q",
+      "provenance": "provenance.json",
+      "pdfSha256": "1e054ea79fd06b4ee0055116148218fd011a13913b9591562fd41a3a48e819fc",
+      "selectedExpectedImages": [
+        {
+          "file": "expected-72.png",
+          "dpi": 72,
+          "engine": "pdfium",
+          "bytes": 230,
+          "sha256": "bfbc5a99265451f1a70c962b0f7b47d4eee870f8d20fd4e6fe2114c230b6f808",
+          "checkedPixels": 1456
+        },
+        {
+          "file": "expected-144.png",
+          "dpi": 144,
+          "engine": "pdfium",
+          "bytes": 416,
+          "sha256": "5923bc75239b8cd69a90f0e91b379b7329d7370879007c636b9ea1d9ea2f1dce",
+          "checkedPixels": 5824
+        }
+      ],
+      "assertion": {
+        "repositoryPath": "tests/OneImage.Pdf.Tests/ReconstructedPathLifetimeTests.cs",
+        "method": "CurrentPathSurvivesQWhileColourIsRestored",
+        "line": 15,
+        "sha256": "dd902b97118dd98f2112083097922f7e52a50427f0d0baa54837ab413d38ab3b",
+        "gitBlobSha1": "2cdeb44103656833b21d0b69d09adbf11b18f46f",
+        "url": "https://github.com/pepkaro/oneimage-csharp/blob/437f10e504259e984e29073702d8340b6b9509c6/tests/OneImage.Pdf.Tests/ReconstructedPathLifetimeTests.cs#L15"
+      },
+      "clauses": [
+        "8.5.2"
+      ]
+    },
+    {
+      "id": "image-row-padding-invariance",
+      "directory": "08-Graphics/08.09-Images/image-row-padding-invariance",
+      "provenance": "provenance.json",
+      "pdfSha256": "e91b7ea5e6179f909c6a2758613127fbad433b05f3066795abc7e02b8cfdb72f",
+      "selectedExpectedImages": [
+        {
+          "file": "expected-72.png",
+          "dpi": 72,
+          "engine": "pdfium",
+          "bytes": 321,
+          "sha256": "38e477d2ee4b3560d96ae320c9d5ddc56b66c8b0202588c25cb1a394a3d63e18",
+          "checkedPixels": 4368
+        },
+        {
+          "file": "expected-144.png",
+          "dpi": 144,
+          "engine": "pdfium",
+          "bytes": 651,
+          "sha256": "4d46458ef2f292c1b84d0216519671ed827d9ff3d2ca00d900a9d0f2f0f5d44e",
+          "checkedPixels": 17472
+        }
+      ],
+      "assertion": {
+        "repositoryPath": "tests/OneImage.Pdf.Tests/ImageRowPaddingInvarianceTests.cs",
+        "method": "UnusedTrailingBitsDoNotAlterSamplesOrNextRow",
+        "line": 16,
+        "sha256": "99baaf34059e14ad765c5f4d4f3cd10f39cdfabd3c1b5e18f4f1658c3d73e4c4",
+        "gitBlobSha1": "818a0325b1c16f60d69cbf4ca431e4fd80ae278f",
+        "url": "https://github.com/pepkaro/oneimage-csharp/blob/437f10e504259e984e29073702d8340b6b9509c6/tests/OneImage.Pdf.Tests/ImageRowPaddingInvarianceTests.cs#L16"
+      },
+      "clauses": [
+        "8.9.3"
+      ]
+    },
+    {
+      "id": "independent-alpha-sparse-state",
+      "directory": "11-Transparency/11.06-Specifying-transparency-in-PDF/independent-alpha-sparse-state",
+      "provenance": "provenance.json",
+      "pdfSha256": "ba720319e0b88cdd75ddd384184756c2dcccca2aa073fc899d04b04733f3d933",
+      "selectedExpectedImages": [
+        {
+          "file": "expected-72.png",
+          "dpi": 72,
+          "engine": "pdfium",
+          "bytes": 781,
+          "sha256": "f79f1fb8529301f3744f99d1a947322ebc0c797763b71bf102a86b65a380f9dd",
+          "checkedPixels": 3504
+        },
+        {
+          "file": "expected-144.png",
+          "dpi": 144,
+          "engine": "pdfium",
+          "bytes": 1637,
+          "sha256": "c3571c4e056ca4385b18322ed59d0da99115b82d7ceb6163341d05626c5092ad",
+          "checkedPixels": 14016
+        }
+      ],
+      "assertion": {
+        "repositoryPath": "tests/OneImage.Pdf.Tests/IndependentAlphaSparseStateTests.cs",
+        "method": "SparseAlphaUpdatesRemainIndependentForCombinedPainting",
+        "line": 15,
+        "sha256": "f9d14c375db7c5535a3f55341d6b5c76e54bb11789e24837ae2918cf3b3d6d73",
+        "gitBlobSha1": "bf6fc49d25c9c48cb00c5867a53f36d2bdc8d456",
+        "url": "https://github.com/pepkaro/oneimage-csharp/blob/437f10e504259e984e29073702d8340b6b9509c6/tests/OneImage.Pdf.Tests/IndependentAlphaSparseStateTests.cs#L15"
+      },
+      "clauses": [
+        "8.4.5",
+        "11.6.4.4"
+      ]
+    },
+    {
+      "id": "constant-soft-mask-decode",
+      "directory": "11-Transparency/11.06-Specifying-transparency-in-PDF/constant-soft-mask-decode",
+      "provenance": "provenance.json",
+      "pdfSha256": "ec1c598183d112a435ea8e35748a62fbb46308953a7b6cec9b1d1f7707229cb9",
+      "selectedExpectedImages": [
+        {
+          "file": "expected-72.png",
+          "dpi": 72,
+          "engine": "pdfium",
+          "bytes": 273,
+          "sha256": "b11762000591f708cf8469343a6fa5f36d7f775a4a795ec25a3619c0440ace8c",
+          "checkedPixels": 2304
+        },
+        {
+          "file": "expected-144.png",
+          "dpi": 144,
+          "engine": "pdfium",
+          "bytes": 508,
+          "sha256": "e7c5b1fb6ff0e6ef94bbc983f6c45dcb6c197a489fae04ab2fc797e86cafb640",
+          "checkedPixels": 9216
+        }
+      ],
+      "assertion": {
+        "repositoryPath": "tests/OneImage.Pdf.Tests/ReconstructedConstantSoftMaskDecodeTests.cs",
+        "method": "ConstantDecodeOverridesEverySoftMaskSample",
+        "line": 17,
+        "sha256": "66b5b7a6ac114e746e030883e53a7c2c97a86b0e915836f91444aefdebbb350c",
+        "gitBlobSha1": "9a2fb90f93f974755aa706287d93c787a7f6d33a",
+        "url": "https://github.com/pepkaro/oneimage-csharp/blob/437f10e504259e984e29073702d8340b6b9509c6/tests/OneImage.Pdf.Tests/ReconstructedConstantSoftMaskDecodeTests.cs#L17"
+      },
+      "clauses": [
+        "8.9.5.2",
+        "11.6.5.3"
+      ]
+    },
+    {
+      "id": "text-stroke-state",
+      "directory": "09-Text/09.03-Text-state-parameters-and-operators/text-stroke-state",
+      "provenance": "provenance.json",
+      "pdfSha256": "babd08793b6d76f30b620bda3b6df878caf3eff54f7d87bce6ede21338347e99",
+      "selectedExpectedImages": [
+        {
+          "file": "expected-72.png",
+          "dpi": 72,
+          "engine": "pdfium",
+          "bytes": 908,
+          "sha256": "62897aeb1805a3014903612e18483397666aa3ba4e866af9ff383bf4fdc8c080",
+          "checkedPixels": 1600
+        },
+        {
+          "file": "expected-144.png",
+          "dpi": 144,
+          "engine": "pdfium",
+          "bytes": 1769,
+          "sha256": "65a831e11c2b5c6cf5852cb91a94dc528d0e14e403b5503254fb9b3cf7d63bfe",
+          "checkedPixels": 6400
+        }
+      ],
+      "assertion": {
+        "repositoryPath": "tests/OneImage.Pdf.Tests/ReconstructedTextStrokeStateTests.cs",
+        "method": "TextStrokeRestoresColourAndUserSpaceWidth",
+        "line": 16,
+        "sha256": "47bc312ec3bdc1c9731f973845d427c10c8a9bdf9ce371c78c78c8dd29b9937c",
+        "gitBlobSha1": "534cb525079492255e4f4f9b2ad731476a4b143f",
+        "url": "https://github.com/pepkaro/oneimage-csharp/blob/437f10e504259e984e29073702d8340b6b9509c6/tests/OneImage.Pdf.Tests/ReconstructedTextStrokeStateTests.cs#L16"
+      },
+      "clauses": [
+        "9.3.6",
+        "8.4.4"
+      ]
+    },
+    {
+      "id": "translated-stencil-pattern",
+      "directory": "08-Graphics/08.09-Images/translated-stencil-pattern",
+      "provenance": "provenance.json",
+      "pdfSha256": "349ea81661838cd130163ed0e8947c3aa32b34abe3b7508580d0fc423ffbd44c",
+      "selectedExpectedImages": [
+        {
+          "file": "expected-72.png",
+          "dpi": 72,
+          "engine": "pdfium",
+          "bytes": 314,
+          "sha256": "fdd77057d113b79885d6bff474d1e77527b001c06b3b96a6768d6759d412adca",
+          "checkedPixels": 1472
+        },
+        {
+          "file": "expected-144.png",
+          "dpi": 144,
+          "engine": "pdfium",
+          "bytes": 560,
+          "sha256": "b5d3737c243e37e788d899d40f44c166887dcbb31a05b713066bae4bcb19d52d",
+          "checkedPixels": 5888
+        }
+      ],
+      "assertion": {
+        "repositoryPath": "tests/OneImage.Pdf.Tests/ReconstructedTranslatedStencilTests.cs",
+        "method": "StencilUsesPageAnchoredTranslatedPattern",
+        "line": 15,
+        "sha256": "b2ab3acdb785c47d99cc23bdda1938bd7179dff3628397897e222c1b9c9e7d92",
+        "gitBlobSha1": "38d09ece76dafb7ac526a7543cdeece52effc549",
+        "url": "https://github.com/pepkaro/oneimage-csharp/blob/437f10e504259e984e29073702d8340b6b9509c6/tests/OneImage.Pdf.Tests/ReconstructedTranslatedStencilTests.cs#L15"
+      },
+      "clauses": [
+        "8.9.6.2",
+        "8.7.3.1"
+      ]
+    }
+  ]
+}
