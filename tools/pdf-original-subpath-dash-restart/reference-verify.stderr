@@ -1,0 +1,2 @@
+/tmp/oneimage-subpath-dash-restart-n4it5nb6/verify-captures.py:25: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  wrong=sum(pixel!=tuple(reg["rgb"]+[255]) for pixel in pixels.getdata())
