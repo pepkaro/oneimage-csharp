@@ -1,0 +1,70 @@
+{
+  "id": "ISO-TYPE3-FONTMATRIX-ADVANCE-01",
+  "title": "Type3 rotated FontMatrix horizontal advance",
+  "license": "MIT",
+  "authorship": "New original MIT page content, functions and independent flat geometry; no external font, copied/upstream/private assets.",
+  "primary_clause": "ISO 32000-1:2008 9.6.5",
+  "input": {
+    "file": "original.pdf",
+    "bytes": 1195,
+    "sha256": "cbf7da34fc57155c924bf51892b6456f8957a5fe7b8da9ed5d930c6522597abf"
+  },
+  "oracle": {
+    "file": "oracle.json",
+    "sha256": "9cc429f51dead6f14025c16223c88519722b0c0b7def9f79e88a71be019829e8",
+    "regions": 51,
+    "visits72": 2880
+  },
+  "settings": {
+    "page": 0,
+    "dpis": [
+      72,
+      144
+    ],
+    "background": "opaque white",
+    "box": "CropBox",
+    "annotations": "view; fixture has none",
+    "intent": "display"
+  },
+  "reference_pins": {
+    "pdfium": "153.0.7999.0",
+    "pypdfium2": "5.13.0",
+    "mupdf": "1.26.11",
+    "pymupdf": "1.26.6",
+    "pdfjs": "6.5.438",
+    "build": "0a4153349",
+    "canvas": "1.1.1",
+    "node": "24.22.3"
+  },
+  "reference_result": {
+    "captures": 6,
+    "all_declared_interiors_pass": true,
+    "full_image_equivalence_claim": false
+  },
+  "product_result": {
+    "unique_rows": 2,
+    "actual_executions": 2,
+    "passed": 2,
+    "analyzers": 5,
+    "diagnostics": 0,
+    "runtime": "OneImage/OneImage.Pdf1.11.1 at eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12; bundled OnePDF1.18"
+  },
+  "expected_images": [
+    {
+      "file": "expected-72.png",
+      "dpi": 72,
+      "selected_engine": "PDFium",
+      "bytes": 554,
+      "sha256": "994369d06bb1850d904f0bac7696fd7786323e0f6b8b2c095095d23a0f121ec1"
+    },
+    {
+      "file": "expected-144.png",
+      "dpi": 144,
+      "selected_engine": "PDFium",
+      "bytes": 1400,
+      "sha256": "9360cb5be3481645d1287857fa2c4cfc1f841ccc6388e820171abd494aeb67e6"
+    }
+  ],
+  "scope": "A rotated Type3 FontMatrix transforms the glyph shape with the full matrix but uses only the horizontal transformed width for simple-font advance. Three glyphs have literal origins (24,48), (48,48), (72,48), compared with explicit Tm positioning and independent flat rectangles. Glyph widths, d1 metrics and bounding boxes are valid and consistent. This is separate from rotating Tm or using a diagonal FontMatrix.",
+  "limits": "One narrow raster assertion, six reference captures and two focused product rows. No standalone current OnePDF semantic, normal project/full CI, full-image or upstream parity claim. All existing holds unchanged."
+}

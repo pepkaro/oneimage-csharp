@@ -1,0 +1,17 @@
+{
+  "id": "ISO-TYPE3-FONTMATRIX-ADVANCE-01",
+  "clauses": "9.6.5",
+  "normative_source": {
+    "url": "https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf",
+    "sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff"
+  },
+  "exact_prior_sources": "audited-source-hashes.json",
+  "provenance": "New original MIT page, font or function data and independently enumerated flat geometry. No external font, copied/private/upstream input, malformed data, security or decoder-recovery fixture.",
+  "ownership": "One shipping OneImage/OneImage.Pdf1.11.1 raster path with bundled OnePDF1.18. Current OnePDF source audit at d813 is distinct from any executed current-OnePDF semantic assertion.",
+  "active_claims": "Canonical102-case index at e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd blob a9a09eee2bb2ce8d9184cc6e5e3f9003d6f85811, relevant exact stock/semantic sources and draft descriptions through137 inspected. No equivalent active assertion identified. No exhaustive unseen-history claim. No other live worker claim was present.",
+  "prior_holds": "All earlier holds remain frozen and ungraded, including packed12 sampled shading, inline RGB collision and different-color-space reset issue6 comment7507654067. No held input rerender or product execution.",
+  "oracle": "Frozen exact opaque black/white interiors and independent flat controls; wrong models fixed before captures. No antialiased boundary or channel-rounding acceptance.",
+  "limits": "One narrow rendering assertion and two DPI rows, only reference-agreed cases proceed to focused product tests. Normal project/full CI pending; no whole-image, upstream-equivalence or suite-parity claim.",
+  "normative_basis": "ISO32000-1:2008 PDF page267/Table112: if FontMatrix specifies rotation, only the horizontal component of the transformed width is used, keeping simple-font displacement horizontal in text space. Page268 requires consistent d1/Widths and saved glyph state. The new original d1 glyph has accurate FontBBox, consistent width600, FontMatrix[.001 .001 -.001 .001 0 0] and size40. The full matrix maps its original parallelogram to a16x8 rectangle, while text advancement uses24x/0y.",
+  "novelty": "Stock TextPositionTests.NonUniformFontMatrix tests a diagonal [0.05 0 0 0.1] matrix. RotatedTextMatrixAdvancesAlongTheBaseline rotates Tm, where advance does rotate; CtmAppliesToText uses uniform scale. OnePDF Type3ExposesCharProcsMatrixAndResources uses diagonal [.01 0 0 .01] and scalar widths. These do not distinguish dropping the FontMatrix width vector y component. New assertion is horizontal-width projection for a rotated Type3 FontMatrix, not general glyph state restoration, resource session behavior, text-matrix rotation, font sanitization or CFF FontMatrix behavior."
+}

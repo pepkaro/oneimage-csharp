@@ -1,0 +1,20 @@
+[
+  {
+    "command": [
+      "python",
+      "/tmp/oneimage-type3-fontmatrix-horizontal-advance-iatop9do/references.py"
+    ],
+    "exit_code": 0,
+    "stdout": "reference-capture.stdout",
+    "stderr": "reference-capture.stderr"
+  },
+  {
+    "command": [
+      "python",
+      "/tmp/oneimage-type3-fontmatrix-horizontal-advance-iatop9do/verify-captures.py"
+    ],
+    "exit_code": 0,
+    "stdout": "reference-verification.stdout",
+    "stderr": "reference-verification.stderr"
+  }
+]
