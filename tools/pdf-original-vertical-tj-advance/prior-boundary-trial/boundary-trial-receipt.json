@@ -1,0 +1,28 @@
+{
+  "id": "ISO-VERTICAL-TJ-ADVANCE-01",
+  "status": "authoring-oracle boundary hold; no product grade",
+  "original_pdf_sha256": "1eb60c2e572945d763d3851f22f01c5bf381739a8bb7688cd3937ec335e03565",
+  "original_oracle_sha256": "005e9a317a509badfa7584efb07d0207764c7d8a52e8b5f7d7760575a1094587",
+  "source_sha256": "06c6aafe19680e3f09a7f89fa95cf9d93a77b6905a69063f60af264b78747285",
+  "reference_captures": 6,
+  "product_compile_invocations": 0,
+  "product_executions": 0,
+  "passing_coverage_credit": 0,
+  "wrong_frames": [
+    {
+      "engine": "pdfium",
+      "dpi": 144,
+      "wrong": 8,
+      "regions": [
+        {
+          "id": "zero-TJ-control/negative-TJ-origin",
+          "wrong": 8,
+          "visits": 96
+        }
+      ]
+    }
+  ],
+  "independent_geometry": "Zero-adjustment third glyph spans y32..44. White probe negative-TJ-origin starts at y44; it touches the mathematical glyph boundary and is unsuitable for an interior-only acceptance criterion.",
+  "observed": "PDFium144 has8 black pixels at output bottom-left row88, x988..995; all other declared regions/frames pass.",
+  "unchanged": true
+}

@@ -1,0 +1,117 @@
+{
+  "id": "ISO-VERTICAL-TJ-ADVANCE-02",
+  "contract": "At normal horizontal scaling (Tz100), signed numeric TJ values translate the vertical text matrix by -(TJ/1000)*fontSize. Compare explicit horizontal glyph positions, flat rectangles and a zero-adjustment control.",
+  "scope": "One independently qualified normal-scale signed vertical TJ rendering assertion. No horizontal-scaling independence, W2/default-metric or horizontal-TJ credit. The prior nondefault-Tz hold remains unchanged and ungraded.",
+  "standard": {
+    "url": "https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf",
+    "sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+    "clauses": [
+      "9.4.3 Table109",
+      "9.4.4 vertical displacement equation",
+      "9.7.4.3 (control metrics)"
+    ],
+    "pdf_pages": [
+      259,
+      260
+    ]
+  },
+  "sources": [
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "pin": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "path": "tests/OneImage.Pdf.Tests/SpecTruth/TextPositionTests.cs",
+      "blob": "7a8b3e5851d71005b137ad2571118b56c3d2abf3",
+      "assertions": "TjArrayAdjustment and TjArrayAdjustmentWithHorizontalScaling use horizontal Type3 text; no Identity-V text."
+    },
+    {
+      "repository": "pepkaro/onepdf-csharp",
+      "pin": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+      "path": "tests/OnePdf.Tests/Content/TextFormsAndLayersTests.cs",
+      "blob": "1d67cb21287d450d2b1d9314c83bdfa1edb510b8",
+      "assertions": "TjArrayAdjustsPositionAndSplitsRuns uses horizontal /F1. VerticalFontAdvancesDownward uses Tj only, without TJ/Tz."
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "pin": "41e617bda4baa13851808163b0d9e5b89d5e5a88",
+      "path": "tests/OneImage.Pdf.Tests/VerticalCidMetricsTests.cs",
+      "blob": "ebc72bb7ae66752630bbd93650079d84fe5e2085",
+      "assertions": "#122 asserts Tj DW2/W2 origin/advance geometry, not TJ numbers or horizontal scaling."
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "pin": "e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd",
+      "path": "tools/pdf-original-corpus-v2/cases.json",
+      "blob": "a9a09eee2bb2ce8d9184cc6e5e3f9003d6f85811",
+      "assertions": "textscale-tz-tj-rise is horizontal; canonical index has no vertical CID/TJ case."
+    }
+  ],
+  "font": {
+    "origin": "Exact original MIT font from #122; no new font, font repair or external assets.",
+    "sha256": "3b84fed754260e6ff2febebca17848ca39adc2840675cef8525e3a7f7b0ee3eb",
+    "bytes": 840
+  },
+  "model_plan": {
+    "fontSize": 40,
+    "DW2": [
+      800,
+      -1000
+    ],
+    "Tz": 100,
+    "TJ": [
+      250,
+      -500
+    ],
+    "vertical_origins_y": [
+      144,
+      94,
+      74
+    ],
+    "paint_origins": [
+      [
+        60,
+        112
+      ],
+      [
+        60,
+        62
+      ],
+      [
+        60,
+        42
+      ]
+    ],
+    "zero_TJ_paint_origins": [
+      [
+        60,
+        112
+      ],
+      [
+        60,
+        72
+      ],
+      [
+        60,
+        32
+      ]
+    ]
+  },
+  "prior_hold": {
+    "id": "ISO-VERTICAL-TJ-HSCALE-01",
+    "status": "unchanged; zero product runs or credit",
+    "archive_sha256": "dcbe37ae4d5cb449a2a321e146c030214246273eaeddd9f6607dbdba96fb3d13",
+    "tracker": "https://github.com/pepkaro/oneimage-csharp/issues/6#issuecomment-7503216684",
+    "distinction": "New PDF identity/oracle; fixed normal scale only. No old capture rerendered or relabeled."
+  },
+  "current_title_screen": {
+    "returned": 52,
+    "relevant": "#122 vertical CID metrics; no TJ draft found",
+    "limit": "Metadata corroboration only."
+  },
+  "oracle_revision": {
+    "prior_id": "ISO-VERTICAL-TJ-ADVANCE-01",
+    "prior_status": "unchanged authoring-boundary hold; no product grade",
+    "prior_archive_sha256": "5054286f974f9cfc5a4c004cee97b97765dfa6441e3e0df559cd88772924271d",
+    "reason": "Place the shared third-glyph probe at y46..50. It is two points above zero-control top44 and four points inside the adjusted glyph42..54. Exact zero RGB tolerance remains. Four common probe rectangles change together; every other region is unchanged. No font/PDF/expected color modification.",
+    "chosen_before_new_captures": true
+  }
+}
