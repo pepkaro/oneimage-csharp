@@ -1,0 +1,109 @@
+{
+  "id": "ISO-DEVICEN-SAMPLED-CORNERS-01",
+  "contract": "An ordinary two-colorant DeviceN space uses its two-input sampled RGB tint transform on RGB display routes. At the four input corners, first input varies fastest in storage and each sample's RGB outputs remain grouped. Compare independently authored flat RGB controls on blue backdrops.",
+  "scope": "One DeviceN-to-sampled-function rendering integration assertion. Endpoint mapping only: no interpolation, spot-plate, color-management, transparency, None/All, upstream parity or exhaustive missing-history claim. Existing OnePDF sampled-function semantic coverage is not re-credited.",
+  "standard": {
+    "url": "https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf",
+    "sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+    "clauses": [
+      "8.6.6.5",
+      "7.10.2",
+      "8.6.8"
+    ],
+    "pdf_pages": [
+      103,
+      167,
+      168,
+      169
+    ]
+  },
+  "sources": [
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "pin": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "path": "tests/OneImage.Pdf.Tests/SpecTruth/GeometryTests.cs",
+      "blob": "73db589cb4cbc4031e3fe81fc30a223e97ebe435",
+      "assertion": "ColorFillTests.SeparationTintTransform uses one input with a Type2 transform; no DeviceN literal or two-input sampled tint transform."
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "pin": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "path": "tests/OneImage.Pdf.Tests/SpecTruth/ShadingTests.cs",
+      "blob": "3d3d10cf27ae8c1e0270cfb7ba35d190b6464c8f",
+      "assertion": "SampledFunction renders one-input RGB Type0 via axial shading. No DeviceN/two-input endpoint integration."
+    },
+    {
+      "repository": "pepkaro/onepdf-csharp",
+      "pin": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+      "path": "tests/OnePdf.Tests/Functions/FunctionTests.cs",
+      "blob": "98d33b87f2bfaa39486fbdb03a08db03874eaa3c",
+      "assertion": "SampledTwoDimensional8Bit already asserts first-input-fastest scalar evaluation; SampledMultipleOutputsEncodeAndDecode asserts multi-output tuples. They do not paint DeviceN rectangles, and receive no new semantic credit."
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "pin": "e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd",
+      "path": "tools/pdf-original-corpus-v2/cases.json",
+      "blob": "a9a09eee2bb2ce8d9184cc6e5e3f9003d6f85811",
+      "assertion": "102-case index has no DeviceN sampled-transform endpoint case; stencil current-tint cases are unrelated."
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "pin": "e4eb58eaa1768690a478dd98188aa6197669c373",
+      "path": "tests/OneImage.Pdf.Tests/CalculatorShadingBranchTests.cs",
+      "assertion": "#121 uses a one-input Type4 calculator with axial shading, not DeviceN or multidimensional sample storage.",
+      "source_sha256": "365a24816b2f34f5e39963524e26d4fd0b9a55a73b1da399def791685e09de7c"
+    }
+  ],
+  "title_screen": {
+    "returned": 53,
+    "matching_DeviceN_sampled_titles": 0,
+    "limit": "Metadata corroboration only."
+  },
+  "original_data": {
+    "colorant_names": [
+      "OriginalGreenInk",
+      "OriginalRedInk"
+    ],
+    "samples_input_order": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "samples_rgb": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        255,
+        0,
+        0
+      ],
+      [
+        0,
+        255,
+        0
+      ],
+      [
+        255,
+        255,
+        255
+      ]
+    ],
+    "colorant_rationale": "Both full=black; only second full=red; only first full=green; neither full=white. No special colorant names or overprint."
+  }
+}
