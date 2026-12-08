@@ -1,0 +1,153 @@
+{
+  "id": "ISO-OPEN-FILL-STROKE-01",
+  "license": "MIT",
+  "provenance": "Wholly authored PDF, geometry, literal oracle and test; no upstream or borrowed assets.",
+  "clause": "ISO 32000-1:2008 8.5.3.1 Table60; 8.5.3.2; 8.5.3.3",
+  "contract": "B implicitly closes an open contour for fill, while its stroke remains open. b explicitly closes before both. Independent flat controls use filled rectangles only.",
+  "dimensions_points": [
+    512,
+    112
+  ],
+  "page": 0,
+  "dpis": [
+    72,
+    144
+  ],
+  "settings": {
+    "background": "opaque white",
+    "box": "CropBox",
+    "annotations": "view; no annotations exist"
+  },
+  "regions": 54,
+  "models": {
+    "72": {
+      "visits": 12784,
+      "wrong": {
+        "literal": 0,
+        "B-stroke-also-closes": 168,
+        "b-stroke-left-open": 168,
+        "B-fill-left-open-and-empty": 1824
+      }
+    },
+    "144": {
+      "visits": 51136,
+      "wrong": {
+        "literal": 0,
+        "B-stroke-also-closes": 672,
+        "b-stroke-left-open": 672,
+        "B-fill-left-open-and-empty": 7296
+      }
+    }
+  },
+  "reference_captures": 6,
+  "selected_reference": "PDFium153.0.7999.0/pypdfium2 5.13.0 after all three engines agree on declared interiors",
+  "product": {
+    "unique_rows": 2,
+    "total_executions": 2,
+    "passed": 2,
+    "failed": 0,
+    "analyzers": 5,
+    "compiler_diagnostics": 0,
+    "source_sha256": "456ec4bd9240254fe552dbbb2a2de0c6f0b01bb8ddd4885c0f1bfbc28be34ef4",
+    "source_embedded_bytes_verified": true,
+    "loaded": [
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OneImage",
+        "path": "/tmp/oneimage-open-fill-stroke-ncg_zbno/product/OneImage.dll",
+        "sha256": "27da9db1ace8d5bdfd7467e4117d8b7e29755178f7e66c85e144a2218a1115a5",
+        "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+        "framework": ".NET 10.0.14"
+      },
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OneImage.Pdf",
+        "path": "/tmp/oneimage-open-fill-stroke-ncg_zbno/product/OneImage.Pdf.dll",
+        "sha256": "861cffeeee8bdf0e41840a54127db63fd644d563adbfda1a7efcb8ac06204d63",
+        "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+        "framework": ".NET 10.0.14"
+      },
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OnePdf",
+        "path": "/tmp/oneimage-open-fill-stroke-ncg_zbno/product/OnePdf.dll",
+        "sha256": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce",
+        "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+        "framework": ".NET 10.0.14"
+      },
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OnePdf.Fonts",
+        "path": "/tmp/oneimage-open-fill-stroke-ncg_zbno/product/OnePdf.Fonts.dll",
+        "sha256": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17",
+        "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+        "framework": ".NET 10.0.14"
+      }
+    ],
+    "rows": [
+      {
+        "dpi": 72,
+        "width": 512,
+        "height": 112,
+        "visits": 12784,
+        "wrong": 0,
+        "rgba_sha256": "03f0b555887dca676bf9e69c06cc48eab2ebcc292e13d6ade8bf4d34a73f32db",
+        "png_sha256": "6711f3a273235383978b51d46c9d2585beec307efc4302295d55c784f989d30f"
+      },
+      {
+        "dpi": 144,
+        "width": 1024,
+        "height": 224,
+        "visits": 51136,
+        "wrong": 0,
+        "rgba_sha256": "f7db754817d196ebd54e58b08496f4d4d8cf3ec8a30798c6dad4083cc406e98a",
+        "png_sha256": "330e410611a3ac06410bdf25c00edee4a84675bd17d1701862e67c21929e4ccc"
+      }
+    ],
+    "normal_project_build": "Not run; existing full-project CI hold unchanged. Focused compilation only.",
+    "coverage": "One open-contour B versus b closure behavior, two DPI rows; no upstream equivalence or separate current OnePDF semantic credit."
+  },
+  "frozen": {
+    "stage": "All original inputs/source/oracle/scorer frozen before first reference capture",
+    "files": {
+      "original.pdf": {
+        "bytes": 806,
+        "sha256": "063a37822bee06a7144bfb0ee7fe3aad0019cc0a15c447673cf9c187ae911008"
+      },
+      "oracle.json": {
+        "bytes": 10718,
+        "sha256": "7cf0a23c53d87633563fc712c9982a54341d19d676884c4b899a0eb310f7bad9"
+      },
+      "author.py": {
+        "bytes": 4648,
+        "sha256": "111789ff9ef9de0896fd62758eb6afe643a506e774f67fcf981d38d2e694f2ce"
+      },
+      "manifest.json": {
+        "bytes": 309,
+        "sha256": "a3d06a77580a7c4d4a5903e92aec0ed70254f9ec8095a85cc1dac96131bb2c40"
+      },
+      "source-audit.json": {
+        "bytes": 3194,
+        "sha256": "199e30a99287b0cb6ff10b5f439e5b1bf2ee27d6cf90a6cfdb596550f925cb91"
+      },
+      "OpenContourFillStrokeTests.cs": {
+        "bytes": 19416,
+        "sha256": "456ec4bd9240254fe552dbbb2a2de0c6f0b01bb8ddd4885c0f1bfbc28be34ef4"
+      },
+      "verify-captures.py": {
+        "bytes": 1638,
+        "sha256": "c31ca9c13dc9450acabcd93e9a913292faf63bc3e68f6114b8cdaac8aeda5659"
+      },
+      "references.py": {
+        "bytes": 2564,
+        "sha256": "9f4aaab00cc894ac02432a77336f985f22675f10cd9f757da4a0c726f73c5bde"
+      },
+      "render-pdfjs.mjs": {
+        "bytes": 2198,
+        "sha256": "ab1d2ec18697613b803b40bd1dbab096ae5173bbb748df6633ca9db4924d41f6"
+      }
+    }
+  },
+  "upstream_equivalence": null,
+  "limits": "Bounded exact accessible-source audit only, no global absence or upstream parity. Full project CI pending; no separate current OnePDF semantic grade. Existing reference holds excluded."
+}

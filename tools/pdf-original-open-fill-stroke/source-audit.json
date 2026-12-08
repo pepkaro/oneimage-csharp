@@ -1,0 +1,51 @@
+{
+  "id": "ISO-OPEN-FILL-STROKE-01",
+  "scope": "Exact accessible assertion audit. Narrow gap in inspected main/canonical and recent cases, not proof of all historical or upstream-suite absence.",
+  "sources": [
+    {
+      "path": "tests/OneImage.Pdf.Tests/SpecTruth/GeometryTests.cs",
+      "pin": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "blob": "73db589cb4cbc4031e3fe81fc30a223e97ebe435",
+      "finding": "FillClosesOpenSubpaths uses f on an open rectangle, without a simultaneous stroke. It does not prove that B's implicit fill closure leaves the stroked path open."
+    },
+    {
+      "path": "tests/OneImage.Pdf.Tests/SpecTruth/StrokeTests.cs",
+      "pin": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "blob": "1e847f6bd7c18eabf10a73ae886e765e893d2718",
+      "finding": "FillThenStroke covers B/b/B*/b* only on re, which is already closed. OpenSubpathHasNoJoinAtTheStart uses S, and CloseAndStrokeJoinsTheStart uses s; neither distinguishes B versus b on an open contour. Opaque ordering and basic caps remain controls."
+    },
+    {
+      "path": "tests/OneImage.Pdf.Tests/RenderTests.cs",
+      "pin": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "blob": "4725ffde58e29ac66392f74aa25c63daf3976aa8",
+      "finding": "RendersAFilledRectangle is a plain fill, not open-contour fill/stroke."
+    },
+    {
+      "repo": "pepkaro/onepdf-csharp",
+      "path": "tests/OnePdf.Tests/Content/InterpreterTests.cs",
+      "pin": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+      "blob": "41a57b97a16c51637fa7cd34e8052bedd9fcc99a",
+      "finding": "AllPaintingOperatorsMapToFillAndStroke checks counts for B/B*/b/b* on re; its open-versus-closed command assertions cover S/s only. Does not assert B keeps an implicit fill-closing edge out of the stroke."
+    },
+    {
+      "path": "tools/pdf-original-corpus-v2/cases.json",
+      "pin": "e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd",
+      "blob": "a9a09eee2bb2ce8d9184cc6e5e3f9003d6f85811",
+      "finding": "geometry-fill-rules scores nested-contour winding; geometry-clip-path-reset scores n consuming a path. Neither declares this B/b open closing-edge assertion. No exact upstream mapping claimed."
+    }
+  ],
+  "standard": {
+    "url": "https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf",
+    "sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+    "pdf_page": 143,
+    "printed_page": 135,
+    "clauses": [
+      "8.5.3.1 Table60",
+      "8.5.3.2",
+      "8.5.3.3"
+    ],
+    "contract": "B produces the result of two identical paths painted with f and S respectively. Filling implicitly closes open subpaths; S strokes only existing segments. b has the effect of h B and explicitly closes before both operations."
+  },
+  "candidate": "Same open three-sided rectangle with B and b, opaque red fill and black stroke, compared with independent filled rectangles. Interior red confirms fill closure; a long white/red left seam for B contrasts with black b seam, away from caps/joins/antialiasing.",
+  "limits": "No new alpha, stroke-order, generic cap/join, fill-rule, shorthand or upstream parity credit. Sheared-shading reference hold unchanged and not rerun."
+}
