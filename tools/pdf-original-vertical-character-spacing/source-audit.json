@@ -1,0 +1,75 @@
+{
+  "id": "ISO-VERTICAL-TC-01",
+  "scope": "One signed vertical character-spacing rendering assertion at Tz100. Existing font metrics, signed TJ, horizontal Tc/Tz and extraction rules receive no duplicate credit. Scoped to inspected exact sources, not exhaustive unseen history.",
+  "standard": {
+    "url": "https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf",
+    "sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+    "clauses": [
+      "9.3.2",
+      "9.4.4",
+      "9.7.4.3"
+    ],
+    "support": "Tc is in unscaled text-space units, added to horizontal or vertical displacement according to writing mode. Negative Tc expands ordinary downward vertical spacing. Primary PDF pages251-252 rechecked before authoring."
+  },
+  "exact_sources": [
+    {
+      "id": "author122",
+      "pin": "41e617bda4baa13851808163b0d9e5b89d5e5a88",
+      "path": "tools/pdf-original-vertical-cid-metrics/author.py",
+      "blob": "fa7a96c37ad440ebea7c1195767777656131e9eb",
+      "sha256": "a579e7099211a11839dc44d067f01a596298e5f471289ee59256049fc0916170",
+      "bytes": 7506
+    },
+    {
+      "id": "author123",
+      "pin": "7f71a07a2bb5c94b26b54951f8d7b9e244d69ae7",
+      "path": "tools/pdf-original-vertical-tj-advance/author.py",
+      "blob": "9108328a17b2fb5cacf86a781f19cd304cc0d233",
+      "sha256": "1511d093d71e50f15fada79b288a640fe8def5493a9b825802c115e218ad953b",
+      "bytes": 5933
+    },
+    {
+      "id": "baseline",
+      "pin": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+      "path": "tests/OnePdf.Tests/Content/TextFormsAndLayersTests.cs",
+      "blob": "1d67cb21287d450d2b1d9314c83bdfa1edb510b8",
+      "sha256": "4c4c8078ad7368111692267385370a036107931459b53b5832a2ce0471e7e38b",
+      "bytes": 21710
+    },
+    {
+      "id": "implementation",
+      "pin": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+      "path": "src/OnePdf/Content/ContentInterpreter.Text.cs",
+      "blob": "a15a45cb72b17bdb9f50e245e5756707c5d8b653",
+      "sha256": "fb2f2d48ab1172a1f94d26828464cb345c2652dba538ead9cd073b5345531920",
+      "bytes": 14207
+    }
+  ],
+  "assertions": {
+    "draft122": "Exact author uses zero Tc with DW2/W2 origin/advance controls.",
+    "draft123": "Exact author uses Tc0 and signed numeric TJ at Tz100; not signed Tc state.",
+    "baseline": "VerticalFontAdvancesDownward has two Identity-V codes, no Tc, and asserts(0,-20). Nonzero-Tc tests are horizontal.",
+    "stock": "TextPositionTests.CharacterSpacing and HorizontalScalingAppliesToCharacterSpacing use horizontal Type3 geometry.",
+    "canonical": "102-entry ledger has horizontal Tc/Tw/Tz families; no exact vertical nonzero-Tc assertion identified in inspected entries.",
+    "implementation": "Pinned OnePDF1.22 vertical branch adds(vy*fs)+spacing to y. Source-route evidence only, no current-fork runtime grade."
+  },
+  "font": {
+    "origin": "Exact original MIT font retained from draft122",
+    "sha256": "3b84fed754260e6ff2febebca17848ca39adc2840675cef8525e3a7f7b0ee3eb",
+    "bytes": 840,
+    "recovery_zip_sha256": "415fc91cf35bb7ea01790552e39d0002f2bcf63893500102c3830e4ae2aca2af",
+    "read_only_outline_check": "upright bbox(0,0,200,300), width600, unitsPerEm1000; no regeneration/repair"
+  },
+  "checkpoint": "https://chatgpt.com/space/page_e677413e4ac881918a97e77485ebd10a",
+  "checkpoint_snapshot": "source-checkpoint.md",
+  "holds": {
+    "vertical_TJ_Tz": "https://github.com/pepkaro/oneimage-csharp/issues/6#issuecomment-7503216684",
+    "action": "Unchanged, no re-render. Current proposal uses only Tz100 and no numeric TJ.",
+    "odd_ASCIIHex": "Unchanged and unexecuted here"
+  },
+  "ledger": {
+    "canonical_pin": "e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd",
+    "rendering_drafts_through": 128,
+    "existing_holds_unchanged": true
+  }
+}
