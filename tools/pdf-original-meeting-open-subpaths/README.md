@@ -1,0 +1,21 @@
+# Open subpaths meeting at one coordinate
+
+Original MIT ISO 32000-1:2008 path-topology assertion under sections8.5.1,8.5.2.1/Table59 and8.5.3.2. A second move-to starts a new subpath even when its coordinates equal the preceding endpoint. Distinct open subpaths are stroked separately, retaining their butt caps; the coincident endpoints do not become a join. The corresponding connected path has a normal90-degree miter join.
+
+The original464x144-point page contains four panels: separate subpaths, connected-path control, independent filled rectangles for the separate result, and independent filled rectangles for the connected result. Line width16, butt caps, miter join and miter limit10 are set before path construction. There are no state changes inside a path, degenerate segments, alpha, masks, images, fonts, shadings or annotations. At the common point(64,48), only the connected result covers the southeast square[64,40,8,8]. The frozen probe[66,42,4,4] lies two points inside that square. Independent body, butt-end, interior-angle and exterior probes prevent missing an arm or painting the whole panel from passing.
+
+Forty-one black/white regions score10,384/41,536 exact opaque RGBA visits at72/144 DPI, with zero tolerance and no edge or antialias-only score. Erroneously joining the subject fails16/64 visits; dropping its horizontal or vertical arm fails192/768 each; suppressing the connected control join fails16/64. discriminator-evidence.json verifies the actual subject/control difference in every saved reference capture without a replacement render or oracle change.
+
+## Source audit
+
+Stock StrokeTests.OpenSubpathHasNoJoinAtTheStart returns one open loop to its own start; its h/s controls test closing that same subpath. SelfOverlappingStrokeIsPaintedOnce is one connected backtracking path and excludes the join region. The canonical cap originals are single segments, and its join originals are connected corners. Draft110 tests the tangent of a cubic connected to a line. Exact retained authors for drafts116 and120 test implicit versus explicit closure of one rectangular contour under B/b or W S. None of these inspected assertions inserts a new m at the common point of two open arms and scores that separate-subpath corner. Source pins, blob/SHA hashes and exact assertion scope are retained. This is a scoped audited distinction, not an exhaustive unavailable-history absence or upstream-equivalence claim. ExtGState font selection and all prior holds remain untouched. A proposed mid-path J change was rejected as outside the legal operator sequence and was never generated.
+
+## Actual validation
+
+Six fresh captures pass all frozen interiors at72/144 DPI: PDFium153.0.7999.0/pypdfium2 5.13.0; native MuPDF1.26.11/PyMuPDF1.26.6; PDF.js6.5.438/build0a4153349, Canvas1.1.1 and Node24.22.3. The two expected PNGs are selected PDFium captures only after all three pass the same independent oracle. Complete settings, dimensions and actual hashes for all captures are retained. Whole-image equality is not asserted.
+
+Two unique focused product rows/two actual executions pass using shipping OneImage/OneImage.Pdf1.11.1 at eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12 with bundled OnePDF1.18. Loaded product hashes are recorded. One focused compile used all five pinned analyzers with warnings as errors and zero diagnostics on SDK10.0.403/.NET10.0.14. Normal project build/full CI remains pending and was not retried. No production change, OnePDF1.22 semantic result, merge, release or parity claim.
+
+## Replay
+
+MeetingOpenSubpathsTests.cs is standalone and embeds hash-checked PDF/oracle bytes. author.py plus the prior original MIT harness template reproduces all four generated outputs exactly; the template is not another registered test. Verify the11 frozen inputs before capturing, restore the recorded SDK/npm pins in authorized scratch storage, set PDFJS_ROOT and run references.py followed by verify-captures.py. Only after agreement run focused compilation/execution then grade-product.py. Response/runtime files preserve actual machine paths and require rebasing on another runner. The durable replay archive additionally retains product/analyzer binaries and raw RGBA, which are excluded from GitHub.

@@ -1,0 +1,684 @@
+{
+  "id": "ISO-PATH-MEETING-SUBPATHS-01",
+  "width": 464,
+  "height": 144,
+  "coordinate_system": "PDF bottom-left x,y,width,height; exact opaque black/white interiors away from all boundaries",
+  "contract": "Separate open subpaths meeting at an identical coordinate retain butt caps and do not form a miter join. A connected path forms that join. Final S paints both subpaths.",
+  "analytic_geometry": {
+    "line_width": 16,
+    "line_cap": 0,
+    "line_join": 0,
+    "miter_limit": 10,
+    "separate_rectangles": [
+      [
+        16,
+        40,
+        48,
+        16
+      ],
+      [
+        56,
+        48,
+        16,
+        48
+      ]
+    ],
+    "connected_rectangles": [
+      [
+        16,
+        40,
+        56,
+        16
+      ],
+      [
+        56,
+        48,
+        16,
+        48
+      ]
+    ],
+    "discriminating_southeast_square": [
+      64,
+      40,
+      8,
+      8
+    ],
+    "target_corner_probe": [
+      66,
+      42,
+      4,
+      4
+    ],
+    "cell_translations": [
+      0,
+      112,
+      224,
+      336
+    ],
+    "all_state_operators_before_path": true
+  },
+  "regions": [
+    {
+      "id": "subject/separate/horizontal-body",
+      "rect": [
+        24,
+        44,
+        24,
+        8
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "subject/separate/vertical-body",
+      "rect": [
+        60,
+        64,
+        8,
+        24
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "subject/separate/overlap-body",
+      "rect": [
+        58,
+        50,
+        4,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "subject/separate/left-butt-guard",
+      "rect": [
+        8,
+        44,
+        4,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "subject/separate/top-butt-guard",
+      "rect": [
+        60,
+        100,
+        8,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "subject/separate/shared-corner",
+      "rect": [
+        66,
+        42,
+        4,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "subject/separate/below-guard",
+      "rect": [
+        24,
+        32,
+        24,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "subject/separate/right-guard",
+      "rect": [
+        76,
+        64,
+        4,
+        24
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "subject/separate/inside-angle-guard",
+      "rect": [
+        40,
+        72,
+        8,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "control/connected/horizontal-body",
+      "rect": [
+        136,
+        44,
+        24,
+        8
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "control/connected/vertical-body",
+      "rect": [
+        172,
+        64,
+        8,
+        24
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "control/connected/overlap-body",
+      "rect": [
+        170,
+        50,
+        4,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "control/connected/left-butt-guard",
+      "rect": [
+        120,
+        44,
+        4,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "control/connected/top-butt-guard",
+      "rect": [
+        172,
+        100,
+        8,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "control/connected/shared-corner",
+      "rect": [
+        178,
+        42,
+        4,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "control/connected/below-guard",
+      "rect": [
+        136,
+        32,
+        24,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "control/connected/right-guard",
+      "rect": [
+        188,
+        64,
+        4,
+        24
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "control/connected/inside-angle-guard",
+      "rect": [
+        152,
+        72,
+        8,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "flat/separate/horizontal-body",
+      "rect": [
+        248,
+        44,
+        24,
+        8
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "flat/separate/vertical-body",
+      "rect": [
+        284,
+        64,
+        8,
+        24
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "flat/separate/overlap-body",
+      "rect": [
+        282,
+        50,
+        4,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "flat/separate/left-butt-guard",
+      "rect": [
+        232,
+        44,
+        4,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "flat/separate/top-butt-guard",
+      "rect": [
+        284,
+        100,
+        8,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "flat/separate/shared-corner",
+      "rect": [
+        290,
+        42,
+        4,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "flat/separate/below-guard",
+      "rect": [
+        248,
+        32,
+        24,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "flat/separate/right-guard",
+      "rect": [
+        300,
+        64,
+        4,
+        24
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "flat/separate/inside-angle-guard",
+      "rect": [
+        264,
+        72,
+        8,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "flat/connected/horizontal-body",
+      "rect": [
+        360,
+        44,
+        24,
+        8
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "flat/connected/vertical-body",
+      "rect": [
+        396,
+        64,
+        8,
+        24
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "flat/connected/overlap-body",
+      "rect": [
+        394,
+        50,
+        4,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "flat/connected/left-butt-guard",
+      "rect": [
+        344,
+        44,
+        4,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "flat/connected/top-butt-guard",
+      "rect": [
+        396,
+        100,
+        8,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "flat/connected/shared-corner",
+      "rect": [
+        402,
+        42,
+        4,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "flat/connected/below-guard",
+      "rect": [
+        360,
+        32,
+        24,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "flat/connected/right-guard",
+      "rect": [
+        412,
+        64,
+        4,
+        24
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "flat/connected/inside-angle-guard",
+      "rect": [
+        376,
+        72,
+        8,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "above",
+      "rect": [
+        8,
+        112,
+        424,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "below",
+      "rect": [
+        8,
+        12,
+        424,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "left-page",
+      "rect": [
+        2,
+        24,
+        4,
+        80
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "right-page",
+      "rect": [
+        436,
+        24,
+        4,
+        80
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "orientation",
+      "rect": [
+        445,
+        129,
+        4,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "tolerance": 0,
+  "visits_72": 10384,
+  "models": [
+    {
+      "model": "merge-coincident-subpaths",
+      "scope": "Enumerated interior predictions; unchanged controls and guards otherwise",
+      "changed_region_values": {
+        "subject/separate/shared-corner": 0
+      },
+      "wrong_pixel_visits_72_144": [
+        16,
+        64
+      ]
+    },
+    {
+      "model": "lose-first-subpath",
+      "scope": "Enumerated interior predictions; unchanged controls and guards otherwise",
+      "changed_region_values": {
+        "subject/separate/horizontal-body": 255
+      },
+      "wrong_pixel_visits_72_144": [
+        192,
+        768
+      ]
+    },
+    {
+      "model": "lose-last-subpath",
+      "scope": "Enumerated interior predictions; unchanged controls and guards otherwise",
+      "changed_region_values": {
+        "subject/separate/vertical-body": 255
+      },
+      "wrong_pixel_visits_72_144": [
+        192,
+        768
+      ]
+    },
+    {
+      "model": "ignore-connected-join",
+      "scope": "Enumerated interior predictions; unchanged controls and guards otherwise",
+      "changed_region_values": {
+        "control/connected/shared-corner": 255
+      },
+      "wrong_pixel_visits_72_144": [
+        16,
+        64
+      ]
+    }
+  ]
+}

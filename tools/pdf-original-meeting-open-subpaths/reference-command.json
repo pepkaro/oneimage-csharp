@@ -1,0 +1,21 @@
+{
+  "commands": [
+    {
+      "command": [
+        "python",
+        "references.py"
+      ],
+      "log": "reference-capture.log",
+      "exit": 0
+    },
+    {
+      "command": [
+        "python",
+        "verify-captures.py"
+      ],
+      "log": "reference-verification.log",
+      "exit": 0
+    }
+  ],
+  "PDFJS_ROOT": "/tmp/oneimage-subpath-meeting-75lfa41u/js/node_modules/pdfjs-dist"
+}

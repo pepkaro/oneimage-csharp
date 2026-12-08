@@ -1,0 +1,67 @@
+{
+  "id": "ISO-PATH-MEETING-SUBPATHS-01",
+  "scope": "One explicit subpath-break topology assertion; no new cap/miter formulas, closepath, dash, fill/clip, resource, alpha or upstream credit. Scoped to inspected exact sources, not an exhaustive missing-history claim.",
+  "standard": {
+    "url": "https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf",
+    "sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+    "clauses": [
+      "8.5.1",
+      "8.5.2.1 Table59 m",
+      "8.5.3.2",
+      "8.4.3.3/Table54",
+      "8.4.3.4/Table55"
+    ],
+    "support": "Each subpath is stroked separately; open ends use current caps. A move-to starts a new subpath and omits a connecting segment. Only connected consecutive segments get a join. All general/special state changes precede m, conforming to 8.2/Figure9."
+  },
+  "exact_sources": [
+    {
+      "id": "stock",
+      "pin": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "path": "tests/OneImage.Pdf.Tests/SpecTruth/StrokeTests.cs",
+      "blob": "1e847f6bd7c18eabf10a73ae886e765e893d2718",
+      "sha256": "58cb3cb1983c70596076c5377509fc03169acda6bb97ea7b01d8d0727820b964",
+      "bytes": 12843
+    },
+    {
+      "id": "caps",
+      "pin": "e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd",
+      "path": "tools/pdf-original-corpus-v2/stroke/generate.py",
+      "blob": "60a030321f8298fc75c28fad8119c031049afc13",
+      "sha256": "2d8fa4ee755731bd3dfed2725416f2e73ddf37198a65c2a025214e20c8851eba",
+      "bytes": 3307
+    },
+    {
+      "id": "joins",
+      "pin": "e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd",
+      "path": "tools/pdf-original-corpus-v2/joins/generate.py",
+      "blob": "a75106e4485d0583ab067cfc9b14c7766547c3b9",
+      "sha256": "ff9ffcce6eb16a5ca7276150d068a6ae70de7193124c92ea1cbfa2828d54eb52",
+      "bytes": 3410
+    },
+    {
+      "id": "cubic",
+      "pin": "65467b67212619d94fe9d95a348decec7f3f4449",
+      "path": "tools/pdf-original-cubic-endpoint-join/author.py",
+      "blob": "f01903fd48c75d0e103a71ae7fca5be3e389784d",
+      "sha256": "4892d307f606a949905a8191f9de940c003147afee217e2d50078d33fb8de296",
+      "bytes": 5207
+    }
+  ],
+  "source_assertions": {
+    "stock": "OpenSubpathHasNoJoinAtTheStart tests a single open four-segment loop returning to its own start; ClosedSubpathJoinsTheStart/CloseAndStrokeJoinsTheStart use h/s. SelfOverlappingStrokeIsPaintedOnce uses one connected backtracking subpath and excludes its joint region. None has m at a shared endpoint separating the two arms.",
+    "caps": "Canonical three cap originals contain a single horizontal segment each.",
+    "joins": "Canonical three join originals contain one connected horizontal-then-vertical subpath; retained as the connected control mechanism only.",
+    "cubic": "Draft110 tests a cubic tangent followed by a connected line within one subpath, with connected straight controls.",
+    "open_fill_116": "Hash-verified exact author111789ff9ef9de0896fd62758eb6afe643a506e774f67fcf981d38d2e694f2ce uses one open rectangle B/b; no shared two-subpath cap witness.",
+    "open_clip_120": "Hash-verified exact author4fbb8a89626158e2afdd80fc0339cd5ea9258bc2d0c3781cf40e49b25edcec54 uses one open/closed three-segment rectangle W S; no shared two-subpath cap witness."
+  },
+  "ledger": {
+    "canonical_pin": "e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd",
+    "canonical_entries": 102,
+    "tracker": "https://github.com/pepkaro/oneimage-csharp/issues/6",
+    "review_heads_94_through_126_screened": true,
+    "known_font_selection_hold": "https://github.com/pepkaro/oneimage-csharp/issues/6#issuecomment-7496968630",
+    "holds_unchanged": true
+  },
+  "rejected_proposal": "Changing J during path construction is outside the allowed path-object operator sequence. No such fixture generated."
+}
