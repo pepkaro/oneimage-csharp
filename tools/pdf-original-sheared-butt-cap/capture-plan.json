@@ -1,0 +1,55 @@
+{
+  "id": "ISO-SHEARED-BUTT-CAP-01",
+  "status": "Unrendered/uncompiled preflight",
+  "primary_directory": "08-Graphics/08.04-Graphics-state/08.04.03-Details-of-graphics-state-parameters/08.04.03.02-Line-width",
+  "secondary_clauses": [
+    "8.4.3.3 Table54",
+    "8.3.4"
+  ],
+  "settings": {
+    "page": 0,
+    "dpis": [
+      72,
+      144
+    ],
+    "background": "opaque white",
+    "box": "CropBox",
+    "annotations": "off",
+    "intent": "display",
+    "rotation": 0,
+    "user_unit": 1
+  },
+  "dimensions": [
+    {
+      "dpi": 72,
+      "width": 576,
+      "height": 96
+    },
+    {
+      "dpi": 144,
+      "width": 1152,
+      "height": 192
+    }
+  ],
+  "reference_pins": {
+    "pdfium": "153.0.7999.0",
+    "pypdfium2": "5.13.0",
+    "mupdf": "1.26.11",
+    "pymupdf": "1.26.6",
+    "pdfjs": "6.5.438",
+    "build": "0a4153349",
+    "canvas": "1.1.1",
+    "node": "24.22.3"
+  },
+  "gates": [
+    "Verify capsule/member hashes and current exact source claims",
+    "Recheck governing clauses against primary standard SHA recorded in source-audit.json",
+    "Run author.py in isolated scratch; require exact PDF/oracle/C# replay; run model-check.py",
+    "Verify all pinned loaded engines and adapters, then six fresh reference views",
+    "Require all36 literal regions, opaque alpha and exact dimensions on every engine/DPI before any product grade; disagreements stay held",
+    "Only after agreement compile with5vetted analyzers and execute exactly2focused DPI rows; record discovery and execution separately",
+    "Preserve independently read-back originals/logs/captures/expected images before a sanitized independent draft; no merge or private recovery links"
+  ],
+  "ordinary_adapters": "https://github.com/pepkaro/oneimage-csharp/tree/8157ec0747c8a0795407b360a5c473f2c7b89035/tools/pdf-original-rectangle-append-subpath",
+  "helper_limit": "Reuse generic adapters and focused harness only, never old oracles, dimensions or outcomes."
+}

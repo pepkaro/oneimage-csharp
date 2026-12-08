@@ -1,0 +1,88 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Original PDF corpus contributors
+using System;
+using System.IO;
+using System.Security.Cryptography;
+using System.Text.Json;
+using OneImage;
+using OneImage.Pdf;
+using Xunit;
+
+namespace OneImage.Pdf.Tests;
+
+// ISO 32000-1:2008 9.3.2/9.4.4: signed vertical Tc at normal horizontal scale.
+// Exact opaque RGB interiors; independent flat geometry; no external assets.
+public sealed class VerticalCharacterSpacingTests
+{
+    private const string Pdf = "";
+    private const string Oracle = "";
+
+    [Theory]
+    [InlineData(72)]
+    [InlineData(144)]
+    [Trait("Section", "9.3.2")]
+    public void SignedVerticalCharacterSpacingMatchesLiteralPositions(int dpi)
+    {
+        byte[] pdf = Decode(Pdf, "25864e31de7ad3e5f194affc826517e10e247911e155596e337309e9ce25eb49");
+        byte[] oracleBytes = Decode(Oracle, "b43f10f878221d0350597128fa0aa37846c8164f1e45d011d629a104c645cd45");
+        using JsonDocument oracle = JsonDocument.Parse(oracleBytes);
+        int scale = dpi / 72;
+        var options = new PdfRenderOptions
+        {
+            Dpi = dpi, FirstPage = 0, PageCount = 1, Box = PdfPageBox.CropBox,
+            Annotations = PdfAnnotationRendering.None, GenerateAppearances = false,
+            Background = new Rgba32(255, 255, 255, 255)
+        };
+        var configuration = new ImageConfiguration().Add(new PdfFormat(options));
+        Image image = Image.Load(pdf, new LoadOptions { Configuration = configuration }, TestContext.Current.CancellationToken);
+        Assert.Equal(1008 * scale, image.Width);
+        Assert.Equal(176 * scale, image.Height);
+        Rgba32[] pixels = image.ToArray<Rgba32>(maxDegree: 1, cancellationToken: TestContext.Current.CancellationToken);
+        int wrong = 0, visits = 0;
+        foreach (JsonElement probe in oracle.RootElement.GetProperty("regions").EnumerateArray())
+        {
+            JsonElement r = probe.GetProperty("rect"), rgb = probe.GetProperty("rgb");
+            int left = r[0].GetInt32() * scale, bottom = r[1].GetInt32() * scale;
+            int right = left + r[2].GetInt32() * scale, top = bottom + r[3].GetInt32() * scale;
+            for (int y = bottom; y < top; y++)
+            for (int x = left; x < right; x++)
+            {
+                Rgba32 value = pixels[((image.Height - 1 - y) * image.Width) + x];
+                visits++;
+                if (value.R != rgb[0].GetByte() || value.G != rgb[1].GetByte() || value.B != rgb[2].GetByte() || value.A != 255) wrong++;
+            }
+        }
+        int expectedVisits = 36240;
+        Assert.Equal(expectedVisits * scale * scale, visits);
+        TestContext.Current.TestOutputHelper!.WriteLine($"dpi={dpi} probes={visits} wrong={wrong}");
+        Capture(pixels, image.Width, image.Height, dpi);
+        Assert.Equal(0, wrong);
+    }
+
+    private static byte[] Decode(string text, string expectedSha256)
+    {
+        byte[] bytes = Convert.FromBase64String(text);
+        Assert.Equal(expectedSha256, Convert.ToHexStringLower(SHA256.HashData(bytes)));
+        return bytes;
+    }
+
+    private static void Capture(Rgba32[] pixels, int width, int height, int dpi)
+    {
+        string? folder = Environment.GetEnvironmentVariable("ORIGINAL_PDF_CASE_CAPTURE_DIR");
+        if (string.IsNullOrWhiteSpace(folder)) return;
+        Directory.CreateDirectory(folder);
+        byte[] rgba = new byte[pixels.Length * 4];
+        for (int i = 0; i < pixels.Length; i++)
+        {
+            rgba[i * 4] = pixels[i].R; rgba[(i * 4) + 1] = pixels[i].G;
+            rgba[(i * 4) + 2] = pixels[i].B; rgba[(i * 4) + 3] = pixels[i].A;
+        }
+        string name = "vertical-character-spacing" + "-" + dpi.ToString(System.Globalization.CultureInfo.InvariantCulture);
+        File.WriteAllBytes(Path.Combine(folder, name + ".rgba"), rgba);
+        File.WriteAllText(Path.Combine(folder, name + ".json"), JsonSerializer.Serialize(new
+        {
+            width, height, dpi, format = "RGBA8",
+            sha256 = Convert.ToHexStringLower(SHA256.HashData(rgba))
+        }));
+    }
+}

@@ -1,0 +1,143 @@
+{
+  "status": "Analytic model evaluation only; no PDF rendering, Python execution or C# compilation.",
+  "derivation": {
+    "user_outline": [
+      32,
+      32,
+      96,
+      64
+    ],
+    "ctm": [
+      1,
+      0,
+      1,
+      1,
+      -48,
+      0
+    ],
+    "mapping": "X=x+y-48; Y=y",
+    "subject_polygon": [
+      [
+        16,
+        32
+      ],
+      [
+        80,
+        32
+      ],
+      [
+        112,
+        64
+      ],
+      [
+        48,
+        64
+      ]
+    ],
+    "subject_inequalities": "32<=Y<=64 and Y-16<=X<=Y+48",
+    "device_restroke_rectangle": [
+      32,
+      32,
+      96,
+      64
+    ],
+    "reason": "The horizontal transformed centerline is [32,48] to [96,48], but its finite user-space butt planes transform into slanted planes."
+  },
+  "checks": [
+    {
+      "dpi": 72,
+      "checked": 5760,
+      "oracle_model_mismatches": 0,
+      "device_restroke_wrong_subject_pixels": 32,
+      "per_region_mismatches": {
+        "subject/body": 0,
+        "subject/start-lower-wedge": 0,
+        "subject/start-upper-notch": 0,
+        "subject/end-lower-notch": 0,
+        "subject/end-upper-wedge": 0,
+        "subject/lower-paper": 0,
+        "subject/upper-paper": 0,
+        "subject/left-paper": 0,
+        "subject/right-paper": 0,
+        "flat-control/body": 0,
+        "flat-control/start-lower-wedge": 0,
+        "flat-control/start-upper-notch": 0,
+        "flat-control/end-lower-notch": 0,
+        "flat-control/end-upper-wedge": 0,
+        "flat-control/lower-paper": 0,
+        "flat-control/upper-paper": 0,
+        "flat-control/left-paper": 0,
+        "flat-control/right-paper": 0,
+        "identity-stroke-control/body": 0,
+        "identity-stroke-control/start-lower-wedge": 0,
+        "identity-stroke-control/start-upper-notch": 0,
+        "identity-stroke-control/end-lower-notch": 0,
+        "identity-stroke-control/end-upper-wedge": 0,
+        "identity-stroke-control/lower-paper": 0,
+        "identity-stroke-control/upper-paper": 0,
+        "identity-stroke-control/left-paper": 0,
+        "identity-stroke-control/right-paper": 0,
+        "device-restroke-negative-control/body": 0,
+        "device-restroke-negative-control/start-lower-wedge": 0,
+        "device-restroke-negative-control/start-upper-notch": 0,
+        "device-restroke-negative-control/end-lower-notch": 0,
+        "device-restroke-negative-control/end-upper-wedge": 0,
+        "device-restroke-negative-control/lower-paper": 0,
+        "device-restroke-negative-control/upper-paper": 0,
+        "device-restroke-negative-control/left-paper": 0,
+        "device-restroke-negative-control/right-paper": 0
+      }
+    },
+    {
+      "dpi": 144,
+      "checked": 23040,
+      "oracle_model_mismatches": 0,
+      "device_restroke_wrong_subject_pixels": 128,
+      "per_region_mismatches": {
+        "subject/body": 0,
+        "subject/start-lower-wedge": 0,
+        "subject/start-upper-notch": 0,
+        "subject/end-lower-notch": 0,
+        "subject/end-upper-wedge": 0,
+        "subject/lower-paper": 0,
+        "subject/upper-paper": 0,
+        "subject/left-paper": 0,
+        "subject/right-paper": 0,
+        "flat-control/body": 0,
+        "flat-control/start-lower-wedge": 0,
+        "flat-control/start-upper-notch": 0,
+        "flat-control/end-lower-notch": 0,
+        "flat-control/end-upper-wedge": 0,
+        "flat-control/lower-paper": 0,
+        "flat-control/upper-paper": 0,
+        "flat-control/left-paper": 0,
+        "flat-control/right-paper": 0,
+        "identity-stroke-control/body": 0,
+        "identity-stroke-control/start-lower-wedge": 0,
+        "identity-stroke-control/start-upper-notch": 0,
+        "identity-stroke-control/end-lower-notch": 0,
+        "identity-stroke-control/end-upper-wedge": 0,
+        "identity-stroke-control/lower-paper": 0,
+        "identity-stroke-control/upper-paper": 0,
+        "identity-stroke-control/left-paper": 0,
+        "identity-stroke-control/right-paper": 0,
+        "device-restroke-negative-control/body": 0,
+        "device-restroke-negative-control/start-lower-wedge": 0,
+        "device-restroke-negative-control/start-upper-notch": 0,
+        "device-restroke-negative-control/end-lower-notch": 0,
+        "device-restroke-negative-control/end-upper-wedge": 0,
+        "device-restroke-negative-control/lower-paper": 0,
+        "device-restroke-negative-control/upper-paper": 0,
+        "device-restroke-negative-control/left-paper": 0,
+        "device-restroke-negative-control/right-paper": 0
+      }
+    }
+  ],
+  "minimum_distance_points_to_actual_finite_outline": 2.25,
+  "minimum_distance_witness": {
+    "dpi": 144,
+    "probe": "subject/start-lower-wedge",
+    "x": 26.25,
+    "y": 34.25
+  }
+}

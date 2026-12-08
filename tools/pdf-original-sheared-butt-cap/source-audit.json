@@ -1,0 +1,127 @@
+{
+  "id": "ISO-SHEARED-BUTT-CAP-01",
+  "status": "Qualified focused test-only original",
+  "baseline": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+  "last_verified_draft": {
+    "number": 170,
+    "head": "8157ec0747c8a0795407b360a5c473f2c7b89035"
+  },
+  "evidence": [
+    {
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12/tests/OneImage.Pdf.Tests/SpecTruth/StrokeTests.cs",
+      "blob": "1e847f6bd7c18eabf10a73ae886e765e893d2718",
+      "sha256": "58cb3cb1983c70596076c5377509fc03169acda6bb97ea7b01d8d0727820b964"
+    },
+    {
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12/tests/OneImage.Pdf.Tests/SpecTruth/GeometryTests.cs",
+      "blob": "73db589cb4cbc4031e3fe81fc30a223e97ebe435",
+      "sha256": "80786ff5d3300aaf52fb2c9c68911f61cfe05754216e4fca18bb426eb57c7b0c"
+    },
+    {
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12/tests/OneImage.Tests/CanvasTests.cs",
+      "blob": "645daeb38ba27da7530d4405af376d304773a4fb",
+      "sha256": "d68a5892dc5ddeaa009e193156c831728fd60ff85b6cd1b9ed08a73ce01386e2"
+    },
+    {
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12/tests/OneImage.Tests/Drawing/StrokeTests.cs",
+      "blob": "6943bc3dcabd4d6380ee6e10d84fc5f70b30551e",
+      "sha256": "3ca38ae8a8ae0f64753f6d8ec700393442d1690775c7595e178a95ae620bf067"
+    },
+    {
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/11ad0e0d59a7eac69843f85e5ed9b713f650654f/tests/OneImage.Pdf.Tests/SpecTruth/HairlineTests.cs",
+      "blob": "ba7a432171155f13986bc2f340e9476303bf2db3",
+      "sha256": "efba8ec6da619b6806d8e87bc5514988f66ffc0ef93267605497be7c61e4ce2e"
+    },
+    {
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/11ad0e0d59a7eac69843f85e5ed9b713f650654f/tests/OneImage.Tests/Drawing/StrokeTransformTests.cs",
+      "blob": "acec7a579670047793d0787839b22f2c7ad6b399",
+      "sha256": "26547819fe52d1373f675334273025b5aac499abd7a4d6fbee07358daa6f62eb"
+    },
+    {
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/6401b1448dd48a2bd6cea2c4fffa876f8e755b1a/tests/OneImage.Pdf.Tests/SpecTruth/TinyPositiveStrokeTests.cs",
+      "blob": "0ad5783209d1039cf550541222578b26fb35b387",
+      "sha256": "38358afe8912e5346ea15ed377a24ce83025d1b6fddbf2090e520b2bb8911709"
+    },
+    {
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/9b4ab0a9b3a895375936d408730ff442cb632f86/tests/OneImage.Pdf.Tests/SpecTruth/DashSeamTests.cs",
+      "blob": "d12b6bd6685b21e1bedf91ae532a89ddc2fc13d4",
+      "sha256": "9df527b8a15851bc66f97e69c188979567ca0980b88a1a623f163ee61ba05d30"
+    },
+    {
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/2f148cfa0b32b82eb5b145e0c861f5718851fa48/tools/pdf-original-cubic-terminal-projecting-cap/author.py",
+      "blob": "f3d7516a226558dcc9fabc1d310de91572f655f3",
+      "sha256": "73be9a2bdd6124c527bff99a3ddcb712418d4dce750de0f6eab0ca3b5fdd897c"
+    },
+    {
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd/tools/pdf-original-corpus-v2/stroke/generate.py",
+      "blob": "60a030321f8298fc75c28fad8119c031049afc13",
+      "sha256": "2d8fa4ee755731bd3dfed2725416f2e73ddf37198a65c2a025214e20c8851eba"
+    },
+    {
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12/src/OneImage.Pdf/Render/CanvasDevice.cs",
+      "blob": "aa5faac546935eb91037b3cb9db1d053fb89feca",
+      "sha256": "0eb32952d127eb48a748d5d761bee980b3221e9cb97e80e266cd8438496d8970"
+    }
+  ],
+  "coverage_comparison": [
+    {
+      "source": "SpecTruth/StrokeTests.cs:164-168",
+      "assertion": "NonUniformScaleWidensTheStroke uses [2 0 0 1 0 0], no sheared finite butt planes."
+    },
+    {
+      "source": "SpecTruth/GeometryTests.cs:392-396",
+      "assertion": "LineWidthScalesWithMatrix uses x4 axis scaling."
+    },
+    {
+      "source": "Drawing/StrokeTests.cs:211-219",
+      "assertion": "TransformScalesTheStroke uses uniform CreateScale(2); ButtLineCoversExactlyItsRectangle has no transform."
+    },
+    {
+      "source": "PR19 HairlineTests.cs:68-74",
+      "assertion": "Sheared reparameterization comparison sets 0 w, a distinct device-space hairline contract."
+    },
+    {
+      "source": "PR28 DashSeamTests.cs:83-98; PR31 TinyPositiveStrokeTests.cs:75-86",
+      "assertion": "Positive sheared paths use round caps and compare capped seams; no ordinary finite butt-plane flat oracle."
+    },
+    {
+      "source": "PR142 author.py",
+      "assertion": "Terminal cubic square-cap direction uses identity CTM."
+    },
+    {
+      "source": "PR94 stroke/generate.py",
+      "assertion": "All three line-cap originals use identity CTM."
+    }
+  ],
+  "novelty_scope": "No exact finite nonzero-width sheared butt-cap/flat-parallelogram assertion found in inspected baseline, canonical 102-case catalog and relevant draft sources. This does not assert unseen historical assertions are absent. No upstream row association or credit.",
+  "claims": "99 accessible open PR metadata records reviewed; relevant stroke/cap/transform drafts compared using exact sources. No claim is inferred solely from titles.",
+  "standard": {
+    "governing": "ISO 32000-1:2008 8.4.3.2, 8.4.3.3 Table54; 8.3.4 coordinate mapping",
+    "primary_url": "https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf",
+    "primary_sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+    "accessible_transcription": "https://gist.github.com/tysonjf/3a67b6ee61a0c08f35475517dfaf30fb",
+    "verified_transcription_lines": [
+      4631,
+      4646
+    ],
+    "paraphrase": "Positive line width is a user-space distance; CTM determines its device-space effect. Butt caps terminate at the user-space endpoints. Mapping the user-space stroked rectangle by X=x+y-48,Y=y yields the independent parallelogram.",
+    "primary_clause_recheck": "Verified against hash-pinned official2008PDF, page133; see standard-verification.json.",
+    "writer_legality": "All values are finite and ordinary; nonsingular unit-determinant CTM; graphics state precedes each path; balanced q/Q; four complete simple subpaths; no optional resources, binary assets or recovery constructs."
+  },
+  "ownership": "OnePDF path/state interpretation and OneImage.Pdf stroke raster route are integration under test. Source route StrokeBuilder.Build(user,width,...) then outline.Transform(CTM) is not runtime proof or defect attribution.",
+  "gates": {
+    "generated_in_v8": true,
+    "python_replay": true,
+    "primary_standard_verified": true,
+    "csharp_compilation": true,
+    "analyzers": 5,
+    "compiler_diagnostics": 0,
+    "reference_captures": 6,
+    "reference_passed": 6,
+    "unique_product_rows": 2,
+    "actual_product_executions": 2,
+    "product_passed": 2,
+    "publication": "pending",
+    "full_ci": "pending"
+  }
+}
