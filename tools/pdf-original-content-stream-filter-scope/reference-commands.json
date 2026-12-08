@@ -1,0 +1,22 @@
+[
+  {
+    "command": [
+      "python",
+      "/tmp/oneimage-content-stream-filter-scope-sle6fimz/references.py"
+    ],
+    "stdout": "reference-run.stdout",
+    "stderr": "reference-run.stderr",
+    "exit": 0,
+    "PDFJS_ROOT": "/tmp/oneimage-runtime-restored-172-1o6517an/js/node_modules/pdfjs-dist"
+  },
+  {
+    "command": [
+      "python",
+      "/tmp/oneimage-content-stream-filter-scope-sle6fimz/verify-captures.py"
+    ],
+    "stdout": "reference-verify.stdout",
+    "stderr": "reference-verify.stderr",
+    "exit": 0,
+    "PDFJS_ROOT": "/tmp/oneimage-runtime-restored-172-1o6517an/js/node_modules/pdfjs-dist"
+  }
+]
