@@ -1,0 +1,66 @@
+{
+  "unique_rows": 2,
+  "total_executions": 2,
+  "passed": 2,
+  "failed": 0,
+  "analyzers": 5,
+  "compiler_diagnostics": 0,
+  "source_sha256": "5be24a3cbacd7fe16d91ea9028b31e0c9b73612b9245940f7060ba122baf2fc5",
+  "source_embedded_bytes_verified": true,
+  "loaded": [
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OneImage",
+      "path": "/tmp/oneimage-matte-decode-hifr2r5o/product/OneImage.dll",
+      "sha256": "27da9db1ace8d5bdfd7467e4117d8b7e29755178f7e66c85e144a2218a1115a5",
+      "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OneImage.Pdf",
+      "path": "/tmp/oneimage-matte-decode-hifr2r5o/product/OneImage.Pdf.dll",
+      "sha256": "861cffeeee8bdf0e41840a54127db63fd644d563adbfda1a7efcb8ac06204d63",
+      "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OnePdf",
+      "path": "/tmp/oneimage-matte-decode-hifr2r5o/product/OnePdf.dll",
+      "sha256": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce",
+      "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OnePdf.Fonts",
+      "path": "/tmp/oneimage-matte-decode-hifr2r5o/product/OnePdf.Fonts.dll",
+      "sha256": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17",
+      "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "framework": ".NET 10.0.14"
+    }
+  ],
+  "rows": [
+    {
+      "dpi": 72,
+      "width": 304,
+      "height": 176,
+      "visits": 9968,
+      "wrong": 0,
+      "rgba_sha256": "36bd8590a1af42b2da0b80cec077001d02783a109731dfc9c46eeca2be948aac",
+      "png_sha256": "03e1685d09838f1b958f417dcc697f66b4918f235e9c22220fa862ff026fd5d7"
+    },
+    {
+      "dpi": 144,
+      "width": 608,
+      "height": 352,
+      "visits": 39872,
+      "wrong": 0,
+      "rgba_sha256": "e53af4ab98d9335120129ba23f50ae1d85487bba4f92a2af3f4a2ac9f141c667",
+      "png_sha256": "2a58b721d93a93068fce5c0241e701ae6118c548c2956543039cdaed53467f8a"
+    }
+  ],
+  "normal_project_build": "Not run; existing full-project CI hold unchanged. Focused compilation only.",
+  "coverage": "One nonconstant soft-mask Decode before Matte inversion behavior, two DPI rows; no upstream equivalence or separate current OnePDF semantic credit."
+}

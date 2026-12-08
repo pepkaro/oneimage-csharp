@@ -1,0 +1,189 @@
+{
+  "id": "ISO-SMASK-MATTE-DECODE-01",
+  "license": "MIT",
+  "provenance": "Wholly authored PDF, sample bytes, exact rational oracle, flat geometry and regression. No borrowed PDF/font/image assets.",
+  "clauses": [
+    "8.9.5.2",
+    "11.6.5.3 Tables145/146"
+  ],
+  "contract": "The soft-mask Decode mapping is applied before Matte preblend inversion. Paired white and black backdrops prevent an ignored-Decode model from being visually equivalent.",
+  "dimensions_points": [
+    304,
+    176
+  ],
+  "page": 0,
+  "dpis": [
+    72,
+    144
+  ],
+  "settings": {
+    "box": "CropBox",
+    "background": "opaque white plus authored white/black patches",
+    "page_group": "DeviceRGB transparency group",
+    "annotations": "view; no annotations exist"
+  },
+  "regions": 41,
+  "models": {
+    "72": {
+      "visits": 9968,
+      "models": {
+        "literal": {
+          "wrong": 0,
+          "white_wrong": 0,
+          "black_wrong": 0
+        },
+        "unmatte-before-Decode": {
+          "wrong": 2304,
+          "white_wrong": 1152,
+          "black_wrong": 1152
+        },
+        "ignore-Decode-everywhere": {
+          "wrong": 1152,
+          "white_wrong": 0,
+          "black_wrong": 1152
+        },
+        "ignore-Matte": {
+          "wrong": 2304,
+          "white_wrong": 1152,
+          "black_wrong": 1152
+        }
+      }
+    },
+    "144": {
+      "visits": 39872,
+      "models": {
+        "literal": {
+          "wrong": 0,
+          "white_wrong": 0,
+          "black_wrong": 0
+        },
+        "unmatte-before-Decode": {
+          "wrong": 9216,
+          "white_wrong": 4608,
+          "black_wrong": 4608
+        },
+        "ignore-Decode-everywhere": {
+          "wrong": 4608,
+          "white_wrong": 0,
+          "black_wrong": 4608
+        },
+        "ignore-Matte": {
+          "wrong": 9216,
+          "white_wrong": 4608,
+          "black_wrong": 4608
+        }
+      }
+    }
+  },
+  "reference_captures": 6,
+  "selected_reference": "PDFium153.0.7999.0/pypdfium2 5.13.0 after all three engines agree on declared interiors",
+  "product": {
+    "unique_rows": 2,
+    "total_executions": 2,
+    "passed": 2,
+    "failed": 0,
+    "analyzers": 5,
+    "compiler_diagnostics": 0,
+    "source_sha256": "5be24a3cbacd7fe16d91ea9028b31e0c9b73612b9245940f7060ba122baf2fc5",
+    "source_embedded_bytes_verified": true,
+    "loaded": [
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OneImage",
+        "path": "/tmp/oneimage-matte-decode-hifr2r5o/product/OneImage.dll",
+        "sha256": "27da9db1ace8d5bdfd7467e4117d8b7e29755178f7e66c85e144a2218a1115a5",
+        "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+        "framework": ".NET 10.0.14"
+      },
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OneImage.Pdf",
+        "path": "/tmp/oneimage-matte-decode-hifr2r5o/product/OneImage.Pdf.dll",
+        "sha256": "861cffeeee8bdf0e41840a54127db63fd644d563adbfda1a7efcb8ac06204d63",
+        "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+        "framework": ".NET 10.0.14"
+      },
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OnePdf",
+        "path": "/tmp/oneimage-matte-decode-hifr2r5o/product/OnePdf.dll",
+        "sha256": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce",
+        "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+        "framework": ".NET 10.0.14"
+      },
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OnePdf.Fonts",
+        "path": "/tmp/oneimage-matte-decode-hifr2r5o/product/OnePdf.Fonts.dll",
+        "sha256": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17",
+        "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+        "framework": ".NET 10.0.14"
+      }
+    ],
+    "rows": [
+      {
+        "dpi": 72,
+        "width": 304,
+        "height": 176,
+        "visits": 9968,
+        "wrong": 0,
+        "rgba_sha256": "36bd8590a1af42b2da0b80cec077001d02783a109731dfc9c46eeca2be948aac",
+        "png_sha256": "03e1685d09838f1b958f417dcc697f66b4918f235e9c22220fa862ff026fd5d7"
+      },
+      {
+        "dpi": 144,
+        "width": 608,
+        "height": 352,
+        "visits": 39872,
+        "wrong": 0,
+        "rgba_sha256": "e53af4ab98d9335120129ba23f50ae1d85487bba4f92a2af3f4a2ac9f141c667",
+        "png_sha256": "2a58b721d93a93068fce5c0241e701ae6118c548c2956543039cdaed53467f8a"
+      }
+    ],
+    "normal_project_build": "Not run; existing full-project CI hold unchanged. Focused compilation only.",
+    "coverage": "One nonconstant soft-mask Decode before Matte inversion behavior, two DPI rows; no upstream equivalence or separate current OnePDF semantic credit."
+  },
+  "frozen": {
+    "stage": "All original inputs/source/oracle/scorer frozen before first reference capture",
+    "files": {
+      "original.pdf": {
+        "bytes": 1782,
+        "sha256": "cf19b18978146695b303ce22f11f65ab7bb78b2be699aeb3676e7311ff58e0e0"
+      },
+      "oracle.json": {
+        "bytes": 10893,
+        "sha256": "e5d2c736cdb7aa91ece6aca3e959089fb96621e04a1b0268fd762996ae3f5794"
+      },
+      "author.py": {
+        "bytes": 5563,
+        "sha256": "ea68667ef890ef51da23721ba1adfa67837ddad3913fa9bb475c58b46d3f5a8a"
+      },
+      "manifest.json": {
+        "bytes": 311,
+        "sha256": "9a6da0b023e229b0ea76f987478c5f81c9cfcf5a78bd862b04ad224e5f8157bf"
+      },
+      "source-audit.json": {
+        "bytes": 3709,
+        "sha256": "65c20080e06e79a59715918de36a7235fb6881e790a733a7eb09dd9ed90ec5e5"
+      },
+      "SoftMaskMatteDecodeTests.cs": {
+        "bytes": 20926,
+        "sha256": "5be24a3cbacd7fe16d91ea9028b31e0c9b73612b9245940f7060ba122baf2fc5"
+      },
+      "verify-captures.py": {
+        "bytes": 1638,
+        "sha256": "c31ca9c13dc9450acabcd93e9a913292faf63bc3e68f6114b8cdaac8aeda5659"
+      },
+      "references.py": {
+        "bytes": 2564,
+        "sha256": "9f4aaab00cc894ac02432a77336f985f22675f10cd9f757da4a0c726f73c5bde"
+      },
+      "render-pdfjs.mjs": {
+        "bytes": 2198,
+        "sha256": "ab1d2ec18697613b803b40bd1dbab096ae5173bbb748df6633ca9db4924d41f6"
+      }
+    }
+  },
+  "upstream_equivalence": null,
+  "limits": "Only this combined Decode-before-Matte assertion is new within audited accessible sources. No basic Matte, constant Decode, generic alpha precision, caller-mask fix or upstream parity credit. Full CI pending; no separate current OnePDF semantic grade."
+}
