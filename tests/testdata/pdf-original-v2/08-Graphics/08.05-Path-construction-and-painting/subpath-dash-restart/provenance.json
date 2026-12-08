@@ -1,0 +1,110 @@
+{
+  "id": "ISO-GEOMETRY-DASH-02",
+  "title": "Every open subpath reapplies the original dash phase",
+  "license": "MIT",
+  "authorship": "All PDF commands, dimensions, dash intervals, negative variants and independent filled rectangle controls newly authored MIT; no external/upstream/private asset.",
+  "clauses": [
+    "ISO 32000-1:2008 8.4.3.6",
+    "8.4.3.3",
+    "8.5.2.1",
+    "8.5.3.1"
+  ],
+  "backlog_slice": "ISO-GEOMETRY-DASH-02",
+  "input": {
+    "file": "original.pdf",
+    "bytes": 874,
+    "sha256": "024c21e7a37a0ec9ecba578547aa4ea7e957d4e147e39329b69d536e4230de81"
+  },
+  "oracle": {
+    "file": "oracle.json",
+    "sha256": "0216cc7dda2525643b08fcc77067c5c30c7175931cd0ef389a601019fc9a9dec",
+    "regions": 76,
+    "visits72": 2100
+  },
+  "test": {
+    "path": "tests/OneImage.Pdf.Tests/SubpathDashRestartTests.cs",
+    "sha256": "127f27f4fc7ffefbe1fed7bb1af9e941b804d409ecc6ba50706c2d0b6368e560"
+  },
+  "reference_pins": {
+    "pdfium": "153.0.7999.0",
+    "pypdfium2": "5.13.0",
+    "pymupdf": [
+      "1.26.6",
+      "1.26.11"
+    ],
+    "pdfjs": "6.5.438",
+    "build": "0a4153349",
+    "canvas": "1.1.1",
+    "node": "24.22.3"
+  },
+  "settings": {
+    "background": "white",
+    "annotations": "view",
+    "intent": "display",
+    "page_box": "CropBox falling back to MediaBox",
+    "physical_scale": "dpi/72 with declared page transform"
+  },
+  "reference_result": {
+    "captures": 6,
+    "all_declared_interiors_pass": true,
+    "full_image_equivalence_claim": false
+  },
+  "product_result": {
+    "unique_rows": 2,
+    "actual_executions": 2,
+    "passed": 2,
+    "analyzers": 5,
+    "compiler_diagnostics": 0,
+    "shipping_pins": [
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OneImage",
+        "path": "/tmp/oneimage-subpath-dash-restart-n4it5nb6/product/OneImage.dll",
+        "sha256": "27da9db1ace8d5bdfd7467e4117d8b7e29755178f7e66c85e144a2218a1115a5",
+        "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+        "framework": ".NET 10.0.14"
+      },
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OneImage.Pdf",
+        "path": "/tmp/oneimage-subpath-dash-restart-n4it5nb6/product/OneImage.Pdf.dll",
+        "sha256": "861cffeeee8bdf0e41840a54127db63fd644d563adbfda1a7efcb8ac06204d63",
+        "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+        "framework": ".NET 10.0.14"
+      },
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OnePdf",
+        "path": "/tmp/oneimage-subpath-dash-restart-n4it5nb6/product/OnePdf.dll",
+        "sha256": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce",
+        "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+        "framework": ".NET 10.0.14"
+      },
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OnePdf.Fonts",
+        "path": "/tmp/oneimage-subpath-dash-restart-n4it5nb6/product/OnePdf.Fonts.dll",
+        "sha256": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17",
+        "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+        "framework": ".NET 10.0.14"
+      }
+    ]
+  },
+  "normal_project_and_full_ci": "Pending; not run in this focused pass. No separate current OnePDF semantic qualification.",
+  "coverage_limit": "One new independently calculated dash-restart assertion on an existing standards backlog item; no upstream mapping, suite parity or credit for basic dash/cap semantics.",
+  "existing_holds": "Unchanged, including /AIS source-route and stencil-pattern source-evidence holds.",
+  "selected_expected_images": [
+    {
+      "file": "expected-72.png",
+      "source_engine": "pdfium",
+      "source_file": "references/subpath-dash-restart-72-pdfium.png",
+      "sha256": "13ab7d0f09a4de91c52f4c2af8bdc7c663a51020c885ce31bfb6a60d5d4e5856"
+    },
+    {
+      "file": "expected-144.png",
+      "source_engine": "pdfium",
+      "source_file": "references/subpath-dash-restart-144-pdfium.png",
+      "sha256": "253e31ddf86a4743680cc82a102b40518ed7a66d6c0b4b7e6f0e9e3afaf77f72"
+    }
+  ]
+}

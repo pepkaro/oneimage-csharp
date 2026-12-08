@@ -1,0 +1,131 @@
+{
+  "case_id": "ISO-GEOMETRY-DASH-02",
+  "claim": "One new independent literal rendering assertion for restarting [10 6] phase3 at each of three separate open subpaths painted by one S.",
+  "backlog": {
+    "pin": "e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd",
+    "blob": "a41bb4be8ee5450c5f0b11df0b68fc65772ed73a",
+    "slice": "ISO-GEOMETRY-DASH-02",
+    "recorded_state": "unclaimed",
+    "qualification": "Standard-derived backlog mapping only; no exact upstream association or parity."
+  },
+  "normative": {
+    "url": "https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf",
+    "sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+    "clause": "8.4.3.6 final paragraph",
+    "rule": "Each subpath is independently stroked with the dash pattern restarted and original dash phase reapplied.",
+    "legality": "Positive [10 6], finite phase3, nonzero legal open m/l subpaths, opaque black, butt caps, one S. Direct flat rectangles and separately stroked phase variants are ordinary valid controls."
+  },
+  "exact_source_audit": [
+    {
+      "label": "backlog",
+      "path": "tools/pdf-original-corpus-v2/backlog.json",
+      "pin": "e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd",
+      "git_blob_sha": "a41bb4be8ee5450c5f0b11df0b68fc65772ed73a",
+      "bytes": 29713,
+      "sha256": "d6e52c30932d00805b6f07161076cccf2a215aeb6272ecc65996498fed5f5354",
+      "assertion": "Explicit unclaimed ISO-GEOMETRY-DASH-02; inventory state alone does not prove novelty."
+    },
+    {
+      "label": "stock",
+      "path": "tests/OneImage.Pdf.Tests/SpecTruth/StrokeTests.cs",
+      "pin": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "git_blob_sha": "1e847f6bd7c18eabf10a73ae886e765e893d2718",
+      "bytes": 12843,
+      "sha256": "58cb3cb1983c70596076c5377509fc03169acda6bb97ea7b01d8d0727820b964",
+      "assertion": "DashPattern lines171-193: one open straight subpath with literal intervals; no cross-subpath restart."
+    },
+    {
+      "label": "drawing",
+      "path": "tests/OneImage.Tests/Drawing/StrokeTests.cs",
+      "pin": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "git_blob_sha": "6943bc3dcabd4d6380ee6e10d84fc5f70b30551e",
+      "bytes": 19885,
+      "sha256": "3ca38ae8a8ae0f64753f6d8ec700393442d1690775c7595e178a95ae620bf067",
+      "assertion": "DashesAndOffsets lines109-130 uses one polyline per independent call."
+    },
+    {
+      "label": "seams",
+      "path": "tests/OneImage.Pdf.Tests/SpecTruth/DashSeamTests.cs",
+      "pin": "9b4ab0a9b3a895375936d408730ff442cb632f86",
+      "git_blob_sha": "d12b6bd6685b21e1bedf91ae532a89ddc2fc13d4",
+      "bytes": 4715,
+      "sha256": "9df527b8a15851bc66f97e69c188979567ca0980b88a1a623f163ee61ba05d30",
+      "assertion": "LaterPathCommandsKeepTheirCurrentPointAndRestartDashPhase lines99-107 compares two multi-subpath paths. A global phase-carry model can affect both equally; no literal or flat restart oracle."
+    },
+    {
+      "label": "canonical",
+      "path": "tools/pdf-original-corpus-v2/dash/generate.py",
+      "pin": "e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd",
+      "git_blob_sha": "d50341891fbaed8f05cf7114946faf984680f7c2",
+      "bytes": 3661,
+      "sha256": "3b87396d1fc753c2c2885292f6ef17292e0a581c7cead9034d95ac3d6cfc1deb",
+      "assertion": "Three canonical dash PDFs each paint one straight subpath."
+    },
+    {
+      "label": "original40",
+      "path": "tools/mit-pdf-corpus/generate.py",
+      "pin": "fc96ef968267bbdbcffc4d2ab638c4d20264ebdc",
+      "git_blob_sha": "2bec22ea083ea4eb6a54f64335e581bf1f3b813f",
+      "bytes": 11631,
+      "sha256": "08d35a4dcfb8de6904a28b27acf39161236f4d29eaf72b489ea003c226919551",
+      "assertion": "Dash cap and phase examples each use one subpath; no independent restart observable."
+    },
+    {
+      "label": "cubic",
+      "path": "tests/OneImage.Pdf.Tests/CubicDashDistanceTests.cs",
+      "pin": "a686f06f176820bcc79f97a828e625724c2d8d41",
+      "git_blob_sha": "4e40c5313eef4a9ff7eb0e68f303fe03e7064834",
+      "bytes": 15658,
+      "sha256": "c69f18092ad671c3190f7c402799fd79d721f63912b9a008e2c4dd5efc5be2ad",
+      "assertion": "Cubic distance control distinguishes arc distance from parameter; not separate-subpath phase restart."
+    },
+    {
+      "label": "meeting",
+      "path": "tests/OneImage.Pdf.Tests/MeetingOpenSubpathsTests.cs",
+      "pin": "5debd75b2b98145f0ef634790089e4e81dab69d4",
+      "git_blob_sha": "9333108a57d8ee5417060ae9c853cb7cce77ec12",
+      "bytes": 18565,
+      "sha256": "68ff81007e804056c174cbeee1ae5508516da1b4a99dad78733ba9858c4c51b4",
+      "assertion": "Separate open subpaths use solid strokes to distinguish caps from a join, no dash state."
+    },
+    {
+      "label": "closedpdf",
+      "path": "tests/OneImage.Pdf.Tests/SpecTruth/ClosedDashTests.cs",
+      "pin": "279b6bde5b2205d23ecc6a7cc883d5fd48645934",
+      "git_blob_sha": "d8c44fc89a27cef15dd8daa603a132a0e14cfddd",
+      "bytes": 2828,
+      "sha256": "16dad2cdf3e40ba9f97a897fdec8e3eab525c3477cdbaa684933006c26d3c5cc",
+      "assertion": "Ordinary closed-dash controls cover initial off interval and determinism, no separate-subpath literal reset."
+    },
+    {
+      "label": "closedcore",
+      "path": "tests/OneImage.Tests/Drawing/ClosedDashTests.cs",
+      "pin": "279b6bde5b2205d23ecc6a7cc883d5fd48645934",
+      "git_blob_sha": "c363a3799ce12d7d4e227fc3f4e5f6cae7f94796",
+      "bytes": 4226,
+      "sha256": "4142c6303ec620d0704b703ba810dd7fd4db3fcae7809af0acb62f3dc1d9212c",
+      "assertion": "Ordinary whole-on and initial-off tests use single Split call/figure. Excluded limit test not investigated."
+    }
+  ],
+  "novelty_limit": "Existing seam comparison has related named restart intent but compares two multiple-subpath renderings; both can share a carried-phase error. This fixture adds an independently enumerated interval/flat oracle and an explicit carried-phase wrong-result control. No claim that historical uninspected work is absent, or that basic dash phase, caps or meeting-endpoint behavior is new.",
+  "active_claims": {
+    "branches_checked": 106,
+    "main": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+    "dedicated_branch_absent": true,
+    "relevant_branches_checked": [
+      "fix/pdf-dash-seam-caps",
+      "review/cubic-dash-distance",
+      "review/meeting-open-subpaths",
+      "evidence/closed-dash-correctness-20261115",
+      "evidence/dash-gap-correctness-20261115",
+      "evidence/tiny-positive-dashes-20261115"
+    ]
+  },
+  "scope": {
+    "upstream_assets_read": 0,
+    "private_inputs": 0,
+    "new_pdf": 1,
+    "no_production_change": true,
+    "existing_holds": "All unchanged, /AIS source-route hold not reopened."
+  }
+}
