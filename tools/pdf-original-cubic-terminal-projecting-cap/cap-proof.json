@@ -1,0 +1,72 @@
+{
+  "license": "MIT",
+  "iso": "ISO-CUBIC-TERMINAL-PROJECTING-CAP-01",
+  "points": [
+    [
+      32,
+      32
+    ],
+    [
+      128,
+      32
+    ],
+    [
+      128,
+      80
+    ],
+    [
+      128,
+      128
+    ]
+  ],
+  "width": 32,
+  "half_width": 16,
+  "terminal_derivative": [
+    0,
+    144
+  ],
+  "endpoint_chord": [
+    96,
+    96
+  ],
+  "correct_terminal_cap": [
+    112,
+    128,
+    32,
+    16
+  ],
+  "wrong_chord_cap_polygon": [
+    [
+      139.31370849898477,
+      116.68629150101523
+    ],
+    [
+      150.62741699796953,
+      128
+    ],
+    [
+      128,
+      150.62741699796953
+    ],
+    [
+      116.68629150101523,
+      139.31370849898477
+    ]
+  ],
+  "controls": [
+    "identical cubic with butt caps",
+    "butt cubic plus independent wrong-orientation cap polygon",
+    "flat local tangent rectangle"
+  ],
+  "analytic_curve": {
+    "x": "128-96(1-t)^3",
+    "y": "32+144t^2-48t^3",
+    "dx": "288(1-t)^2",
+    "dy": "144t(2-t)"
+  },
+  "body_exclusion_proof": "For t<=1/2, y<=62 and adding half-width16 stays below128. For t>=1/2, vertical deficit128-y>=132(1-t), while maximal upward normal offset <=(128/3)(1-t)^2<132(1-t). Thus the stroked curve body cannot reach any cap probe at y>=132. The start cap is below y48.",
+  "body_core_proof": "For y112..120 the centerline x lies within127.834..128. The declared x124..132 core is within4.166 points of a curve point at equal y, safely inside radius16.",
+  "tangent_lobe_proof": "At x116..118,y132..134 the correct cap is black. Relative to endpoint128,128, the endpoint-chord cap has axial coordinate(x+y-256)/sqrt(2)<0 throughout this box; the base is at0. Its body stays below128. The wrong-orientation control is white there.",
+  "projection_guard": "The subject past-projection guard y148..152 lies beyond the proper cap ending144, but inside the full-width wrong model ending160.",
+  "scope": "Declared endpoint neighborhoods only; no full cubic silhouette, approximation-flatness or existing miter-join/cap-distance coverage credit. All path-state operators precede path construction."
+}
