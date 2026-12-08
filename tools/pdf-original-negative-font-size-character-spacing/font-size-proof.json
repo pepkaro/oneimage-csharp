@@ -1,0 +1,81 @@
+{
+  "license": "MIT",
+  "iso": "ISO-NEGATIVE-FONT-SIZE-SPACING-01",
+  "owned_font_reuse": "Same independently authored MIT asymmetric L design as draft144, no external or system font assets; no new font-design credit.",
+  "glyph": {
+    "rectangles": [
+      [
+        0,
+        0,
+        125,
+        750
+      ],
+      [
+        0,
+        0,
+        500,
+        125
+      ]
+    ],
+    "bbox": [
+      0,
+      0,
+      500,
+      750
+    ],
+    "width": 500,
+    "font_matrix": [
+      0.001,
+      0,
+      0,
+      0.001,
+      0,
+      0
+    ]
+  },
+  "subject": {
+    "Tfs": -32,
+    "Tc": -4,
+    "Th": 1,
+    "origin": [
+      128,
+      80
+    ],
+    "next_origin": [
+      108,
+      80
+    ],
+    "advance": "0.5*(-32)+(-4)=-20",
+    "stem": [
+      124,
+      56,
+      4,
+      24
+    ],
+    "foot": [
+      112,
+      76,
+      16,
+      4
+    ]
+  },
+  "positive_control": {
+    "Tfs": 32,
+    "Tc": -4,
+    "origins": [
+      [
+        32,
+        48
+      ],
+      [
+        44,
+        48
+      ]
+    ],
+    "advance": "0.5*32-4=12"
+  },
+  "matrix_control": "Tf32,Tc+4 with Tm[-1 0 0 -1 448 80] matches the subject in its panel: positive width16+Tc4 gives20, then reflected Tm gives-20. Keeping Tc-4 under the reflected Tm would incorrectly produce-12 and second origin116.",
+  "flat_control": "Independent device-space rectangle unions at origins608 and588, baseline80, stem[origin-4,56,4,24] and foot[origin-16,76,16,4].",
+  "legality": "Table105 size shall be a number representing a scale factor, not restricted positive. 9.4.4 scales both glyph axes with Tfs but adds Tc outside the width*Tfs term. Negative Tc is ordinary signed unscaled text-space spacing. Valid ordinary non-Tagged Type3 with explicit complete resources and exact d1 metrics.",
+  "scope": "Font-size sign and separately unscaled Tc only; unlike draft144, Tz remains100 and the font-size sign affects both glyph axes. Generic negative Tz/Tm reflection and existing character-spacing basics get no additional credit."
+}
