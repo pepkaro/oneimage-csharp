@@ -1,0 +1,66 @@
+{
+  "unique_rows": 2,
+  "total_executions": 2,
+  "passed": 2,
+  "failed": 0,
+  "analyzers": 5,
+  "compiler_diagnostics": 0,
+  "source_sha256": "4e6875527aa51815abbfc59c028d8565bb3931da0057d8eccb21990499bf76f0",
+  "source_embedded_bytes_verified": true,
+  "loaded": [
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OneImage",
+      "path": "/tmp/oneimage-indexed-devicen-5i38inhq/product/OneImage.dll",
+      "sha256": "27da9db1ace8d5bdfd7467e4117d8b7e29755178f7e66c85e144a2218a1115a5",
+      "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OneImage.Pdf",
+      "path": "/tmp/oneimage-indexed-devicen-5i38inhq/product/OneImage.Pdf.dll",
+      "sha256": "861cffeeee8bdf0e41840a54127db63fd644d563adbfda1a7efcb8ac06204d63",
+      "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OnePdf",
+      "path": "/tmp/oneimage-indexed-devicen-5i38inhq/product/OnePdf.dll",
+      "sha256": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce",
+      "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OnePdf.Fonts",
+      "path": "/tmp/oneimage-indexed-devicen-5i38inhq/product/OnePdf.Fonts.dll",
+      "sha256": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17",
+      "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "framework": ".NET 10.0.14"
+    }
+  ],
+  "rows": [
+    {
+      "dpi": 72,
+      "width": 240,
+      "height": 336,
+      "visits": 32240,
+      "wrong": 0,
+      "rgba_sha256": "31b40b4a05c55b7036dc14690080824d0cc345395193c94ce9ed94f38a9ac145",
+      "png_sha256": "04fb23cc28761b9b9f671fc70b61fd94217557a08dae24ae342fc33740013bbd"
+    },
+    {
+      "dpi": 144,
+      "width": 480,
+      "height": 672,
+      "visits": 128960,
+      "wrong": 0,
+      "rgba_sha256": "a9b9213009d10d07b362d01d3d0b88b8cf9fa15823246b69615edfa78b26ca64",
+      "png_sha256": "cbc5ebeba05c09c4a08c944a75ab826ba7add594176e8d1a51c58d87c4d07e63"
+    }
+  ],
+  "normal_project_build": "Not run; existing full-project CI hold unchanged. Focused compilation only.",
+  "coverage": "One Indexed DeviceN base-component composition behavior, two DPI rows; no upstream equivalence or separate current OnePDF semantic credit."
+}
