@@ -1,0 +1,59 @@
+{
+  "scope": "Actual subject interiors reject bytewise rather than componentwise TIFF16 prediction, ignored prediction and omitted painting",
+  "records": [
+    {
+      "engine": "pdfium",
+      "dpi": 72,
+      "wrong_model_mismatches": {
+        "bytewise-instead-of-wordwise": 288,
+        "ignore-prediction": 48,
+        "omit-subject-image": 192
+      }
+    },
+    {
+      "engine": "mupdf",
+      "dpi": 72,
+      "wrong_model_mismatches": {
+        "bytewise-instead-of-wordwise": 288,
+        "ignore-prediction": 48,
+        "omit-subject-image": 192
+      }
+    },
+    {
+      "engine": "pdfjs",
+      "dpi": 72,
+      "wrong_model_mismatches": {
+        "bytewise-instead-of-wordwise": 288,
+        "ignore-prediction": 48,
+        "omit-subject-image": 192
+      }
+    },
+    {
+      "engine": "pdfium",
+      "dpi": 144,
+      "wrong_model_mismatches": {
+        "bytewise-instead-of-wordwise": 1152,
+        "ignore-prediction": 192,
+        "omit-subject-image": 768
+      }
+    },
+    {
+      "engine": "mupdf",
+      "dpi": 144,
+      "wrong_model_mismatches": {
+        "bytewise-instead-of-wordwise": 1152,
+        "ignore-prediction": 192,
+        "omit-subject-image": 768
+      }
+    },
+    {
+      "engine": "pdfjs",
+      "dpi": 144,
+      "wrong_model_mismatches": {
+        "bytewise-instead-of-wordwise": 1152,
+        "ignore-prediction": 192,
+        "omit-subject-image": 768
+      }
+    }
+  ]
+}
