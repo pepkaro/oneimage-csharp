@@ -1,0 +1,79 @@
+{
+  "id": "ISO-FORM-SHADING-NAME-SCOPE-01",
+  "unique_rows": 2,
+  "total_executions": 2,
+  "passed": 2,
+  "failed": 0,
+  "analyzers": 5,
+  "compiler_diagnostics": 0,
+  "source_sha256": "59f7ea81d9580affec57450550561de432a8c81749cc1efa95fbffff699891f5",
+  "source_embedded_bytes_verified": true,
+  "rows": [
+    {
+      "dpi": 72,
+      "width": 448,
+      "height": 160,
+      "visits": 14848,
+      "wrong": 0,
+      "rgba_sha256": "366748c14fdfe90ac3225a208023007f1c8a7d7ae5a887175ef03b1e86bee1f5",
+      "png_sha256": "66612d834624aa5003ac795186de5494e3be99759632173d46816bea52750c7f"
+    },
+    {
+      "dpi": 144,
+      "width": 896,
+      "height": 320,
+      "visits": 59392,
+      "wrong": 0,
+      "rgba_sha256": "9c17cf453e80729a47a7f863a29dad5e62336e45cc3f0da7630b9eb9d9171cb7",
+      "png_sha256": "23ec5766075a09c71d42cea2f3ab88d8e60d717091914fc1553795378aba70e3"
+    }
+  ],
+  "test_case_ids": [
+    "2cf7b9430ffd8fbfc66dda09337ade7ebc4314d26d15b8184827ac58e246877a",
+    "96fd586689f6998c021668c3b31673bbfaf813f3c3e10dfde5a2103e2fa8ce0c"
+  ],
+  "normal_project_build": "Not run; focused compilation only; existing full CI hold unchanged.",
+  "scope": "Form-local Shading category selection only; general Form scope and shading BBox painting are controls; no current OnePDF1.22 or suite-parity credit.",
+  "loaded_product": [
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OneImage",
+      "sha256": "27da9db1ace8d5bdfd7467e4117d8b7e29755178f7e66c85e144a2218a1115a5",
+      "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OneImage.Pdf",
+      "sha256": "861cffeeee8bdf0e41840a54127db63fd644d563adbfda1a7efcb8ac06204d63",
+      "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OnePdf",
+      "sha256": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce",
+      "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OnePdf.Fonts",
+      "sha256": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17",
+      "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "framework": ".NET 10.0.14"
+    }
+  ],
+  "reference_captures": 6,
+  "reference_passed": 6,
+  "reference_failed": 0,
+  "regions_per_capture": 88,
+  "compile_count": 1,
+  "fixture_count": 1,
+  "expected_images": 2,
+  "clean_source_replay_outputs": 3,
+  "oracle_sha256": "1d66672354ee2b6d641695234a77cb24109380d6364a63c328c79c428b937b6d",
+  "pdf_sha256": "9015428ed06d323b9411fa1475215adcf4f3cd84fd586e0bb12643427dd5a870",
+  "full_ci": "Not run; pending.",
+  "fresh_results": true
+}
