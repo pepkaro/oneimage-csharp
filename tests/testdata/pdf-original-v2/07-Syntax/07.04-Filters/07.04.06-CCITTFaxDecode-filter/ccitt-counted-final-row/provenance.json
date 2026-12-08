@@ -1,0 +1,38 @@
+{
+  "id": "ISO-CCITT-COUNTED-FINAL-ROW-01",
+  "license": "MIT",
+  "origin": "Independently authored complete32x4 bitmap, ordinary CCITT codewords and page geometry; no upstream PDF, image/font asset, screenshot or external content.",
+  "original_sha256": "64dbaafe09804704cb6c97cd630375343ace5334f6c02ff1a744e1e75de3c465",
+  "oracle_sha256": "f3f358681af2d8b4d9c4e2f4a2339ef9e2f8671884d0d447d25c97214fbf6f7f",
+  "test_sha256": "98938207b4771f76b6f8ba918b046a6a88d25b128f59740e1e480a1f2261c65e",
+  "payload_sha256": "91e0fb3bd2b4df0ffa6fc396e63d850d36cc5496a3ba9c774d9b2b0d7e4021fe",
+  "clauses": [
+    "ISO32000-1:2008 7.4.6/Table14",
+    "8.9.5.1"
+  ],
+  "reference_evidence": "tools/pdf-original-ccitt-counted-final-row/reference-grading.json",
+  "decoder_identity": "tools/pdf-original-ccitt-counted-final-row/reference-decoder-identity.json",
+  "product_evidence": "tools/pdf-original-ccitt-counted-final-row/product-grading.json",
+  "selected_images": [
+    {
+      "file": "expected-72.png",
+      "dpi": 72,
+      "engine": "PDFium153.0.7999.0",
+      "sha256": "28365cb8a356adae5100d1405ed4ad19709aad1ca9b0138b369d381f2ddf85dd"
+    },
+    {
+      "file": "expected-144.png",
+      "dpi": 144,
+      "engine": "PDFium153.0.7999.0",
+      "sha256": "62f3a20171d0c694a2bab652038c963cada3cbb5271056899b61f6be86bf3203"
+    }
+  ],
+  "settings": {
+    "background": "white",
+    "annotations": "off",
+    "intent": "display",
+    "page_box": "CropBox falling back to MediaBox",
+    "physical_scale": "dpi/72 with declared page transform"
+  },
+  "scope": "Complete counted final-row rendering only; no new raw-decoder, flag-selection, whole-row upstream, no-Wasm variant, JBIG2 or suite parity credit."
+}

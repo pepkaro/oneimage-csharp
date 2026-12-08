@@ -1,0 +1,46 @@
+{
+  "standard": "ISO32000-1:2008",
+  "url": "https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf",
+  "bytes": 22491828,
+  "sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+  "pages_1based": [
+    37,
+    38,
+    39
+  ],
+  "page_text_sha256": {
+    "37": "4ce9355c82c1be74e2111f7fe540d47766d9b53d7ba1b704c7b64429202b3cc1",
+    "38": "bc18aef979f30698030e5029377caf85782b3cffac2c69366f252d877a09907b",
+    "39": "80c352e163e2401730c8a620c382994064b728601d00b0f7120ddbf94e876356"
+  },
+  "primary_reread": true,
+  "clauses": [
+    "7.4.6/Table14",
+    "8.9.5.1"
+  ],
+  "rule": "PDF permits K=-1 Group4 with positive Columns32/Rows4 and EndOfBlock false; decoding stops after the declared complete rows without requiring EOFB. This PDF-specific rule permits the counted original to omit the otherwise standard T6 EOFB. Width/Height exactly match Columns/Rows. All codewords and rows are complete and bounded.",
+  "t6": {
+    "url": "https://www.itu.int/rec/dologin_pub.asp?id=T-REC-T.6-198811-I!!PDF-E&lang=e&type=items",
+    "bytes": 112837,
+    "sha256": "8ccbe2d203e03ee2ac37478d50d2d946bab49dfb45376eb0f773009d183a7767",
+    "pages_1based": [
+      4,
+      5,
+      6,
+      7,
+      9,
+      11
+    ],
+    "page_text_sha256": {
+      "4": "fe8940b87d6a52c169c37dcc1dd633cb4d87e6c4b13e509e6c57c7d50c8195ea",
+      "5": "a1b642f1eb7f9bc1133c3b46d08f04bf5b40cbc2d0689cf2ca30e77e6a40fdef",
+      "6": "e3666bb8f11c3f5ed992dc75e915ac9cebfddfa850d8260905b360fe3fa083d9",
+      "7": "da9856e2aa0f16b828d1549bcef1d6b815f7eaeb86c41dc8ef899fd8c3f2d093",
+      "9": "de20c2ad2425ec3b825a9431ef55f95ca1c8285ea59e32fd8525b23a72566509",
+      "11": "5081b8ca2484722651cccaa78abfc6d3d6d1c7d8748e37c26f7dd2a9066b7f90"
+    },
+    "rule": "The initial reference line is white. H mode is001 followed by the white/black terminating codes; codes for4/8match the authored four literals. All12pairs satisfy the prescribed H-mode conditions: no pass and displacement beyond3. The terminated control appends the standard24bit EOFB."
+  },
+  "original_and_oracle_unchanged": true,
+  "conformance_scope": "Ordinary complete128samples, finite fixed dimensions, no damaged/partial row, no repair or extreme resources; independent authored input rather than upstream asset reproduction."
+}

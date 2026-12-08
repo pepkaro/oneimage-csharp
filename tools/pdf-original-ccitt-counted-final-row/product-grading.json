@@ -1,0 +1,63 @@
+{
+  "id": "ISO-CCITT-COUNTED-FINAL-ROW-01",
+  "unique_rows": 2,
+  "total_executions": 2,
+  "passed": 2,
+  "failed": 0,
+  "analyzers": 5,
+  "compiler_diagnostics": 0,
+  "source_sha256": "98938207b4771f76b6f8ba918b046a6a88d25b128f59740e1e480a1f2261c65e",
+  "source_embedded_bytes_verified": true,
+  "loaded": [
+    {
+      "name": "OneImage",
+      "sha256": "27da9db1ace8d5bdfd7467e4117d8b7e29755178f7e66c85e144a2218a1115a5",
+      "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "name": "OneImage.Pdf",
+      "sha256": "861cffeeee8bdf0e41840a54127db63fd644d563adbfda1a7efcb8ac06204d63",
+      "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "name": "OnePdf",
+      "sha256": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce",
+      "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "name": "OnePdf.Fonts",
+      "sha256": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17",
+      "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "framework": ".NET 10.0.14"
+    }
+  ],
+  "rows": [
+    {
+      "dpi": 72,
+      "width": 336,
+      "height": 208,
+      "visits": 11080,
+      "wrong": 0,
+      "rgba_sha256": "9f267fc6b31f0ab2eeb85c72bd222dfea64349f21b52b8c7b048c71d9c6e1361",
+      "png_sha256": "3286605fb04758cea714d593a8527e995a2659147a3250dbd16260aaca64ba93"
+    },
+    {
+      "dpi": 144,
+      "width": 672,
+      "height": 416,
+      "visits": 44320,
+      "wrong": 0,
+      "rgba_sha256": "e8b93acf0eb0e2d440a82213b4cf02c12d4e8f0fe2518ccc6bfb4bc94af66fb4",
+      "png_sha256": "4dd3f96d0103100c5ebed9daac0417d839534e0e5537d201d71519c4838b831d"
+    }
+  ],
+  "test_case_ids": [
+    "72052b82b7ba73e45b9ff8b3225ffd4eb8b124254f67e8eb51d32cdd785e9fff",
+    "ad1b3a59ca3fbc78becbfb65797d737a9664f8b15ba19b5d00528fd042801c61"
+  ],
+  "normal_project_build": "Not run; focused compilation only; existing full CI hold unchanged.",
+  "scope": "Only complete counted CCITT final-row rendering integration is proposed; raw decoder, filter alignment, bit order, polarity and layout controls receive no duplicate credit."
+}

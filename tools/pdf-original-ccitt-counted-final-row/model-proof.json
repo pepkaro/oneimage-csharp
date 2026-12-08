@@ -1,0 +1,49 @@
+{
+  "status": "Hosted authoring/analytic checks only; no runtime compile, reference or product execution",
+  "structure": {
+    "objects": 7,
+    "offsets": [
+      58,
+      107,
+      164,
+      350,
+      951,
+      1262,
+      1578
+    ],
+    "startxref": 1799,
+    "streams": 4,
+    "all_stream_lengths_verified": true,
+    "ascii": true,
+    "maximum_line_bytes": 242
+  },
+  "validity": "All128original samples are fully specified. Twelve ordinary horizontal coding pairs are the T6-selected mode: no pass condition and vertical displacement greater than3. Four complete rows consume136bits exactly, with no missing codeword or byte padding. Counted stream ends at the declared4rows without EOFB, per EndOfBlock false; terminated control appends the standard two-EOL EOFB. No damaged-row recovery or borrowed bits.",
+  "checks": [
+    {
+      "dpi": 72,
+      "visits": 11080,
+      "oracle_model_mismatches": 0,
+      "wrong_models": {
+        "last-row-first-byte-only": 192,
+        "reversed-byte-bit-order": 1024,
+        "inverted-decoded-polarity": 2048,
+        "omit-counted-image": 2048
+      }
+    },
+    {
+      "dpi": 144,
+      "visits": 44320,
+      "oracle_model_mismatches": 0,
+      "wrong_models": {
+        "last-row-first-byte-only": 768,
+        "reversed-byte-bit-order": 4096,
+        "inverted-decoded-polarity": 8192,
+        "omit-counted-image": 8192
+      }
+    }
+  ],
+  "minimum_boundary_clearance_points": 2.25,
+  "independent_ccitt_decode_bits": 136,
+  "independent_decoded_rows": 4,
+  "ignored_EndOfBlock_model": "Visually equivalent for this complete counted image and deliberately not a discriminator; no parameter-forwarding or internal branch credit."
+}
