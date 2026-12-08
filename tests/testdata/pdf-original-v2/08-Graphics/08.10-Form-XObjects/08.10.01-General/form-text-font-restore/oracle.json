@@ -1,0 +1,800 @@
+{
+  "id": "ISO-FORM-TEXT-FONT-RESTORE-01",
+  "width": 432,
+  "height": 144,
+  "coordinate_system": "PDF bottom-left x,y,width,height; exact opaque black/white interiors, minimum 2pt from glyph edges",
+  "contract": "Ordinary Form invocation automatically saves/restores caller graphics state, including selected font and size. No caller q/Q between Form Do and following text. Both fonts have complete own resources.",
+  "math": {
+    "caller_font_size": 40,
+    "caller_font_glyph_bbox": [
+      0,
+      0,
+      200,
+      300
+    ],
+    "form_font_size": 80,
+    "form_font_glyph_bbox": [
+      0,
+      0,
+      800,
+      200
+    ],
+    "units_per_em": 1000,
+    "preview": [
+      32,
+      64,
+      8,
+      12
+    ],
+    "form_bar": [
+      32,
+      96,
+      64,
+      16
+    ],
+    "following": [
+      32,
+      32,
+      8,
+      12
+    ]
+  },
+  "cells": [
+    {
+      "name": "subject",
+      "x": 0
+    },
+    {
+      "name": "explicit-selection",
+      "x": 144
+    },
+    {
+      "name": "flat",
+      "x": 288
+    }
+  ],
+  "regions": [
+    {
+      "id": "subject/following/core",
+      "rect": [
+        34,
+        36,
+        4,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "subject/following/upper",
+      "rect": [
+        34,
+        48,
+        4,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "subject/following/right",
+      "rect": [
+        44,
+        34,
+        8,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "subject/following/far-right",
+      "rect": [
+        72,
+        36,
+        8,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "subject/following/left",
+      "rect": [
+        24,
+        34,
+        4,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "subject/following/below",
+      "rect": [
+        34,
+        24,
+        4,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "subject/preview/core",
+      "rect": [
+        34,
+        68,
+        4,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "subject/preview/upper",
+      "rect": [
+        34,
+        80,
+        4,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "subject/preview/right",
+      "rect": [
+        44,
+        66,
+        8,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "subject/form-bar/core",
+      "rect": [
+        40,
+        100,
+        48,
+        8
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "subject/form-bar/left",
+      "rect": [
+        24,
+        100,
+        4,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "subject/form-bar/right",
+      "rect": [
+        100,
+        100,
+        4,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "subject/form-bar/top",
+      "rect": [
+        40,
+        116,
+        48,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "subject/form-bar/bottom",
+      "rect": [
+        40,
+        88,
+        48,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "subject/left-paper",
+      "rect": [
+        8,
+        16,
+        8,
+        108
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "subject/right-paper",
+      "rect": [
+        120,
+        16,
+        8,
+        108
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "explicit-selection/following/core",
+      "rect": [
+        178,
+        36,
+        4,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "explicit-selection/following/upper",
+      "rect": [
+        178,
+        48,
+        4,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "explicit-selection/following/right",
+      "rect": [
+        188,
+        34,
+        8,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "explicit-selection/following/far-right",
+      "rect": [
+        216,
+        36,
+        8,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "explicit-selection/following/left",
+      "rect": [
+        168,
+        34,
+        4,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "explicit-selection/following/below",
+      "rect": [
+        178,
+        24,
+        4,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "explicit-selection/preview/core",
+      "rect": [
+        178,
+        68,
+        4,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "explicit-selection/preview/upper",
+      "rect": [
+        178,
+        80,
+        4,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "explicit-selection/preview/right",
+      "rect": [
+        188,
+        66,
+        8,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "explicit-selection/form-bar/core",
+      "rect": [
+        184,
+        100,
+        48,
+        8
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "explicit-selection/form-bar/left",
+      "rect": [
+        168,
+        100,
+        4,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "explicit-selection/form-bar/right",
+      "rect": [
+        244,
+        100,
+        4,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "explicit-selection/form-bar/top",
+      "rect": [
+        184,
+        116,
+        48,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "explicit-selection/form-bar/bottom",
+      "rect": [
+        184,
+        88,
+        48,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "explicit-selection/left-paper",
+      "rect": [
+        152,
+        16,
+        8,
+        108
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "explicit-selection/right-paper",
+      "rect": [
+        264,
+        16,
+        8,
+        108
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "flat/following/core",
+      "rect": [
+        322,
+        36,
+        4,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "flat/following/upper",
+      "rect": [
+        322,
+        48,
+        4,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "flat/following/right",
+      "rect": [
+        332,
+        34,
+        8,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "flat/following/far-right",
+      "rect": [
+        360,
+        36,
+        8,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "flat/following/left",
+      "rect": [
+        312,
+        34,
+        4,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "flat/following/below",
+      "rect": [
+        322,
+        24,
+        4,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "flat/preview/core",
+      "rect": [
+        322,
+        68,
+        4,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "flat/preview/upper",
+      "rect": [
+        322,
+        80,
+        4,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "flat/preview/right",
+      "rect": [
+        332,
+        66,
+        8,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "flat/form-bar/core",
+      "rect": [
+        328,
+        100,
+        48,
+        8
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "flat/form-bar/left",
+      "rect": [
+        312,
+        100,
+        4,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "flat/form-bar/right",
+      "rect": [
+        388,
+        100,
+        4,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "flat/form-bar/top",
+      "rect": [
+        328,
+        116,
+        48,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "flat/form-bar/bottom",
+      "rect": [
+        328,
+        88,
+        48,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "flat/left-paper",
+      "rect": [
+        296,
+        16,
+        8,
+        108
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "flat/right-paper",
+      "rect": [
+        408,
+        16,
+        8,
+        108
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "page/top",
+      "rect": [
+        8,
+        128,
+        400,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "page/bottom",
+      "rect": [
+        8,
+        4,
+        400,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "page/left",
+      "rect": [
+        2,
+        16,
+        4,
+        108
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "page/right",
+      "rect": [
+        426,
+        16,
+        4,
+        108
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "page/marker",
+      "rect": [
+        417,
+        129,
+        4,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}

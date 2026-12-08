@@ -1,0 +1,68 @@
+{
+  "unique_rows": 2,
+  "total_executions": 2,
+  "passed": 2,
+  "failed": 0,
+  "analyzers": 5,
+  "compiler_diagnostics": 0,
+  "source_sha256": "6373a2a2782bae21ead3bd5122abbc6e4d18ce90d13718617c1216929c648292",
+  "source_embedded_bytes_verified": true,
+  "loaded": [
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OneImage",
+      "path": "/tmp/oneimage-form-font-restore-i96tsd65/product/OneImage.dll",
+      "sha256": "27da9db1ace8d5bdfd7467e4117d8b7e29755178f7e66c85e144a2218a1115a5",
+      "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OneImage.Pdf",
+      "path": "/tmp/oneimage-form-font-restore-i96tsd65/product/OneImage.Pdf.dll",
+      "sha256": "861cffeeee8bdf0e41840a54127db63fd644d563adbfda1a7efcb8ac06204d63",
+      "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OnePdf",
+      "path": "/tmp/oneimage-form-font-restore-i96tsd65/product/OnePdf.dll",
+      "sha256": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce",
+      "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OnePdf.Fonts",
+      "path": "/tmp/oneimage-form-font-restore-i96tsd65/product/OnePdf.Fonts.dll",
+      "sha256": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17",
+      "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "framework": ".NET 10.0.14"
+    }
+  ],
+  "rows": [
+    {
+      "dpi": 72,
+      "width": 432,
+      "height": 144,
+      "visits": 15584,
+      "wrong": 0,
+      "rgba_sha256": "fd498996c4af534341d5c707846e6744a7de0dfd2c7ba0627d557858f6f7c38e",
+      "png_sha256": "3e3ab62f502952653bfe625ba9c68c6a2ce90eb58c89f1c6724053f02ae89d56"
+    },
+    {
+      "dpi": 144,
+      "width": 864,
+      "height": 288,
+      "visits": 62336,
+      "wrong": 0,
+      "rgba_sha256": "ea129627d528300428e98ea974e4bd9395a75185d0db71913750417f21fa1c9c",
+      "png_sha256": "39c0a102ef307c2d956952691be67f8ae46f9db41ca8b8b52116d86a3ec807c3"
+    }
+  ],
+  "normal_project_build": "Not run; existing full-project CI hold unchanged. Focused compilation only.",
+  "coverage": "An ordinary Form Tf selection restores caller font and size before following page text. Two DPI rows; no existing assertion, held case, current OnePDF semantic or upstream parity credit."
+}
+/tmp/oneimage-form-font-restore-i96tsd65/grade-product.py:29: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  wrong+=sum(v!=tuple(r['rgb']+[255]) for v in pixels.getdata());visits+=rw*rh*s*s

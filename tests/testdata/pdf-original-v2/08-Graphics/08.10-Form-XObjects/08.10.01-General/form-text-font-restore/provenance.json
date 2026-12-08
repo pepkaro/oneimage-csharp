@@ -1,0 +1,72 @@
+{
+  "id": "ISO-FORM-TEXT-FONT-RESTORE-01",
+  "title": "Form font and size restoration",
+  "license": "MIT",
+  "authorship": "Independently authored PDF content and literal geometry oracle; retained original MIT 840-byte geometric TrueType font. No upstream fixture or copied font assets.",
+  "iso32000_1_2008": "8.10.1",
+  "source_audit": "source-audit.json",
+  "input": {
+    "file": "original.pdf",
+    "bytes": 3194,
+    "sha256": "c9b4e3c21595476fcb27b6c1d6e9e4bb8720781edecea7ff12a7c0737ef42cf9"
+  },
+  "oracle": {
+    "file": "oracle.json",
+    "sha256": "197e389b2f975025e15c3ddd00903e126307eb6c2e6de9767413106f41a2d41d",
+    "regions": 53,
+    "pixel_visits_at_72": 15584
+  },
+  "settings": {
+    "page": 0,
+    "dpis": [
+      72,
+      144
+    ],
+    "background": "opaque white",
+    "page_box": "visible CropBox",
+    "annotations": "view; fixture has no annotations",
+    "intent": "display",
+    "pdfjs_backend": "Node Canvas; not a browser"
+  },
+  "reference_pins": {
+    "pdfium": "153.0.7999.0",
+    "pypdfium2": "5.13.0",
+    "mupdf": "1.26.11",
+    "pymupdf": "1.26.6",
+    "pdfjs": "6.5.438",
+    "pdfjs_build": "0a4153349",
+    "canvas": "1.1.1",
+    "node": "24.22.3"
+  },
+  "reference_result": {
+    "captures": 6,
+    "agreement": "All three exact engines satisfy every declared opaque interior at each DPI; not full-image equality.",
+    "receipt": "reference-grading.json"
+  },
+  "product_result": {
+    "unique_rows": 2,
+    "actual_executions": 2,
+    "passed": 2,
+    "analyzers": 5,
+    "diagnostics": 0,
+    "receipt": "product-grading.json",
+    "runtime": "OneImage/OneImage.Pdf 1.11.1 at eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12; bundled OnePDF 1.18.0. One shipping raster path, not separate OnePDF semantic validation."
+  },
+  "limits": "Focused CSC compilation/execution only. Normal project build/full CI pending. No upstream suite parity, no resolution of prior holds.",
+  "expected_images": [
+    {
+      "file": "expected-72.png",
+      "selected_engine": "PDFium",
+      "dpi": 72,
+      "bytes": 626,
+      "sha256": "1d4c81eb83bc3a7233eaa012292899f20983dfa54640413cc6cbf71d4e82ce5c"
+    },
+    {
+      "file": "expected-144.png",
+      "selected_engine": "PDFium",
+      "dpi": 144,
+      "bytes": 1470,
+      "sha256": "9b48cc322a3d061fe012bb1230cdf215ff649e79be3a50c4229da60798a2f275"
+    }
+  ]
+}
