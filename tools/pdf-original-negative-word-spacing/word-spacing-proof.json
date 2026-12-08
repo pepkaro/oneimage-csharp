@@ -1,0 +1,50 @@
+{
+  "license": "MIT",
+  "iso": "ISO-NEGATIVE-WORD-SPACING-01",
+  "owned_glyph": "Original MIT asymmetricL design reused from draft144; new dictionary/space metrics authored, no external fonts and no font-design credit.",
+  "font": {
+    "font_matrix": [
+      0.001,
+      0,
+      0,
+      0.001,
+      0,
+      0
+    ],
+    "size": 32,
+    "letter_width": 500,
+    "space_width": 250,
+    "space_code": 32,
+    "char_spacing": 4,
+    "word_spacing": -8,
+    "horizontal_scale": 100
+  },
+  "subject": {
+    "first_origin": [
+      64,
+      32
+    ],
+    "letter_advance": 20,
+    "space_advance": 4,
+    "second_origin": [
+      88,
+      32
+    ],
+    "formula": "64 + (500*0.001*32 +4) +(250*0.001*32 +4 -8) =88"
+  },
+  "zero_Tw_control": {
+    "second_origin": [
+      96,
+      32
+    ],
+    "space_advance": 12
+  },
+  "controls": [
+    "Tw0 identical string with second origin96",
+    "Two explicitly positioned visible glyphs at64 and88 without a space",
+    "Independent flat L rectangles at64 and88"
+  ],
+  "wrong_models": "Clamping negativeTw gives96; absoluteTw gives104; wrongly applyingTw to non-space glyphs or droppingTc gives80. Frozen probes discriminate every model.",
+  "legality": "Ordinary horizontal simple Type3 font with complete explicit Encoding, Resources, metrics and CharProcs. Actual single-byte code32 maps to a valid blank space glyph with matching250-unit width. All text-state/position/show operators are legal inside BT/ET; no q/Q/cm in text objects.",
+  "scope": "Only signed-negative word-spacing displacement while retaining nonzero character spacing is new. Basic Tw eligibility, positiveTw, glyph geometry and generic Tj/Tm behavior receive no new credit."
+}
