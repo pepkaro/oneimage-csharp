@@ -1,0 +1,115 @@
+{
+  "id": "ISO-TEXT-CLIP-SEPARATE-OBJECTS-01",
+  "standard": {
+    "url": "https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf",
+    "sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+    "pdf_page": 255,
+    "printed_page": 247,
+    "clause": "9.3.6 final clipping paragraph"
+  },
+  "contract": "Each ET commits the current text object's glyph clip by intersecting the current clipping path. Two separately positioned visible-outline glyphs in two text objects leave only their overlap paintable.",
+  "novel_scope": "One separate-text-object clipping integration assertion. No new general path intersection, same-object glyph accumulation, text matrix, advance, font-design or extraction credit.",
+  "prior_assertions": [
+    {
+      "name": "ClipModeClipsToTheGlyphOutline",
+      "source": "baseline TextPositionTests",
+      "detail": "one visible glyph, one text object, area/bounds oracle"
+    },
+    {
+      "name": "ClippingTextModesPushATextClipAtET",
+      "source": "pinned OnePDF TextFormsAndLayersTests",
+      "detail": "one clip commit and device bracketing"
+    },
+    {
+      "name": "FillStrokeClipKeepsTheWholeGlyphOutline",
+      "source": "draft20",
+      "detail": "one clipping text object followed by repaint"
+    },
+    {
+      "name": "StrokeTextClipOutlineTests",
+      "source": "draft159",
+      "detail": "one Tr5 text object per q/Q-isolated panel; separates glyph interior from stroke silhouette"
+    },
+    {
+      "name": "NestedClipsIntersect",
+      "source": "baseline GeometryTests",
+      "detail": "path clips, not successive ET commits"
+    }
+  ],
+  "font": {
+    "license": "MIT",
+    "source": "exact public original font generator from draft159",
+    "sha256": "f24cf6e412c758e3b3a3aba281c91b127d8fbcaf14b66601e7b4b1f9c8c32148",
+    "glyph": "ordinary TrueType A, rectangular 600x800 outline in1000-unit em",
+    "new_font_design_credit": 0
+  },
+  "sources": [
+    {
+      "file": "https://github.com/pepkaro/oneimage-csharp/blob/eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12/tests/OneImage.Pdf.Tests/SpecTruth/TextPositionTests.cs",
+      "blob": "7a8b3e5851d71005b137ad2571118b56c3d2abf3",
+      "sha256": "8c2b8e0217acb18e926683b9160074508a948194e7f598884e09cfa33f00efce"
+    },
+    {
+      "file": "https://github.com/pepkaro/onepdf-csharp/blob/d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8/tests/OnePdf.Tests/Content/TextFormsAndLayersTests.cs",
+      "blob": "1d67cb21287d450d2b1d9314c83bdfa1edb510b8",
+      "sha256": "4c4c8078ad7368111692267385370a036107931459b53b5832a2ce0471e7e38b"
+    },
+    {
+      "file": "https://github.com/pepkaro/oneimage-csharp/blob/60d66358f6e09deaf3259e897721ac5fcc249dc1/tests/OneImage.Pdf.Tests/SpecTruth/OutlineTextCompositingTests.cs",
+      "blob": "6cbc1055989bf63ec9a88185566464ddf41c93bd",
+      "sha256": "1ce4ae8bb95e87309e3469bc440aa647fa1ed7188750d71bac62acaca95e8703"
+    },
+    {
+      "file": "https://github.com/pepkaro/oneimage-csharp/blob/3166bfb709cffc99badfdc144acb1fcbd7fc9fd5/tools/pdf-original-stroke-text-clip-outline/author.py",
+      "blob": "0732cc8c21501974d08c795c0813245027562e8f",
+      "sha256": "0ef718cdeb77f40075a995f8b0e414c74ab40b7d00bd98c70c1452d70e55e8b9"
+    },
+    {
+      "file": "https://github.com/pepkaro/onepdf-csharp/blob/d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8/src/OnePdf/Content/ContentInterpreter.Text.cs",
+      "blob": "a15a45cb72b17bdb9f50e245e5756707c5d8b653",
+      "sha256": "fb2f2d48ab1172a1f94d26828464cb345c2652dba538ead9cd073b5345531920"
+    },
+    {
+      "file": "https://github.com/pepkaro/oneimage-csharp/blob/eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12/src/OneImage.Pdf/Render/CanvasDevice.Text.cs",
+      "blob": "490b9eeabaaa05579beb10f24fa22dde1aeb4d52",
+      "sha256": "88bf5a0cd6c14d62f8ddbb89aefcd4670ce78d04dff2cb8fa169aa681b1f7429"
+    },
+    {
+      "file": "https://github.com/pepkaro/oneimage-csharp/blob/eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12/tests/OneImage.Pdf.Tests/SpecTruth/GeometryTests.cs",
+      "blob": "73db589cb4cbc4031e3fe81fc30a223e97ebe435",
+      "sha256": "80786ff5d3300aaf52fb2c9c68911f61cfe05754216e4fca18bb426eb57c7b0c"
+    }
+  ],
+  "oracle": {
+    "font_size": 80,
+    "first_glyph_rect": [
+      16,
+      24,
+      48,
+      64
+    ],
+    "second_glyph_rect": [
+      40,
+      48,
+      48,
+      64
+    ],
+    "intersection": [
+      40,
+      48,
+      24,
+      40
+    ]
+  },
+  "controls": [
+    "two explicit path clips",
+    "independent flat intersection",
+    "valid union path negative"
+  ],
+  "wrong_models": [
+    "union across text objects",
+    "first text clip retained without second",
+    "second text clip replaces first"
+  ],
+  "legality": "Balanced separate BT/ET; q/Q and all path operations at page level; Tr7 explicit in both objects; ordinary original embedded TrueType visible outline; no empty/space-only glyph."
+}

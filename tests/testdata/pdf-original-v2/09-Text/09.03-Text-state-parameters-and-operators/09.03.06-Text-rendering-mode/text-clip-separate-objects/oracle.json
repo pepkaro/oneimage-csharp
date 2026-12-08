@@ -1,0 +1,611 @@
+{
+  "id": "ISO-TEXT-CLIP-SEPARATE-OBJECTS-01",
+  "width": 512,
+  "height": 144,
+  "regions": [
+    {
+      "id": "subject/intersection",
+      "rect": [
+        44,
+        52,
+        16,
+        32
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "subject/first-only-lower",
+      "rect": [
+        20,
+        28,
+        16,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "subject/first-only-left",
+      "rect": [
+        20,
+        64,
+        12,
+        16
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "subject/second-only-top",
+      "rect": [
+        72,
+        92,
+        12,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "subject/second-only-right",
+      "rect": [
+        72,
+        56,
+        12,
+        16
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "subject/neither-bbox-hole",
+      "rect": [
+        72,
+        28,
+        12,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "subject/outside-upper-left",
+      "rect": [
+        20,
+        100,
+        12,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "subject/outside-bottom",
+      "rect": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "subject/left-guard",
+      "rect": [
+        4,
+        40,
+        4,
+        64
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "subject/right-guard",
+      "rect": [
+        112,
+        40,
+        4,
+        64
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "path-intersection-control/intersection",
+      "rect": [
+        172,
+        52,
+        16,
+        32
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "path-intersection-control/first-only-lower",
+      "rect": [
+        148,
+        28,
+        16,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "path-intersection-control/first-only-left",
+      "rect": [
+        148,
+        64,
+        12,
+        16
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "path-intersection-control/second-only-top",
+      "rect": [
+        200,
+        92,
+        12,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "path-intersection-control/second-only-right",
+      "rect": [
+        200,
+        56,
+        12,
+        16
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "path-intersection-control/neither-bbox-hole",
+      "rect": [
+        200,
+        28,
+        12,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "path-intersection-control/outside-upper-left",
+      "rect": [
+        148,
+        100,
+        12,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "path-intersection-control/outside-bottom",
+      "rect": [
+        136,
+        8,
+        8,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "path-intersection-control/left-guard",
+      "rect": [
+        132,
+        40,
+        4,
+        64
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "path-intersection-control/right-guard",
+      "rect": [
+        240,
+        40,
+        4,
+        64
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "flat-intersection-control/intersection",
+      "rect": [
+        300,
+        52,
+        16,
+        32
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "flat-intersection-control/first-only-lower",
+      "rect": [
+        276,
+        28,
+        16,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "flat-intersection-control/first-only-left",
+      "rect": [
+        276,
+        64,
+        12,
+        16
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "flat-intersection-control/second-only-top",
+      "rect": [
+        328,
+        92,
+        12,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "flat-intersection-control/second-only-right",
+      "rect": [
+        328,
+        56,
+        12,
+        16
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "flat-intersection-control/neither-bbox-hole",
+      "rect": [
+        328,
+        28,
+        12,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "flat-intersection-control/outside-upper-left",
+      "rect": [
+        276,
+        100,
+        12,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "flat-intersection-control/outside-bottom",
+      "rect": [
+        264,
+        8,
+        8,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "flat-intersection-control/left-guard",
+      "rect": [
+        260,
+        40,
+        4,
+        64
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "flat-intersection-control/right-guard",
+      "rect": [
+        368,
+        40,
+        4,
+        64
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "union-negative-control/intersection",
+      "rect": [
+        428,
+        52,
+        16,
+        32
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "union-negative-control/first-only-lower",
+      "rect": [
+        404,
+        28,
+        16,
+        12
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "union-negative-control/first-only-left",
+      "rect": [
+        404,
+        64,
+        12,
+        16
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "union-negative-control/second-only-top",
+      "rect": [
+        456,
+        92,
+        12,
+        12
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "union-negative-control/second-only-right",
+      "rect": [
+        456,
+        56,
+        12,
+        16
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "union-negative-control/neither-bbox-hole",
+      "rect": [
+        456,
+        28,
+        12,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "union-negative-control/outside-upper-left",
+      "rect": [
+        404,
+        100,
+        12,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "union-negative-control/outside-bottom",
+      "rect": [
+        392,
+        8,
+        8,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "union-negative-control/left-guard",
+      "rect": [
+        388,
+        40,
+        4,
+        64
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "union-negative-control/right-guard",
+      "rect": [
+        496,
+        40,
+        4,
+        64
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "page/upper-paper",
+      "rect": [
+        8,
+        120,
+        472,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "page/lower-paper",
+      "rect": [
+        8,
+        2,
+        472,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "page/orientation",
+      "rect": [
+        498,
+        130,
+        4,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "tolerance": 0,
+  "scope": "One successive text-object clipping integration assertion; no extraction or new font/advance/ordinary path intersection credit."
+}

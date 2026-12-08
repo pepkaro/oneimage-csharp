@@ -1,0 +1,40 @@
+{
+  "license": "MIT",
+  "font_sha256": "f24cf6e412c758e3b3a3aba281c91b127d8fbcaf14b66601e7b4b1f9c8c32148",
+  "new_font_design_credit": 0,
+  "first_glyph_rect": [
+    16,
+    24,
+    48,
+    64
+  ],
+  "second_glyph_rect": [
+    40,
+    48,
+    48,
+    64
+  ],
+  "expected_intersection": [
+    40,
+    48,
+    24,
+    40
+  ],
+  "text_mode": 7,
+  "font_size": 80,
+  "objects": "two separately balanced BT/ET objects with explicit text state and Tm",
+  "following_paint": "opaque black page rectangle after both ET commits",
+  "controls": [
+    "independent two path intersections",
+    "independent flat overlap rectangle",
+    "valid union path negative"
+  ],
+  "minimum_probe_edge_margin_points": 4,
+  "negative_models": [
+    "union-across-ET",
+    "keep-first-clip-only",
+    "replace-with-second-clip"
+  ],
+  "operator_legality": "All q/Q and path operators at page level; all text showing inside separate BT/ET objects; no empty/space glyph",
+  "frozen_before_capture": true
+}
