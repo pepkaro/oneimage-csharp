@@ -1,0 +1,39 @@
+{
+  "license": "MIT",
+  "iso": "ISO-STITCH-FINAL-ZERO-WIDTH-01",
+  "domain": [
+    0,
+    1
+  ],
+  "bounds": [
+    1
+  ],
+  "encode": [
+    0,
+    1,
+    1,
+    0
+  ],
+  "inputs": [
+    0.25,
+    0.75,
+    1
+  ],
+  "expected_child": [
+    0,
+    0,
+    1
+  ],
+  "expected_child_input": [
+    0.25,
+    0.75,
+    1
+  ],
+  "expected_gray": [
+    0,
+    0,
+    1
+  ],
+  "basis": "The final zero-width interval includes x=Domain1, and its encoded input is Encode2i=1. The two preceding interior inputs use the constant-black first child.",
+  "controls": "Direct constant Separation functions and independent filled rectangles; black frame and exterior white guards."
+}

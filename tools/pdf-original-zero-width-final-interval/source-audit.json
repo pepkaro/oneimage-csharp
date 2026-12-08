@@ -1,0 +1,17 @@
+{
+  "id": "ISO-STITCH-FINAL-ZERO-WIDTH-01",
+  "clauses": "7.10.4",
+  "normative_source": {
+    "url": "https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf",
+    "sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff"
+  },
+  "exact_prior_sources": "audited-source-hashes.json",
+  "provenance": "New original MIT page geometry and function dictionaries, with independently enumerated flat controls. No fonts, upstream/copied/private assets, malformed or security inputs.",
+  "ownership": "Shipping OneImage/OneImage.Pdf1.11.1 raster path with bundled OnePDF1.18. Current OnePDF d813 tests are source-audit context only; no standalone current-OnePDF semantic pass or internal defect attribution.",
+  "active_claims": "Canonical 102-case index at e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd blob a9a09eee2bb2ce8d9184cc6e5e3f9003d6f85811, relevant exact stock assertions, and draft descriptions through136 inspected. No equivalent active assertion identified. This is a narrow source-backed distinction, not an exhaustive claim about unavailable histories.",
+  "prior_holds": "All earlier holds unchanged and ungraded, including packed12 sampled shading, inline RGB collision and same-space reselection. No held input rerendered.",
+  "oracle": "Exact opaque interior RGB and alpha255, with independent flat controls and pre-capture wrong-result models. No edge scoring, gradient rounding or full-image equivalence.",
+  "limits": "One new PDF and one narrow rendering assertion with two DPI rows. Focused compilation/execution only after all references agree; normal project/full CI pending. No upstream parity or duplicate credit.",
+  "normative_basis": "ISO32000-1:2008 PDF page105/Table41 expressly allows the last bound to equal Domain1; at that final zero-width interval, encoded x is Encode2i. The last interval is closed on the right. This valid exception uses two ordinary finite Type2 functions and Bounds[1], with distinct Encode start1/end0.",
+  "novelty": "Stock ShadingTests.StitchingFunction uses Bounds[.25]. OnePDF StitchingPicksTheSubFunctionAndMapsWithEncode uses Bounds[.5], and StitchingThreeIntervalsAndNesting uses [.25,.75]. Their final intervals have positive width. Draft136 tests k1/Bounds[], not k2/Bounds[Domain1]. New assertion is only terminal zero-width selection and Encode-start handling. Existing arithmetic, boundary-selection and color-state assertions receive no duplicate credit."
+}

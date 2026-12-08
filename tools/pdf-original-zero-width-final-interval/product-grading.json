@@ -1,0 +1,66 @@
+{
+  "unique_rows": 2,
+  "total_executions": 2,
+  "passed": 2,
+  "failed": 0,
+  "analyzers": 5,
+  "compiler_diagnostics": 0,
+  "source_sha256": "4ae38ac663085beed40fa6d8faf59ed03de7a3aaf21a4775af105f357eae95a8",
+  "source_embedded_bytes_verified": true,
+  "loaded": [
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OneImage",
+      "path": "/tmp/oneimage-zero-width-final-interval-9zrd7krp/product/OneImage.dll",
+      "sha256": "27da9db1ace8d5bdfd7467e4117d8b7e29755178f7e66c85e144a2218a1115a5",
+      "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OneImage.Pdf",
+      "path": "/tmp/oneimage-zero-width-final-interval-9zrd7krp/product/OneImage.Pdf.dll",
+      "sha256": "861cffeeee8bdf0e41840a54127db63fd644d563adbfda1a7efcb8ac06204d63",
+      "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OnePdf",
+      "path": "/tmp/oneimage-zero-width-final-interval-9zrd7krp/product/OnePdf.dll",
+      "sha256": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce",
+      "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OnePdf.Fonts",
+      "path": "/tmp/oneimage-zero-width-final-interval-9zrd7krp/product/OnePdf.Fonts.dll",
+      "sha256": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17",
+      "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "framework": ".NET 10.0.14"
+    }
+  ],
+  "rows": [
+    {
+      "dpi": 72,
+      "width": 432,
+      "height": 192,
+      "visits": 25744,
+      "wrong": 0,
+      "rgba_sha256": "3df1383decd1873be7030d47017c3f5447a2791a87b660c502eed7105572d405",
+      "png_sha256": "f7cb55684f1aa5ff6809a90783bc542a1a5c406cbe6364ea5b1f4811c6b8064e"
+    },
+    {
+      "dpi": 144,
+      "width": 864,
+      "height": 384,
+      "visits": 102976,
+      "wrong": 0,
+      "rgba_sha256": "8871ad20165318b71bddfbf2eb09ff961b2c98c86179fef03c3acd907b0e7390",
+      "png_sha256": "19965d8c4e9999c674d0bfb8ee6b32d1107e071b56d2b843756de24536cf72c0"
+    }
+  ],
+  "normal_project_build": "Not run; existing full-project CI hold unchanged. Focused compilation only.",
+  "coverage": "One independently authored ISO-STITCH-FINAL-ZERO-WIDTH-01 rendering assertion. Two DPI rows; no current OnePDF semantic or upstream parity claim; existing holds unchanged."
+}

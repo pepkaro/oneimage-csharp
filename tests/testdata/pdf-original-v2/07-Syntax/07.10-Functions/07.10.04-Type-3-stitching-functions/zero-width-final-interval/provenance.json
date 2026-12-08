@@ -1,0 +1,70 @@
+{
+  "id": "ISO-STITCH-FINAL-ZERO-WIDTH-01",
+  "title": "Final zero-width stitching interval",
+  "license": "MIT",
+  "authorship": "New original MIT page content, functions and independent flat geometry; no external font, copied/upstream/private assets.",
+  "primary_clause": "ISO 32000-1:2008 7.10.4",
+  "input": {
+    "file": "original.pdf",
+    "bytes": 1650,
+    "sha256": "eeb261b5277276d1afaafa7a948421f6a477f54dbb6ae013b1434321bbd543fe"
+  },
+  "oracle": {
+    "file": "oracle.json",
+    "sha256": "3096308b0b3346a1b1be6ccbae2acd0e66285a5648e959492dc6d8d7efe5cf90",
+    "regions": 84,
+    "visits72": 25744
+  },
+  "settings": {
+    "page": 0,
+    "dpis": [
+      72,
+      144
+    ],
+    "background": "opaque white",
+    "box": "CropBox",
+    "annotations": "view; fixture has none",
+    "intent": "display"
+  },
+  "reference_pins": {
+    "pdfium": "153.0.7999.0",
+    "pypdfium2": "5.13.0",
+    "mupdf": "1.26.11",
+    "pymupdf": "1.26.6",
+    "pdfjs": "6.5.438",
+    "build": "0a4153349",
+    "canvas": "1.1.1",
+    "node": "24.22.3"
+  },
+  "reference_result": {
+    "captures": 6,
+    "all_declared_interiors_pass": true,
+    "full_image_equivalence_claim": false
+  },
+  "product_result": {
+    "unique_rows": 2,
+    "actual_executions": 2,
+    "passed": 2,
+    "analyzers": 5,
+    "diagnostics": 0,
+    "runtime": "OneImage/OneImage.Pdf1.11.1 at eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12; bundled OnePDF1.18"
+  },
+  "expected_images": [
+    {
+      "file": "expected-72.png",
+      "dpi": 72,
+      "selected_engine": "PDFium",
+      "bytes": 766,
+      "sha256": "7da96854abd567b0c9391b62bf179626695d14d7247bf5e94ab4f6df604fe69b"
+    },
+    {
+      "file": "expected-144.png",
+      "dpi": 144,
+      "selected_engine": "PDFium",
+      "bytes": 1904,
+      "sha256": "e5e3e7ceb45bcbeb76a69d5fc3339657301a4a483e2c36b86430765fa9714a5a"
+    }
+  ],
+  "scope": "At a legal final Bounds value equal to Domain1, the closed endpoint selects the final child and uses that interval\u2019s Encode start. Inputs .25/.75/1 produce black/black/white through two ordinary Type2 children, compared with direct constant functions and independent flat controls. This is distinct from #136\u2019s single-child empty-Bounds case.",
+  "limits": "One narrow raster assertion, six reference captures and two focused product rows. No standalone current OnePDF semantic, normal project/full CI, full-image or upstream parity claim. All existing holds unchanged."
+}
