@@ -1,0 +1,69 @@
+{
+  "id": "ISO-GSTATE-BM-DEFAULT-VS-ABSENT-01",
+  "contract": "After Screen is active, a gs dictionary with ca1 but no BM preserves Screen; a gs dictionary explicitly containing BM Normal resets blending to Normal. Black over white makes preservation white and reset black, with direct-mode and flat controls.",
+  "scope": "One page-only ExtGState presence-versus-explicit-default blend update assertion. Existing mode formulas, sparse alpha, Compatible alias, q/Q isolation and annotation assertions are controls/duplicates and are not re-credited. No pattern/group/mask behavior, exhaustive missing-history or upstream equivalence claim.",
+  "standard": {
+    "url": "https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf",
+    "sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+    "clauses": [
+      "8.4.5 Table58",
+      "11.3.5 Table136",
+      "11.6.3"
+    ],
+    "pdf_pages": [
+      136,
+      138,
+      332,
+      333
+    ]
+  },
+  "sources": [
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "pin": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "path": "tests/OneImage.Pdf.Tests/SpecTruth/TransparencyTests.cs",
+      "blob": "80cbbdc404b382071e8365f090ea9fbc94283c47",
+      "assertions": "GsKeepsUnnamedParameters preserves ca0.5 through a CA0.2-only gs update; does not select Screen. SeparableBlendMode/BlendModeWithConstantAlpha select a mode from fresh state. CompatibleIsNormal already tests the alias; not pursued as new."
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "pin": "6882e774ac702b3937c9749340c6bc9866c2dd8f",
+      "path": "tests/OneImage.Pdf.Tests/IndependentAlphaSparseStateTests.cs",
+      "blob": "bf6fc49d25c9c48cb00c5867a53f36d2bdc8d456",
+      "source_sha256": "f9d14c375db7c5535a3f55341d6b5c76e54bb11789e24837ae2918cf3b3d6d73",
+      "embedded_pdf_sha256": "ba720319e0b88cdd75ddd384184756c2dcccca2aa073fc899d04b04733f3d933",
+      "assertions": "Exact embedded original inspected: sparse CA/ca updates with all explicit BM values Normal; no Screen. Does not compare missing BM against explicit Normal after a nondefault mode."
+    },
+    {
+      "repository": "pepkaro/onepdf-csharp",
+      "pin": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+      "path": "tests/OnePdf.Tests/Content/InterpreterTests.cs",
+      "blob": "41a57b97a16c51637fa7cd34e8052bedd9fcc99a",
+      "assertions": "GeneralGraphicsStateAndExtGState selects Multiply once from fresh state; array fallback test selects Screen. Neither asserts this omitted-versus-explicit-default transition."
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "pin": "e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd",
+      "path": "tools/pdf-original-corpus-v2/cases.json",
+      "blob": "a9a09eee2bb2ce8d9184cc6e5e3f9003d6f85811",
+      "assertions": "Alpha endpoint and alpha-q/Q restore cases do not include this active-Screen blend update pair."
+    }
+  ],
+  "duplicate_rejected": {
+    "id": "ISO-ANNOT-NORMAL-AP-MODE-01",
+    "pr": 107,
+    "pin": "3e2072e392a597437d6fff4a0774aa68273e95e7",
+    "path": "tests/OneImage.Pdf.Tests/AnnotationNormalAppearanceModeTests.cs",
+    "blob": "ac99e59f7960019b3fd5654b49a19fe9806dc01b",
+    "source_sha256": "1424f471c8c6e8e52b2a5695723728459ca2bef6c23120437b3ba415fcb43b83",
+    "pdf_sha256": "5971f253e9344a4935ea9924cf341554470bee1fc3669d2e6219c8c42d52d7f8",
+    "exact_assertion": "StaticDisplayUsesNormalAppearanceRegardlessOfDictionaryOrder; distinct R/D/N forms and independent controls already prove the proposed appearance lead."
+  },
+  "math": {
+    "Screen_black_on_white": 1,
+    "Normal_black_on_white": 0,
+    "opacity": 1,
+    "unknown_names": false,
+    "Compatible_not_used": true
+  }
+}

@@ -1,0 +1,52 @@
+[
+  {
+    "args": [
+      "/tmp/oneimage-normal-appearance-jvu53_ek/dotnet/dotnet",
+      "/tmp/oneimage-normal-appearance-jvu53_ek/dotnet/sdk/10.0.403/Roslyn/bincore/csc.dll",
+      "@focused-compile.rsp"
+    ],
+    "log": "focused-compile.log",
+    "exit": 0
+  },
+  {
+    "args": [
+      "/tmp/oneimage-normal-appearance-jvu53_ek/dotnet/dotnet",
+      "/tmp/oneimage-blend-default-lwkirz4a/product/OneImage.Pdf.Tests.dll",
+      "-preEnumerateTheories",
+      "-list",
+      "json"
+    ],
+    "log": "discovery-invalid-option.log",
+    "exit": 3,
+    "classification": "Tooling-only invalid list syntax; no test rows executed"
+  },
+  {
+    "args": [
+      "/tmp/oneimage-normal-appearance-jvu53_ek/dotnet/dotnet",
+      "/tmp/oneimage-blend-default-lwkirz4a/product/OneImage.Pdf.Tests.dll",
+      "-preEnumerateTheories",
+      "-list",
+      "full/json"
+    ],
+    "log": "discovery.log",
+    "exit": 0
+  },
+  {
+    "args": [
+      "/tmp/oneimage-normal-appearance-jvu53_ek/dotnet/dotnet",
+      "/tmp/oneimage-blend-default-lwkirz4a/product/OneImage.Pdf.Tests.dll",
+      "-preEnumerateTheories",
+      "-automated"
+    ],
+    "log": "focused-execution.log",
+    "exit": 0
+  },
+  {
+    "args": [
+      "python",
+      "/tmp/oneimage-blend-default-lwkirz4a/grade-product.py"
+    ],
+    "log": "product-grade.log",
+    "exit": 0
+  }
+]
