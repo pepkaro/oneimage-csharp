@@ -1,0 +1,303 @@
+{
+  "id": "ISO-IMAGE-DECODE-MATTE-02",
+  "revision_of": "ISO-IMAGE-DECODE-MATTE-01",
+  "license": "MIT",
+  "provenance": "Original authored PDF/sample bytes, rational oracle and flat calibration; no upstream or borrowed assets.",
+  "clauses": [
+    "8.9.5.2",
+    "11.6.5.3 Tables145/146"
+  ],
+  "contract": "Parent RGB Decode must be included in Matte preblend inversion. Compare predecoded parent and independent flat patches on white/black backdrops.",
+  "calibration": {
+    "patch": "flat/background-0-cell-0",
+    "nominal_rgb8": 16,
+    "fraction": "13/204",
+    "code_units_fraction": "65/4",
+    "pdf_literal": "0.063725490196",
+    "reason": "Independent interior point of common floor/nearest 16 bin; not a claim of equal continuous color to 16/255",
+    "image_regions_expected_values_and_tolerances": "Unchanged"
+  },
+  "revision_proof": {
+    "revision": "ISO-IMAGE-DECODE-MATTE-02",
+    "prior": "ISO-IMAGE-DECODE-MATTE-01",
+    "prior_archive_sha256": "94a189697849cbafd1816078100a50e157722bc25293b0935c0df469ffd1e43e",
+    "prior_pdf_sha256": "4ffc7af07629989091b3fb8539daeec40b16ad1b2ead250c0329beadad48674e",
+    "new_pdf_sha256": "17665a3ef602d2ce5d708ddb56d5d2c4d0dba257af2eded5391e2fc1a18e117c",
+    "pdf_bytes": 1722,
+    "exact_pdf_difference": "One rg operand triple only, at flat lower cell0; all other PDF bytes identical, including image objects and xref offsets",
+    "before": "0.062745098039 0.062745098039 0.062745098039 rg 208 40 32 32 re f",
+    "after": "0.063725490196 0.063725490196 0.063725490196 rg 208 40 32 32 re f",
+    "regions_identical": true,
+    "models_identical": true,
+    "normalized_test_assertions_identical": true,
+    "normalized_test_sha256": "5a01df85a4f401a47704887467fd5776e65215c4528b0aa73904265469d33503",
+    "expected_rgb8_still": [
+      16,
+      16,
+      16
+    ],
+    "tolerance_still": 0,
+    "calibration_math": "13/204 * 255 = 65/4 = 16.25; floor and nearest both16. The finite PDF decimal is strictly inside [16,16.5).",
+    "stage": "Verified before any revision02 reference capture",
+    "prior_hold": "Preserved unchanged, with its measured15/16 difference; no retroactive pass",
+    "counts": "Separate original revision, not a second underlying behavior or a regrade of revision01"
+  },
+  "prior_hold": {
+    "url": "https://github.com/pepkaro/oneimage-csharp/issues/6#issuecomment-7501839966",
+    "status": "Unchanged/ungraded",
+    "archive_sha256": "94a189697849cbafd1816078100a50e157722bc25293b0935c0df469ffd1e43e",
+    "measured": "Prior MuPDF flat control RGB15 versus expected16; no old product execution or retroactive pass"
+  },
+  "dimensions_points": [
+    304,
+    176
+  ],
+  "page": 0,
+  "dpis": [
+    72,
+    144
+  ],
+  "settings": {
+    "box": "CropBox",
+    "background": "opaque white plus authored white/black patches",
+    "page_group": "DeviceRGB",
+    "annotations": "view; none present"
+  },
+  "regions": 41,
+  "models": {
+    "72": {
+      "visits": 9968,
+      "models": {
+        "literal": {
+          "wrong": 0,
+          "subject_values": {
+            "0": [
+              16,
+              48
+            ],
+            "255": [
+              239,
+              207
+            ]
+          }
+        },
+        "inversion-before-component-Decode": {
+          "wrong": 2304,
+          "subject_values": {
+            "0": [
+              32,
+              96
+            ],
+            "255": [
+              255,
+              255
+            ]
+          }
+        },
+        "ignore-component-Decode": {
+          "wrong": 2304,
+          "subject_values": {
+            "0": [
+              0,
+              0
+            ],
+            "255": [
+              223,
+              159
+            ]
+          }
+        },
+        "ignore-Matte": {
+          "wrong": 2304,
+          "subject_values": {
+            "0": [
+              30,
+              78
+            ],
+            "255": [
+              253,
+              237
+            ]
+          }
+        }
+      }
+    },
+    "144": {
+      "visits": 39872,
+      "models": {
+        "literal": {
+          "wrong": 0,
+          "subject_values": {
+            "0": [
+              16,
+              48
+            ],
+            "255": [
+              239,
+              207
+            ]
+          }
+        },
+        "inversion-before-component-Decode": {
+          "wrong": 9216,
+          "subject_values": {
+            "0": [
+              32,
+              96
+            ],
+            "255": [
+              255,
+              255
+            ]
+          }
+        },
+        "ignore-component-Decode": {
+          "wrong": 9216,
+          "subject_values": {
+            "0": [
+              0,
+              0
+            ],
+            "255": [
+              223,
+              159
+            ]
+          }
+        },
+        "ignore-Matte": {
+          "wrong": 9216,
+          "subject_values": {
+            "0": [
+              30,
+              78
+            ],
+            "255": [
+              253,
+              237
+            ]
+          }
+        }
+      }
+    }
+  },
+  "new_reference_captures": 6,
+  "prior_reference_captures": 6,
+  "prior_renders_repeated": 0,
+  "selected_reference": "PDFium153.0.7999.0 after all three pins agree on unchanged interiors",
+  "product": {
+    "unique_rows": 2,
+    "total_executions": 2,
+    "passed": 2,
+    "failed": 0,
+    "analyzers": 5,
+    "compiler_diagnostics": 0,
+    "source_sha256": "25bb54b123991355094a7da74623053921d99fc6f9ab270f77da072db96fb164",
+    "source_embedded_bytes_verified": true,
+    "loaded": [
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OneImage",
+        "path": "/tmp/oneimage-component-calibrated-kw9g_7c9/product/OneImage.dll",
+        "sha256": "27da9db1ace8d5bdfd7467e4117d8b7e29755178f7e66c85e144a2218a1115a5",
+        "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+        "framework": ".NET 10.0.14"
+      },
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OneImage.Pdf",
+        "path": "/tmp/oneimage-component-calibrated-kw9g_7c9/product/OneImage.Pdf.dll",
+        "sha256": "861cffeeee8bdf0e41840a54127db63fd644d563adbfda1a7efcb8ac06204d63",
+        "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+        "framework": ".NET 10.0.14"
+      },
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OnePdf",
+        "path": "/tmp/oneimage-component-calibrated-kw9g_7c9/product/OnePdf.dll",
+        "sha256": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce",
+        "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+        "framework": ".NET 10.0.14"
+      },
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OnePdf.Fonts",
+        "path": "/tmp/oneimage-component-calibrated-kw9g_7c9/product/OnePdf.Fonts.dll",
+        "sha256": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17",
+        "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+        "framework": ".NET 10.0.14"
+      }
+    ],
+    "rows": [
+      {
+        "dpi": 72,
+        "width": 304,
+        "height": 176,
+        "visits": 9968,
+        "wrong": 0,
+        "rgba_sha256": "0f10c7832c81511b710d36d3260527e408a511e2aa03a9f5fcdb8d71b4d0171e",
+        "png_sha256": "dd641fe51d9e360f4770921e32ada157a5607cf01faadd4e787f254d450e3948"
+      },
+      {
+        "dpi": 144,
+        "width": 608,
+        "height": 352,
+        "visits": 39872,
+        "wrong": 0,
+        "rgba_sha256": "0a2a09fd8d5857b42fb352c15d41a67331a59f5d47c11cdccb0d1316bfcfcc4e",
+        "png_sha256": "e58c2ea7efa076d42b5dd11d091fb61a1d0d604bb86184e97a7cf19eddc2c071"
+      }
+    ],
+    "normal_project_build": "Not run; existing full-project CI hold unchanged. Focused compilation only.",
+    "coverage": "One parent RGB component-Decode before Matte inversion behavior, two DPI rows; no upstream equivalence or separate current OnePDF semantic credit."
+  },
+  "frozen": {
+    "stage": "Revision02 completely frozen before its first capture; held revision01 unchanged",
+    "files": {
+      "original.pdf": {
+        "bytes": 1722,
+        "sha256": "17665a3ef602d2ce5d708ddb56d5d2c4d0dba257af2eded5391e2fc1a18e117c"
+      },
+      "oracle.json": {
+        "bytes": 12506,
+        "sha256": "af9c46d95ece6012c56d86025ec43bdafbfe40a83471d374b8db287013548b1c"
+      },
+      "author.py": {
+        "bytes": 6132,
+        "sha256": "c53c776dc3c80c8c4b2dbc96a47c3e40b7a470fa5b56c620e7491c375273dde4"
+      },
+      "manifest.json": {
+        "bytes": 311,
+        "sha256": "495fd9942b8759e1ac39858ec6ba8433a972783d80de09e2767bc97a421c6570"
+      },
+      "source-audit.json": {
+        "bytes": 4785,
+        "sha256": "387e8bb9000d5c8f3da97c1a9685455623c2c6e2b64f61ac2f79acc7b3539967"
+      },
+      "ImageComponentDecodeMatteCalibrationTests.cs": {
+        "bytes": 23046,
+        "sha256": "25bb54b123991355094a7da74623053921d99fc6f9ab270f77da072db96fb164"
+      },
+      "verify-captures.py": {
+        "bytes": 1638,
+        "sha256": "c31ca9c13dc9450acabcd93e9a913292faf63bc3e68f6114b8cdaac8aeda5659"
+      },
+      "references.py": {
+        "bytes": 2564,
+        "sha256": "9f4aaab00cc894ac02432a77336f985f22675f10cd9f757da4a0c726f73c5bde"
+      },
+      "render-pdfjs.mjs": {
+        "bytes": 2198,
+        "sha256": "ab1d2ec18697613b803b40bd1dbab096ae5173bbb748df6633ca9db4924d41f6"
+      },
+      "revision-proof.json": {
+        "bytes": 1364,
+        "sha256": "8f5f81e5761483e026acbde4fd8c0638ab3613a1b29ca2ec401c177f8c67c6a4"
+      },
+      "prepare-revision.py": {
+        "bytes": 6724,
+        "sha256": "29846523ab327c0473df51f6080339e270fb4d12a5067b5dcff1d55194ff5f54"
+      }
+    }
+  },
+  "limits": "One qualified revision of one behavior; no second credit for the held predecessor. No mask-Decode #118, generic alpha precision, upstream parity, held #103 fix validation or separate current OnePDF semantic grade. Full CI pending."
+}

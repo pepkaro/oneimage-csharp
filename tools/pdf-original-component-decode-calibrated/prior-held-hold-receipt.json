@@ -1,0 +1,321 @@
+{
+  "id": "ISO-IMAGE-DECODE-MATTE-01",
+  "status": "Reference flat-control calibration hold, not a measured image/Matte disagreement or product defect",
+  "frozen": {
+    "stage": "All original inputs/source/oracle/scorer frozen before first reference capture",
+    "files": {
+      "original.pdf": {
+        "bytes": 1722,
+        "sha256": "4ffc7af07629989091b3fb8539daeec40b16ad1b2ead250c0329beadad48674e"
+      },
+      "oracle.json": {
+        "bytes": 12085,
+        "sha256": "4c48b2db68ac68fd519bba2dc5fd9c70bf9279a6dd494e4537fefd80e0190c13"
+      },
+      "author.py": {
+        "bytes": 5718,
+        "sha256": "77e41c83055893fa217a2ce7c9b1b4e0d349f704124c72507987e88840608324"
+      },
+      "manifest.json": {
+        "bytes": 311,
+        "sha256": "f6925ff7e928faf26fe91291f9e9289ad5639d1b07a5f6520d4462931cee4dd7"
+      },
+      "source-audit.json": {
+        "bytes": 3346,
+        "sha256": "f8716a7c037165628b2f816b77a1285f4576050bd83ebe46ba64a92ab3a28ffe"
+      },
+      "ImageComponentDecodeMatteTests.cs": {
+        "bytes": 22464,
+        "sha256": "d7395ad7e433284a4870de519d9f27c4e89643537235a2b3ebea828870943378"
+      },
+      "verify-captures.py": {
+        "bytes": 1638,
+        "sha256": "c31ca9c13dc9450acabcd93e9a913292faf63bc3e68f6114b8cdaac8aeda5659"
+      },
+      "references.py": {
+        "bytes": 2564,
+        "sha256": "9f4aaab00cc894ac02432a77336f985f22675f10cd9f757da4a0c726f73c5bde"
+      },
+      "render-pdfjs.mjs": {
+        "bytes": 2198,
+        "sha256": "ab1d2ec18697613b803b40bd1dbab096ae5173bbb748df6633ca9db4924d41f6"
+      }
+    }
+  },
+  "standard": {
+    "url": "https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf",
+    "sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+    "clauses": [
+      "8.9.5.2",
+      "11.6.5.3 Tables145/146"
+    ],
+    "pdf_pages": [
+      356,
+      357
+    ],
+    "basis": "Primary wording and full-document hash verified in the retained #118 audit; reused here without claiming a fresh download.",
+    "contract": "Preblending/inversion uses actual color components after Filter/Decode. Matte is an actual component array in the parent RGB space. Correct compositing matches the unblended source."
+  },
+  "summary": "All eight subject/predecoded image regions per capture pass. Only MuPDF differs at one independent flat RGB control: expected16, observed15 in all channels. PDFium/PDF.js pass the full frozen oracle. All other regions pass.",
+  "control": {
+    "pdf_literal": "0.062745098039 0.062745098039 0.062745098039 rg",
+    "oracle_rgb": [
+      16,
+      16,
+      16
+    ],
+    "observed_mupdf_rgb": [
+      15,
+      15,
+      15
+    ],
+    "interpretation": "Measured one-level device-RGB flat-fill calibration difference; internal rounding behavior or a normative defect is not inferred."
+  },
+  "records": [
+    {
+      "engine": "pdfium",
+      "dpi": 72,
+      "width": 304,
+      "height": 176,
+      "visits": 9968,
+      "wrong": 0,
+      "bad": [],
+      "image_probe_regions_passed": 8,
+      "output": "references/ISO-IMAGE-DECODE-MATTE-01-72-pdfium.png",
+      "sha256": "9ab6f3bd975ce9b4137495139cfc3e2c987b52d51060fc0a250bdc52628e88fe",
+      "settings": {
+        "background": "white",
+        "annotations": "view",
+        "intent": "display",
+        "page_box": "CropBox falling back to MediaBox",
+        "physical_scale": "dpi/72 with declared page transform"
+      },
+      "metadata": {
+        "engine": "PDFium",
+        "version": "153.0.7999.0",
+        "binding": "5.13.0",
+        "width": 304,
+        "height": 176,
+        "rotation": "page-declared",
+        "pixels_per_canvas_unit": 1.0,
+        "authored_user_unit": 1
+      }
+    },
+    {
+      "engine": "mupdf",
+      "dpi": 72,
+      "width": 304,
+      "height": 176,
+      "visits": 9968,
+      "wrong": 576,
+      "bad": [
+        {
+          "id": "flat/background-0-cell-0",
+          "expected": [
+            16,
+            16,
+            16,
+            255
+          ],
+          "observed": [
+            {
+              "rgba": [
+                15,
+                15,
+                15,
+                255
+              ],
+              "count": 576
+            }
+          ],
+          "wrong": 576
+        }
+      ],
+      "image_probe_regions_passed": 8,
+      "output": "references/ISO-IMAGE-DECODE-MATTE-01-72-mupdf.png",
+      "sha256": "99382e1f4218a19cff026081cba56ba8cfb378047db99c2f7a7632c625a7e052",
+      "settings": {
+        "background": "white",
+        "annotations": "view",
+        "intent": "display",
+        "page_box": "CropBox falling back to MediaBox",
+        "physical_scale": "dpi/72 with declared page transform"
+      },
+      "metadata": {
+        "engine": "MuPDF",
+        "version": "1.26.11",
+        "binding": "1.26.6",
+        "width": 304,
+        "height": 176,
+        "rotation": "page-declared"
+      }
+    },
+    {
+      "engine": "pdfjs",
+      "dpi": 72,
+      "width": 304,
+      "height": 176,
+      "visits": 9968,
+      "wrong": 0,
+      "bad": [],
+      "image_probe_regions_passed": 8,
+      "output": "references/ISO-IMAGE-DECODE-MATTE-01-72-pdfjs.png",
+      "sha256": "f03ee4d156213cbf6e3e10a57e71324e81d4e1b05272cb52df18d380a243bdfc",
+      "settings": {
+        "background": "white",
+        "annotations": "view",
+        "intent": "display",
+        "page_box": "CropBox falling back to MediaBox",
+        "physical_scale": "dpi/72 with declared page transform"
+      },
+      "metadata": {
+        "engine": "PDF.js",
+        "version": "6.5.438",
+        "build": "0a4153349",
+        "canvas": "@napi-rs/canvas1.1.1",
+        "runtime": "v24.22.3",
+        "backend": "Node Canvas, not native browser",
+        "width": 304,
+        "height": 176,
+        "dpi": 72,
+        "page": 0,
+        "annotations": "view",
+        "intent": "display",
+        "background": "white",
+        "rotation": "page-declared",
+        "systemFonts": false,
+        "xfa": false,
+        "eval": false
+      }
+    },
+    {
+      "engine": "pdfium",
+      "dpi": 144,
+      "width": 608,
+      "height": 352,
+      "visits": 39872,
+      "wrong": 0,
+      "bad": [],
+      "image_probe_regions_passed": 8,
+      "output": "references/ISO-IMAGE-DECODE-MATTE-01-144-pdfium.png",
+      "sha256": "b1e2072a1c37ca8779d240931ebfd4606b24afda7366c858f69bc72b4cee7cac",
+      "settings": {
+        "background": "white",
+        "annotations": "view",
+        "intent": "display",
+        "page_box": "CropBox falling back to MediaBox",
+        "physical_scale": "dpi/72 with declared page transform"
+      },
+      "metadata": {
+        "engine": "PDFium",
+        "version": "153.0.7999.0",
+        "binding": "5.13.0",
+        "width": 608,
+        "height": 352,
+        "rotation": "page-declared",
+        "pixels_per_canvas_unit": 2.0,
+        "authored_user_unit": 1
+      }
+    },
+    {
+      "engine": "mupdf",
+      "dpi": 144,
+      "width": 608,
+      "height": 352,
+      "visits": 39872,
+      "wrong": 2304,
+      "bad": [
+        {
+          "id": "flat/background-0-cell-0",
+          "expected": [
+            16,
+            16,
+            16,
+            255
+          ],
+          "observed": [
+            {
+              "rgba": [
+                15,
+                15,
+                15,
+                255
+              ],
+              "count": 2304
+            }
+          ],
+          "wrong": 2304
+        }
+      ],
+      "image_probe_regions_passed": 8,
+      "output": "references/ISO-IMAGE-DECODE-MATTE-01-144-mupdf.png",
+      "sha256": "ca0298682c48148945c2b371791f1916af767de9afc3b00f2ed4daf0ff07da8e",
+      "settings": {
+        "background": "white",
+        "annotations": "view",
+        "intent": "display",
+        "page_box": "CropBox falling back to MediaBox",
+        "physical_scale": "dpi/72 with declared page transform"
+      },
+      "metadata": {
+        "engine": "MuPDF",
+        "version": "1.26.11",
+        "binding": "1.26.6",
+        "width": 608,
+        "height": 352,
+        "rotation": "page-declared"
+      }
+    },
+    {
+      "engine": "pdfjs",
+      "dpi": 144,
+      "width": 608,
+      "height": 352,
+      "visits": 39872,
+      "wrong": 0,
+      "bad": [],
+      "image_probe_regions_passed": 8,
+      "output": "references/ISO-IMAGE-DECODE-MATTE-01-144-pdfjs.png",
+      "sha256": "194a44cffec66b512457052d91c0c13202deb61b67791e1e20ee5f23041b8c4b",
+      "settings": {
+        "background": "white",
+        "annotations": "view",
+        "intent": "display",
+        "page_box": "CropBox falling back to MediaBox",
+        "physical_scale": "dpi/72 with declared page transform"
+      },
+      "metadata": {
+        "engine": "PDF.js",
+        "version": "6.5.438",
+        "build": "0a4153349",
+        "canvas": "@napi-rs/canvas1.1.1",
+        "runtime": "v24.22.3",
+        "backend": "Node Canvas, not native browser",
+        "width": 608,
+        "height": 352,
+        "dpi": 144,
+        "page": 0,
+        "annotations": "view",
+        "intent": "display",
+        "background": "white",
+        "rotation": "page-declared",
+        "systemFonts": false,
+        "xfa": false,
+        "eval": false
+      }
+    }
+  ],
+  "accounting": {
+    "original_pdfs": 1,
+    "reference_captures": 6,
+    "product_compilations": 0,
+    "product_executions": 0,
+    "passing_cases_added": 0,
+    "selected_expected_images": 0,
+    "draft_created": false
+  },
+  "oracle": "Unchanged; neither tolerance nor fixture altered after captures.",
+  "standalone_test": "Authored and frozen C# only; not compiled or run. Proposed product pins were checked during preparation but product binaries were never invoked.",
+  "limits": "No pass/parity credit from passing image regions while full frozen control fails. No OneImage/OnePDF grade, issue attribution, #118/#103 validation or changes to existing holds.",
+  "next_step": "Resolve an independent control/acceptance contract in separately authorized future work. Preserve this fixture and oracle unchanged; do not rerender or retune it to manufacture consensus."
+}

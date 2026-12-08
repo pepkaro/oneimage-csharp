@@ -1,0 +1,25 @@
+{
+  "revision": "ISO-IMAGE-DECODE-MATTE-02",
+  "prior": "ISO-IMAGE-DECODE-MATTE-01",
+  "prior_archive_sha256": "94a189697849cbafd1816078100a50e157722bc25293b0935c0df469ffd1e43e",
+  "prior_pdf_sha256": "4ffc7af07629989091b3fb8539daeec40b16ad1b2ead250c0329beadad48674e",
+  "new_pdf_sha256": "17665a3ef602d2ce5d708ddb56d5d2c4d0dba257af2eded5391e2fc1a18e117c",
+  "pdf_bytes": 1722,
+  "exact_pdf_difference": "One rg operand triple only, at flat lower cell0; all other PDF bytes identical, including image objects and xref offsets",
+  "before": "0.062745098039 0.062745098039 0.062745098039 rg 208 40 32 32 re f",
+  "after": "0.063725490196 0.063725490196 0.063725490196 rg 208 40 32 32 re f",
+  "regions_identical": true,
+  "models_identical": true,
+  "normalized_test_assertions_identical": true,
+  "normalized_test_sha256": "5a01df85a4f401a47704887467fd5776e65215c4528b0aa73904265469d33503",
+  "expected_rgb8_still": [
+    16,
+    16,
+    16
+  ],
+  "tolerance_still": 0,
+  "calibration_math": "13/204 * 255 = 65/4 = 16.25; floor and nearest both16. The finite PDF decimal is strictly inside [16,16.5).",
+  "stage": "Verified before any revision02 reference capture",
+  "prior_hold": "Preserved unchanged, with its measured15/16 difference; no retroactive pass",
+  "counts": "Separate original revision, not a second underlying behavior or a regrade of revision01"
+}
