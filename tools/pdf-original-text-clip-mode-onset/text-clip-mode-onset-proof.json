@@ -1,0 +1,36 @@
+{
+  "license": "MIT",
+  "font_sha256": "f24cf6e412c758e3b3a3aba281c91b127d8fbcaf14b66601e7b4b1f9c8c32148",
+  "new_font_design_credit": 0,
+  "invisible_glyph_rect": [
+    16,
+    24,
+    48,
+    64
+  ],
+  "clipping_glyph_rect": [
+    64,
+    64,
+    48,
+    64
+  ],
+  "font_size": 80,
+  "text_modes": [
+    3,
+    7
+  ],
+  "operator_legality": "One BT/ET. Only text state, text positioning and text showing inside it. Enter clipping mode once and never return to a nonclipping mode before ET; q/Q and paths outside BT/ET.",
+  "controls": [
+    "path-clip-control",
+    "flat-control",
+    "visible-glyph-control",
+    "union-negative-control"
+  ],
+  "minimum_probe_edge_margin_points": 4,
+  "negative_models": [
+    "retroactive-clip-all-glyphs",
+    "keep-earlier-glyph-frame",
+    "ignore-late-clipping-mode"
+  ],
+  "frozen_before_capture": true
+}

@@ -1,0 +1,86 @@
+{
+  "id": "ISO-TEXT-CLIP-MODE-ONSET-01",
+  "source_sha256": "63b5192e7bf52122f33709c0a9eb9c8bc15f4cb0e00e9a76586dd3ff106b73e5",
+  "pdf_sha256": "35b57f172f1b52efead0f11f85e4d58357f43d43926c1e18b5c5dd3c5c204972",
+  "oracle_sha256": "b0c161702c80898becff63bad804133c18d0265110d9f951210a3c9697e86bf7",
+  "font_sha256": "f24cf6e412c758e3b3a3aba281c91b127d8fbcaf14b66601e7b4b1f9c8c32148",
+  "reference_captures": 6,
+  "reference_agreement": "Exact frozen interiors and dimensions only; not whole-image equality",
+  "unique_product_rows": 2,
+  "actual_product_executions": 2,
+  "passed": 2,
+  "failed": 0,
+  "compile_invocations": 1,
+  "analyzers": 5,
+  "compiler_diagnostics": 0,
+  "discovery_rows": 2,
+  "test_case_ids": [
+    "138fbe02eac6fcf023748e15bd9e3de37d03e3cad5eaf2a2d9a1393b70ab8596",
+    "a043e2b25408b7792fad8a01ce1973373b780e04bb9176be6f7e05ba9778a6e4"
+  ],
+  "rows": [
+    {
+      "dpi": 72,
+      "width": 640,
+      "height": 144,
+      "visits": 22080,
+      "wrong": 0,
+      "rgba_sha256": "4d80ae4d3eb0cc17c783a80c9a1be1aad985b5784695699f6eb8cd410674ae48",
+      "png_sha256": "34ce3ab5df6517ac8a59a016f680efb22f7222445a14d024caab5887d1ad8412"
+    },
+    {
+      "dpi": 144,
+      "width": 1280,
+      "height": 288,
+      "visits": 88320,
+      "wrong": 0,
+      "rgba_sha256": "20377a014187148adedc64a7e1c16bdc93149502ceae84a9fed04998a24c06bc",
+      "png_sha256": "c2a1c858deb0e80f5c80075003da063b6841160945cf69edb511df9e8a4392e1"
+    }
+  ],
+  "loaded_product_pins": [
+    {
+      "name": "OneImage",
+      "sha256": "27da9db1ace8d5bdfd7467e4117d8b7e29755178f7e66c85e144a2218a1115a5",
+      "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "name": "OneImage.Pdf",
+      "sha256": "861cffeeee8bdf0e41840a54127db63fd644d563adbfda1a7efcb8ac06204d63",
+      "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "name": "OnePdf",
+      "sha256": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce",
+      "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "name": "OnePdf.Fonts",
+      "sha256": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17",
+      "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "framework": ".NET 10.0.14"
+    }
+  ],
+  "runtime": {
+    "pdfium": "153.0.7999.0",
+    "pypdfium2": "5.13.0",
+    "mupdf": "1.26.11",
+    "pymupdf": "1.26.6",
+    "pdfjs": "6.5.438",
+    "pdfjs_build": "0a4153349",
+    "canvas": "1.1.1",
+    "node": "24.22.3",
+    "dotnet_sdk": "10.0.403",
+    "dotnet_runtime": "10.0.14"
+  },
+  "normal_project_ci": "Not run. Existing build/CI holds unchanged; focused compile and selected execution only.",
+  "onepdf_scope": "Loaded shipping OnePDF1.18 dependency; audited OnePDF1.22 source is not a runtime qualification.",
+  "prior_holds": "unchanged",
+  "original_pdfs": 1,
+  "new_font_design_credit": 0,
+  "scope": "One legal Tr3-to-Tr7 onset integration assertion, no upstream suite parity or extraction claim.",
+  "verifier_bookkeeping": "A separate post-reference shim adapts retained verifier C# filename and case label only; all19 pre-capture frozen input bytes unchanged."
+}
