@@ -1,0 +1,358 @@
+{
+  "id": "ISO-CALCULATOR-SHADING-BRANCH-01",
+  "width": 672,
+  "height": 128,
+  "coordinate_system": "PDF bottom-left points; x,y,width,height; interior guards away from discontinuities and clip edges",
+  "program": "{ dup 0.25 lt { pop 0 } { 0.75 lt { 1 } { 0 } ifelse } ifelse }",
+  "intervals": [
+    {
+      "domain": [
+        0,
+        0.25
+      ],
+      "right_open": true,
+      "gray": 0
+    },
+    {
+      "domain": [
+        0.25,
+        0.75
+      ],
+      "right_open": true,
+      "gray": 1
+    },
+    {
+      "domain": [
+        0.75,
+        1
+      ],
+      "right_open": false,
+      "gray": 0
+    }
+  ],
+  "regions": [
+    {
+      "id": "calculator/left-black",
+      "rect": [
+        24,
+        32,
+        32,
+        48
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "calculator/middle-white",
+      "rect": [
+        76,
+        32,
+        72,
+        48
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "calculator/right-black",
+      "rect": [
+        172,
+        32,
+        28,
+        48
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "calculator/left-guard",
+      "rect": [
+        4,
+        32,
+        6,
+        48
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "calculator/right-guard",
+      "rect": [
+        212,
+        32,
+        6,
+        48
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "calculator/below-guard",
+      "rect": [
+        24,
+        8,
+        176,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "calculator/above-guard",
+      "rect": [
+        24,
+        100,
+        176,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "stitching-control/left-black",
+      "rect": [
+        248,
+        32,
+        32,
+        48
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "stitching-control/middle-white",
+      "rect": [
+        300,
+        32,
+        72,
+        48
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "stitching-control/right-black",
+      "rect": [
+        396,
+        32,
+        28,
+        48
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "stitching-control/left-guard",
+      "rect": [
+        228,
+        32,
+        6,
+        48
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "stitching-control/right-guard",
+      "rect": [
+        436,
+        32,
+        6,
+        48
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "stitching-control/below-guard",
+      "rect": [
+        248,
+        8,
+        176,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "stitching-control/above-guard",
+      "rect": [
+        248,
+        100,
+        176,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "flat-control/left-black",
+      "rect": [
+        472,
+        32,
+        32,
+        48
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "flat-control/middle-white",
+      "rect": [
+        524,
+        32,
+        72,
+        48
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "flat-control/right-black",
+      "rect": [
+        620,
+        32,
+        28,
+        48
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "flat-control/left-guard",
+      "rect": [
+        452,
+        32,
+        6,
+        48
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "flat-control/right-guard",
+      "rect": [
+        660,
+        32,
+        6,
+        48
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "flat-control/below-guard",
+      "rect": [
+        472,
+        8,
+        176,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "flat-control/above-guard",
+      "rect": [
+        472,
+        100,
+        176,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    }
+  ],
+  "tolerance": 0,
+  "visits_72": 29184,
+  "models": [
+    {
+      "model": "constant-black",
+      "scope": "calculator panel only; controls unchanged",
+      "wrong_pixel_visits_72_144": [
+        3456,
+        13824
+      ]
+    },
+    {
+      "model": "constant-white",
+      "scope": "calculator panel only; controls unchanged",
+      "wrong_pixel_visits_72_144": [
+        2880,
+        11520
+      ]
+    },
+    {
+      "model": "inverted-branches",
+      "scope": "calculator panel only; controls unchanged",
+      "wrong_pixel_visits_72_144": [
+        6336,
+        25344
+      ]
+    }
+  ],
+  "contract": "Nested legal ifelse in a Type4 calculator function controls Type2 axial shading paint. Type3 stitching and flat controls match. No quantization, discontinuity-edge or semantic-parser coverage claim."
+}
