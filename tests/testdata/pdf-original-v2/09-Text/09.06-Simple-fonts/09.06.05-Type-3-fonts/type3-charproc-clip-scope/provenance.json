@@ -1,0 +1,107 @@
+{
+  "id": "ISO-TYPE3-CHARPROC-CLIP-SCOPE-01",
+  "title": "Type3 glyph clipping restores the inherited caller clip",
+  "license": "MIT",
+  "authorship": "All PDF/font dictionaries, ring-and-square glyph procedures and independent flat controls newly authored MIT; no external/system/copied font, image or upstream/private PDF asset.",
+  "clauses": [
+    "ISO 32000-1:2008 9.6.5",
+    "8.4.1",
+    "8.5.4"
+  ],
+  "input": {
+    "file": "original.pdf",
+    "bytes": 1786,
+    "sha256": "a3546ba738f8d67f1886a93713803e11294aabec6c74afa5c356669b83a9bfc9"
+  },
+  "oracle": {
+    "file": "oracle.json",
+    "sha256": "8a2c10f3eabcb6230858de235a0aa08ba72076b0a7dccc7ed9048477eb74e8eb",
+    "regions": 53,
+    "visits72": 11760
+  },
+  "test": {
+    "path": "tests/OneImage.Pdf.Tests/Type3CharProcClipScopeTests.cs",
+    "sha256": "1a164aa9b79b45133d3c73bc67cc3050bd27926c3ecae623fa927c79e51616d3"
+  },
+  "reference_pins": {
+    "pdfium": "153.0.7999.0",
+    "pypdfium2": "5.13.0",
+    "pymupdf": [
+      "1.26.6",
+      "1.26.11"
+    ],
+    "pdfjs": "6.5.438",
+    "build": "0a4153349",
+    "canvas": "1.1.1",
+    "node": "24.22.3"
+  },
+  "settings": {
+    "background": "white",
+    "annotations": "view",
+    "intent": "display",
+    "page_box": "CropBox falling back to MediaBox",
+    "physical_scale": "dpi/72 with declared page transform"
+  },
+  "reference_result": {
+    "captures": 6,
+    "all_declared_interiors_pass": true,
+    "full_image_equivalence_claim": false
+  },
+  "product_result": {
+    "unique_rows": 2,
+    "actual_executions": 2,
+    "passed": 2,
+    "analyzers": 5,
+    "compiler_diagnostics": 0,
+    "shipping_pins": [
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OneImage",
+        "path": "/tmp/oneimage-type3-charproc-clip-ujlw4ro2/product/OneImage.dll",
+        "sha256": "27da9db1ace8d5bdfd7467e4117d8b7e29755178f7e66c85e144a2218a1115a5",
+        "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+        "framework": ".NET 10.0.14"
+      },
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OneImage.Pdf",
+        "path": "/tmp/oneimage-type3-charproc-clip-ujlw4ro2/product/OneImage.Pdf.dll",
+        "sha256": "861cffeeee8bdf0e41840a54127db63fd644d563adbfda1a7efcb8ac06204d63",
+        "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+        "framework": ".NET 10.0.14"
+      },
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OnePdf",
+        "path": "/tmp/oneimage-type3-charproc-clip-ujlw4ro2/product/OnePdf.dll",
+        "sha256": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce",
+        "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+        "framework": ".NET 10.0.14"
+      },
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OnePdf.Fonts",
+        "path": "/tmp/oneimage-type3-charproc-clip-ujlw4ro2/product/OnePdf.Fonts.dll",
+        "sha256": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17",
+        "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+        "framework": ".NET 10.0.14"
+      }
+    ]
+  },
+  "normal_project_and_full_ci": "Pending; not run in this focused pass. No separate current OnePDF semantic qualification.",
+  "existing_holds": "Unchanged, including missing stencil-pattern source evidence.",
+  "selected_expected_images": [
+    {
+      "file": "expected-72.png",
+      "source_engine": "pdfium",
+      "source_file": "references/type3-charproc-clip-scope-72-pdfium.png",
+      "sha256": "4018f2bcee7f3cc6b675b703b1141db3684bf0b4c5f116b3d2033937f4eabd60"
+    },
+    {
+      "file": "expected-144.png",
+      "source_engine": "pdfium",
+      "source_file": "references/type3-charproc-clip-scope-144-pdfium.png",
+      "sha256": "4cb2882e7b12997241bb6f3f80156f8278be1009b26bf979c19efb1aeb2a8da6"
+    }
+  ]
+}

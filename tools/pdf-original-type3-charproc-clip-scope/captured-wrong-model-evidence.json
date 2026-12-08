@@ -1,0 +1,59 @@
+{
+  "scope": "Captured subject interiors reject the frozen glyph-local/caller-clip counterfactual models",
+  "records": [
+    {
+      "engine": "pdfium",
+      "dpi": 72,
+      "wrong_model_mismatches": {
+        "leak-glyph-local-clip": 708,
+        "ignore-charproc-clip": 36,
+        "restore-page-clip-instead-of-inherited-clip": 96
+      }
+    },
+    {
+      "engine": "mupdf",
+      "dpi": 72,
+      "wrong_model_mismatches": {
+        "leak-glyph-local-clip": 708,
+        "ignore-charproc-clip": 36,
+        "restore-page-clip-instead-of-inherited-clip": 96
+      }
+    },
+    {
+      "engine": "pdfjs",
+      "dpi": 72,
+      "wrong_model_mismatches": {
+        "leak-glyph-local-clip": 708,
+        "ignore-charproc-clip": 36,
+        "restore-page-clip-instead-of-inherited-clip": 96
+      }
+    },
+    {
+      "engine": "pdfium",
+      "dpi": 144,
+      "wrong_model_mismatches": {
+        "leak-glyph-local-clip": 2832,
+        "ignore-charproc-clip": 144,
+        "restore-page-clip-instead-of-inherited-clip": 384
+      }
+    },
+    {
+      "engine": "mupdf",
+      "dpi": 144,
+      "wrong_model_mismatches": {
+        "leak-glyph-local-clip": 2832,
+        "ignore-charproc-clip": 144,
+        "restore-page-clip-instead-of-inherited-clip": 384
+      }
+    },
+    {
+      "engine": "pdfjs",
+      "dpi": 144,
+      "wrong_model_mismatches": {
+        "leak-glyph-local-clip": 2832,
+        "ignore-charproc-clip": 144,
+        "restore-page-clip-instead-of-inherited-clip": 384
+      }
+    }
+  ]
+}

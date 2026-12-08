@@ -1,0 +1,15 @@
+# Type3 glyph clipping restores the inherited caller clip
+
+Original MIT rendering witness for ISO 32000-1:2008 §9.6.5 glyph invocation stepc, supported by §8.4.1 and §8.5.4. Every Type3 glyph invocation saves/restores graphics state. A ring glyph installs its own even-odd W*n clip; that clip must affect its own fill, remain local to that invocation, and restore the caller's already-active rectangular clip.
+
+The following square glyph must paint fully, and a later page rectangle must be limited by the inherited caller clip rather than the glyph clip or whole page. Four panels compare the subject, explicit page q/Q scope, a valid intentionally unrestored-clip negative and independently calculated flat ring/square/intersection geometry. All53 regions are opaque black/white interiors. Frozen models for leaked glyph clip, ignored CharProc clip and resetting to the page clip all fail. The ring's hole requires W*; its normal d1/FontBBox outer bounds cannot create it.
+
+Both glyph procedures and dictionaries are original MIT, with accurate750×750 bounds, matching1000-unit d1/Widths, shared indirect Widths array, explicit Encoding/Resources and no outside assets. This is normal Tr0 text; no q/Q inside BT/ET, font repair, external font, malformed paths or damaged input.
+
+Exact stock ClipModeDoesNotClipType3Text covers ignored Tr7 text clipping, a different source of clipping. FontJoinTests uses Type3 procedures without W/W*. Form/widget appearance and ordinary Form bounds/restoration do not establish a clip defined inside a glyph. Production Type3 source supports saved-state restoration; the source audit grants no implementation-attribution or unseen-history absence claim. Existing generic q/Q, ring geometry, metrics and text rendering mode semantics receive no extra credit.
+
+Six fresh pinned reference captures pass all53 regions at72/144 DPI: PDFium153.0.7999.0/pypdfium2 5.13.0; PDF.js6.5.438 build0a4153349/Canvas1.1.1; MuPDF1.26.11/PyMuPDF1.26.6. Dimensions896×128/1792×256, opaque white background, visible CropBox, display intent, annotation view (none present). Two selected expected images are actual PDFium captures; no whole-image cross-engine equality claim.
+
+Two unique focused product DPI rows pass in two executions on exact recorded OneImage/OneImage.Pdf1.11.1 and bundled OnePDF1.18 hashes. SDK10.0.403/.NET10.0.14 compilation runs five analyzers with zero compiler/analyzer diagnostics. Normal project/full CI remains pending. No extraction, current OnePDF semantic, internal-cache or internal drawing-call claim.
+
+Run `author.py` for exact input/oracle/test/model replay, then `references.py` with pinned PDFJS_ROOT and `verify-captures.py`. The focused response/harness/logs document product execution; scratch paths must be relocated for another runner. Dependency binaries are not public. `tests/testdata/pdf-original-v2/09-Text/09.06-Simple-fonts/09.06.05-Type-3-fonts/type3-charproc-clip-scope` contains the original and selected images; `tests/OneImage.Pdf.Tests/Type3CharProcClipScopeTests.cs` is the executable assertion. Earlier holds remain unchanged. No production change, merge or upstream-suite parity claim.

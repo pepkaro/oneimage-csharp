@@ -1,0 +1,42 @@
+{
+  "clean_directory": "/tmp/oneimage-type3-clip-replay-d1k9fog9",
+  "output_files": [
+    {
+      "file": "original.pdf",
+      "sha256": "a3546ba738f8d67f1886a93713803e11294aabec6c74afa5c356669b83a9bfc9",
+      "bytes": 1786
+    },
+    {
+      "file": "oracle.json",
+      "sha256": "8a2c10f3eabcb6230858de235a0aa08ba72076b0a7dccc7ed9048477eb74e8eb",
+      "bytes": 9908
+    },
+    {
+      "file": "manifest.json",
+      "sha256": "aa40537a2f4fdef0eb6d9743a1f58a5a1ffb0af912f9419e8b41f95dec306383",
+      "bytes": 314
+    },
+    {
+      "file": "Type3CharProcClipScopeTests.cs",
+      "sha256": "1a164aa9b79b45133d3c73bc67cc3050bd27926c3ecae623fa927c79e51616d3",
+      "bytes": 19668
+    },
+    {
+      "file": "wrong-model-proof.json",
+      "sha256": "be75cfe6330d3cc83377b29570c437b4b2bd18d89eaafa54936c69a61499df85",
+      "bytes": 3856
+    },
+    {
+      "file": "all-probe-model-proof.json",
+      "sha256": "0cffde058ea14f350b9ee7bc24565c9464680ca67db2ccfe88e8357f4fabc29b",
+      "bytes": 3566
+    },
+    {
+      "file": "glyph-clip-proof.json",
+      "sha256": "78dd68294f163dbef5fc30d63a48f05aaab2f0a8e2d0213cb643fe39f48eb8d4",
+      "bytes": 1983
+    }
+  ],
+  "exact": true,
+  "stdout": "{\"id\": \"type3-charproc-clip-scope\", \"pdf_bytes\": 1786, \"pdf_sha256\": \"a3546ba738f8d67f1886a93713803e11294aabec6c74afa5c356669b83a9bfc9\", \"oracle_sha256\": \"8a2c10f3eabcb6230858de235a0aa08ba72076b0a7dccc7ed9048477eb74e8eb\", \"source_sha256\": \"1a164aa9b79b45133d3c73bc67cc3050bd27926c3ecae623fa927c79e51616d3\", \"regions\": 53, \"visits72\": 11760, \"wrong_models\": [{\"dpi\": 72, \"models\": {\"literal-correct\": 0, \"leak-glyph-local-clip\": 708, \"ignore-charproc-clip\": 36, \"restore-page-clip-instead-of-inherited-clip\": 96}}, {\"dpi\": 144, \"models\": {\"literal-correct\": 0, \"leak-glyph-local-clip\": 2832, \"ignore-charproc-clip\": 144, \"restore-page-clip-instead-of-inherited-clip\": 384}}]}\n"
+}
