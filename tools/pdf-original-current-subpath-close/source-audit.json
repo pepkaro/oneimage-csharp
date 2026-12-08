@@ -1,0 +1,16 @@
+{
+  "id": "ISO-CURRENT-SUBPATH-CLOSE-01",
+  "clauses": "8.5.3.1; supporting 8.5.2.1",
+  "normative_source": {
+    "url": "https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf",
+    "sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff"
+  },
+  "normative_basis": "Table60 on PDF page143 defines b* as h B*. Table59 on PDF page141 defines h as closing the current subpath. Earlier open subpaths remain separately stroked with their current caps; fill-only implicit closure does not append stroke segments.",
+  "exact_prior_sources": "audited-source-hashes.json",
+  "novelty": "Exact stock FillThenStroke invokes b* only on an already closed re. CloseAndStroke uses one current contour. GeometryTests.FillClosesOpenSubpaths is fill-only. #116 has one open contour; #120 has one clip/stroke contour; #127 paints two open subpaths with S but never closes only the last. The new assertion scores the absent earlier closing edge and present current closing edge together. OnePDF InterpreterTests.AllPaintingOperatorsMapToFillAndStroke covers operator categories with b* on re and one-subpath s closure, not selective closure of the last of two open contours. Generic operator recognition remains covered separately.",
+  "ownership": "Black-box OneImage shipping raster path at eb47d5a with bundled OnePDF1.18. No attribution to parser internals or standalone current OnePDF semantic result.",
+  "provenance": "New independently authored original MIT content and oracle; no external or copied asset and no font.",
+  "active_claims_and_holds": "All draft descriptions through132 and accessible canonical102-case ledger checked. Earlier holds unchanged. No equivalent active assertion identified; no exhaustive claim about unavailable historical records.",
+  "oracle": "Freeze literal flat interiors before capture. Wrong-model proof must reject counterfactuals at both DPIs. No antialiased boundary or ramp-channel rounding is scored.",
+  "scope": "One PDF, two unique DPI rows, three reference engines. Normal project/full CI pending; no whole-image or upstream parity claim."
+}

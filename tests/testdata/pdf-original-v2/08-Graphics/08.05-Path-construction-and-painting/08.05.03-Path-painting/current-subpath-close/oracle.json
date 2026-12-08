@@ -1,0 +1,944 @@
+{
+  "id": "ISO-CURRENT-SUBPATH-CLOSE-01",
+  "width": 672,
+  "height": 144,
+  "coordinate_system": "PDF bottom-left; exact opaque black/white interiors at least 2pt from relevant path edges",
+  "contract": "b* equals h B*: only the current (last) open subpath is explicitly closed for stroking. Earlier open subpaths retain butt caps. Filling may implicitly close every subpath; that does not add earlier stroke segments.",
+  "math": {
+    "line_width": 12,
+    "line_cap": "butt",
+    "line_join": "miter",
+    "miter_limit": 10,
+    "earlier_open_stroke_rectangles": [
+      [
+        24,
+        18,
+        70,
+        12
+      ],
+      [
+        82,
+        18,
+        12,
+        76
+      ],
+      [
+        24,
+        82,
+        70,
+        12
+      ]
+    ],
+    "current_closed_stroke_rectangles": [
+      [
+        122,
+        18,
+        76,
+        12
+      ],
+      [
+        186,
+        18,
+        12,
+        76
+      ],
+      [
+        122,
+        82,
+        76,
+        12
+      ],
+      [
+        122,
+        18,
+        12,
+        76
+      ]
+    ],
+    "flat_union_control": true
+  },
+  "cells": [
+    {
+      "name": "subject",
+      "x": 0
+    },
+    {
+      "name": "explicit-h-Bstar",
+      "x": 224
+    },
+    {
+      "name": "flat",
+      "x": 448
+    }
+  ],
+  "regions": [
+    {
+      "id": "subject/earlier-open/absent-closing-edge",
+      "rect": [
+        22,
+        40,
+        4,
+        32
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "subject/earlier-open/start-cap-corner",
+      "rect": [
+        20,
+        20,
+        2,
+        2
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "subject/earlier-open/end-cap-corner",
+      "rect": [
+        20,
+        90,
+        2,
+        2
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "subject/earlier-open/bottom",
+      "rect": [
+        40,
+        20,
+        32,
+        8
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "subject/earlier-open/right",
+      "rect": [
+        84,
+        40,
+        8,
+        32
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "subject/earlier-open/top",
+      "rect": [
+        40,
+        84,
+        32,
+        8
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "subject/earlier-open/interior",
+      "rect": [
+        40,
+        40,
+        32,
+        32
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "subject/current-closed/closing-edge",
+      "rect": [
+        124,
+        40,
+        8,
+        32
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "subject/current-closed/start-join",
+      "rect": [
+        124,
+        20,
+        2,
+        2
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "subject/current-closed/end-join",
+      "rect": [
+        124,
+        90,
+        2,
+        2
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "subject/current-closed/bottom",
+      "rect": [
+        144,
+        20,
+        32,
+        8
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "subject/current-closed/right",
+      "rect": [
+        188,
+        40,
+        8,
+        32
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "subject/current-closed/top",
+      "rect": [
+        144,
+        84,
+        32,
+        8
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "subject/current-closed/interior",
+      "rect": [
+        144,
+        40,
+        32,
+        32
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "subject/between-contours",
+      "rect": [
+        104,
+        40,
+        8,
+        32
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "subject/above",
+      "rect": [
+        24,
+        104,
+        168,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "subject/below",
+      "rect": [
+        24,
+        4,
+        168,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "subject/left-paper",
+      "rect": [
+        4,
+        24,
+        8,
+        64
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "subject/right-paper",
+      "rect": [
+        208,
+        24,
+        8,
+        64
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "explicit-h-Bstar/earlier-open/absent-closing-edge",
+      "rect": [
+        246,
+        40,
+        4,
+        32
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "explicit-h-Bstar/earlier-open/start-cap-corner",
+      "rect": [
+        244,
+        20,
+        2,
+        2
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "explicit-h-Bstar/earlier-open/end-cap-corner",
+      "rect": [
+        244,
+        90,
+        2,
+        2
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "explicit-h-Bstar/earlier-open/bottom",
+      "rect": [
+        264,
+        20,
+        32,
+        8
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "explicit-h-Bstar/earlier-open/right",
+      "rect": [
+        308,
+        40,
+        8,
+        32
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "explicit-h-Bstar/earlier-open/top",
+      "rect": [
+        264,
+        84,
+        32,
+        8
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "explicit-h-Bstar/earlier-open/interior",
+      "rect": [
+        264,
+        40,
+        32,
+        32
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "explicit-h-Bstar/current-closed/closing-edge",
+      "rect": [
+        348,
+        40,
+        8,
+        32
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "explicit-h-Bstar/current-closed/start-join",
+      "rect": [
+        348,
+        20,
+        2,
+        2
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "explicit-h-Bstar/current-closed/end-join",
+      "rect": [
+        348,
+        90,
+        2,
+        2
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "explicit-h-Bstar/current-closed/bottom",
+      "rect": [
+        368,
+        20,
+        32,
+        8
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "explicit-h-Bstar/current-closed/right",
+      "rect": [
+        412,
+        40,
+        8,
+        32
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "explicit-h-Bstar/current-closed/top",
+      "rect": [
+        368,
+        84,
+        32,
+        8
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "explicit-h-Bstar/current-closed/interior",
+      "rect": [
+        368,
+        40,
+        32,
+        32
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "explicit-h-Bstar/between-contours",
+      "rect": [
+        328,
+        40,
+        8,
+        32
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "explicit-h-Bstar/above",
+      "rect": [
+        248,
+        104,
+        168,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "explicit-h-Bstar/below",
+      "rect": [
+        248,
+        4,
+        168,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "explicit-h-Bstar/left-paper",
+      "rect": [
+        228,
+        24,
+        8,
+        64
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "explicit-h-Bstar/right-paper",
+      "rect": [
+        432,
+        24,
+        8,
+        64
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "flat/earlier-open/absent-closing-edge",
+      "rect": [
+        470,
+        40,
+        4,
+        32
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "flat/earlier-open/start-cap-corner",
+      "rect": [
+        468,
+        20,
+        2,
+        2
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "flat/earlier-open/end-cap-corner",
+      "rect": [
+        468,
+        90,
+        2,
+        2
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "flat/earlier-open/bottom",
+      "rect": [
+        488,
+        20,
+        32,
+        8
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "flat/earlier-open/right",
+      "rect": [
+        532,
+        40,
+        8,
+        32
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "flat/earlier-open/top",
+      "rect": [
+        488,
+        84,
+        32,
+        8
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "flat/earlier-open/interior",
+      "rect": [
+        488,
+        40,
+        32,
+        32
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "flat/current-closed/closing-edge",
+      "rect": [
+        572,
+        40,
+        8,
+        32
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "flat/current-closed/start-join",
+      "rect": [
+        572,
+        20,
+        2,
+        2
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "flat/current-closed/end-join",
+      "rect": [
+        572,
+        90,
+        2,
+        2
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "flat/current-closed/bottom",
+      "rect": [
+        592,
+        20,
+        32,
+        8
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "flat/current-closed/right",
+      "rect": [
+        636,
+        40,
+        8,
+        32
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "flat/current-closed/top",
+      "rect": [
+        592,
+        84,
+        32,
+        8
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "flat/current-closed/interior",
+      "rect": [
+        592,
+        40,
+        32,
+        32
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "flat/between-contours",
+      "rect": [
+        552,
+        40,
+        8,
+        32
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "flat/above",
+      "rect": [
+        472,
+        104,
+        168,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "flat/below",
+      "rect": [
+        472,
+        4,
+        168,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "flat/left-paper",
+      "rect": [
+        452,
+        24,
+        8,
+        64
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "flat/right-paper",
+      "rect": [
+        656,
+        24,
+        8,
+        64
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "page/top",
+      "rect": [
+        8,
+        128,
+        640,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "page/bottom",
+      "rect": [
+        8,
+        136,
+        640,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "page/left",
+      "rect": [
+        2,
+        16,
+        2,
+        108
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "page/right",
+      "rect": [
+        666,
+        16,
+        4,
+        108
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "page/marker",
+      "rect": [
+        657,
+        129,
+        4,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}

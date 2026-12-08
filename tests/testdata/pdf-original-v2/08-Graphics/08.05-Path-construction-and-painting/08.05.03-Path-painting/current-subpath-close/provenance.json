@@ -1,0 +1,72 @@
+{
+  "id": "ISO-CURRENT-SUBPATH-CLOSE-01",
+  "license": "MIT",
+  "authorship": "New original MIT path content and independently enumerated flat stroke rectangles; no external/upstream PDF, font or asset.",
+  "clauses": [
+    "ISO 32000-1:2008 8.5.3.1",
+    "8.5.2.1"
+  ],
+  "source_audit": "source-audit.json",
+  "input": {
+    "file": "original.pdf",
+    "bytes": 959,
+    "sha256": "6c29047793df2d114ae137c516bde45a67c0534c3eb7e1c469747c9518c4c728"
+  },
+  "oracle": {
+    "file": "oracle.json",
+    "sha256": "914e19ed2d3380d3473fdd387b4cff7247439b98d47c39845f61db34d1eee008",
+    "regions": 62,
+    "visits72": 32200
+  },
+  "settings": {
+    "page": 0,
+    "dpis": [
+      72,
+      144
+    ],
+    "background": "opaque white",
+    "box": "CropBox",
+    "annotations": "view; no annotations in input",
+    "intent": "display"
+  },
+  "reference_pins": {
+    "pdfium": "153.0.7999.0",
+    "pypdfium2": "5.13.0",
+    "mupdf": "1.26.11",
+    "pymupdf": "1.26.6",
+    "pdfjs": "6.5.438",
+    "build": "0a4153349",
+    "canvas": "1.1.1",
+    "node": "24.22.3"
+  },
+  "reference_result": {
+    "captures": 6,
+    "all_declared_interiors_pass": true,
+    "full_image_equivalence_claim": false
+  },
+  "product_result": {
+    "unique_rows": 2,
+    "actual_executions": 2,
+    "passed": 2,
+    "analyzers": 5,
+    "diagnostics": 0,
+    "runtime": "OneImage/OneImage.Pdf1.11.1 at eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12; bundled OnePDF1.18"
+  },
+  "limits": "Narrow selective current-subpath closure rendering assertion, not new generic operator recognition. Normal project/full CI pending; no independent current OnePDF semantic or upstream parity claim. All earlier holds unchanged.",
+  "expected_images": [
+    {
+      "file": "expected-72.png",
+      "dpi": 72,
+      "selected_engine": "PDFium",
+      "bytes": 783,
+      "sha256": "8a4ee07b5f9985571e7458fa52b3491390eb7aa9e26862981f10b8dd97dd8596"
+    },
+    {
+      "file": "expected-144.png",
+      "dpi": 144,
+      "selected_engine": "PDFium",
+      "bytes": 1977,
+      "sha256": "b6edb62e7b3d19313448e0cee36adde792d2e835e821b95819b94205bf73ccba"
+    }
+  ]
+}
