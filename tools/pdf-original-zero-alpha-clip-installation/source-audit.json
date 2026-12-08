@@ -1,0 +1,88 @@
+{
+  "main": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+  "canonical": "e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd",
+  "onepdf": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+  "standard": {
+    "title": "ISO 32000-1:2008",
+    "url": "https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf",
+    "sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+    "clauses": [
+      "7.8.2 legal page/path operator boundaries",
+      "8.5.4 clipping path installation after path termination including n",
+      "11.6.4.4 paint alpha constants"
+    ]
+  },
+  "exact_related_assertions": [
+    {
+      "source": "after143geom",
+      "methods": [
+        "RectangularClip",
+        "ClipAppliesAfterThePaintingOperator",
+        "ClipRestoredByQ"
+      ],
+      "distinction": "No alpha0 resource or gs state at clip installation."
+    },
+    {
+      "source": "after147transparency",
+      "methods": [
+        "ZeroAlphaPaintsNothing",
+        "AlphaRestoredByQ",
+        "GsKeepsUnnamedParameters"
+      ],
+      "distinction": "Opacity endpoints/restoration without clipping operator."
+    },
+    {
+      "source": "after147alphagen",
+      "methods": [
+        "alpha-fill-endpoints",
+        "alpha-stroke-endpoints",
+        "alpha-ca-state-restore"
+      ],
+      "distinction": "No W or W*; ca0 path consumption already covered and excluded as a new assertion."
+    },
+    {
+      "source": "after150audit0",
+      "methods": [
+        "geometry-clip-intersection",
+        "geometry-saved-clip",
+        "geometry-clip-path-reset"
+      ],
+      "distinction": "Default opaque clipping only."
+    },
+    {
+      "source": "after144textforms",
+      "methods": [
+        "HiddenContentStillUpdatesStateAndClip"
+      ],
+      "distinction": "OnePDF optional-content parser clip state, not paint alpha0 rendered clipping."
+    },
+    {
+      "source": "after147case95_1",
+      "methods": [
+        "IndependentAlphaSparseStateTests"
+      ],
+      "distinction": "Combined B paint operators, no W; no clip-at-zero-alpha assertion."
+    },
+    {
+      "source": "after147case95_0",
+      "methods": [
+        "ReconstructedPathLifetimeTests"
+      ],
+      "distinction": "Current path q/Q lifetime, no zero-alpha clip installation."
+    },
+    {
+      "source": "after150audit1",
+      "methods": [
+        "ClipImplicitClosureStrokeTests"
+      ],
+      "distinction": "Implicit enclosure versus open stroke under opaque painting; no zero-alpha clip installation."
+    },
+    {
+      "pr": 147,
+      "head": "f22074d325304af8406af7db43d001af4af1112c",
+      "distinction": "CA0 S consumes path before opaque S; no W clipping mechanism."
+    }
+  ],
+  "scope": "One narrow writer-conforming zero-paint-opacity clip-installation interaction beyond these exact assertions. No claim that unseen history is absent, no upstream mapping/parity.",
+  "holds": "Stencil-pattern source hold and all prior measured/calibration holds remain unchanged and ungraded."
+}

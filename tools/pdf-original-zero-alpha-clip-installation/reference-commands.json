@@ -1,0 +1,30 @@
+{
+  "commands": [
+    {
+      "command": [
+        "env",
+        "PDFJS_ROOT=/tmp/oneimage-runtime-restored-150-141ob1p1/js/node_modules/pdfjs-dist",
+        "python",
+        "/tmp/oneimage-zero-alpha-clip-9wexz_0d/references.py"
+      ],
+      "exit_code": 0,
+      "terminal_receipt": {
+        "reference_renders": 6,
+        "unique_inputs": 1
+      }
+    },
+    {
+      "command": [
+        "python",
+        "/tmp/oneimage-zero-alpha-clip-9wexz_0d/verify-captures.py"
+      ],
+      "exit_code": 0,
+      "terminal_receipt": {
+        "captures": 6,
+        "agreement": true,
+        "wrong_pixels_each": 0
+      }
+    }
+  ],
+  "note": "Terminal command receipts recorded after execution; per-engine settings and output hashes are in reference-renders.json. No rerender."
+}

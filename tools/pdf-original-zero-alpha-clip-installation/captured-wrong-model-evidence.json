@@ -1,0 +1,59 @@
+{
+  "scope": "Captured subject interiors reject the frozen omitted-clip and empty/opacity models",
+  "records": [
+    {
+      "engine": "pdfium",
+      "dpi": 72,
+      "wrong_model_mismatches": {
+        "skip-clip-at-zero-opacity": 2432,
+        "install-empty-clip-at-zero-opacity": 2560,
+        "fail-to-restore-opaque-paint": 2560
+      }
+    },
+    {
+      "engine": "mupdf",
+      "dpi": 72,
+      "wrong_model_mismatches": {
+        "skip-clip-at-zero-opacity": 2432,
+        "install-empty-clip-at-zero-opacity": 2560,
+        "fail-to-restore-opaque-paint": 2560
+      }
+    },
+    {
+      "engine": "pdfjs",
+      "dpi": 72,
+      "wrong_model_mismatches": {
+        "skip-clip-at-zero-opacity": 2432,
+        "install-empty-clip-at-zero-opacity": 2560,
+        "fail-to-restore-opaque-paint": 2560
+      }
+    },
+    {
+      "engine": "pdfium",
+      "dpi": 144,
+      "wrong_model_mismatches": {
+        "skip-clip-at-zero-opacity": 9728,
+        "install-empty-clip-at-zero-opacity": 10240,
+        "fail-to-restore-opaque-paint": 10240
+      }
+    },
+    {
+      "engine": "mupdf",
+      "dpi": 144,
+      "wrong_model_mismatches": {
+        "skip-clip-at-zero-opacity": 9728,
+        "install-empty-clip-at-zero-opacity": 10240,
+        "fail-to-restore-opaque-paint": 10240
+      }
+    },
+    {
+      "engine": "pdfjs",
+      "dpi": 144,
+      "wrong_model_mismatches": {
+        "skip-clip-at-zero-opacity": 9728,
+        "install-empty-clip-at-zero-opacity": 10240,
+        "fail-to-restore-opaque-paint": 10240
+      }
+    }
+  ]
+}

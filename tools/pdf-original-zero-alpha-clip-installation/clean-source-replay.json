@@ -1,0 +1,42 @@
+{
+  "clean_directory": "/tmp/oneimage-zero-alpha-clip-replay-819ftt4i",
+  "output_files": [
+    {
+      "file": "original.pdf",
+      "sha256": "431ca340b12d7360d01e82fadaadb92b29b43d804c6064d10c165d7b5e892029",
+      "bytes": 997
+    },
+    {
+      "file": "oracle.json",
+      "sha256": "a4fe58fbaa990a918652b645ab8692c436d06a9eedf28a505c71e742d2b54292",
+      "bytes": 6899
+    },
+    {
+      "file": "manifest.json",
+      "sha256": "ebf35136abfb0664c50eb2f892021bc466f88fafc5a22a869ddb973c3d8c5efa",
+      "bytes": 317
+    },
+    {
+      "file": "ZeroAlphaClipInstallationTests.cs",
+      "sha256": "dfe39dd6f79b5b4e37d63cb68aa100d90014037093d0cc184c151a873ee57537",
+      "bytes": 14603
+    },
+    {
+      "file": "wrong-model-proof.json",
+      "sha256": "62a93fa9fb8f9783a5a2ba72510ea10eac28fd0ab68f2f18fb9a8fb067e6e745",
+      "bytes": 1043
+    },
+    {
+      "file": "all-probe-model-proof.json",
+      "sha256": "b7bd8b04a7662935a3706bc1396dca067a3a8b1e22a5f8127e58724fd86babab",
+      "bytes": 1035
+    },
+    {
+      "file": "clipping-proof.json",
+      "sha256": "1757e11649237db25844ce58eed197a4c2cb07a2d4d119c15aa00964c38f8475",
+      "bytes": 1336
+    }
+  ],
+  "exact": true,
+  "stdout": "{\"id\": \"zero-alpha-clip-installation\", \"pdf_bytes\": 997, \"pdf_sha256\": \"431ca340b12d7360d01e82fadaadb92b29b43d804c6064d10c165d7b5e892029\", \"oracle_sha256\": \"a4fe58fbaa990a918652b645ab8692c436d06a9eedf28a505c71e742d2b54292\", \"source_sha256\": \"dfe39dd6f79b5b4e37d63cb68aa100d90014037093d0cc184c151a873ee57537\", \"regions\": 37, \"visits72\": 35856, \"wrong_models\": [{\"dpi\": 72, \"models\": {\"literal-correct\": 0, \"skip-clip-at-zero-opacity\": 2432, \"install-empty-clip-at-zero-opacity\": 2560, \"fail-to-restore-opaque-paint\": 2560}}, {\"dpi\": 144, \"models\": {\"literal-correct\": 0, \"skip-clip-at-zero-opacity\": 9728, \"install-empty-clip-at-zero-opacity\": 10240, \"fail-to-restore-opaque-paint\": 10240}}]}\n"
+}
