@@ -1,0 +1,49 @@
+{
+  "id": "ISO-CLIP-IMPLICIT-CLOSURE-STROKE-01",
+  "scope": "Distinct scoped combination in the exact accessible baseline/canonical/recent assertions; no claim of exhaustive unavailable history or upstream parity.",
+  "rules": [
+    "ISO32000-1:2008 8.5.3.2: S follows the existing segments; open ends use line caps.",
+    "8.5.4 with 8.5.3.3: the clipping region uses the implicit enclosure; painting occurs before the new clip becomes active.",
+    "Table60 s=h S; explicit h distinguishes the closed-stroke control."
+  ],
+  "standard": {
+    "url": "https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf",
+    "sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+    "pdf_pages": [
+      143,
+      144,
+      145,
+      146
+    ]
+  },
+  "records": [
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "pin": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "path": "tests/OneImage.Pdf.Tests/SpecTruth/GeometryTests.cs",
+      "blob": "73db589cb4cbc4031e3fe81fc30a223e97ebe435",
+      "assertion": "ClipAppliesAfterThePaintingOperator uses closed re W S; other clips terminate with n. FillClosesOpenSubpaths uses f without clipping."
+    },
+    {
+      "repository": "pepkaro/onepdf-csharp",
+      "pin": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+      "path": "tests/OnePdf.Tests/Content/InterpreterTests.cs",
+      "blob": "41a57b97a16c51637fa7cd34e8052bedd9fcc99a",
+      "assertion": "AllPaintingOperatorsMapToFillAndStroke distinguishes open S from s, without W; ClipNestingPushesAndPopsInOrder uses closed re W n."
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "pin": "bf6655336fa53aa4ee14532b2eb878027b45b06a",
+      "path": "tests/OneImage.Pdf.Tests/OpenContourFillStrokeTests.cs",
+      "blob": "bee715b17c62f4c5a145b8e6fe09f77a89798cd2",
+      "assertion": "FillClosureDoesNotCloseTheOpenStroke tests B/b and flat controls, without W."
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "pin": "e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd",
+      "path": "tools/pdf-original-corpus-v2/cases.json",
+      "blob": "a9a09eee2bb2ce8d9184cc6e5e3f9003d6f85811",
+      "assertion": "Indexed clipping cases cover intersection, saved clip, and n clearing the path; no open W S closing-edge assertion."
+    }
+  ]
+}
