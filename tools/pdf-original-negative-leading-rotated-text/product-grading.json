@@ -1,0 +1,66 @@
+{
+  "unique_rows": 2,
+  "total_executions": 2,
+  "passed": 2,
+  "failed": 0,
+  "analyzers": 5,
+  "compiler_diagnostics": 0,
+  "source_sha256": "59cb265855ca8c87bfe496c9c88e988e08faa1b9b3fa4b89b51edbdc0925c470",
+  "source_embedded_bytes_verified": true,
+  "loaded": [
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OneImage",
+      "path": "/tmp/oneimage-negative-leading-rotated-39vzo13n/product/OneImage.dll",
+      "sha256": "27da9db1ace8d5bdfd7467e4117d8b7e29755178f7e66c85e144a2218a1115a5",
+      "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OneImage.Pdf",
+      "path": "/tmp/oneimage-negative-leading-rotated-39vzo13n/product/OneImage.Pdf.dll",
+      "sha256": "861cffeeee8bdf0e41840a54127db63fd644d563adbfda1a7efcb8ac06204d63",
+      "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OnePdf",
+      "path": "/tmp/oneimage-negative-leading-rotated-39vzo13n/product/OnePdf.dll",
+      "sha256": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce",
+      "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OnePdf.Fonts",
+      "path": "/tmp/oneimage-negative-leading-rotated-39vzo13n/product/OnePdf.Fonts.dll",
+      "sha256": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17",
+      "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "framework": ".NET 10.0.14"
+    }
+  ],
+  "rows": [
+    {
+      "dpi": 72,
+      "width": 1024,
+      "height": 128,
+      "visits": 17168,
+      "wrong": 0,
+      "rgba_sha256": "94162234efd22909b5fff96a2bc3c4609aa21ddd06137b9511f52f1c453e2427",
+      "png_sha256": "5b9ff57cdc7006dc78f3f255ce9828c409e3015d86434e4fb804f9ef132ab1ee"
+    },
+    {
+      "dpi": 144,
+      "width": 2048,
+      "height": 256,
+      "visits": 68672,
+      "wrong": 0,
+      "rgba_sha256": "310ffa7d5ab9803b7963940cdcc552fe794f4d9c5eda1c342424ccca4cca4111",
+      "png_sha256": "e0118201987d5585898c603725dd24decc95670cce71b9f5e3d362941b114d48"
+    }
+  ],
+  "normal_project_build": "Not run; existing full-project CI hold unchanged. Focused compilation only.",
+  "coverage": "One independently authored ISO-NEGATIVE-LEADING-ROTATED-01 rendering assertion. Two DPI rows; no current OnePDF semantic or upstream parity claim; existing holds unchanged."
+}

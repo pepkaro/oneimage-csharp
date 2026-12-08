@@ -1,0 +1,91 @@
+{
+  "license": "MIT",
+  "iso": "ISO-NEGATIVE-LEADING-ROTATED-01",
+  "owned_font_reuse": "Original MIT asymmetric L design from draft144; no external/system fonts and no new font-design credit.",
+  "glyph": {
+    "rectangles": [
+      [
+        0,
+        0,
+        125,
+        750
+      ],
+      [
+        0,
+        0,
+        500,
+        125
+      ]
+    ],
+    "bbox": [
+      0,
+      0,
+      500,
+      750
+    ],
+    "width": 500,
+    "font_matrix": [
+      0.001,
+      0,
+      0,
+      0.001,
+      0,
+      0
+    ],
+    "size": 32
+  },
+  "subject": {
+    "TL": -40,
+    "text_matrix": [
+      0,
+      1,
+      -1,
+      0,
+      144,
+      32
+    ],
+    "first_origin": [
+      144,
+      32
+    ],
+    "first_Tj_advance": [
+      0,
+      16
+    ],
+    "next_line_text_displacement": [
+      0,
+      40
+    ],
+    "next_line_device_displacement": [
+      -40,
+      0
+    ],
+    "second_origin": [
+      104,
+      32
+    ]
+  },
+  "positive_control": {
+    "TL": 40,
+    "first_origin": [
+      64,
+      32
+    ],
+    "next_line_text_displacement": [
+      0,
+      -40
+    ],
+    "next_line_device_displacement": [
+      40,
+      0
+    ],
+    "second_origin": [
+      104,
+      32
+    ]
+  },
+  "controls": "Explicit Tm control directly positions origins144,32 and104,32 without T*. Flat control paints independently computed horizontal-arm[originX-24,originY,24,4] and vertical-arm[originX-4,originY,4,16] rectangles.",
+  "basis": "Table105 defines TL as numeric leading in unscaled text space units. Table108 defines T* as0 -Tl Td. The signed displacement is transformed through the line matrix, not applied along page y. Tj advances current text matrix but not line matrix; T* returns to the new line origin.",
+  "legality": "Only permitted text/color state, positioning and showing operators inside BT/ET; no q/Q/cm in text objects. Ordinary non-Tagged Type3 with exact d1 metrics and explicit resources.",
+  "scope": "Only negative TL direction in an ordinary rotated text frame is new. Positive TL, generic rotated text, Tj/line-origin separation and owned font geometry receive no additional credit. All fixed cores are opaque interiors away from glyph edges."
+}

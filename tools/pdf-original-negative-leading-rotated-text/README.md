@@ -1,0 +1,13 @@
+# Negative leading reverses next-line movement in text space
+
+Original MIT rendering assertion for ISO 32000-1:2008 §9.3.5. Exact main TextPositionTests.TStarUsesTheLeading uses5TL; TdCapitalSetsTheLeading uses0 -6TD giving positive6. OnePDF TextFormsAndLayersTests.TextMatrixOperatorsAndLeading uses14TL and TD ty-3 giving positive3. Canonical textleading generator uses positive40/20/45TL, TD ty-45 gives positive45, and positive leading persists across BT/ET. These assert ordinary line-origin mechanics but not a negative leading value. Current ledger through147 has no exact signed-negative-TL/rotated-frame assertion. No absent-unavailable-history claim; generic rotation and line-origin basics receive no added credit.
+
+The exact standard basis and inspected prior sources are in source-audit.json and audited-source-hashes.json. This is a conforming writer fixture; required resource dictionaries are explicit. Existing reference and writer-conformance holds are unchanged and ungraded.
+
+Executable test: ../../tests/OneImage.Pdf.Tests/NegativeLeadingRotatedTextTests.cs. It embeds and verifies the exact PDF and oracle. Canonical original, oracle, license and selected expected images: ../../tests/testdata/pdf-original-v2/09-Text/09.03-Text-state-parameters-and-operators/09.03.05-Leading/negative-leading-rotated-text.
+
+Generation: copy author.py, author_support.py, author-template.cs.txt and config.json to an empty directory and run python author.py. clean-source-replay.json verifies seven byte-identical generated outputs. all-probe-model-proof.json validates every subject/control/guard before capture. leading-proof.json explains the independent geometry; wrong-model-proof.json freezes the counterfactuals and captured-wrong-model-evidence.json rejects them with actual captures.
+
+Reference replay requires all frozen inputs named by frozen-before-capture.json plus that file, using the exact separately verified runtime pins: PDFJS_ROOT=/path/to/pdfjs-dist python references.py, then python verify-captures.py. All six captures pass the declared opaque interiors at 72/144 DPI. The two selected expected PNGs use PDFium. No antialiased edge or full-image equality is asserted.
+
+focused-compile.rsp and product-commands.json record one actual focused CSC compilation with five analyzers, two discovered rows and two passing executions. SDK/product/analyzer binaries are separately pinned and not committed; remap absolute dependency paths for replay. Normal project/full CI remains pending. One shipping OneImage raster path with bundled OnePDF was executed; current OnePDF was not independently graded. Aggregate counts across cases are not another combined test run.

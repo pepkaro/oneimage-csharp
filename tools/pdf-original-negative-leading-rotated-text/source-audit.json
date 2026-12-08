@@ -1,0 +1,16 @@
+{
+  "id": "ISO-NEGATIVE-LEADING-ROTATED-01",
+  "clauses": "9.3.5 Leading;9.3.1 Table105;9.4.2 Table108",
+  "normative_source": {
+    "url": "https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf",
+    "sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff"
+  },
+  "normative_basis": "TL shall be a number in unscaled text space units, with no positive-only constraint. T* is equivalent to0 -Tl Td. With TL-40, the text-space displacement is0,+40; the quarter-turn line matrix maps it to-40,0 device displacement. Tj advances current text matrix only; line-origin movement uses the line matrix.",
+  "novelty": "Exact main TextPositionTests.TStarUsesTheLeading uses5TL; TdCapitalSetsTheLeading uses0 -6TD giving positive6. OnePDF TextFormsAndLayersTests.TextMatrixOperatorsAndLeading uses14TL and TD ty-3 giving positive3. Canonical textleading generator uses positive40/20/45TL, TD ty-45 gives positive45, and positive leading persists across BT/ET. These assert ordinary line-origin mechanics but not a negative leading value. Current ledger through147 has no exact signed-negative-TL/rotated-frame assertion. No absent-unavailable-history claim; generic rotation and line-origin basics receive no added credit.",
+  "exact_prior_sources": "audited-source-hashes.json",
+  "writer_requirements": "Ordinary non-Tagged PDF1.7, legal TL/Tm/T*/Tj and text state inside BT/ET, explicit font/page resources, valid owned d1 glyph metrics/BBox. No q/Q/cm inside text objects, external/copied fonts, private/upstream PDF assets or malformed inputs.",
+  "oracle": "Explicit first/second device-space origins and independently filled arm rectangles. Negative-TL subject, positive-TL direction control, direct Tm positions and flat controls. All45 core/guard regions validated before capture; absolute TL/current-Tm/page-y/no-movement models fail interiors.",
+  "ownership": "OnePDF text-state/line positioning, OneImage.Pdf bridge and OneImage glyph rendering jointly form the route; no root-cause attribution. Actual product is shipping OneImage/OneImage.Pdf1.11.1 with bundled OnePDF1.18; current OnePDF source audited only.",
+  "prior_holds": "SampledEncode, SeparationAll, vertical Tz and all earlier holds remain unchanged/ungraded. The stencil-inside-uncolored-pattern proposal retains its old exact-source prerequisite; no held fixture is rerendered.",
+  "limits": "Only negative leading direction in a rotated text frame is new. No additional positive leading, generic rotated glyph, Tj/line-origin separation, owned-font design, full-image or upstream parity credit. Product only after references agree; normal project/full CI pending."
+}
