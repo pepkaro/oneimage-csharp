@@ -1,0 +1,80 @@
+{
+  "id": "ISO-FORM-MATRIX-INDIRECT-NUMBERS-01",
+  "unique_rows": 2,
+  "total_executions": 2,
+  "passed": 2,
+  "failed": 0,
+  "analyzers": 5,
+  "compiler_diagnostics": 0,
+  "source_sha256": "0c7a0bc5a2a2eb94c53f42d67d853e2aeaa1cf3dfda1d6b3f77dfa9815ffbea9",
+  "source_embedded_bytes_verified": true,
+  "rows": [
+    {
+      "dpi": 72,
+      "width": 560,
+      "height": 72,
+      "visits": 6584,
+      "wrong": 0,
+      "rgba_sha256": "cae4f4bb25b47567ce2995c1bf60f371d6ce6057e0a41e795f6c16682e7850ab",
+      "png_sha256": "c417a35b173caa969745a0fefd532c313b96773a8113c69845b9dae7fe2a3431"
+    },
+    {
+      "dpi": 144,
+      "width": 1120,
+      "height": 144,
+      "visits": 26336,
+      "wrong": 0,
+      "rgba_sha256": "ca04e2dc0dba68af0382393010ad3bce72eb4917a7fabf019338413f993f435a",
+      "png_sha256": "a485379ca09f076a3e0a7df6dfb54058d10d3c809be042f91245cfb2cd11d8be"
+    }
+  ],
+  "test_case_ids": [
+    "719b8f73912b790a5c56716bcf313272493c8811a6385439e7d3e3ad4e940628",
+    "9b8de16fb07c45843442e8c8c54f7ea6d79310c56ad2da450ea63bc2767c0a82"
+  ],
+  "normal_project_build": "Not run; focused compilation only; existing full CI hold unchanged.",
+  "scope": "Indirect numeric Form Matrix entries only; direct/whole-array/identity geometry controls are not extra cases; no current OnePDF1.22 or upstream parity credit.",
+  "loaded": [
+    {
+      "name": "OneImage",
+      "sha256": "27da9db1ace8d5bdfd7467e4117d8b7e29755178f7e66c85e144a2218a1115a5",
+      "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "name": "OneImage.Pdf",
+      "sha256": "861cffeeee8bdf0e41840a54127db63fd644d563adbfda1a7efcb8ac06204d63",
+      "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "name": "OnePdf",
+      "sha256": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce",
+      "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "name": "OnePdf.Fonts",
+      "sha256": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17",
+      "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "framework": ".NET 10.0.14"
+    }
+  ],
+  "reference_captures": 6,
+  "reference_agreement": "55 literal regions per view, not whole-image equality",
+  "execution_accounting": {
+    "unique_discovered": 2,
+    "unique_started": 2,
+    "unique_passed": 2,
+    "actual_executions": 2,
+    "focused_compilations": 1,
+    "analyzers": 5,
+    "compiler_diagnostics": 0,
+    "reference_captures": 6,
+    "new_original_pdfs": 1,
+    "clean_replay_outputs": 3,
+    "clean_replay_test_executions": 0,
+    "normal_project_build": "Not run",
+    "full_ci": "Pending"
+  }
+}

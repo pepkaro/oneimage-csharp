@@ -1,0 +1,65 @@
+{
+  "scope": "Measured against each actual reference capture, same frozen regions; no extra rendering",
+  "rows": [
+    {
+      "engine": "pdfium",
+      "dpi": 72,
+      "wrong_models": {
+        "ignore-indirect-numbers": 200,
+        "ignore-array-control": 200,
+        "drop-subject-translation": 232,
+        "omit-subject": 144
+      }
+    },
+    {
+      "engine": "mupdf",
+      "dpi": 72,
+      "wrong_models": {
+        "ignore-indirect-numbers": 200,
+        "ignore-array-control": 200,
+        "drop-subject-translation": 232,
+        "omit-subject": 144
+      }
+    },
+    {
+      "engine": "pdfjs",
+      "dpi": 72,
+      "wrong_models": {
+        "ignore-indirect-numbers": 200,
+        "ignore-array-control": 200,
+        "drop-subject-translation": 232,
+        "omit-subject": 144
+      }
+    },
+    {
+      "engine": "pdfium",
+      "dpi": 144,
+      "wrong_models": {
+        "ignore-indirect-numbers": 800,
+        "ignore-array-control": 800,
+        "drop-subject-translation": 928,
+        "omit-subject": 576
+      }
+    },
+    {
+      "engine": "mupdf",
+      "dpi": 144,
+      "wrong_models": {
+        "ignore-indirect-numbers": 800,
+        "ignore-array-control": 800,
+        "drop-subject-translation": 928,
+        "omit-subject": 576
+      }
+    },
+    {
+      "engine": "pdfjs",
+      "dpi": 144,
+      "wrong_models": {
+        "ignore-indirect-numbers": 800,
+        "ignore-array-control": 800,
+        "drop-subject-translation": 928,
+        "omit-subject": 576
+      }
+    }
+  ]
+}
