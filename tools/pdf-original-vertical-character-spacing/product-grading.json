@@ -1,0 +1,66 @@
+{
+  "unique_rows": 2,
+  "total_executions": 2,
+  "passed": 2,
+  "failed": 0,
+  "analyzers": 5,
+  "compiler_diagnostics": 0,
+  "source_sha256": "be6a517902597fdccf4ee4668dce3fc4fe42cafecce41ba1d90e3d8943fb2522",
+  "source_embedded_bytes_verified": true,
+  "loaded": [
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OneImage",
+      "path": "/tmp/oneimage-vertical-tc-9m1u16av/product/OneImage.dll",
+      "sha256": "27da9db1ace8d5bdfd7467e4117d8b7e29755178f7e66c85e144a2218a1115a5",
+      "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OneImage.Pdf",
+      "path": "/tmp/oneimage-vertical-tc-9m1u16av/product/OneImage.Pdf.dll",
+      "sha256": "861cffeeee8bdf0e41840a54127db63fd644d563adbfda1a7efcb8ac06204d63",
+      "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OnePdf",
+      "path": "/tmp/oneimage-vertical-tc-9m1u16av/product/OnePdf.dll",
+      "sha256": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce",
+      "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OnePdf.Fonts",
+      "path": "/tmp/oneimage-vertical-tc-9m1u16av/product/OnePdf.Fonts.dll",
+      "sha256": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17",
+      "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "framework": ".NET 10.0.14"
+    }
+  ],
+  "rows": [
+    {
+      "dpi": 72,
+      "width": 1008,
+      "height": 176,
+      "visits": 36240,
+      "wrong": 0,
+      "rgba_sha256": "f551b62f5ed5f7f74f134e7f64ba9129fd428876255b3fe006c78a4c38a11d1e",
+      "png_sha256": "9dc76acf715402d7f676f3699fbc064558806dd52950fbaf303fcc1a691e1c6b"
+    },
+    {
+      "dpi": 144,
+      "width": 2016,
+      "height": 352,
+      "visits": 144960,
+      "wrong": 0,
+      "rgba_sha256": "7581cfd459d89a535f436244a58b60dd4f9eef72c24b8612c99394e02ac63dcc",
+      "png_sha256": "3684ad0908c4fc2901bdc410627cf67d4ce786c752c099ad46f6b84a53c1ec52"
+    }
+  ],
+  "normal_project_build": "Not run; existing full-project CI hold unchanged. Focused compilation only.",
+  "coverage": "One signed vertical Tc rendering assertion at Tz100; two DPI rows. No existing metric/TJ/horizontal-spacing or held-case credit; no current OnePDF semantic/upstream claim."
+}

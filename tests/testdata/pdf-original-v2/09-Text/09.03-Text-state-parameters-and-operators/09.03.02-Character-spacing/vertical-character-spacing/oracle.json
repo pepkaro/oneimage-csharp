@@ -1,0 +1,2281 @@
+{
+  "id": "ISO-VERTICAL-TC-01",
+  "width": 1008,
+  "height": 176,
+  "coordinate_system": "PDF bottom-left x,y,width,height; exact opaque black/white interiors at least two points away from glyph outlines",
+  "contract": "At Tz100, signed Tc is added to each vertical displacement in unscaled text-space units: positive reduces downward spacing and negative expands it. No numeric TJ, Tw eligibility or nondefault scaling assertion.",
+  "math": {
+    "font_size": 40,
+    "vertical_advance": -1000,
+    "units_per_em": 1000,
+    "positive_Tc": 6,
+    "negative_Tc": -6,
+    "advances_y": [
+      -34,
+      -46,
+      -40
+    ],
+    "text_origins_y": [
+      [
+        144,
+        110,
+        76
+      ],
+      [
+        144,
+        98,
+        52
+      ],
+      [
+        144,
+        104,
+        64
+      ]
+    ],
+    "paint_origins_y": [
+      [
+        112,
+        78,
+        44
+      ],
+      [
+        112,
+        66,
+        20
+      ],
+      [
+        112,
+        72,
+        32
+      ]
+    ],
+    "paint_x": 60,
+    "paint_size": [
+      8,
+      12
+    ],
+    "position_vector_shift": [
+      -12,
+      -32
+    ],
+    "horizontal_scale": 100,
+    "word_spacing": 0
+  },
+  "cells": [
+    {
+      "name": "positive",
+      "kind": "vertical",
+      "Tc": 6,
+      "paint_ys": [
+        112,
+        78,
+        44
+      ],
+      "translation_x": 0
+    },
+    {
+      "name": "negative",
+      "kind": "vertical",
+      "Tc": -6,
+      "paint_ys": [
+        112,
+        66,
+        20
+      ],
+      "translation_x": 144
+    },
+    {
+      "name": "positive-positioned",
+      "kind": "horizontal",
+      "Tc": 0,
+      "paint_ys": [
+        112,
+        78,
+        44
+      ],
+      "translation_x": 288
+    },
+    {
+      "name": "negative-positioned",
+      "kind": "horizontal",
+      "Tc": 0,
+      "paint_ys": [
+        112,
+        66,
+        20
+      ],
+      "translation_x": 432
+    },
+    {
+      "name": "positive-flat",
+      "kind": "flat",
+      "Tc": 0,
+      "paint_ys": [
+        112,
+        78,
+        44
+      ],
+      "translation_x": 576
+    },
+    {
+      "name": "negative-flat",
+      "kind": "flat",
+      "Tc": 0,
+      "paint_ys": [
+        112,
+        66,
+        20
+      ],
+      "translation_x": 720
+    },
+    {
+      "name": "zero-control",
+      "kind": "vertical",
+      "Tc": 0,
+      "paint_ys": [
+        112,
+        72,
+        32
+      ],
+      "translation_x": 864
+    }
+  ],
+  "regions": [
+    {
+      "id": "positive/glyph-0/core",
+      "rect": [
+        62,
+        116,
+        4,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "positive/glyph-0/above",
+      "rect": [
+        62,
+        126,
+        4,
+        2
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "positive/glyph-0/below",
+      "rect": [
+        62,
+        108,
+        4,
+        2
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "positive/glyph-0/left",
+      "rect": [
+        54,
+        114,
+        4,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "positive/glyph-0/right",
+      "rect": [
+        70,
+        114,
+        4,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "positive/glyph-1/core",
+      "rect": [
+        62,
+        82,
+        4,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "positive/glyph-1/above",
+      "rect": [
+        62,
+        92,
+        4,
+        2
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "positive/glyph-1/below",
+      "rect": [
+        62,
+        74,
+        4,
+        2
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "positive/glyph-1/left",
+      "rect": [
+        54,
+        80,
+        4,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "positive/glyph-1/right",
+      "rect": [
+        70,
+        80,
+        4,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "positive/glyph-2/core",
+      "rect": [
+        62,
+        48,
+        4,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "positive/glyph-2/above",
+      "rect": [
+        62,
+        58,
+        4,
+        2
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "positive/glyph-2/below",
+      "rect": [
+        62,
+        40,
+        4,
+        2
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "positive/glyph-2/left",
+      "rect": [
+        54,
+        46,
+        4,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "positive/glyph-2/right",
+      "rect": [
+        70,
+        46,
+        4,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "positive/left-paper",
+      "rect": [
+        24,
+        16,
+        8,
+        132
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "positive/right-paper",
+      "rect": [
+        96,
+        16,
+        8,
+        132
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "positive/above-paper",
+      "rect": [
+        56,
+        144,
+        24,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "positive/below-paper",
+      "rect": [
+        56,
+        4,
+        24,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "negative/glyph-0/core",
+      "rect": [
+        206,
+        116,
+        4,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "negative/glyph-0/above",
+      "rect": [
+        206,
+        126,
+        4,
+        2
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "negative/glyph-0/below",
+      "rect": [
+        206,
+        108,
+        4,
+        2
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "negative/glyph-0/left",
+      "rect": [
+        198,
+        114,
+        4,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "negative/glyph-0/right",
+      "rect": [
+        214,
+        114,
+        4,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "negative/glyph-1/core",
+      "rect": [
+        206,
+        70,
+        4,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "negative/glyph-1/above",
+      "rect": [
+        206,
+        80,
+        4,
+        2
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "negative/glyph-1/below",
+      "rect": [
+        206,
+        62,
+        4,
+        2
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "negative/glyph-1/left",
+      "rect": [
+        198,
+        68,
+        4,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "negative/glyph-1/right",
+      "rect": [
+        214,
+        68,
+        4,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "negative/glyph-2/core",
+      "rect": [
+        206,
+        24,
+        4,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "negative/glyph-2/above",
+      "rect": [
+        206,
+        34,
+        4,
+        2
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "negative/glyph-2/below",
+      "rect": [
+        206,
+        16,
+        4,
+        2
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "negative/glyph-2/left",
+      "rect": [
+        198,
+        22,
+        4,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "negative/glyph-2/right",
+      "rect": [
+        214,
+        22,
+        4,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "negative/left-paper",
+      "rect": [
+        168,
+        16,
+        8,
+        132
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "negative/right-paper",
+      "rect": [
+        240,
+        16,
+        8,
+        132
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "negative/above-paper",
+      "rect": [
+        200,
+        144,
+        24,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "negative/below-paper",
+      "rect": [
+        200,
+        4,
+        24,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "positive-positioned/glyph-0/core",
+      "rect": [
+        350,
+        116,
+        4,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "positive-positioned/glyph-0/above",
+      "rect": [
+        350,
+        126,
+        4,
+        2
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "positive-positioned/glyph-0/below",
+      "rect": [
+        350,
+        108,
+        4,
+        2
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "positive-positioned/glyph-0/left",
+      "rect": [
+        342,
+        114,
+        4,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "positive-positioned/glyph-0/right",
+      "rect": [
+        358,
+        114,
+        4,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "positive-positioned/glyph-1/core",
+      "rect": [
+        350,
+        82,
+        4,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "positive-positioned/glyph-1/above",
+      "rect": [
+        350,
+        92,
+        4,
+        2
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "positive-positioned/glyph-1/below",
+      "rect": [
+        350,
+        74,
+        4,
+        2
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "positive-positioned/glyph-1/left",
+      "rect": [
+        342,
+        80,
+        4,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "positive-positioned/glyph-1/right",
+      "rect": [
+        358,
+        80,
+        4,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "positive-positioned/glyph-2/core",
+      "rect": [
+        350,
+        48,
+        4,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "positive-positioned/glyph-2/above",
+      "rect": [
+        350,
+        58,
+        4,
+        2
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "positive-positioned/glyph-2/below",
+      "rect": [
+        350,
+        40,
+        4,
+        2
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "positive-positioned/glyph-2/left",
+      "rect": [
+        342,
+        46,
+        4,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "positive-positioned/glyph-2/right",
+      "rect": [
+        358,
+        46,
+        4,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "positive-positioned/left-paper",
+      "rect": [
+        312,
+        16,
+        8,
+        132
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "positive-positioned/right-paper",
+      "rect": [
+        384,
+        16,
+        8,
+        132
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "positive-positioned/above-paper",
+      "rect": [
+        344,
+        144,
+        24,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "positive-positioned/below-paper",
+      "rect": [
+        344,
+        4,
+        24,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "negative-positioned/glyph-0/core",
+      "rect": [
+        494,
+        116,
+        4,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "negative-positioned/glyph-0/above",
+      "rect": [
+        494,
+        126,
+        4,
+        2
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "negative-positioned/glyph-0/below",
+      "rect": [
+        494,
+        108,
+        4,
+        2
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "negative-positioned/glyph-0/left",
+      "rect": [
+        486,
+        114,
+        4,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "negative-positioned/glyph-0/right",
+      "rect": [
+        502,
+        114,
+        4,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "negative-positioned/glyph-1/core",
+      "rect": [
+        494,
+        70,
+        4,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "negative-positioned/glyph-1/above",
+      "rect": [
+        494,
+        80,
+        4,
+        2
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "negative-positioned/glyph-1/below",
+      "rect": [
+        494,
+        62,
+        4,
+        2
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "negative-positioned/glyph-1/left",
+      "rect": [
+        486,
+        68,
+        4,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "negative-positioned/glyph-1/right",
+      "rect": [
+        502,
+        68,
+        4,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "negative-positioned/glyph-2/core",
+      "rect": [
+        494,
+        24,
+        4,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "negative-positioned/glyph-2/above",
+      "rect": [
+        494,
+        34,
+        4,
+        2
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "negative-positioned/glyph-2/below",
+      "rect": [
+        494,
+        16,
+        4,
+        2
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "negative-positioned/glyph-2/left",
+      "rect": [
+        486,
+        22,
+        4,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "negative-positioned/glyph-2/right",
+      "rect": [
+        502,
+        22,
+        4,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "negative-positioned/left-paper",
+      "rect": [
+        456,
+        16,
+        8,
+        132
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "negative-positioned/right-paper",
+      "rect": [
+        528,
+        16,
+        8,
+        132
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "negative-positioned/above-paper",
+      "rect": [
+        488,
+        144,
+        24,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "negative-positioned/below-paper",
+      "rect": [
+        488,
+        4,
+        24,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "positive-flat/glyph-0/core",
+      "rect": [
+        638,
+        116,
+        4,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "positive-flat/glyph-0/above",
+      "rect": [
+        638,
+        126,
+        4,
+        2
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "positive-flat/glyph-0/below",
+      "rect": [
+        638,
+        108,
+        4,
+        2
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "positive-flat/glyph-0/left",
+      "rect": [
+        630,
+        114,
+        4,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "positive-flat/glyph-0/right",
+      "rect": [
+        646,
+        114,
+        4,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "positive-flat/glyph-1/core",
+      "rect": [
+        638,
+        82,
+        4,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "positive-flat/glyph-1/above",
+      "rect": [
+        638,
+        92,
+        4,
+        2
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "positive-flat/glyph-1/below",
+      "rect": [
+        638,
+        74,
+        4,
+        2
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "positive-flat/glyph-1/left",
+      "rect": [
+        630,
+        80,
+        4,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "positive-flat/glyph-1/right",
+      "rect": [
+        646,
+        80,
+        4,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "positive-flat/glyph-2/core",
+      "rect": [
+        638,
+        48,
+        4,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "positive-flat/glyph-2/above",
+      "rect": [
+        638,
+        58,
+        4,
+        2
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "positive-flat/glyph-2/below",
+      "rect": [
+        638,
+        40,
+        4,
+        2
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "positive-flat/glyph-2/left",
+      "rect": [
+        630,
+        46,
+        4,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "positive-flat/glyph-2/right",
+      "rect": [
+        646,
+        46,
+        4,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "positive-flat/left-paper",
+      "rect": [
+        600,
+        16,
+        8,
+        132
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "positive-flat/right-paper",
+      "rect": [
+        672,
+        16,
+        8,
+        132
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "positive-flat/above-paper",
+      "rect": [
+        632,
+        144,
+        24,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "positive-flat/below-paper",
+      "rect": [
+        632,
+        4,
+        24,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "negative-flat/glyph-0/core",
+      "rect": [
+        782,
+        116,
+        4,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "negative-flat/glyph-0/above",
+      "rect": [
+        782,
+        126,
+        4,
+        2
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "negative-flat/glyph-0/below",
+      "rect": [
+        782,
+        108,
+        4,
+        2
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "negative-flat/glyph-0/left",
+      "rect": [
+        774,
+        114,
+        4,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "negative-flat/glyph-0/right",
+      "rect": [
+        790,
+        114,
+        4,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "negative-flat/glyph-1/core",
+      "rect": [
+        782,
+        70,
+        4,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "negative-flat/glyph-1/above",
+      "rect": [
+        782,
+        80,
+        4,
+        2
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "negative-flat/glyph-1/below",
+      "rect": [
+        782,
+        62,
+        4,
+        2
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "negative-flat/glyph-1/left",
+      "rect": [
+        774,
+        68,
+        4,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "negative-flat/glyph-1/right",
+      "rect": [
+        790,
+        68,
+        4,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "negative-flat/glyph-2/core",
+      "rect": [
+        782,
+        24,
+        4,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "negative-flat/glyph-2/above",
+      "rect": [
+        782,
+        34,
+        4,
+        2
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "negative-flat/glyph-2/below",
+      "rect": [
+        782,
+        16,
+        4,
+        2
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "negative-flat/glyph-2/left",
+      "rect": [
+        774,
+        22,
+        4,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "negative-flat/glyph-2/right",
+      "rect": [
+        790,
+        22,
+        4,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "negative-flat/left-paper",
+      "rect": [
+        744,
+        16,
+        8,
+        132
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "negative-flat/right-paper",
+      "rect": [
+        816,
+        16,
+        8,
+        132
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "negative-flat/above-paper",
+      "rect": [
+        776,
+        144,
+        24,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "negative-flat/below-paper",
+      "rect": [
+        776,
+        4,
+        24,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "zero-control/glyph-0/core",
+      "rect": [
+        926,
+        116,
+        4,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "zero-control/glyph-0/above",
+      "rect": [
+        926,
+        126,
+        4,
+        2
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "zero-control/glyph-0/below",
+      "rect": [
+        926,
+        108,
+        4,
+        2
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "zero-control/glyph-0/left",
+      "rect": [
+        918,
+        114,
+        4,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "zero-control/glyph-0/right",
+      "rect": [
+        934,
+        114,
+        4,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "zero-control/glyph-1/core",
+      "rect": [
+        926,
+        76,
+        4,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "zero-control/glyph-1/above",
+      "rect": [
+        926,
+        86,
+        4,
+        2
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "zero-control/glyph-1/below",
+      "rect": [
+        926,
+        68,
+        4,
+        2
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "zero-control/glyph-1/left",
+      "rect": [
+        918,
+        74,
+        4,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "zero-control/glyph-1/right",
+      "rect": [
+        934,
+        74,
+        4,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "zero-control/glyph-2/core",
+      "rect": [
+        926,
+        36,
+        4,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "zero-control/glyph-2/above",
+      "rect": [
+        926,
+        46,
+        4,
+        2
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "zero-control/glyph-2/below",
+      "rect": [
+        926,
+        28,
+        4,
+        2
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "zero-control/glyph-2/left",
+      "rect": [
+        918,
+        34,
+        4,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "zero-control/glyph-2/right",
+      "rect": [
+        934,
+        34,
+        4,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "zero-control/left-paper",
+      "rect": [
+        888,
+        16,
+        8,
+        132
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "zero-control/right-paper",
+      "rect": [
+        960,
+        16,
+        8,
+        132
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "zero-control/above-paper",
+      "rect": [
+        920,
+        144,
+        24,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "zero-control/below-paper",
+      "rect": [
+        920,
+        4,
+        24,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "above",
+      "rect": [
+        8,
+        160,
+        976,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "below",
+      "rect": [
+        8,
+        4,
+        976,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "left-page",
+      "rect": [
+        2,
+        16,
+        4,
+        140
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "right-page",
+      "rect": [
+        1002,
+        16,
+        4,
+        140
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "orientation",
+      "rect": [
+        993,
+        161,
+        4,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "tolerance": 0,
+  "visits_72": 36240,
+  "models": [
+    {
+      "model": "ignore-Tc",
+      "scope": "Two signed vertical subject panels only; independent controls unchanged",
+      "paint_rectangles_by_panel": [
+        [
+          [
+            60,
+            112,
+            8,
+            12
+          ],
+          [
+            60,
+            72,
+            8,
+            12
+          ],
+          [
+            60,
+            32,
+            8,
+            12
+          ]
+        ],
+        [
+          [
+            60,
+            112,
+            8,
+            12
+          ],
+          [
+            60,
+            72,
+            8,
+            12
+          ],
+          [
+            60,
+            32,
+            8,
+            12
+          ]
+        ]
+      ],
+      "wrong_pixel_visits_72_144": [
+        80,
+        320
+      ]
+    },
+    {
+      "model": "reverse-Tc-sign",
+      "scope": "Two signed vertical subject panels only; independent controls unchanged",
+      "paint_rectangles_by_panel": [
+        [
+          [
+            60,
+            112,
+            8,
+            12
+          ],
+          [
+            60,
+            66,
+            8,
+            12
+          ],
+          [
+            60,
+            20,
+            8,
+            12
+          ]
+        ],
+        [
+          [
+            60,
+            112,
+            8,
+            12
+          ],
+          [
+            60,
+            78,
+            8,
+            12
+          ],
+          [
+            60,
+            44,
+            8,
+            12
+          ]
+        ]
+      ],
+      "wrong_pixel_visits_72_144": [
+        80,
+        320
+      ]
+    },
+    {
+      "model": "apply-Tc-horizontally",
+      "scope": "Two signed vertical subject panels only; independent controls unchanged",
+      "paint_rectangles_by_panel": [
+        [
+          [
+            60,
+            112,
+            8,
+            12
+          ],
+          [
+            66,
+            72,
+            8,
+            12
+          ],
+          [
+            72,
+            32,
+            8,
+            12
+          ]
+        ],
+        [
+          [
+            60,
+            112,
+            8,
+            12
+          ],
+          [
+            54,
+            72,
+            8,
+            12
+          ],
+          [
+            48,
+            32,
+            8,
+            12
+          ]
+        ]
+      ],
+      "wrong_pixel_visits_72_144": [
+        96,
+        384
+      ]
+    },
+    {
+      "model": "multiply-Tc-by-font-size",
+      "scope": "Two signed vertical subject panels only; independent controls unchanged",
+      "paint_rectangles_by_panel": [
+        [
+          [
+            60,
+            112,
+            8,
+            12
+          ],
+          [
+            60,
+            312,
+            8,
+            12
+          ],
+          [
+            60,
+            512,
+            8,
+            12
+          ]
+        ],
+        [
+          [
+            60,
+            112,
+            8,
+            12
+          ],
+          [
+            60,
+            -168,
+            8,
+            12
+          ],
+          [
+            60,
+            -448,
+            8,
+            12
+          ]
+        ]
+      ],
+      "wrong_pixel_visits_72_144": [
+        64,
+        256
+      ]
+    }
+  ]
+}

@@ -1,0 +1,437 @@
+{
+  "id": "ISO-VERTICAL-TC-01",
+  "license": "MIT",
+  "provenance": "Independently authored PDF and literal geometry; exact previously authored MIT geometric font from draft122, verified without regeneration. No external/upstream/private assets.",
+  "clauses": [
+    "ISO32000-1:2008 9.3.2",
+    "9.4.4",
+    "9.7.4.3 (control metrics only)"
+  ],
+  "contract": "At Tz100, signed Tc is added to each vertical displacement in unscaled text-space units: positive reduces downward spacing and negative expands it. No numeric TJ, Tw eligibility or nondefault scaling assertion.",
+  "dimensions_points": [
+    1008,
+    176
+  ],
+  "page": 0,
+  "dpis": [
+    72,
+    144
+  ],
+  "regions": 138,
+  "visits_72_144": [
+    36240,
+    144960
+  ],
+  "tolerance": 0,
+  "settings": {
+    "box": "CropBox",
+    "background": "opaque white",
+    "annotations": "view; none present",
+    "intent": "display",
+    "horizontal_scale": 100,
+    "word_spacing": 0
+  },
+  "math": {
+    "font_size": 40,
+    "vertical_advance": -1000,
+    "units_per_em": 1000,
+    "positive_Tc": 6,
+    "negative_Tc": -6,
+    "advances_y": [
+      -34,
+      -46,
+      -40
+    ],
+    "text_origins_y": [
+      [
+        144,
+        110,
+        76
+      ],
+      [
+        144,
+        98,
+        52
+      ],
+      [
+        144,
+        104,
+        64
+      ]
+    ],
+    "paint_origins_y": [
+      [
+        112,
+        78,
+        44
+      ],
+      [
+        112,
+        66,
+        20
+      ],
+      [
+        112,
+        72,
+        32
+      ]
+    ],
+    "paint_x": 60,
+    "paint_size": [
+      8,
+      12
+    ],
+    "position_vector_shift": [
+      -12,
+      -32
+    ],
+    "horizontal_scale": 100,
+    "word_spacing": 0
+  },
+  "wrong_models": [
+    {
+      "model": "ignore-Tc",
+      "scope": "Two signed vertical subject panels only; independent controls unchanged",
+      "paint_rectangles_by_panel": [
+        [
+          [
+            60,
+            112,
+            8,
+            12
+          ],
+          [
+            60,
+            72,
+            8,
+            12
+          ],
+          [
+            60,
+            32,
+            8,
+            12
+          ]
+        ],
+        [
+          [
+            60,
+            112,
+            8,
+            12
+          ],
+          [
+            60,
+            72,
+            8,
+            12
+          ],
+          [
+            60,
+            32,
+            8,
+            12
+          ]
+        ]
+      ],
+      "wrong_pixel_visits_72_144": [
+        80,
+        320
+      ]
+    },
+    {
+      "model": "reverse-Tc-sign",
+      "scope": "Two signed vertical subject panels only; independent controls unchanged",
+      "paint_rectangles_by_panel": [
+        [
+          [
+            60,
+            112,
+            8,
+            12
+          ],
+          [
+            60,
+            66,
+            8,
+            12
+          ],
+          [
+            60,
+            20,
+            8,
+            12
+          ]
+        ],
+        [
+          [
+            60,
+            112,
+            8,
+            12
+          ],
+          [
+            60,
+            78,
+            8,
+            12
+          ],
+          [
+            60,
+            44,
+            8,
+            12
+          ]
+        ]
+      ],
+      "wrong_pixel_visits_72_144": [
+        80,
+        320
+      ]
+    },
+    {
+      "model": "apply-Tc-horizontally",
+      "scope": "Two signed vertical subject panels only; independent controls unchanged",
+      "paint_rectangles_by_panel": [
+        [
+          [
+            60,
+            112,
+            8,
+            12
+          ],
+          [
+            66,
+            72,
+            8,
+            12
+          ],
+          [
+            72,
+            32,
+            8,
+            12
+          ]
+        ],
+        [
+          [
+            60,
+            112,
+            8,
+            12
+          ],
+          [
+            54,
+            72,
+            8,
+            12
+          ],
+          [
+            48,
+            32,
+            8,
+            12
+          ]
+        ]
+      ],
+      "wrong_pixel_visits_72_144": [
+        96,
+        384
+      ]
+    },
+    {
+      "model": "multiply-Tc-by-font-size",
+      "scope": "Two signed vertical subject panels only; independent controls unchanged",
+      "paint_rectangles_by_panel": [
+        [
+          [
+            60,
+            112,
+            8,
+            12
+          ],
+          [
+            60,
+            312,
+            8,
+            12
+          ],
+          [
+            60,
+            512,
+            8,
+            12
+          ]
+        ],
+        [
+          [
+            60,
+            112,
+            8,
+            12
+          ],
+          [
+            60,
+            -168,
+            8,
+            12
+          ],
+          [
+            60,
+            -448,
+            8,
+            12
+          ]
+        ]
+      ],
+      "wrong_pixel_visits_72_144": [
+        64,
+        256
+      ]
+    }
+  ],
+  "new_reference_captures": 6,
+  "selected_reference": "PDFium153.0.7999.0 after all three pinned engines pass every frozen interior; no full-image byte equality claim",
+  "product": {
+    "unique_rows": 2,
+    "total_executions": 2,
+    "passed": 2,
+    "failed": 0,
+    "analyzers": 5,
+    "compiler_diagnostics": 0,
+    "source_sha256": "be6a517902597fdccf4ee4668dce3fc4fe42cafecce41ba1d90e3d8943fb2522",
+    "source_embedded_bytes_verified": true,
+    "loaded": [
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OneImage",
+        "path": "/tmp/oneimage-vertical-tc-9m1u16av/product/OneImage.dll",
+        "sha256": "27da9db1ace8d5bdfd7467e4117d8b7e29755178f7e66c85e144a2218a1115a5",
+        "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+        "framework": ".NET 10.0.14"
+      },
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OneImage.Pdf",
+        "path": "/tmp/oneimage-vertical-tc-9m1u16av/product/OneImage.Pdf.dll",
+        "sha256": "861cffeeee8bdf0e41840a54127db63fd644d563adbfda1a7efcb8ac06204d63",
+        "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+        "framework": ".NET 10.0.14"
+      },
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OnePdf",
+        "path": "/tmp/oneimage-vertical-tc-9m1u16av/product/OnePdf.dll",
+        "sha256": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce",
+        "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+        "framework": ".NET 10.0.14"
+      },
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OnePdf.Fonts",
+        "path": "/tmp/oneimage-vertical-tc-9m1u16av/product/OnePdf.Fonts.dll",
+        "sha256": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17",
+        "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+        "framework": ".NET 10.0.14"
+      }
+    ],
+    "rows": [
+      {
+        "dpi": 72,
+        "width": 1008,
+        "height": 176,
+        "visits": 36240,
+        "wrong": 0,
+        "rgba_sha256": "f551b62f5ed5f7f74f134e7f64ba9129fd428876255b3fe006c78a4c38a11d1e",
+        "png_sha256": "9dc76acf715402d7f676f3699fbc064558806dd52950fbaf303fcc1a691e1c6b"
+      },
+      {
+        "dpi": 144,
+        "width": 2016,
+        "height": 352,
+        "visits": 144960,
+        "wrong": 0,
+        "rgba_sha256": "7581cfd459d89a535f436244a58b60dd4f9eef72c24b8612c99394e02ac63dcc",
+        "png_sha256": "3684ad0908c4fc2901bdc410627cf67d4ce786c752c099ad46f6b84a53c1ec52"
+      }
+    ],
+    "normal_project_build": "Not run; existing full-project CI hold unchanged. Focused compilation only.",
+    "coverage": "One signed vertical Tc rendering assertion at Tz100; two DPI rows. No existing metric/TJ/horizontal-spacing or held-case credit; no current OnePDF semantic/upstream claim."
+  },
+  "source_audit": {
+    "id": "ISO-VERTICAL-TC-01",
+    "scope": "One signed vertical character-spacing rendering assertion at Tz100. Existing font metrics, signed TJ, horizontal Tc/Tz and extraction rules receive no duplicate credit. Scoped to inspected exact sources, not exhaustive unseen history.",
+    "standard": {
+      "url": "https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf",
+      "sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+      "clauses": [
+        "9.3.2",
+        "9.4.4",
+        "9.7.4.3"
+      ],
+      "support": "Tc is in unscaled text-space units, added to horizontal or vertical displacement according to writing mode. Negative Tc expands ordinary downward vertical spacing. Primary PDF pages251-252 rechecked before authoring."
+    },
+    "exact_sources": [
+      {
+        "id": "author122",
+        "pin": "41e617bda4baa13851808163b0d9e5b89d5e5a88",
+        "path": "tools/pdf-original-vertical-cid-metrics/author.py",
+        "blob": "fa7a96c37ad440ebea7c1195767777656131e9eb",
+        "sha256": "a579e7099211a11839dc44d067f01a596298e5f471289ee59256049fc0916170",
+        "bytes": 7506
+      },
+      {
+        "id": "author123",
+        "pin": "7f71a07a2bb5c94b26b54951f8d7b9e244d69ae7",
+        "path": "tools/pdf-original-vertical-tj-advance/author.py",
+        "blob": "9108328a17b2fb5cacf86a781f19cd304cc0d233",
+        "sha256": "1511d093d71e50f15fada79b288a640fe8def5493a9b825802c115e218ad953b",
+        "bytes": 5933
+      },
+      {
+        "id": "baseline",
+        "pin": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+        "path": "tests/OnePdf.Tests/Content/TextFormsAndLayersTests.cs",
+        "blob": "1d67cb21287d450d2b1d9314c83bdfa1edb510b8",
+        "sha256": "4c4c8078ad7368111692267385370a036107931459b53b5832a2ce0471e7e38b",
+        "bytes": 21710
+      },
+      {
+        "id": "implementation",
+        "pin": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+        "path": "src/OnePdf/Content/ContentInterpreter.Text.cs",
+        "blob": "a15a45cb72b17bdb9f50e245e5756707c5d8b653",
+        "sha256": "fb2f2d48ab1172a1f94d26828464cb345c2652dba538ead9cd073b5345531920",
+        "bytes": 14207
+      }
+    ],
+    "assertions": {
+      "draft122": "Exact author uses zero Tc with DW2/W2 origin/advance controls.",
+      "draft123": "Exact author uses Tc0 and signed numeric TJ at Tz100; not signed Tc state.",
+      "baseline": "VerticalFontAdvancesDownward has two Identity-V codes, no Tc, and asserts(0,-20). Nonzero-Tc tests are horizontal.",
+      "stock": "TextPositionTests.CharacterSpacing and HorizontalScalingAppliesToCharacterSpacing use horizontal Type3 geometry.",
+      "canonical": "102-entry ledger has horizontal Tc/Tw/Tz families; no exact vertical nonzero-Tc assertion identified in inspected entries.",
+      "implementation": "Pinned OnePDF1.22 vertical branch adds(vy*fs)+spacing to y. Source-route evidence only, no current-fork runtime grade."
+    },
+    "font": {
+      "origin": "Exact original MIT font retained from draft122",
+      "sha256": "3b84fed754260e6ff2febebca17848ca39adc2840675cef8525e3a7f7b0ee3eb",
+      "bytes": 840,
+      "recovery_zip_sha256": "415fc91cf35bb7ea01790552e39d0002f2bcf63893500102c3830e4ae2aca2af",
+      "read_only_outline_check": "upright bbox(0,0,200,300), width600, unitsPerEm1000; no regeneration/repair"
+    },
+    "checkpoint": "https://chatgpt.com/space/page_e677413e4ac881918a97e77485ebd10a",
+    "checkpoint_snapshot": "source-checkpoint.md",
+    "holds": {
+      "vertical_TJ_Tz": "https://github.com/pepkaro/oneimage-csharp/issues/6#issuecomment-7503216684",
+      "action": "Unchanged, no re-render. Current proposal uses only Tz100 and no numeric TJ.",
+      "odd_ASCIIHex": "Unchanged and unexecuted here"
+    },
+    "ledger": {
+      "canonical_pin": "e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd",
+      "rendering_drafts_through": 128,
+      "existing_holds_unchanged": true
+    }
+  },
+  "limits": "One signed vertical Tc rendering assertion. No new font, DW2/W2, signed TJ, horizontal-spacing, reading-order, current OnePDF semantic or upstream credit. Earlier vertical scaling and ASCIIHex holds unchanged; normal project CI pending."
+}
