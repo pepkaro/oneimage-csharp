@@ -1,0 +1,76 @@
+{
+  "status": "Analytic only; not rendering",
+  "font_size": 32,
+  "width_A": 500,
+  "width_space": 250,
+  "font_matrix": [
+    0.001,
+    0,
+    0,
+    0.001,
+    0,
+    0
+  ],
+  "Tc": 0,
+  "Tw": 8,
+  "Tz": 100,
+  "writing_mode": 0,
+  "text_matrix": [
+    0,
+    1,
+    -1,
+    0,
+    64,
+    16
+  ],
+  "text_displacement_to_second_A": 32,
+  "user_displacement_to_second_A": [
+    0,
+    32
+  ],
+  "subject_origins": [
+    [
+      64,
+      16
+    ],
+    [
+      64,
+      48
+    ]
+  ],
+  "zero_Tw_origins": [
+    [
+      64,
+      16
+    ],
+    [
+      64,
+      40
+    ]
+  ],
+  "minimum_outline_clearance_points": 1.25,
+  "checks": [
+    {
+      "dpi": 72,
+      "visits": 9732,
+      "oracle_model_mismatches": 0,
+      "wrong_models": {
+        "Tw-in-page-x": 32,
+        "omit-Tw": 24,
+        "reverse-Tw-sign": 32,
+        "Tw-after-every-glyph": 24
+      }
+    },
+    {
+      "dpi": 144,
+      "visits": 38928,
+      "oracle_model_mismatches": 0,
+      "wrong_models": {
+        "Tw-in-page-x": 128,
+        "omit-Tw": 96,
+        "reverse-Tw-sign": 128,
+        "Tw-after-every-glyph": 96
+      }
+    }
+  ]
+}

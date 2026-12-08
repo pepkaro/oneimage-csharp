@@ -1,0 +1,213 @@
+{
+  "id": "ISO-WORD-SPACING-ROTATED-TEXT-01",
+  "license": "MIT",
+  "standard": [
+    "ISO32000-1:2008 9.3.3",
+    "9.4.4",
+    "9.6.5/Table112"
+  ],
+  "original": {
+    "bytes": 1515,
+    "sha256": "ffa2db4899e5e778f81551df50de6b1cfb99cbad5137c4b8da83bb03631f31df"
+  },
+  "oracle": {
+    "bytes": 33850,
+    "sha256": "04d58219396f721652b2d875c9750c9eff208979de9eceb9ef3c5fba8386e9fa"
+  },
+  "test": {
+    "path": "tests/OneImage.Pdf.Tests/RotatedWordSpacingTests.cs",
+    "bytes": 51210,
+    "sha256": "7c932419627ffd713024f1d7e3791b71dfe81be36c2677b15e7d7eb6e3154a78"
+  },
+  "evidence_directory": "tools/pdf-original-word-spacing-rotated-text",
+  "selected_expected": [
+    {
+      "file": "expected-72.png",
+      "engine": "pdfium",
+      "dpi": 72,
+      "sha256": "b78cbb23c6d5ac5687ac8700442dc7a5db3daf1d3b37a8918330fb6867e1d921"
+    },
+    {
+      "file": "expected-144.png",
+      "engine": "pdfium",
+      "dpi": 144,
+      "sha256": "dce42ff316b1e8ebc052a321b8d74a996b698ede0dd7130b39b864a4a4b85063"
+    }
+  ],
+  "reference_captures": 6,
+  "reference_records": [
+    {
+      "id": "word-spacing-rotated-text",
+      "engine": "pdfium",
+      "dpi": 72,
+      "page": 0,
+      "settings": {
+        "background": "white",
+        "annotations": "off",
+        "intent": "display",
+        "page_box": "CropBox falling back to MediaBox",
+        "physical_scale": "dpi/72 with declared page transform"
+      },
+      "input_sha256": "ffa2db4899e5e778f81551df50de6b1cfb99cbad5137c4b8da83bb03631f31df",
+      "output": "references/word-spacing-rotated-text-72-pdfium.png",
+      "sha256": "b78cbb23c6d5ac5687ac8700442dc7a5db3daf1d3b37a8918330fb6867e1d921",
+      "metadata": {
+        "engine": "PDFium",
+        "version": "153.0.7999.0",
+        "binding": "5.13.0",
+        "width": 512,
+        "height": 112,
+        "rotation": "page-declared",
+        "pixels_per_canvas_unit": 1.0,
+        "authored_user_unit": 1
+      }
+    },
+    {
+      "id": "word-spacing-rotated-text",
+      "engine": "mupdf",
+      "dpi": 72,
+      "page": 0,
+      "settings": {
+        "background": "white",
+        "annotations": "off",
+        "intent": "display",
+        "page_box": "CropBox falling back to MediaBox",
+        "physical_scale": "dpi/72 with declared page transform"
+      },
+      "input_sha256": "ffa2db4899e5e778f81551df50de6b1cfb99cbad5137c4b8da83bb03631f31df",
+      "output": "references/word-spacing-rotated-text-72-mupdf.png",
+      "sha256": "e73dc534e87c09f1c39218cf6dc3e7d54eb7934de6393a25a965ead97911b7a2",
+      "metadata": {
+        "engine": "MuPDF",
+        "version": "1.26.11",
+        "binding": "1.26.6",
+        "width": 512,
+        "height": 112,
+        "rotation": "page-declared"
+      }
+    },
+    {
+      "id": "word-spacing-rotated-text",
+      "engine": "pdfjs",
+      "dpi": 72,
+      "page": 0,
+      "settings": {
+        "background": "white",
+        "annotations": "off",
+        "intent": "display",
+        "page_box": "CropBox falling back to MediaBox",
+        "physical_scale": "dpi/72 with declared page transform"
+      },
+      "input_sha256": "ffa2db4899e5e778f81551df50de6b1cfb99cbad5137c4b8da83bb03631f31df",
+      "output": "references/word-spacing-rotated-text-72-pdfjs.png",
+      "sha256": "96c603583b129b35b14e6bec5f83459d3c51fb388acf40fb207afa5641ad13f8",
+      "metadata": {
+        "engine": "PDF.js",
+        "version": "6.5.438",
+        "build": "0a4153349",
+        "canvas": "@napi-rs/canvas1.1.1",
+        "runtime": "v24.22.3",
+        "backend": "Node Canvas, not native browser",
+        "width": 512,
+        "height": 112,
+        "dpi": 72,
+        "page": 0,
+        "annotations": "off",
+        "intent": "display",
+        "background": "white",
+        "rotation": "page-declared",
+        "systemFonts": false,
+        "xfa": false,
+        "eval": false
+      }
+    },
+    {
+      "id": "word-spacing-rotated-text",
+      "engine": "pdfium",
+      "dpi": 144,
+      "page": 0,
+      "settings": {
+        "background": "white",
+        "annotations": "off",
+        "intent": "display",
+        "page_box": "CropBox falling back to MediaBox",
+        "physical_scale": "dpi/72 with declared page transform"
+      },
+      "input_sha256": "ffa2db4899e5e778f81551df50de6b1cfb99cbad5137c4b8da83bb03631f31df",
+      "output": "references/word-spacing-rotated-text-144-pdfium.png",
+      "sha256": "dce42ff316b1e8ebc052a321b8d74a996b698ede0dd7130b39b864a4a4b85063",
+      "metadata": {
+        "engine": "PDFium",
+        "version": "153.0.7999.0",
+        "binding": "5.13.0",
+        "width": 1024,
+        "height": 224,
+        "rotation": "page-declared",
+        "pixels_per_canvas_unit": 2.0,
+        "authored_user_unit": 1
+      }
+    },
+    {
+      "id": "word-spacing-rotated-text",
+      "engine": "mupdf",
+      "dpi": 144,
+      "page": 0,
+      "settings": {
+        "background": "white",
+        "annotations": "off",
+        "intent": "display",
+        "page_box": "CropBox falling back to MediaBox",
+        "physical_scale": "dpi/72 with declared page transform"
+      },
+      "input_sha256": "ffa2db4899e5e778f81551df50de6b1cfb99cbad5137c4b8da83bb03631f31df",
+      "output": "references/word-spacing-rotated-text-144-mupdf.png",
+      "sha256": "6f0bec2e604db5a0eb5337a6eed4de3d6f28ebacb382c7e093fc71e39db53ed2",
+      "metadata": {
+        "engine": "MuPDF",
+        "version": "1.26.11",
+        "binding": "1.26.6",
+        "width": 1024,
+        "height": 224,
+        "rotation": "page-declared"
+      }
+    },
+    {
+      "id": "word-spacing-rotated-text",
+      "engine": "pdfjs",
+      "dpi": 144,
+      "page": 0,
+      "settings": {
+        "background": "white",
+        "annotations": "off",
+        "intent": "display",
+        "page_box": "CropBox falling back to MediaBox",
+        "physical_scale": "dpi/72 with declared page transform"
+      },
+      "input_sha256": "ffa2db4899e5e778f81551df50de6b1cfb99cbad5137c4b8da83bb03631f31df",
+      "output": "references/word-spacing-rotated-text-144-pdfjs.png",
+      "sha256": "658002bcbbb682d8741e7a9ff745af4cb13d243856fa19a84067d06636eef45a",
+      "metadata": {
+        "engine": "PDF.js",
+        "version": "6.5.438",
+        "build": "0a4153349",
+        "canvas": "@napi-rs/canvas1.1.1",
+        "runtime": "v24.22.3",
+        "backend": "Node Canvas, not native browser",
+        "width": 1024,
+        "height": 224,
+        "dpi": 144,
+        "page": 0,
+        "annotations": "off",
+        "intent": "display",
+        "background": "white",
+        "rotation": "page-declared",
+        "systemFonts": false,
+        "xfa": false,
+        "eval": false
+      }
+    }
+  ],
+  "focused_rows": 2,
+  "normal_project_ci": "Pending",
+  "scope": "Only Tw displacement under rotated horizontal Tm;181literal interiors/dimensions; no WMode1 or extraction assertion"
+}

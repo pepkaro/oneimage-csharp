@@ -1,0 +1,25 @@
+{
+  "id": "ISO-WORD-SPACING-ROTATED-TEXT-01",
+  "license": "MIT",
+  "status": "Reference-qualified and focused-product verified; normal CI pending",
+  "cases": [
+    {
+      "id": "word-spacing-rotated-text",
+      "file": "original.pdf",
+      "sha256": "ffa2db4899e5e778f81551df50de6b1cfb99cbad5137c4b8da83bb03631f31df",
+      "dpis": [
+        72,
+        144
+      ],
+      "user_unit": 1,
+      "pages": [
+        0
+      ]
+    }
+  ],
+  "oracle": "oracle.json",
+  "oracle_sha256": "04d58219396f721652b2d875c9750c9eff208979de9eceb9ef3c5fba8386e9fa",
+  "source": "RotatedWordSpacingTests.cs",
+  "source_sha256": "7c932419627ffd713024f1d7e3791b71dfe81be36c2677b15e7d7eb6e3154a78",
+  "upstream_mapping": null
+}

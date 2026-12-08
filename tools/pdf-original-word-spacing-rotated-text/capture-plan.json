@@ -1,0 +1,54 @@
+{
+  "id": "ISO-WORD-SPACING-ROTATED-TEXT-01",
+  "status": "All six reference views agree on181literal regions and dimensions; two product rows pass",
+  "primary_directory": "09-Text/09.03-Text-state-parameters-and-operators/09.03.03-Word-spacing",
+  "secondary_clauses": [
+    "9.4.4",
+    "9.6.5/Table112"
+  ],
+  "settings": {
+    "page": 0,
+    "dpis": [
+      72,
+      144
+    ],
+    "background": "opaque white",
+    "box": "CropBox",
+    "annotations": "off",
+    "intent": "display",
+    "rotation": 0,
+    "user_unit": 1
+  },
+  "dimensions": [
+    {
+      "dpi": 72,
+      "width": 512,
+      "height": 112
+    },
+    {
+      "dpi": 144,
+      "width": 1024,
+      "height": 224
+    }
+  ],
+  "expected_reference_pins": {
+    "pdfium": "153.0.7999.0",
+    "pypdfium2": "5.13.0",
+    "mupdf": "1.26.11",
+    "pymupdf": "1.26.6",
+    "pdfjs": "6.5.438",
+    "pdfjs_build": "0a4153349",
+    "canvas": "1.1.1",
+    "node": "24.22.3",
+    "dotnet_sdk": "10.0.403",
+    "dotnet_runtime": "10.0.14",
+    "analyzer_config_sha256": "e12982fbdfe40ca25d782f67e9d9b094d9fa1b89ab83e0ad1b4b116a0783643a"
+  },
+  "scope": "Only word-spacing displacement under rotated horizontal Tm; no vertical WMode1 or extraction claim",
+  "gates": [
+    "Freeze all original/source/scorer inputs",
+    "Require six dimensions and181literal regions before product grading",
+    "Five analyzers and exactly two unique focused rows",
+    "Clean three-output replay and independent durable readback before sanitized draft; no merge"
+  ]
+}
