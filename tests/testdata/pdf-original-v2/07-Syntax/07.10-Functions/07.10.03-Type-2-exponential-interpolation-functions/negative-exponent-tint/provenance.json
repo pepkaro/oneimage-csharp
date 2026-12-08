@@ -1,0 +1,26 @@
+{
+  "id": "ISO-NEGATIVE-EXPONENT-TINT-01",
+  "license": "MIT",
+  "original_fixture_sha256": "39cd2013a925fba92ce4f15d463ee2f47ce3036652b312909a0b69b861864f31",
+  "oracle_sha256": "206485388761cb20576ddaa888aaf7cc22044c0d405f9095c88848f2b9ac71c8",
+  "source_sha256": "8f1903d24e0864f51e68b7d89e6774fda4ff6446710f2b5fdabdd24842304348",
+  "governing_standard": "ISO32000-1:2008 7.10.3/Table40;7.10.1/Table38 and8.6.6.4 controls",
+  "reference_settings": {
+    "page": 0,
+    "dpis": [
+      72,
+      144
+    ],
+    "background": "opaque white",
+    "page_box": "CropBox",
+    "annotations": "off",
+    "intent": "display"
+  },
+  "expected_selection": "PDFium PNGs selected only after all three pinned engines passed every declared literal region and dimension.",
+  "agreement_scope": "50exactrectangular interiors only; no unscored-edge or full-image parity claim.",
+  "product_scope": "Pinned OneImage1.11.1/main with loaded OnePDF/Fonts1.18; inspected OnePDF1.22 source is separate.",
+  "fresh_reference_captures": 6,
+  "fresh_product_rows": 2,
+  "full_ci": "pending",
+  "scope": "Only legal negative exponent Type2 tint painting integration is a new assertion; existing helper negative powers, positive/zero exponents, Range clipping, basic Separation and geometry are controls."
+}

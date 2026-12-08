@@ -1,0 +1,25 @@
+{
+  "id": "ISO-NEGATIVE-EXPONENT-TINT-01",
+  "license": "MIT",
+  "status": "reference-qualified;focused-product-passed",
+  "cases": [
+    {
+      "id": "negative-exponent-tint",
+      "file": "original.pdf",
+      "sha256": "39cd2013a925fba92ce4f15d463ee2f47ce3036652b312909a0b69b861864f31",
+      "dpis": [
+        72,
+        144
+      ],
+      "user_unit": 1,
+      "pages": [
+        0
+      ]
+    }
+  ],
+  "oracle": "oracle.json",
+  "oracle_sha256": "206485388761cb20576ddaa888aaf7cc22044c0d405f9095c88848f2b9ac71c8",
+  "source": "NegativeExponentTintTests.cs",
+  "source_sha256": "8f1903d24e0864f51e68b7d89e6774fda4ff6446710f2b5fdabdd24842304348",
+  "credit": "One narrow original fixture assertion; controls and executions are not extra cases"
+}

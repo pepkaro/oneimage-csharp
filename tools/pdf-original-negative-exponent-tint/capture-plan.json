@@ -1,0 +1,53 @@
+{
+  "id": "ISO-NEGATIVE-EXPONENT-TINT-01",
+  "status": "Qualified at declared interiors",
+  "primary_directory": "07-Syntax/07.10-Functions/07.10.03-Type-2-exponential-interpolation-functions",
+  "secondary_clauses": [
+    "7.10.1 Table38",
+    "8.6.6.4"
+  ],
+  "settings": {
+    "page": 0,
+    "dpis": [
+      72,
+      144
+    ],
+    "background": "opaque white",
+    "box": "CropBox",
+    "annotations": "off",
+    "intent": "display",
+    "rotation": 0,
+    "user_unit": 1
+  },
+  "dimensions": [
+    {
+      "dpi": 72,
+      "width": 360,
+      "height": 168
+    },
+    {
+      "dpi": 144,
+      "width": 720,
+      "height": 336
+    }
+  ],
+  "expected_reference_pins": {
+    "pdfium": "153.0.7999.0",
+    "pypdfium2": "5.13.0",
+    "mupdf": "1.26.11",
+    "pymupdf": "1.26.6",
+    "pdfjs": "6.5.438",
+    "build": "0a4153349",
+    "canvas": "1.1.1",
+    "node": "24.22.3"
+  },
+  "gates": [
+    "Verify exact PDF/oracle/C# hashes, primary standard rule and current source assertions",
+    "Replay author.py and model-check.py in an isolated working directory",
+    "Verify every renderer, product and analyzer pin; freeze test inputs and helpers before capture",
+    "Run six page0reference views at72/144DPI with the specified settings; require all50literal regions and exact dimensions",
+    "Only on full agreement select the two PDFium expected images and run the two focused product rows",
+    "Count unique discovery IDs and actual xUnit executions separately from reference captures; preserve any disagreement without a product grade"
+  ],
+  "qualification": "Six reference views and two focused product rows passed. Normal project build/full CI pending."
+}

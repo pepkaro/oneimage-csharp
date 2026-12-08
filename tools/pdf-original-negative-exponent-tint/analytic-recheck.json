@@ -1,0 +1,32 @@
+{
+  "status": "Analytic only; no PDF/product rendering",
+  "minimum_patch_outline_clearance_points": 4.25,
+  "checks": [
+    {
+      "dpi": 72,
+      "visits": 13520,
+      "oracle_model_mismatches": 0,
+      "wrong_models": {
+        "positive-N1": 1792,
+        "zero-exponent": 1792,
+        "return-C0": 1792,
+        "omitted-paint": 2688,
+        "always-white": 896,
+        "tint-direct": 2688
+      }
+    },
+    {
+      "dpi": 144,
+      "visits": 54080,
+      "oracle_model_mismatches": 0,
+      "wrong_models": {
+        "positive-N1": 7168,
+        "zero-exponent": 7168,
+        "return-C0": 7168,
+        "omitted-paint": 10752,
+        "always-white": 3584,
+        "tint-direct": 10752
+      }
+    }
+  ]
+}

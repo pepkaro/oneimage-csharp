@@ -1,0 +1,54 @@
+{
+  "status": "Analytic pixel-center model evaluated in hosted JavaScript; not a PDF render, compile or product test",
+  "formula": "clip(-1 + 1/x, 0, 1)",
+  "domain": [
+    0.25,
+    1
+  ],
+  "inputs": [
+    0.25,
+    0.5,
+    1
+  ],
+  "unclipped": [
+    3,
+    1,
+    0
+  ],
+  "literal_rgb": [
+    255,
+    255,
+    0
+  ],
+  "all_inputs_positive": true,
+  "all_inputs_within_domain": true,
+  "minimum_patch_outline_clearance_points": 4.25,
+  "checks": [
+    {
+      "dpi": 72,
+      "visits": 13520,
+      "oracle_model_mismatches": 0,
+      "wrong_models": {
+        "positive-N1": 1792,
+        "zero-exponent": 1792,
+        "return-C0": 1792,
+        "omitted-paint": 2688,
+        "always-white": 896,
+        "tint-direct": 2688
+      }
+    },
+    {
+      "dpi": 144,
+      "visits": 54080,
+      "oracle_model_mismatches": 0,
+      "wrong_models": {
+        "positive-N1": 7168,
+        "zero-exponent": 7168,
+        "return-C0": 7168,
+        "omitted-paint": 10752,
+        "always-white": 3584,
+        "tint-direct": 10752
+      }
+    }
+  ]
+}
