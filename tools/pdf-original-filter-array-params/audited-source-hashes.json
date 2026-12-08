@@ -1,0 +1,58 @@
+[
+  {
+    "label": "filter-chain-api",
+    "url": "https://github.com/pepkaro/onepdf-csharp/blob/d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8/tests/OnePdf.Tests/Filters/FilterTests.cs",
+    "git_blob_sha": "7a9a8adb5b3188add86d582171b3fc50d1e90512",
+    "assertion": "ChainWithPerFilterParameters directly supplies [null, FilterParameters] to DecodeChain and asserts output bytes. PNG/TIFF predictor byte rules already covered; no new decoder or parameter-parallelism credit.",
+    "bytes": 24163,
+    "sha256": "877683bc1c8284c77b7e714353ac4661468820f51153f0adfc59bceeedfe792b"
+  },
+  {
+    "label": "parameter-reader-api",
+    "url": "https://github.com/pepkaro/onepdf-csharp/blob/d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8/tests/OnePdf.Tests/Filters/FilterParametersAndSizeHintTests.cs",
+    "git_blob_sha": "363323148b63f8941783467a8620c33ebc9fe0b5",
+    "assertion": "ParameterArrayIsParallelToTheFilters tests a single dictionary, empty array and null at helper API; no serialized two-slot image dictionary feeding raster pixels.",
+    "bytes": 10338,
+    "sha256": "461286830ceea5dfd74b988531f10e5f608c88aa29e14340450bec75fd4e84e8"
+  },
+  {
+    "label": "indirect-up100",
+    "url": "https://github.com/pepkaro/oneimage-csharp/blob/a3c501fa2b5a22c86f1238ba35ee0b58cb237b09/tests/testdata/pdf-original-v2/decoder-supplements-evidence-20261207/generators/indirect-up/generate.py",
+    "git_blob_sha": "4d463fafac50c14cdf338646f2123fa23dea5e79",
+    "assertion": "Single /Filter /FlateDecode and direct versus indirect DecodeParms dictionaries; no filter array or leading null slot.",
+    "bytes": 4412,
+    "sha256": "82f37c7ad30c539c3e09a0a02d0afba6a8a23a520b86fd8f5cb057fb17a42df9"
+  },
+  {
+    "label": "bpc100",
+    "url": "https://github.com/pepkaro/oneimage-csharp/blob/a3c501fa2b5a22c86f1238ba35ee0b58cb237b09/tests/testdata/pdf-original-v2/decoder-supplements-evidence-20261207/generators/bpc-grouping/generate.py",
+    "git_blob_sha": "4822d2add3e4a3bc2743e3b247a38a5abe26dc0b",
+    "assertion": "Single Flate filter with PNG Sub parameter bit-depth grouping; no filter array or leading null slot.",
+    "bytes": 4889,
+    "sha256": "f440b0e78ed1c549e558a600e4b19532a9bb80269e31f54f1d34dc0475d85e26"
+  },
+  {
+    "label": "app1496",
+    "url": "https://github.com/pepkaro/oneimage-csharp/blob/8701c2a257d320fdebd3e33d2e9a6f3f1657be89/tests/OneImage.Pdf.Tests/App14PrecedenceTests.cs",
+    "git_blob_sha": "27b0092ef72335e29a11af0708eb4d510fa19dd9",
+    "assertion": "Exact embedded PDF a0eabb5388f4233f9f75b945a05710fe0ad249872f89a4ca284aabbbe749f009 decoded read-only: images use single DCTDecode with ColorTransform dictionary. No leading-null filter array.",
+    "bytes": 8109,
+    "sha256": "eb4e54fdc3e9e52474a24f3681b1d53ecddfeeb772b3761894376070a60d653a"
+  },
+  {
+    "label": "jpeg-mask96",
+    "url": "https://github.com/pepkaro/oneimage-csharp/blob/8701c2a257d320fdebd3e33d2e9a6f3f1657be89/tests/OneImage.Pdf.Tests/JpegExplicitMaskTests.cs",
+    "git_blob_sha": "885b2e69d595f01d653a2dd339feeecb796f29fa",
+    "assertion": "Exact embedded PDF f1f1dc7f707945f9faa6e8f2d92d1f96109a152ea427e7fac0c61199bac6a017 decoded read-only: images use single DCTDecode or raw data; no DecodeParms array.",
+    "bytes": 8761,
+    "sha256": "1e9fbd50216f3513a4604c41ac7dc59c20cc9f5416165f4c9384c9acf3a819b3"
+  },
+  {
+    "label": "ascii85-128",
+    "url": "https://github.com/pepkaro/oneimage-csharp/blob/5662452f2aa703155868fd0e38961d4ac9181a71/tools/pdf-original-ascii85-partial-image/author.py",
+    "git_blob_sha": "710aa1ade1bafb7bdd7c02f0773e8da696fc1bfa",
+    "assertion": "Valid ASCII85 zero/final partial groups with single filter; no chained predictor dictionary routing. Odd-hex historical hold remains untouched.",
+    "bytes": 5729,
+    "sha256": "4302d2c29d65ec69e5bb9ae9bfc0b6badaad356b4a5e79e84a30dc95bb78281c"
+  }
+]

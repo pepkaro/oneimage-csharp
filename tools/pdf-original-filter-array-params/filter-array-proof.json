@@ -1,0 +1,118 @@
+{
+  "license": "MIT",
+  "clauses": [
+    "7.3.8.2 Table5",
+    "7.4.1",
+    "7.4.2",
+    "7.4.4.3/7.4.4.4 TIFF2",
+    "8.9.3"
+  ],
+  "filter_array": [
+    "ASCIIHexDecode",
+    "FlateDecode"
+  ],
+  "DecodeParms": [
+    null,
+    {
+      "Predictor": 2,
+      "Colors": 1,
+      "BitsPerComponent": 8,
+      "Columns": 8
+    }
+  ],
+  "literal_rows": [
+    [
+      0,
+      255,
+      255,
+      0,
+      0,
+      255,
+      255,
+      255
+    ],
+    [
+      255,
+      255,
+      0,
+      0,
+      255,
+      255,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      255,
+      255,
+      255,
+      0,
+      255,
+      255
+    ],
+    [
+      255,
+      0,
+      0,
+      255,
+      255,
+      255,
+      0,
+      255
+    ]
+  ],
+  "raw_sha256": "60cb20e7632d5b775a19c0e2795a01875c64e5269ef29fde8355f3c68ff5a750",
+  "residual_sha256": "cfeb41fdca2c065d8578992c1282b1b694b399896806e06b56da8cb95827920b",
+  "compressed_sha256": "05c32d1d3a5030dcb6467ca65221e762245702a49154f002ad57869e7977adf2",
+  "asciihex_sha256": "0009386f796d8cf287bdf0d7e41f92b5363afdcee35b3eab1642e55987f1fac5",
+  "decoded_byte_count": 32,
+  "residual_byte_count": 32,
+  "hex_digits": 58,
+  "asciihex_eod": ">",
+  "independent_decode": "ASCIIHex->zlib->per-row modulo256 horizontal sum equals all32 literal samples",
+  "ignored_parameter_samples": [
+    0,
+    255,
+    0,
+    1,
+    0,
+    255,
+    0,
+    0,
+    255,
+    0,
+    1,
+    0,
+    255,
+    0,
+    1,
+    0,
+    0,
+    0,
+    255,
+    0,
+    0,
+    1,
+    255,
+    0,
+    255,
+    1,
+    0,
+    255,
+    0,
+    0,
+    1,
+    255
+  ],
+  "ignored_parameter_strong_wrong_visits72": 160,
+  "ignored_parameter_strong_wrong_visits144": 640,
+  "controls": [
+    "same compressed bytes single Flate/predictor",
+    "predecoded raw samples",
+    "independent literal flat cells",
+    "valid raw residual image; value1 cells unscored"
+  ],
+  "minimum_probe_margin_points": 2,
+  "scope": "One serialized image filter-array/parallel-parameter integration assertion. Byte-level chaining/predictor semantics already have baseline tests and receive no extra credit. Even complete hex byte pairs; no odd-nibble or decoder-recovery route."
+}
