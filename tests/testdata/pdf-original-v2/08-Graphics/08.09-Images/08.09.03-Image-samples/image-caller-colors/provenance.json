@@ -1,0 +1,155 @@
+{
+  "id": "ISO-IMAGE-CALLER-COLORS-01",
+  "license": "MIT",
+  "provenance": "Wholly authored PDF, 12 raw RGB sample bytes, flat geometry, literal oracle and regression; no external font/image/PDF assets.",
+  "clause": "ISO 32000-1:2008 8.9.3; 8.6.8 Table74; 8.8.1 Table87",
+  "contract": "An ordinary RGB image paints its own samples, while subsequent caller white fill and blue stroke remain selected without q/Q restoration or color reselection between Do and those paints.",
+  "dimensions_points": [
+    240,
+    176
+  ],
+  "page": 0,
+  "dpis": [
+    72,
+    144
+  ],
+  "settings": {
+    "background": "opaque white",
+    "box": "CropBox",
+    "annotations": "view; fixture has no annotations"
+  },
+  "regions": 36,
+  "models": {
+    "72": {
+      "visits": 9296,
+      "wrong": {
+        "literal": 0,
+        "image-uses-caller-white": 1024,
+        "image-color-leaks-into-fill": 1600,
+        "image-color-leaks-into-both": 1824,
+        "image-colorspace-reinterprets-white-as-red": 1600
+      }
+    },
+    "144": {
+      "visits": 37184,
+      "wrong": {
+        "literal": 0,
+        "image-uses-caller-white": 4096,
+        "image-color-leaks-into-fill": 6400,
+        "image-color-leaks-into-both": 7296,
+        "image-colorspace-reinterprets-white-as-red": 6400
+      }
+    }
+  },
+  "reference_captures": 6,
+  "selected_reference": "PDFium153.0.7999.0/pypdfium2 5.13.0 after all three engines agree on declared interiors",
+  "product": {
+    "unique_rows": 2,
+    "total_executions": 2,
+    "passed": 2,
+    "failed": 0,
+    "analyzers": 5,
+    "compiler_diagnostics": 0,
+    "source_sha256": "24be16a25df902bfbfc0af23016a3ee40ed293b7c30325e83aeea28d53fcb958",
+    "source_embedded_bytes_verified": true,
+    "loaded": [
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OneImage",
+        "path": "/tmp/oneimage-image-colors-dqu43nlh/product/OneImage.dll",
+        "sha256": "27da9db1ace8d5bdfd7467e4117d8b7e29755178f7e66c85e144a2218a1115a5",
+        "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+        "framework": ".NET 10.0.14"
+      },
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OneImage.Pdf",
+        "path": "/tmp/oneimage-image-colors-dqu43nlh/product/OneImage.Pdf.dll",
+        "sha256": "861cffeeee8bdf0e41840a54127db63fd644d563adbfda1a7efcb8ac06204d63",
+        "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+        "framework": ".NET 10.0.14"
+      },
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OnePdf",
+        "path": "/tmp/oneimage-image-colors-dqu43nlh/product/OnePdf.dll",
+        "sha256": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce",
+        "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+        "framework": ".NET 10.0.14"
+      },
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OnePdf.Fonts",
+        "path": "/tmp/oneimage-image-colors-dqu43nlh/product/OnePdf.Fonts.dll",
+        "sha256": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17",
+        "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+        "framework": ".NET 10.0.14"
+      }
+    ],
+    "rows": [
+      {
+        "dpi": 72,
+        "width": 240,
+        "height": 176,
+        "visits": 9296,
+        "wrong": 0,
+        "rgba_sha256": "b55c7aee9d756be45a343a56962b190296a56794b82ce848cf0aa52fac31747d",
+        "png_sha256": "adbb32b093ed4c07733090ab0f68228493dda628873f0f6953ab45f6d7cb6702"
+      },
+      {
+        "dpi": 144,
+        "width": 480,
+        "height": 352,
+        "visits": 37184,
+        "wrong": 0,
+        "rgba_sha256": "b3f63be2dec7d81ddf28e68d25394b95272bb2c4906683cb9d82f67576b11ce0",
+        "png_sha256": "df7590aee5cc075e06715f5f2130458462fca160ef0d4638488394eaaf703fd3"
+      }
+    ],
+    "normal_project_build": "Not run; existing full-project CI hold unchanged. Focused compilation only.",
+    "coverage": "One opaque Image XObject caller-color isolation behavior, two DPI rows; no upstream equivalence or separate current OnePDF semantic credit."
+  },
+  "frozen": {
+    "stage": "All original inputs/source/oracle/scorer frozen before first reference capture",
+    "files": {
+      "original.pdf": {
+        "bytes": 1031,
+        "sha256": "104271afdcf5efb686375ace68b9b6c56eb2cb522158894596e65deda4808e2e"
+      },
+      "oracle.json": {
+        "bytes": 7770,
+        "sha256": "2cc4d7f6761780870980574d0524a76b5dca23252e8b57da17d1e811120617f0"
+      },
+      "author.py": {
+        "bytes": 4792,
+        "sha256": "619a8397641fecbfad34c5208528485fc60de9118896cddc8b424bf38bf0b8a7"
+      },
+      "manifest.json": {
+        "bytes": 312,
+        "sha256": "285bfd2cb4ba893e791ec93e0ca74c8c40175d1bcb9ee41bd95ca3c98a1f09ab"
+      },
+      "source-audit.json": {
+        "bytes": 4344,
+        "sha256": "4e73d260ea5366bdfcf3786491ff75cbe4864923f5cb2b88a93d50fa5ef7adee"
+      },
+      "ImagePreservesCallerColorsTests.cs": {
+        "bytes": 15811,
+        "sha256": "24be16a25df902bfbfc0af23016a3ee40ed293b7c30325e83aeea28d53fcb958"
+      },
+      "verify-captures.py": {
+        "bytes": 1638,
+        "sha256": "c31ca9c13dc9450acabcd93e9a913292faf63bc3e68f6114b8cdaac8aeda5659"
+      },
+      "references.py": {
+        "bytes": 2564,
+        "sha256": "9f4aaab00cc894ac02432a77336f985f22675f10cd9f757da4a0c726f73c5bde"
+      },
+      "render-pdfjs.mjs": {
+        "bytes": 2198,
+        "sha256": "ab1d2ec18697613b803b40bd1dbab096ae5173bbb748df6633ca9db4924d41f6"
+      }
+    }
+  },
+  "upstream_equivalence": null,
+  "limits": "Bounded exact inspected-source assertion; no unseen-history absence or upstream parity claim. No separate current OnePDF semantic grade. Full project CI pending and existing reference holds unchanged."
+}
