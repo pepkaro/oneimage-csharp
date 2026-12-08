@@ -1,0 +1,164 @@
+{
+  "id": "ISO-CCITT-COUNTED-FINAL-ROW-01",
+  "status": "Qualified complete counted-final-row rendering integration; six agreed reference views and two unique focused product rows.",
+  "current_claims_checked_through": 184,
+  "primary": "ISO32000-1:2008 7.4.6/Table14",
+  "secondary": "8.9.5.1, ordinary image sample rendering",
+  "sources": [
+    {
+      "key": "decoderTests",
+      "url": "https://github.com/pepkaro/onepdf-csharp/blob/d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8/tests/OnePdf.Tests/Filters/CcittTests.cs",
+      "git_blob": "63bbcb16739dcaf8614238093bbad3a1a18e5bf9",
+      "sha256": "772f70d85e5f011be76bbc79da9003b1ed14065107742298112519ac7ce453fa"
+    },
+    {
+      "key": "decoderRuntime",
+      "url": "https://github.com/pepkaro/onepdf-csharp/blob/7dfb0e36ef830358c9d854328564e4e7cdd4a924/src/OnePdf/Filters/CcittFax.cs",
+      "git_blob": "d984a2126442df8fa30fae7098d1929f9789c20b",
+      "sha256": "be8017ce3cf9a757c184b088d1c09168ed92f8ef1442a1e1d7cacec96f4a496b"
+    },
+    {
+      "key": "decoderInspected",
+      "url": "https://github.com/pepkaro/onepdf-csharp/blob/d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8/src/OnePdf/Filters/CcittFax.cs",
+      "git_blob": "d984a2126442df8fa30fae7098d1929f9789c20b",
+      "sha256": "be8017ce3cf9a757c184b088d1c09168ed92f8ef1442a1e1d7cacec96f4a496b"
+    },
+    {
+      "key": "filters",
+      "url": "https://github.com/pepkaro/onepdf-csharp/blob/7dfb0e36ef830358c9d854328564e4e7cdd4a924/src/OnePdf/Filters/StreamFilters.cs",
+      "git_blob": "fa977dd830baa3bfa4aa6a446d5d0b0262f71fca",
+      "sha256": "4b18858a7e352897aa1c3d8f77dc87c3441deb30948b11a4650e20cc55965129"
+    },
+    {
+      "key": "imageLoader",
+      "url": "https://github.com/pepkaro/onepdf-csharp/blob/7dfb0e36ef830358c9d854328564e4e7cdd4a924/src/OnePdf/Images/ImageLoader.cs",
+      "git_blob": "def4b904766b3b8d52c5863a0641408c0d175cfd",
+      "sha256": "9a3e1786d6e3024a259d12ceab3e17af64ac95d25816fa050902139d52b3e99e"
+    },
+    {
+      "key": "imageTests",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12/tests/OneImage.Pdf.Tests/SpecTruth/ImageTests.cs",
+      "git_blob": "376ebb255fbeb59940587774adf36e9031b7791b",
+      "sha256": "611eb266f1ca5b95c764e1840970a28b9337c489cd1e84b265a2eeefe7231cff"
+    },
+    {
+      "key": "pdfjsCcitt",
+      "url": "https://github.com/mozilla/pdf.js/blob/45a902c03843b5300dc799d535ad8f4fcdac0b30/src/core/ccitt_stream.js",
+      "git_blob": "9ccba4c34d35c1b614767d77f842fc74cf952622",
+      "sha256": "40756a77c6d1d1983c612fee85e89a2b6622ea88ae4cc57462f4b2eceab0ccd6"
+    },
+    {
+      "key": "pdfjsShared",
+      "url": "https://github.com/mozilla/pdf.js/blob/45a902c03843b5300dc799d535ad8f4fcdac0b30/src/core/jbig2_ccittFax.js",
+      "git_blob": "7c654228830fa57672902873ab58d390b7930e8c",
+      "sha256": "9bf07902c6ae4e7a58dcbef92c0d3bb4e2693014c72d0f6d12edfe4d3b373e9e"
+    },
+    {
+      "key": "canonicalfilters",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd/tools/pdf-original-corpus-v2/filters/generate.py",
+      "git_blob": "4d6123548d735165868b11674d97f8a8c7c3e643",
+      "sha256": "22f9e36c30cdba435c2d575171cf76794ceabe660259398687da6db7132dbd8d"
+    },
+    {
+      "key": "canonicalpredictors",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd/tools/pdf-original-corpus-v2/predictors/generate.py",
+      "git_blob": "80ced4a678e65a9d5affc7145fd12a5714ab2658",
+      "sha256": "3b9373636aadce859542900d35dac1a4649e21b3d0b71c9f275a3c24ff915494"
+    },
+    {
+      "key": "canonicalimages",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd/tools/pdf-original-corpus-v2/images/generate.py",
+      "git_blob": "0a8770744cc94eeb489ece96cfd6b75d02390371",
+      "sha256": "f223fe8654bd5285bb5900b02431093035109476b2bc8556322338ed4ed8a14b"
+    },
+    {
+      "key": "draft100-IndirectFlateUpDecodeParmsSupplementTests.cs",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/a3c501fa2b5a22c86f1238ba35ee0b58cb237b09/tests/OneImage.Pdf.Tests/IndirectFlateUpDecodeParmsSupplementTests.cs",
+      "git_blob": "764101cb88e14bb4f8ba1af3d8ce57072945e4e1",
+      "sha256": "5b825813b5c2ad79017dfffb53b36bb0df8c8d27241a92f24d4583ca862f2760"
+    },
+    {
+      "key": "draft100-PngSubPredictorBpcGroupingSupplementTests.cs",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/a3c501fa2b5a22c86f1238ba35ee0b58cb237b09/tests/OneImage.Pdf.Tests/PngSubPredictorBpcGroupingSupplementTests.cs",
+      "git_blob": "d60e57ffeec95125d7d5e531107870c3eb9f57b1",
+      "sha256": "5612865b6a5636e7342461d8d631d974a19f2634d563bcfd47dd8f5fbd677409"
+    },
+    {
+      "key": "draft156-LzwImageEarlyChangeTests.cs",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/aab0b481ec5fe661c5a19b85f687123d6964e0ba/tests/OneImage.Pdf.Tests/LzwImageEarlyChangeTests.cs",
+      "git_blob": "bf958cf6ecbb6b7f81770f263e57fee8f82c1c0c",
+      "sha256": "991dfbd80c8ca88387400186dd0a0861c51c227ed7820557ec9ca622ff0dea4c"
+    },
+    {
+      "key": "draft162-FilterArrayParameterAlignmentTests.cs",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/bf1a455a853ea40c0e4406d16501b698fcdb550c/tests/OneImage.Pdf.Tests/FilterArrayParameterAlignmentTests.cs",
+      "git_blob": "ca5608b2843e20bfd019074d91050a35216715db",
+      "sha256": "1fab4afb4b58dc462f65655eee7251040c1cfd0cb0441628f26fa93de4a2c540"
+    },
+    {
+      "key": "draft163-Tiff16SampleCarryTests.cs",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/cfc6dcbcd33ce8e14c9d1f26fb0e18a05edc1a3e/tests/OneImage.Pdf.Tests/Tiff16SampleCarryTests.cs",
+      "git_blob": "10ea9f7e2406ca809648d986b079774596d110a8",
+      "sha256": "e4baaf75301b150221ca465e37d35739bfad28d43ef0b6e9f9c26b16852f73e0"
+    }
+  ],
+  "upstream": {
+    "project": "mozilla/pdf.js",
+    "pin": "45a902c03843b5300dc799d535ad8f4fcdac0b30",
+    "manifest_blob": "f78b1186f3da8dcd5bcfba2d00ce341e41084006",
+    "row": 1029,
+    "id": "ccitt_EndOfBlock_false",
+    "type": "eq",
+    "rounds": 1,
+    "maintainer_pr": 8901,
+    "maintainer_merge": "fbd6e47aaf042213fc1fa568f6f2fc4069820e0e",
+    "maintainer_head": "3d99b8d706749e1f6b56bf2c70ac519815965c36",
+    "documented_behavior": "A declared counted image with EndOfBlock false must return all buffered pixels of its final decoded row, rather than stopping after the first output byte.",
+    "source_patch_sha256": "2ba8422f754b5981b453a8a5bac88efbb4cd1eba74060a68dd0a7c89127e7dfa",
+    "source_patch_path": "src/core/stream.js",
+    "scope": "Only that visible complete-final-row obligation. No upstream PDF, embedded images or linked screenshot were retrieved. No unseen scene, full manifest row, no-Wasm variant1030 or suite parity credit."
+  },
+  "prior_assertions": [
+    {
+      "source": "OnePDF CcittTests.LibtiffFixturesDecodeExactly",
+      "assertion": "Exact raw decode comparisons over rows/modes/polarity; already covered. No new decoder rule credit; binary fixtures not retrieved."
+    },
+    {
+      "source": "CcittTests.SpecWorkedGroup4Rows",
+      "assertion": "Existing small raw Group4 white/mixed decode and inverse polarity; already covered."
+    },
+    {
+      "source": "CcittTests.GroupThreeLayoutOptions",
+      "assertion": "Group3 layout flags and complete decoded rows, not this serialized Group4 raster assertion."
+    },
+    {
+      "source": "CcittTests.StreamObjectDecodesWithDecodeParms",
+      "assertion": "Existing serialized Group4 streams checked via GetDecodedBytes, no rendered image. No new stream/parameter unit credit."
+    },
+    {
+      "source": "OneImage stock ImageTests",
+      "assertion": "Packed gray1, raw images and nearest enlargement already covered; no CCITT filter in the exact source."
+    },
+    {
+      "source": "Canonical images/filters/predictors generators",
+      "assertion": "No CCITT route in exact sources; raw/Flate/RunLength/predictor behavior is separate."
+    },
+    {
+      "source": "Drafts100/156/162/163 exact5C#sources",
+      "assertion": "No CCITT reference; existing Flate/LZW/TIFF/parallel-array assertions receive no new credit."
+    },
+    {
+      "source": "Current draft ledger through184 and canonical102case index",
+      "assertion": "No declared CCITT rendering case found; limited to accessible inspected claims, not unavailable-history absence."
+    }
+  ],
+  "route": {
+    "onepdf": "ImageLoader requests decoded sample bytes; StreamFilters routes CCITTFaxDecode/CCF to managed CcittFax. Source files at runtime1.18 and inspected1.22 have matching CcittFax/ImageLoader blobs. Actual runtime identity must still be verified.",
+    "pdfjs": "Pinned CCITTFaxStream parses EndOfBlock but delegates to JBig2CCITTFaxImage._ccitt_decode using fixed Rows/Columns. The wrapper does not forward EndOfBlock. This output test cannot establish flag selection or the historical JS buffering implementation. Record/verify the exact release jbig2 module and wasm file identity before any reference capture; do not implement or force a fallback.",
+    "limits": "No JBIG2/nowasm-route qualification, native decoder implementation or old route-hold change.",
+    "measured": "Both PDF.js reference processes instantiated exact103671byte decoder WASM466f45c2a61a698152fb5400c27e56ff2ceb73dcb71fde3fc366a502308eaab0, matching pinned source Gitblob0f600760ccaa6e7cfee1ce406807a8c6f7a22cb9. Passive identity observation preserves native arguments/results. This is no flag-forwarding, no-Wasm variant or JBIG2 coverage claim."
+  },
+  "construction": "One32x4 four-row original bitmap. Ordinary T6-selected horizontal pairs contain only positive4/8white/black runs, with every codeword complete. The counted17-byte stream ends exactly at136bits after4Rows without EOFB. A20-byte terminated control appends standard EOFB; predecoded16-byte and independently filled flat controls match. ASCIIHex wrappers are even-length complete streams, with already-covered parallel DecodeParms slots. No fonts, external or borrowed assets.",
+  "negative_models": "Last row returns only its first byte; reversed byte bit order; inverted decoded polarity; omitted image. Ignoring EndOfBlock yields equivalent output for this complete counted image and is expressly not claimed as a discriminating model.",
+  "normative_status": "Primary ISO32000-1 CCITT/Table14 and ITU-T T6 code/mode/EOFB rules reread and verified; standard-verification.json records exact identities and construction limits."
+}

@@ -1,0 +1,66 @@
+{
+  "records": [
+    {
+      "engine": "pdfium",
+      "dpi": 72,
+      "wrong_model_mismatches": {
+        "last-row-first-byte-only": 192,
+        "reversed-byte-bit-order": 1024,
+        "inverted-decoded-polarity": 2048,
+        "omit-counted-image": 2048
+      }
+    },
+    {
+      "engine": "mupdf",
+      "dpi": 72,
+      "wrong_model_mismatches": {
+        "last-row-first-byte-only": 192,
+        "reversed-byte-bit-order": 1024,
+        "inverted-decoded-polarity": 2048,
+        "omit-counted-image": 2048
+      }
+    },
+    {
+      "engine": "pdfjs",
+      "dpi": 72,
+      "wrong_model_mismatches": {
+        "last-row-first-byte-only": 192,
+        "reversed-byte-bit-order": 1024,
+        "inverted-decoded-polarity": 2048,
+        "omit-counted-image": 2048
+      }
+    },
+    {
+      "engine": "pdfium",
+      "dpi": 144,
+      "wrong_model_mismatches": {
+        "last-row-first-byte-only": 768,
+        "reversed-byte-bit-order": 4096,
+        "inverted-decoded-polarity": 8192,
+        "omit-counted-image": 8192
+      }
+    },
+    {
+      "engine": "mupdf",
+      "dpi": 144,
+      "wrong_model_mismatches": {
+        "last-row-first-byte-only": 768,
+        "reversed-byte-bit-order": 4096,
+        "inverted-decoded-polarity": 8192,
+        "omit-counted-image": 8192
+      }
+    },
+    {
+      "engine": "pdfjs",
+      "dpi": 144,
+      "wrong_model_mismatches": {
+        "last-row-first-byte-only": 768,
+        "reversed-byte-bit-order": 4096,
+        "inverted-decoded-polarity": 8192,
+        "omit-counted-image": 8192
+      }
+    }
+  ],
+  "models_rejected": 24,
+  "scope": "Four frozen wrong-result models on actual agreed counted-image interiors; no extra renders. Ignoring EndOfBlock is not a discriminator and earns no branch claim."
+}
