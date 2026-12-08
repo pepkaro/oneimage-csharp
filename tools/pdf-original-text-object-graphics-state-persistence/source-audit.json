@@ -1,0 +1,28 @@
+{
+  "id": "ISO-TEXT-OBJECT-GRAPHICS-STATE-01",
+  "clauses": "9.4.1",
+  "normative_source": {
+    "url": "https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf",
+    "sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff"
+  },
+  "exact_prior_sources": "audited-source-hashes.json",
+  "provenance": "All page/font/glyph dictionaries, streams and flat geometry newly authored MIT. No external font/image, copied/private/upstream input, malformed or security case.",
+  "ownership": "One shipping OneImage/OneImage.Pdf1.11.1 raster path with bundled OnePDF1.18. Pinned current-OnePDF source is audit context only, not a separately executed semantic assertion.",
+  "active_claims": "Relevant exact stock tests, published source through140 and canonical102-case index at e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd (blob a9a09eee2bb2ce8d9184cc6e5e3f9003d6f85811) inspected. No exact active assertion identified; no exhaustive unavailable-history or upstream-suite claim.",
+  "prior_holds": "Singleton input dimension and all earlier reference holds remain frozen and ungraded. No old fixture rerendered. The separate writer-scope caveat on draft140 preserves its prior measurements; these new inputs do not depend on omitted Type3 Resources.",
+  "discarded_proposals": [
+    {
+      "proposal": "q/Q inside BT to test text matrices",
+      "disposition": "not authored: Figure9 text-object operator categories exclude special graphics-state operators"
+    },
+    {
+      "proposal": "CropBox/MediaBox intersection",
+      "disposition": "already asserted by OnePDF InheritedAttributesIncludingRotateOnIntermediateNode; zero new credit"
+    }
+  ],
+  "oracle": "Frozen opaque endpoint RGB and crop-relative flat interiors, independent controls and pre-capture wrong models. Incorrect dimensions fail without rescaling or pixel grading. No AA-edge, rounding or full-image acceptance.",
+  "limits": "One narrow assertion, two DPI rows. Only all-reference agreement proceeds to focused product compile/run. Normal project/full CI unvalidated; no merge, standalone current-OnePDF or parity claim.",
+  "normative_basis": "ISO32000-1:2008 PDF pages256-257 \u00a79.4.1/Table107 permits zero or more allowed operators in a text object and allows color/general graphics-state operators per Figure9. Page256 \u00a79.3.8 states graphics-state parameters are not saved/restored by the text-object implicit group and changes persist past ET. Both visible and empty text objects use only legal rg,RG,w and text operators. The original d1 font has accurate consistent metrics and an explicit complete(empty) Resources dictionary.",
+  "novelty": "Stock TextStatePersistsButTheMatrixResetsAtBt asserts font/Tc retention, not changes to general fill/stroke color and width followed by page graphics. Canonical invisibletext generator sets colors before BT or explicitly after ET. Exact #95 ReconstructedTextStrokeStateTests source/embedded PDF babd08793b6d76f30b620bda3b6df878caf3eff54f7d87bce6ede21338347e99 sets widths/colors outside BT and uses actual q/Q scope; it does not assert a change made inside BT persisting after ET. New credit is the BT/ET general-graphics-state boundary, not independent text matrices, font outlines or q/Q behavior.",
+  "controls": "An outside-text explicit-style control and a separately filled flat rectangle control reproduce glyph/fill/stroke geometry. Wide stroke wings isolate width restoration independently of color restoration. All endpoints are exact red/blue/white/black."
+}

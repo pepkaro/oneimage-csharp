@@ -1,0 +1,56 @@
+{
+  "license": "MIT",
+  "iso": "ISO-TEXT-OBJECT-GRAPHICS-STATE-01",
+  "before": {
+    "fill": [
+      0,
+      0,
+      255
+    ],
+    "stroke": [
+      0,
+      0,
+      255
+    ],
+    "line_width": 4
+  },
+  "inside_text": {
+    "fill": [
+      255,
+      0,
+      0
+    ],
+    "stroke": [
+      255,
+      0,
+      0
+    ],
+    "line_width": 12
+  },
+  "after_ET": {
+    "fill": [
+      255,
+      0,
+      0
+    ],
+    "stroke": [
+      255,
+      0,
+      0
+    ],
+    "line_width": 12
+  },
+  "rows": [
+    "visible original d1 glyph",
+    "empty text object"
+  ],
+  "basis": "Figure9 allows color and general graphics-state operators inside text objects. These parameters are not saved/restored at text-object boundaries; only text matrices have the BT/ET object lifetime. No q/Q/cm is used inside BT.",
+  "controls": "Explicit outside-text color/width setting and independent flat rectangles; stroke wings distinguish12 from4 without antialias scoring.",
+  "font": {
+    "original_MIT": true,
+    "consistent_widths": true,
+    "accurate_bbox": true,
+    "resources": "explicit empty dictionary, with no named glyph resources"
+  },
+  "scope": "General color/line-width persistence at ET only; no additional font rendering, text-matrix reset or q/Q coverage credit."
+}
