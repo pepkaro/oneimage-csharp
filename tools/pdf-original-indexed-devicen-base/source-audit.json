@@ -1,0 +1,129 @@
+{
+  "id": "ISO-INDEXED-DEVICEN-BASE-01",
+  "contract": "Indexed lookup entries contain the number of components of their base space: two tint bytes for a two-component DeviceN, then the DeviceN tint transform produces RGB. Image indices and Indexed vector paint must match direct-DeviceN and flat RGB controls.",
+  "scope": "One legal Indexed-base composition assertion across two paint routes. No new direct DeviceN/sample-order math, image decoding, out-of-range clamp, lookup storage/indirection, interpolation, spot-plate, upstream equivalence or exhaustive historical-absence credit.",
+  "standard": {
+    "url": "https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf",
+    "sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+    "clauses": [
+      "8.6.6.3",
+      "8.6.6.5",
+      "8.9.5.2 (ordinary image control)"
+    ],
+    "pdf_pages": [
+      164,
+      167,
+      168,
+      169
+    ]
+  },
+  "sources": [
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "pin": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "path": "tests/OneImage.Pdf.Tests/SpecTruth/GeometryTests.cs",
+      "blob": "73db589cb4cbc4031e3fe81fc30a223e97ebe435",
+      "assertions": "IndexedColor uses DeviceRGB base; SeparationTintTransform is direct one-input; no DeviceN base."
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "pin": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "path": "tests/OneImage.Pdf.Tests/SpecTruth/ImageTests.cs",
+      "blob": "376ebb255fbeb59940587774adf36e9031b7791b",
+      "assertions": "IndexedImage uses a DeviceRGB palette,2-bit indices and ordinary Decode reversal."
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "pin": "43d744983271ced27f0ee50e3236d5fb98741d3a",
+      "path": "tests/OneImage.Pdf.Tests/IndexedLookupStreamTests.cs",
+      "blob": "2d2eec980a2e6b01bac8058ad9bbae9625ead671",
+      "source_sha256": "f77963f5a93fb6303297dda5585fe359a1f31ca172d80ca4a7aab61e47512024",
+      "assertions": "Exact embedded original decoded from source: Indexed bases are DeviceGray; no DeviceN. String/stream equivalence already covered."
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "pin": "4b9e025df66ef8f53975cf4bec31a1f462739bc3",
+      "path": "tests/OneImage.Pdf.Tests/IndexedByteLookupTests.cs",
+      "blob": "67c4e5020bb84bcf4f962f2f046d02a2761cf46a",
+      "source_sha256": "d38c62145b9299629a9defdaf79999915fc93185e99dcf6fd7687015d3e894ff",
+      "assertions": "Exact embedded original uses [/Indexed /DeviceRGB3<FEFF...>]; no DeviceN. Raw palette prefix bytes already covered."
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "pin": "a5c9854018477bdc5004f0064a0cc19dc8c75a4b",
+      "path": "tests/OneImage.Pdf.Tests/DeviceNSampledTintTests.cs",
+      "blob": "5f96586f0406cd0885efbf8fb137d60e46060f5d",
+      "source_sha256": "01ce4abb985430955edfb6e504055436ae8b45bff462dfdab43780c03302a3b9",
+      "assertions": "#124's direct two-input DeviceN endpoint route supplies the base-space control; it has no Indexed wrapper and receives no duplicate credit."
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "pin": "e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd",
+      "path": "tools/pdf-original-corpus-v2/cases.json",
+      "blob": "a9a09eee2bb2ce8d9184cc6e5e3f9003d6f85811",
+      "assertions": "Indexed lookup padding/reversed Decode cases use RGB lookup values; no Indexed-over-DeviceN assertion."
+    }
+  ],
+  "metadata": {
+    "returned_titles": 54,
+    "related_titles": [
+      108,
+      115,
+      124
+    ],
+    "limits": "Actual relevant sources inspected; metadata alone does not establish novelty."
+  },
+  "original_data": {
+    "lookup_entries_tint_bytes": [
+      [
+        0,
+        0
+      ],
+      [
+        255,
+        0
+      ],
+      [
+        0,
+        255
+      ],
+      [
+        255,
+        255
+      ]
+    ],
+    "lookup_bytes": 8,
+    "hival": 3,
+    "base_components": 2,
+    "final_components": 3,
+    "image_indices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "expected_rgb": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        255,
+        0,
+        0
+      ],
+      [
+        0,
+        255,
+        0
+      ],
+      [
+        255,
+        255,
+        255
+      ]
+    ],
+    "all_indices_in_range": true
+  }
+}

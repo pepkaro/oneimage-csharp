@@ -1,0 +1,21 @@
+# Indexed lookup with a two-component DeviceN base
+
+Original MIT rendering case for ISO 32000-1:2008 §8.6.6.3. Indexed explicitly permits a DeviceN base. A lookup entry contains m components of that base, not the number of components in the final alternate space. Here m=2, hival=3, and the complete lookup is exactly eight bytes:00 00 FF 00 00 FF FF FF. These are four pairs of DeviceN tints. DeviceN then uses its sampled RGB transform to produce black, red, green and white.
+
+The original PDF has four rows: an Indexed Image XObject, Indexed vector rectangles, direct DeviceN controls and independent flat RGB rectangles. The image has four ordinary8-bit indices0,1,2,3, Decode[0 255] and Interpolate false. All indices are within hival. No out-of-range clamp, padding or decoder-recovery behavior is involved. The tint transform is the original twelve-byte endpoint table from draft124; its direct behavior and underlying sampled-function semantics are controls and receive no duplicate credit.
+
+Opaque blue strips behind every row make white output and omitted paint visible. Forty exact endpoint/blue/white/black interior regions score32,240/128,960 pixel visits per frame at72/144 DPI, avoiding cell and strip edges. Wrong models using a three-byte entry stride on the two middle entries, swapping the base tint components, skipping the DeviceN transform or reusing entry0 fail4,096/16,384,4,096/16,384,2,048/8,192 and6,144/24,576 target-interior visits respectively. The stride model uses only the two middle entries whose modeled byte pairs are entirely inside the lookup; it makes no prediction for an incorrect later access. No malformed input is created.
+
+## Prior-source audit
+
+Stock IndexedColor and IndexedImage use DeviceRGB bases. The exact original in draft108 uses DeviceGray palette strings/streams; draft115 uses raw DeviceRGB prefix bytes. Their actual embedded PDFs were inspected from the pinned original MIT C# sources. Draft124 tests DeviceN directly, without an Indexed wrapper. Canonical RGB lookup padding/reversed-Decode cases are related but distinct. source-audit.json records exact pins, source blobs/hashes and the narrow difference. No exhaustive unavailable-history absence or upstream-suite equivalence is claimed.
+
+## Actual validation
+
+Six fresh captures pass every frozen interior at72/144 DPI: PDFium153.0.7999.0/pypdfium2 5.13.0; native MuPDF1.26.11/PyMuPDF1.26.6; PDF.js6.5.438/build0a4153349, Canvas1.1.1 and Node24.22.3. Both image and vector targets match their direct-base and flat controls. Two expected PNGs use PDFium after all three references pass the declared interiors. Actual settings, dimensions and hashes for all captures are retained; full images need not be byte-identical.
+
+Two unique focused product rows/two actual executions pass using shipping OneImage/OneImage.Pdf1.11.1 at eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12 with bundled OnePDF1.18. Loaded hashes are logged. One focused compile ran all five pinned analyzers with warnings as errors and zero diagnostics on SDK10.0.403/.NET10.0.14. Normal project build/full CI remains pending and was not retried. One nested color-space assertion across two paint routes is qualified, not two separate fixture gains. No production change, current OnePDF1.22 semantic grade, interpolation, physical spot-plate or broad color-management claim. Existing reference holds remain unchanged and were not rerendered.
+
+## Replay
+
+IndexedDeviceNBaseTests.cs embeds SHA-256-checked PDF/oracle bytes and uses public rendering APIs. Run author.py beside author-template.cs.txt in clean scratch storage to reproduce the exact PDF, oracle, manifest and test; clean-source-replay.json verifies identity. The template is the prior MIT harness, not another registered case. Verify all ten frozen inputs before capture. Restore SDK/npm pins only where authorized; references.py uses PDFJS_ROOT for pdfjs-dist, followed by verify-captures.py. Only after agreement run focused compilation/execution and grade-product.py. Response/runtime files preserve actual machine paths; rebase them for another authorized workspace. The durable recovery packet additionally includes product/analyzer binaries and raw RGBA, which are not committed here.
