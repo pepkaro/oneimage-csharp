@@ -1,0 +1,189 @@
+{
+  "id": "ISO-CALCULATOR-BITSHIFT-TINT-01",
+  "status": "Qualified original rendering assertion: six reference views, two unique focused product rows, no new scalar unit credit.",
+  "current_claims_checked_through": 183,
+  "pins": {
+    "oneimage": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+    "onepdf_inspected": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+    "onepdf_runtime": "7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+    "pdfjs": "45a902c03843b5300dc799d535ad8f4fcdac0b30"
+  },
+  "primary": "ISO32000-1:2008 7.10.5/Table42",
+  "secondary": "8.6.6.4 Separation tint transform",
+  "sources": [
+    {
+      "key": "tests",
+      "url": "https://github.com/pepkaro/onepdf-csharp/blob/d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8/tests/OnePdf.Tests/Functions/FunctionTests.cs",
+      "git_blob": "98d33b87f2bfaa39486fbdb03a08db03874eaa3c",
+      "sha256": "989e891d1801f31d205aa9e80d891c83f0558e01d53ccc710e2df0627b84dc0d"
+    },
+    {
+      "key": "impl",
+      "url": "https://github.com/pepkaro/onepdf-csharp/blob/d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8/src/OnePdf/Functions/PostScriptFunction.cs",
+      "git_blob": "399fcc53ad1cc536841acad98349a78b167ec5a6",
+      "sha256": "b58232d44a2412efbb4a361b6eebdecded3e1e991f1bfbf52f423132b2580f9e"
+    },
+    {
+      "key": "runtimeRoute0",
+      "url": "https://github.com/pepkaro/onepdf-csharp/blob/7dfb0e36ef830358c9d854328564e4e7cdd4a924/src/OnePdf/Functions/PostScriptFunction.cs",
+      "git_blob": "399fcc53ad1cc536841acad98349a78b167ec5a6",
+      "sha256": "b58232d44a2412efbb4a361b6eebdecded3e1e991f1bfbf52f423132b2580f9e"
+    },
+    {
+      "key": "colorroute",
+      "url": "https://github.com/pepkaro/onepdf-csharp/blob/d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8/src/OnePdf/ColorSpaces/ColorTransforms.cs",
+      "git_blob": "3d4fe857346d8940c40880baf4985f24089f20fb",
+      "sha256": "22db8bafcbb973c71fbf34ae366a59cbafe0107f8940f58cf22f80ba6dd5eb37"
+    },
+    {
+      "key": "runtimeRoute1",
+      "url": "https://github.com/pepkaro/onepdf-csharp/blob/7dfb0e36ef830358c9d854328564e4e7cdd4a924/src/OnePdf/ColorSpaces/ColorTransforms.cs",
+      "git_blob": "3d4fe857346d8940c40880baf4985f24089f20fb",
+      "sha256": "22db8bafcbb973c71fbf34ae366a59cbafe0107f8940f58cf22f80ba6dd5eb37"
+    },
+    {
+      "key": "ps0",
+      "url": "https://github.com/mozilla/pdf.js/blob/45a902c03843b5300dc799d535ad8f4fcdac0b30/test/unit/postscript_spec.js",
+      "git_blob": "c468f08b93e7c9aaef586124cfc5ddefc1724805",
+      "sha256": "5f8ec33af861447683e33e74326469f11894ea25799b3c22fa7a1ea7a9dca5fc"
+    },
+    {
+      "key": "ps1",
+      "url": "https://github.com/mozilla/pdf.js/blob/45a902c03843b5300dc799d535ad8f4fcdac0b30/src/core/postscript/js_evaluator.js",
+      "git_blob": "8ee4660e6eb97c6b3f7f70c4a99109b440e9c5a4",
+      "sha256": "5e676e28c3760e2d6cf3b3672261ce073214dec5023fa8d64dd277ec51d890f2"
+    },
+    {
+      "key": "ps2",
+      "url": "https://github.com/mozilla/pdf.js/blob/45a902c03843b5300dc799d535ad8f4fcdac0b30/src/core/postscript/wasm_compiler.js",
+      "git_blob": "02d4b92ce2f8eacf87c6602c93adec0dcfdda951",
+      "sha256": "27e4ea87860e70431e72d3b8777434951dfa7cc7fb64645e94073200df885753"
+    },
+    {
+      "key": "pdfjsImpl",
+      "url": "https://github.com/mozilla/pdf.js/blob/45a902c03843b5300dc799d535ad8f4fcdac0b30/src/core/function.js",
+      "git_blob": "d32a156556e5e04c74b985fa34f27fc67adda242",
+      "sha256": "c71e8491a0a70106ccbea0bb705c53cdf09148db9fd86df301e5e29f58259f5b"
+    },
+    {
+      "key": "shadeStock",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12/tests/OneImage.Pdf.Tests/SpecTruth/ShadingTests.cs",
+      "git_blob": "3d3d10cf27ae8c1e0270cfb7ba35d190b6464c8f",
+      "sha256": "f7ada1ea487887d84b80e0f64abbf8bd0f9af340afb80689f2d1d7f9b79b1485"
+    },
+    {
+      "key": "prior121",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/e4eb58eaa1768690a478dd98188aa6197669c373/tests/OneImage.Pdf.Tests/CalculatorShadingBranchTests.cs",
+      "git_blob": "d1631f4e9f9e40715ecee41cec3ff7672657d26a",
+      "sha256": "365a24816b2f34f5e39963524e26d4fd0b9a55a73b1da399def791685e09de7c"
+    },
+    {
+      "key": "author121",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/e4eb58eaa1768690a478dd98188aa6197669c373/tools/pdf-original-calculator-shading-branches/author.py",
+      "git_blob": "adda0f0445ee755c526ae632c9657285b7b30c1c",
+      "sha256": "5cb34ee3449180f63a72fd156b72526f77a470934297080952dfa75d488cdab8"
+    },
+    {
+      "key": "prior181",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/1d3caff493bc777f752b577bef7b94f70678cfae/tests/OneImage.Pdf.Tests/CalculatorAtanTintTests.cs",
+      "git_blob": "11b586a00b3560db2f15df59156ef9e23f9e27bf",
+      "sha256": "7d3e170516addc3d12645cddb408ebdddd93b188c44a1e0cefcc8faff5cd81a0"
+    },
+    {
+      "key": "author182",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/a9c4f4054a7aea30d3f413f03a0db7a3fd734cbb/tools/pdf-original-calculator-trig-degree-tint/author.mjs",
+      "git_blob": "9af3a3ef4e2e41f52b9943957be480fd11385ed8",
+      "sha256": "2122c171b153fcc37d37d07b3740d6a912f38ec589c32935f1dce4b89792e362"
+    },
+    {
+      "key": "author134",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/dc0c5d21cae3d6beed26698bda89e387d5703bb7/tools/pdf-original-zero-exponent-tint/author.py",
+      "git_blob": "183e667aa3cae2d43a6d3939ae6d24c5cbbc13f6",
+      "sha256": "0661da68dad06d7364009a368cf17e0c87ed0f0d5f1147b47e31d8959f8752bf"
+    },
+    {
+      "key": "author174",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/8402832b68d38435c9b792215aba1bd1c650de08/tools/pdf-original-negative-exponent-tint/author.py",
+      "git_blob": "01249b5406f99b687e2b84493287f5f648575514",
+      "sha256": "0546e04522de8a9bb75219136ccffd340a0a8caaca163760a24cada7ac331390"
+    },
+    {
+      "key": "canonical",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd/tools/pdf-original-corpus-v2/CATALOG.md",
+      "git_blob": "4eac5aedda21a63e0204f0d1b95a8b3e94be3943",
+      "sha256": "1de8701774d906024c7cc29f95e7c2f2e58f47063fe2be156b77f31dacb25dfd"
+    }
+  ],
+  "upstream": {
+    "kind": "Exact ordinary unit-assertion correspondence, not a visual manifest mapping",
+    "project": "mozilla/pdf.js",
+    "pin": "45a902c03843b5300dc799d535ad8f4fcdac0b30",
+    "file": "test/unit/postscript_spec.js",
+    "git_blob": "c468f08b93e7c9aaef586124cfc5ddefc1724805",
+    "assertions": [
+      {
+        "name": "compiles bitshift left (literal shift)",
+        "lines": [
+          841,
+          844
+        ],
+        "program": "{ 3 bitshift }",
+        "input": 1,
+        "expected": 8
+      },
+      {
+        "name": "compiles bitshift right (negative literal shift)",
+        "lines": [
+          846,
+          849
+        ],
+        "program": "{ -2 bitshift }",
+        "input": 8,
+        "expected": 2
+      }
+    ],
+    "scope": "Same ordinary constant shift directions3/-2 under bounded integer inputs, integrated into newly authored tint paint. No scalar-unit, manifest row473 type4psfunc, full-row, original scene or suite parity credit."
+  },
+  "prior_assertions": [
+    {
+      "source": "OnePDF FunctionTests ordinary data rows107–108",
+      "assertions": [
+        "1 3 bitshift ->8",
+        "8 -2 bitshift ->2"
+      ],
+      "status": "Already covered arithmetic semantics; zero new parser/unit credit."
+    },
+    {
+      "source": "OneImage stock ShadingTests",
+      "assertions": "Type2 exponential, Type3 stitching, sampled functions, shading/tiling geometry; no Type4 stream or bitshift in exact source."
+    },
+    {
+      "source": "Draft121 exact C# and generator",
+      "assertions": "Nested conditional axial bands, no bitshift."
+    },
+    {
+      "source": "Draft181 exact C#",
+      "assertions": "atan quadrants/degree extrema; no bitshift."
+    },
+    {
+      "source": "Draft182 exact author",
+      "assertions": "sin/cos degree extrema; no bitshift. Shared80-region layout, helper/template and Type2/flat controls reused without geometry or helper novelty."
+    },
+    {
+      "source": "Drafts134/174 exact authors",
+      "assertions": "Type2 zero/negative exponents; no calculator shift."
+    },
+    {
+      "source": "Canonical catalog at e50bf0b",
+      "assertions": "No bitshift/calculator rendering entry. Stale unclaimed page-box, CropBox ancestry, dash reset and explicit-mask rows are already covered by later drafts; they were not regenerated."
+    }
+  ],
+  "route": {
+    "onepdf": "FunctionTint evaluates PdfFunction; PostScriptFunction enforces integer operands then shifts bounded uint values. Both exact files have identical blobs in inspected1.22 and runtime1.18.",
+    "pdfjs": "PDFFunction constructPostScript tries Wasm then JS fallback. Constant shifts have matching ordinary unit assertions; JS compiled path requires constant shift; new streams use literals3/-2. Actual adapter route must still be measured, not inferred.",
+    "binary_pins": "runtime-public-pins.json, all actual identities must be reverified on resumed approved runner"
+  },
+  "domain": "For t[0,1], cvi(8t)=integer0..8, left shift3=>0..64; cvi(32t)=integer0..32, right shift2=>0..8. ge/ifelse output exactly0or1. No negative shifted integer, out-of-range shift, overflow or fallback recovery.",
+  "limits": "Accessible exact prior assertions were audited; bounded shift tint paint only. No inaccessible-history absence, visual-manifest, full-row or suite parity claim.",
+  "primary_verified": "standard-verification.json"
+}

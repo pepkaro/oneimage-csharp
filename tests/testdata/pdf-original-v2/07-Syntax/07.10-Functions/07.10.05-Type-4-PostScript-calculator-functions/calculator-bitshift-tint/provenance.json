@@ -1,0 +1,36 @@
+{
+  "id": "ISO-CALCULATOR-BITSHIFT-TINT-01",
+  "license": "MIT",
+  "origin": "Independently authored bounded calculator streams and vector layout; no borrowed PDF, fonts, raster assets or external content.",
+  "original_sha256": "3930a0e4361b7d82319066d70bb79933e887cdfc0407f4019c52fbebd58eb884",
+  "oracle_sha256": "8ad623dc9311d2eff1b97bf7baa142c2f84f153b84a7d97d921b7157c223b06b",
+  "test_sha256": "ab29e02d1f10ed20bb96ec8aab8b7c7c3373ef7b1258e8a716d19374cb5614a7",
+  "clauses": [
+    "ISO32000-1:2008 7.10.5/Table42",
+    "8.6.6.4"
+  ],
+  "reference_evidence": "tools/pdf-original-calculator-bitshift-tint/reference-grading.json",
+  "product_evidence": "tools/pdf-original-calculator-bitshift-tint/product-grading.json",
+  "selected_images": [
+    {
+      "file": "expected-72.png",
+      "dpi": 72,
+      "engine": "PDFium153.0.7999.0",
+      "sha256": "cfe90eb9e8a04a59c65286b30ceb8fa037a64f8a994a5eb4b08bc2c684e6949d"
+    },
+    {
+      "file": "expected-144.png",
+      "dpi": 144,
+      "engine": "PDFium153.0.7999.0",
+      "sha256": "5dfeaa2a3778bcb0aa66a787629a000183c8c650f9212930eb59b6bd64feb0a7"
+    }
+  ],
+  "settings": {
+    "background": "white",
+    "annotations": "off",
+    "intent": "display",
+    "page_box": "CropBox falling back to MediaBox",
+    "physical_scale": "dpi/72 with declared page transform"
+  },
+  "scope": "Bounded bitshift tint painting only. Scalar arithmetic tests and reused layout/controls receive no new credit; unit correspondence only, no visual-manifest mapping or parity."
+}
