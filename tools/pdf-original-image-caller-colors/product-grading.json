@@ -1,0 +1,66 @@
+{
+  "unique_rows": 2,
+  "total_executions": 2,
+  "passed": 2,
+  "failed": 0,
+  "analyzers": 5,
+  "compiler_diagnostics": 0,
+  "source_sha256": "24be16a25df902bfbfc0af23016a3ee40ed293b7c30325e83aeea28d53fcb958",
+  "source_embedded_bytes_verified": true,
+  "loaded": [
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OneImage",
+      "path": "/tmp/oneimage-image-colors-dqu43nlh/product/OneImage.dll",
+      "sha256": "27da9db1ace8d5bdfd7467e4117d8b7e29755178f7e66c85e144a2218a1115a5",
+      "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OneImage.Pdf",
+      "path": "/tmp/oneimage-image-colors-dqu43nlh/product/OneImage.Pdf.dll",
+      "sha256": "861cffeeee8bdf0e41840a54127db63fd644d563adbfda1a7efcb8ac06204d63",
+      "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OnePdf",
+      "path": "/tmp/oneimage-image-colors-dqu43nlh/product/OnePdf.dll",
+      "sha256": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce",
+      "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OnePdf.Fonts",
+      "path": "/tmp/oneimage-image-colors-dqu43nlh/product/OnePdf.Fonts.dll",
+      "sha256": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17",
+      "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "framework": ".NET 10.0.14"
+    }
+  ],
+  "rows": [
+    {
+      "dpi": 72,
+      "width": 240,
+      "height": 176,
+      "visits": 9296,
+      "wrong": 0,
+      "rgba_sha256": "b55c7aee9d756be45a343a56962b190296a56794b82ce848cf0aa52fac31747d",
+      "png_sha256": "adbb32b093ed4c07733090ab0f68228493dda628873f0f6953ab45f6d7cb6702"
+    },
+    {
+      "dpi": 144,
+      "width": 480,
+      "height": 352,
+      "visits": 37184,
+      "wrong": 0,
+      "rgba_sha256": "b3f63be2dec7d81ddf28e68d25394b95272bb2c4906683cb9d82f67576b11ce0",
+      "png_sha256": "df7590aee5cc075e06715f5f2130458462fca160ef0d4638488394eaaf703fd3"
+    }
+  ],
+  "normal_project_build": "Not run; existing full-project CI hold unchanged. Focused compilation only.",
+  "coverage": "One opaque Image XObject caller-color isolation behavior, two DPI rows; no upstream equivalence or separate current OnePDF semantic credit."
+}

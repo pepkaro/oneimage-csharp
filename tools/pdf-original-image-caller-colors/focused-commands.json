@@ -1,0 +1,32 @@
+{
+  "compile": {
+    "args": [
+      "/tmp/oneimage-open-fill-stroke-ncg_zbno/dotnet/dotnet",
+      "/tmp/oneimage-open-fill-stroke-ncg_zbno/dotnet/sdk/10.0.403/Roslyn/bincore/csc.dll",
+      "@/tmp/oneimage-image-colors-dqu43nlh/focused-compile.rsp"
+    ],
+    "exit": 0
+  },
+  "discovery": {
+    "args": [
+      "/tmp/oneimage-open-fill-stroke-ncg_zbno/dotnet/dotnet",
+      "/tmp/oneimage-image-colors-dqu43nlh/product/OneImage.Pdf.Tests.dll",
+      "-preEnumerateTheories",
+      "-list",
+      "full/json"
+    ],
+    "exit": 0
+  },
+  "execution": {
+    "args": [
+      "/tmp/oneimage-open-fill-stroke-ncg_zbno/dotnet/dotnet",
+      "/tmp/oneimage-image-colors-dqu43nlh/product/OneImage.Pdf.Tests.dll",
+      "-preEnumerateTheories",
+      "-automated"
+    ],
+    "exit": 0,
+    "environment": {
+      "ORIGINAL_PDF_CASE_CAPTURE_DIR": "/tmp/oneimage-image-colors-dqu43nlh/product-captures"
+    }
+  }
+}

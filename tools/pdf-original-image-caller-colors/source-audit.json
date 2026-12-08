@@ -1,0 +1,71 @@
+{
+  "id": "ISO-IMAGE-CALLER-COLORS-01",
+  "scope": "Bounded exact accessible-source audit; no claim of all historical or upstream-suite absence.",
+  "duplicates_dropped": [
+    {
+      "path": "tests/OneImage.Pdf.Tests/SpecTruth/TransparencyTests.cs",
+      "pin": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "blob": "80cbbdc404b382071e8365f090ea9fbc94283c47",
+      "assertion": "GsKeepsUnnamedParameters explicitly preserves ca after a CA-only gs; partial ExtGState merge is already covered and receives no new credit."
+    },
+    {
+      "repo": "pepkaro/onepdf-csharp",
+      "path": "tests/OnePdf.Tests/Content/ContentLexerTests.cs",
+      "pin": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+      "blob": "b8b0303803fd64c8711e8eb3e6a793dba9a3ba24",
+      "assertion": "StringsNamesAndOperators parses <41 62 1> as bytes 41 62 10. Odd hex-digit padding is already covered; no new case authored."
+    }
+  ],
+  "sources": [
+    {
+      "path": "tests/OneImage.Pdf.Tests/SpecTruth/ImageTests.cs",
+      "pin": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "blob": "376ebb255fbeb59940587774adf36e9031b7791b",
+      "finding": "OneImagePage wraps the image placement and Do in q/Q. Image depth, Decode, mask and placement probes do not score following fill/stroke before that Q. The wrapper can hide a paint-state leak."
+    },
+    {
+      "path": "tools/pdf-original-image-mask-false/author.py",
+      "pin": "9bdca36b614541c0011f8c315b67b7f231a6d951",
+      "blob": "870c9051b6665f7ae1fb072af1fb36d3a138b347",
+      "finding": "Explicit-false/omitted ImageMask controls use q cm Do Q, then outer Q; post-image caller colors are not scored before restoration. No duplicate flag or basic image-color credit is claimed."
+    },
+    {
+      "repo": "pepkaro/onepdf-csharp",
+      "path": "tests/OnePdf.Tests/Content/InterpreterTests.cs",
+      "pin": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+      "blob": "41a57b97a16c51637fa7cd34e8052bedd9fcc99a",
+      "finding": "ColorOperatorsAndSpaces checks color-setting operators and final path state, not an image invocation between color selection and following paths."
+    },
+    {
+      "repo": "pepkaro/onepdf-csharp",
+      "path": "tests/OnePdf.Tests/Images/ImageSemanticsTests.cs",
+      "pin": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+      "blob": "761807bc6ca218d04cdd2c73837d57ae6890572b",
+      "finding": "Ordinary early image sample/Decode assertions inspect image samples; they do not paint subsequent caller paths. Excluded recovery/stress sections are not targets."
+    },
+    {
+      "path": "tests/OneImage.Pdf.Tests/ShadingPreservesCallerColorsTests.cs",
+      "pin": "e393ba3d2e737050365b61dddb525d64d3f7bf25",
+      "source_sha256": "8206a9a4d1df5937c17014046b64bc3d3cc9d94e4cb4e04b50549ef0e41392ae",
+      "finding": "Similar state-preservation intent but direct sh uses a different operator and rendering route. This new case tests an opaque RGB Image XObject Do, no shading."
+    }
+  ],
+  "standard": {
+    "url": "https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf",
+    "sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+    "clauses": [
+      "8.9.3",
+      "8.6.8 Table74",
+      "8.8.1 Table87"
+    ],
+    "pdf_pages": [
+      212,
+      179,
+      180,
+      210
+    ],
+    "contract": "Ordinary non-stencil image samples are interpreted in their image dictionary's color space, independently of graphics-state color parameters. Color-setting operators control the caller's stroking/nonstroking parameters; painting an image does not select a new caller color. With no color-setting operation or Q between Do and following paths, the preselected caller colors still apply."
+  },
+  "candidate": "Preselect DeviceGray white fill and DeviceRGB blue stroke, paint an ordinary DeviceRGB 2x2 image, then fill white and stroke blue without intervening q/Q or color reselection. Black backdrops expose white-fill visibility; an independent all-flat row fixes geometry and colors.",
+  "limits": "Only image-versus-caller paint-color isolation is new within inspected sources. Basic sample order, ImageMask default, CTM placement and separate fill/stroke colors are controls. No parser-internal attribution, alpha, color-management precision, upstream equivalence or separate current OnePDF semantic grade."
+}
