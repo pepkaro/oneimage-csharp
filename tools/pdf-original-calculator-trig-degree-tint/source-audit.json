@@ -1,0 +1,273 @@
+{
+  "id": "ISO-CALCULATOR-TRIG-DEGREES-01",
+  "status": "Exact pre-authoring source audit; qualified without changing original bytes",
+  "current_claims_checked_through": 181,
+  "clause": "7.10.5 Type4 calculator functions",
+  "secondary": "8.6.6.4 Separation tint transform",
+  "sources": [
+    {
+      "key": "geometry",
+      "repository": "pepkaro/oneimage-csharp",
+      "pin": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "path": "tests/OneImage.Pdf.Tests/SpecTruth/GeometryTests.cs",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12/tests/OneImage.Pdf.Tests/SpecTruth/GeometryTests.cs",
+      "git_blob": "73db589cb4cbc4031e3fe81fc30a223e97ebe435",
+      "bytes": 26311,
+      "sha256": "80786ff5d3300aaf52fb2c9c68911f61cfe05754216e4fca18bb426eb57c7b0c"
+    },
+    {
+      "key": "shadingtests",
+      "repository": "pepkaro/oneimage-csharp",
+      "pin": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "path": "tests/OneImage.Pdf.Tests/SpecTruth/ShadingTests.cs",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12/tests/OneImage.Pdf.Tests/SpecTruth/ShadingTests.cs",
+      "git_blob": "3d3d10cf27ae8c1e0270cfb7ba35d190b6464c8f",
+      "bytes": 20926,
+      "sha256": "f7ada1ea487887d84b80e0f64abbf8bd0f9af340afb80689f2d1d7f9b79b1485"
+    },
+    {
+      "key": "functiontests",
+      "repository": "pepkaro/onepdf-csharp",
+      "pin": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+      "path": "tests/OnePdf.Tests/Functions/FunctionTests.cs",
+      "url": "https://github.com/pepkaro/onepdf-csharp/blob/d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8/tests/OnePdf.Tests/Functions/FunctionTests.cs",
+      "git_blob": "98d33b87f2bfaa39486fbdb03a08db03874eaa3c",
+      "bytes": 30789,
+      "sha256": "989e891d1801f31d205aa9e80d891c83f0558e01d53ccc710e2df0627b84dc0d"
+    },
+    {
+      "key": "121author",
+      "repository": "pepkaro/oneimage-csharp",
+      "pin": "e4eb58eaa1768690a478dd98188aa6197669c373",
+      "path": "tools/pdf-original-calculator-shading-branches/author.py",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/e4eb58eaa1768690a478dd98188aa6197669c373/tools/pdf-original-calculator-shading-branches/author.py",
+      "git_blob": "adda0f0445ee755c526ae632c9657285b7b30c1c",
+      "bytes": 4921,
+      "sha256": "5cb34ee3449180f63a72fd156b72526f77a470934297080952dfa75d488cdab8"
+    },
+    {
+      "key": "124authorExact",
+      "repository": "pepkaro/oneimage-csharp",
+      "pin": "a5c9854018477bdc5004f0064a0cc19dc8c75a4b",
+      "path": "tools/pdf-original-devicen-sampled-tints/author.py",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/a5c9854018477bdc5004f0064a0cc19dc8c75a4b/tools/pdf-original-devicen-sampled-tints/author.py",
+      "git_blob": "04e253109a5ff761f4c600955bdebed33e4fb353",
+      "bytes": 5149,
+      "sha256": "363678e33d349aea58dc763711cd59f8916f7b7dc17c2a97d6127c836449e235"
+    },
+    {
+      "key": "ColorTransform",
+      "repository": "pepkaro/onepdf-csharp",
+      "pin": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+      "path": "src/OnePdf/ColorSpaces/ColorTransforms.cs",
+      "url": "https://github.com/pepkaro/onepdf-csharp/blob/d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8/src/OnePdf/ColorSpaces/ColorTransforms.cs",
+      "git_blob": "3d4fe857346d8940c40880baf4985f24089f20fb",
+      "bytes": 2489,
+      "sha256": "22db8bafcbb973c71fbf34ae366a59cbafe0107f8940f58cf22f80ba6dd5eb37"
+    },
+    {
+      "key": "postscript",
+      "repository": "pepkaro/onepdf-csharp",
+      "pin": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+      "path": "src/OnePdf/Functions/PostScriptFunction.cs",
+      "url": "https://github.com/pepkaro/onepdf-csharp/blob/d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8/src/OnePdf/Functions/PostScriptFunction.cs",
+      "git_blob": "399fcc53ad1cc536841acad98349a78b167ec5a6",
+      "bytes": 34886,
+      "sha256": "b58232d44a2412efbb4a361b6eebdecded3e1e991f1bfbf52f423132b2580f9e"
+    },
+    {
+      "key": "jsEvaluator",
+      "repository": "mozilla/pdf.js",
+      "pin": "45a902c03843b5300dc799d535ad8f4fcdac0b30",
+      "path": "src/core/postscript/js_evaluator.js",
+      "url": "https://github.com/mozilla/pdf.js/blob/45a902c03843b5300dc799d535ad8f4fcdac0b30/src/core/postscript/js_evaluator.js",
+      "git_blob": "8ee4660e6eb97c6b3f7f70c4a99109b440e9c5a4",
+      "bytes": 22691,
+      "sha256": "5e676e28c3760e2d6cf3b3672261ce073214dec5023fa8d64dd277ec51d890f2"
+    },
+    {
+      "key": "wasmCompiler",
+      "repository": "mozilla/pdf.js",
+      "pin": "45a902c03843b5300dc799d535ad8f4fcdac0b30",
+      "path": "src/core/postscript/wasm_compiler.js",
+      "url": "https://github.com/mozilla/pdf.js/blob/45a902c03843b5300dc799d535ad8f4fcdac0b30/src/core/postscript/wasm_compiler.js",
+      "git_blob": "02d4b92ce2f8eacf87c6602c93adec0dcfdda951",
+      "bytes": 30987,
+      "sha256": "27e4ea87860e70431e72d3b8777434951dfa7cc7fb64645e94073200df885753"
+    },
+    {
+      "key": "author134",
+      "repository": "pepkaro/oneimage-csharp",
+      "pin": "dc0c5d21cae3d6beed26698bda89e387d5703bb7",
+      "path": "tools/pdf-original-zero-exponent-tint/author.py",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/dc0c5d21cae3d6beed26698bda89e387d5703bb7/tools/pdf-original-zero-exponent-tint/author.py",
+      "git_blob": "183e667aa3cae2d43a6d3939ae6d24c5cbbc13f6",
+      "bytes": 3022,
+      "sha256": "0661da68dad06d7364009a368cf17e0c87ed0f0d5f1147b47e31d8959f8752bf"
+    },
+    {
+      "key": "author174",
+      "repository": "pepkaro/oneimage-csharp",
+      "pin": "8402832b68d38435c9b792215aba1bd1c650de08",
+      "path": "tools/pdf-original-negative-exponent-tint/author.py",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/8402832b68d38435c9b792215aba1bd1c650de08/tools/pdf-original-negative-exponent-tint/author.py",
+      "git_blob": "01249b5406f99b687e2b84493287f5f648575514",
+      "bytes": 4510,
+      "sha256": "0546e04522de8a9bb75219136ccffd340a0a8caaca163760a24cada7ac331390"
+    },
+    {
+      "key": "original40author",
+      "repository": "pepkaro/oneimage-csharp",
+      "pin": "fc96ef968267bbdbcffc4d2ab638c4d20264ebdc",
+      "path": "tools/mit-pdf-corpus/generate.py",
+      "git_blob": "2bec22ea083ea4eb6a54f64335e581bf1f3b813f",
+      "sha256": "08d35a4dcfb8de6904a28b27acf39161236f4d29eaf72b489ea003c226919551",
+      "bytes": 11631
+    },
+    {
+      "key": "author181",
+      "repository": "pepkaro/oneimage-csharp",
+      "pin": "1d3caff493bc777f752b577bef7b94f70678cfae",
+      "path": "tools/pdf-original-calculator-atan-tint/author.mjs",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/1d3caff493bc777f752b577bef7b94f70678cfae/tools/pdf-original-calculator-atan-tint/author.mjs",
+      "git_blob": "4f10fb4ac045c70ace21edc08321fccf3d660906",
+      "bytes": 7763,
+      "sha256": "20618a617c8631fefa0302fda13f895f414e16ca714af81ed95f2754cf472d72"
+    }
+  ],
+  "upstream": {
+    "pin": "45a902c03843b5300dc799d535ad8f4fcdac0b30",
+    "manifest_blob": "f78b1186f3da8dcd5bcfba2d00ce341e41084006",
+    "entries": [
+      {
+        "row": 153,
+        "id": "colorspace_sin",
+        "type": "eq",
+        "rounds": 1,
+        "md5": "4e341c346f4f37cd94b82c532badb8fd"
+      },
+      {
+        "row": 401,
+        "id": "colorspace_cos",
+        "type": "eq",
+        "rounds": 1,
+        "md5": "d3703784c2558f33e03b91dccb745b6c"
+      }
+    ],
+    "purpose_commit": "158c836e26fd2a07eabb5bc52341bcccffafbb7c",
+    "purpose_url": "https://github.com/mozilla/pdf.js/commit/158c836e26fd2a07eabb5bc52341bcccffafbb7c",
+    "documented_contract": "sin and cos accept degrees; maintainer corrected conversion to radians before host Math.sin/Math.cos. History of both named inputs at pinned revision resolves to this commit.",
+    "mapping_level": "Narrow metadata-supported sin/cos degree-input correspondence only; full-row, page scene and suite equivalence unproven",
+    "asset_access": false
+  },
+  "standard": {
+    "iso": "ISO32000-1:2008 7.10.5/Table42 and8.6.6.4",
+    "recorded_pdf_sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+    "prior_primary_verification": {
+      "pin": "1d3caff493bc777f752b577bef7b94f70678cfae",
+      "path": "tools/pdf-original-calculator-atan-tint/standard-verification.json",
+      "git_blob": "d91fcc6d75d209ea6e260b7eeac0b6e1ccab192c",
+      "pdf_pages": [
+        101,
+        105,
+        106,
+        164,
+        165
+      ]
+    },
+    "operator_primary_url": "https://www.adobe.com/jp/print/postscript/pdfs/PLRM.pdf",
+    "printed_operator_pages": {
+      "cos": 550,
+      "sin": 692
+    },
+    "operator_rule": "Sine and cosine inputs are degree angles. Both are defined for every finite angle; outputs are in[-1,1].",
+    "primary_operator_read_this_turn": true,
+    "primary_iso_reread_before_capture_required": true,
+    "pdf_rule_evidence": "Primary PDF32000_2008.pdf reverified by recorded SHA-256 and reread at pages101,105,106,164,165 before capture.",
+    "primary_pdf_reread": true
+  },
+  "prior_assertions": [
+    {
+      "source": "geometry",
+      "lines": [
+        106,
+        119
+      ],
+      "covered": "SeparationTintTransform uses Type2 one-input white-to-red tint. No atan."
+    },
+    {
+      "source": "shadingtests",
+      "covered": "Axial functions useTypes0,2,3; no atan/Type4 color-space tint."
+    },
+    {
+      "source": "121author",
+      "lines": [
+        7,
+        15
+      ],
+      "covered": "One-input Type4 nested ifelse controls gray axial shading, no atan or Separation."
+    },
+    {
+      "source": "124authorExact",
+      "lines": [
+        20,
+        21
+      ],
+      "covered": "Two-input DeviceN uses a Type0 sampled tint, no Type4 atan."
+    },
+    {
+      "source": "author134",
+      "covered": "Exact ordinary tint author uses Type2 exponent function; no atan calculator integration."
+    },
+    {
+      "source": "author174",
+      "covered": "Exact ordinary tint author uses Type2 exponent function; no atan calculator integration."
+    },
+    {
+      "source": "original40author",
+      "covered": "Exact original40 generator uses Type2 axial/radial shading, no atan or calculator transform."
+    },
+    {
+      "source": "functiontests",
+      "lines": [
+        62,
+        70,
+        155,
+        172
+      ],
+      "covered": "SpecExampleSumOfSines, OperatorValues90sin/180cos/0cos/-90sin/450sin and TranscendentalAccuracy already test scalar numeric semantics. No new numeric trigonometry credit."
+    },
+    {
+      "source": "author181",
+      "covered": "Two atan functions map positive quadrant angles through conditionals; neither calls sin/cos. Reused owned control layout receives no new geometry or endpoint-control credit."
+    }
+  ],
+  "route": {
+    "onepdf_inspected": "PostScriptFunction dispatches sin/cos to degree math; actual assembly implementation must be reverified by pinned runtime hashes before execution.",
+    "pdfjs_inspected": "Exact pinned JS evaluator reduces modulo360 and converts degrees to radians for both operators. Wasm compiler _compileSinCosNode also applies degree-to-radian conversion.",
+    "native_references": "Exact PDFium153.0.7999.0 and MuPDF1.26.11 native hashes verified; six views agree. Inspected OnePDF1.22 is distinct from executed OnePDF1.18."
+  },
+  "scope": "Only degree-valued sin/cos through ordinary Separation-to-DeviceGray endpoint paint; numeric trig, atan, general tint, layout/geometry and controls receive no duplicate credit.",
+  "planned_domain": "For every t in[0,1], sine input90+180t is in[90,270] and cosine input180t in[0,180]. (result+1)/2 stays in[0,1]. Both zero tints arewhite and full tintsblack. Only extrema90/270and0/180are painted.",
+  "canonical_index": {
+    "pin": "e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd",
+    "path": "tools/pdf-original-corpus-v2/cases.json",
+    "git_blob": "a9a09eee2bb2ce8d9184cc6e5e3f9003d6f85811",
+    "sha256": "829a5a678990516c22d48fe2374fcdf93395b6c3f2819183eb73538ffa0f4074",
+    "rows": 102,
+    "trigonometric_matches": 0
+  },
+  "original": {
+    "pdf_sha256": "96756d63a060959a6e15297c92ff5801e2febfd4788fcd59fbc9ae20ee4bb220",
+    "oracle_sha256": "6dfd037fc5e5d94ff8740d27fe400f44e2aaeccbe1410b362178872890774ede",
+    "source_sha256": "cad1370c23b77f1fa2884f5f1b280523b101d9778d00c1706d79366376f6e8f1",
+    "new_pdf_authored": 1,
+    "qualified_pdf_credit": 1,
+    "regions": 80,
+    "visits_72_144": [
+      26240,
+      104960
+    ],
+    "layout_reuse_credit": 0
+  }
+}

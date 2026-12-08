@@ -1,0 +1,93 @@
+{
+  "status": "Pure authoring and analytic checks only; no PDF decoder, reference render, compile or product execution",
+  "structure": {
+    "objects": 7,
+    "offsets": [
+      73,
+      122,
+      179,
+      497,
+      1069,
+      1196,
+      1316
+    ],
+    "startxref": 1388,
+    "all_stream_lengths_verified": true,
+    "ascii": true,
+    "maximum_line_bytes": 75
+  },
+  "literal_angles": [
+    {
+      "name": "sine-zero-tint",
+      "space": "Sine",
+      "t": 0,
+      "angle": 90,
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "sine-full-tint",
+      "space": "Sine",
+      "t": 1,
+      "angle": 270,
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "cosine-zero-tint",
+      "space": "Cosine",
+      "t": 0,
+      "angle": 0,
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "cosine-full-tint",
+      "space": "Cosine",
+      "t": 1,
+      "angle": 180,
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "domain_proof": "For every t in[0,1], sine angle90+180t and cosine angle180t remain finite and bounded. Mathematical sin/cos lie in[-1,1], normalized to[0,1]. Zero tint is white and full tint black; only these exact extrema are painted, away from quantization issues.",
+  "sine_program": "{ 180 mul 90 add sin 1 add 2 div }",
+  "cosine_program": "{ 180 mul cos 1 add 2 div }",
+  "checks": [
+    {
+      "dpi": 72,
+      "visits": 26240,
+      "oracle_model_mismatches": 0,
+      "wrong_models": {
+        "radians-inputs": 3072,
+        "sine-as-cosine": 2048,
+        "cosine-as-sine": 2048,
+        "omit-sine-phase": 2048
+      }
+    },
+    {
+      "dpi": 144,
+      "visits": 104960,
+      "oracle_model_mismatches": 0,
+      "wrong_models": {
+        "radians-inputs": 12288,
+        "sine-as-cosine": 8192,
+        "cosine-as-sine": 8192,
+        "omit-sine-phase": 8192
+      }
+    }
+  ],
+  "minimum_boundary_clearance_points": 2.25
+}

@@ -1,0 +1,25 @@
+{
+  "id": "ISO-CALCULATOR-TRIG-DEGREES-01",
+  "license": "MIT",
+  "status": "Reference-qualified and focused-product verified; no full-row or parity credit",
+  "cases": [
+    {
+      "id": "calculator-trig-degree-tint",
+      "file": "original.pdf",
+      "sha256": "96756d63a060959a6e15297c92ff5801e2febfd4788fcd59fbc9ae20ee4bb220",
+      "dpis": [
+        72,
+        144
+      ],
+      "user_unit": 1,
+      "pages": [
+        0
+      ]
+    }
+  ],
+  "oracle": "oracle.json",
+  "oracle_sha256": "6dfd037fc5e5d94ff8740d27fe400f44e2aaeccbe1410b362178872890774ede",
+  "source": "CalculatorTrigDegreeTintTests.cs",
+  "source_sha256": "cad1370c23b77f1fa2884f5f1b280523b101d9778d00c1706d79366376f6e8f1",
+  "upstream_correspondence": "Metadata-supported sin/cos degree-input obligations only; no full-row, scene or suite equivalence"
+}
