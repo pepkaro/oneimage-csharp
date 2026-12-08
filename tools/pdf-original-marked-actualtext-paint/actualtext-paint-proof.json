@@ -1,0 +1,52 @@
+{
+  "clauses": [
+    "14.9.4 marked-content replacement text",
+    "14.6.1/14.6.2 marked sequences and property lists",
+    "9.4.3/9.4.4 encoded text showing and displacement",
+    "9.6.5 original Type3 glyph route"
+  ],
+  "replacement_text": "fifi",
+  "visual_equivalence": "Two original fi ligature glyphs depict the same fifi characters as the replacement; outside glyph is not in the span.",
+  "marked_sequence": "Span BDC brackets one complete BT/ET containing two Tj operations; EMC precedes the following independent BT/ET. No marked-content operators inside graphics objects.",
+  "font": {
+    "reused_original_MIT_design": "Draft152 fi outline; no new font-design credit",
+    "source_commit": "5878ecaed58ee801ae241eb10f5676e44915b56e",
+    "source_author_sha256": "cee263b991617335a004286744b7e9a11b034d80cd7c4d4cc38657a14f9a5381",
+    "charproc_sha256": "37a3995c91f83d941c4edd2c16882121fc2ed867d9f6a5146b4e8d33e495a2ca",
+    "code": 65,
+    "width": 650,
+    "size": 40,
+    "char_spacing": 6,
+    "font_matrix": [
+      0.001,
+      0,
+      0,
+      0.001,
+      0,
+      0
+    ],
+    "ToUnicode": "absent in every panel"
+  },
+  "literal_origins": [
+    [
+      48,
+      32
+    ],
+    [
+      80,
+      32
+    ],
+    [
+      112,
+      32
+    ]
+  ],
+  "marked_glyph_advance": "650*.001*40+6=32 per encoded glyph",
+  "controls": [
+    "Same Span with Lang but no ActualText",
+    "Same unmarked text operations",
+    "Independent flat rectangle glyphs"
+  ],
+  "scope": "Only visible BDC ActualText paint/position invariance is asserted. No extraction string, structure-element ActualText, reading order, narration, internal draw-call count or ToUnicode credit.",
+  "upstream_equivalence": false
+}

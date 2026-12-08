@@ -1,0 +1,58 @@
+[
+  {
+    "label": "stock-text",
+    "url": "https://github.com/pepkaro/oneimage-csharp/blob/eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12/tests/OneImage.Pdf.Tests/SpecTruth/TextPositionTests.cs",
+    "git_blob_sha": "7a8b3e5851d71005b137ad2571118b56c3d2abf3",
+    "bytes": 11089,
+    "sha256": "8c2b8e0217acb18e926683b9160074508a948194e7f598884e09cfa33f00efce",
+    "assertion": "Stock Type3 glyph, text matrix and rendering-mode assertions do not include ActualText."
+  },
+  {
+    "label": "marked-content",
+    "url": "https://github.com/pepkaro/onepdf-csharp/blob/d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8/tests/OnePdf.Tests/Content/TextFormsAndLayersTests.cs",
+    "git_blob_sha": "1d67cb21287d450d2b1d9314c83bdfa1edb510b8",
+    "bytes": 21710,
+    "sha256": "4c4c8078ad7368111692267385370a036107931459b53b5832a2ce0471e7e38b",
+    "assertion": "MarkedContentIsBalancedAndPropertiesPassThrough uses MCID/Lang and vector paint, no ActualText paint/count assertion. Optional-content behavior is separate."
+  },
+  {
+    "label": "structure-pair",
+    "url": "https://github.com/pepkaro/onepdf-csharp/blob/c8e95db5ad3d1e2108bbf9ca64fd030d6dca4248/tests/OnePdf.Tests/TagEditing/StructureElementActualTextPairTests.cs",
+    "git_blob_sha": "999596d7104e7edd3dbb6609d2f468aeb71a2426",
+    "bytes": 11566,
+    "sha256": "fffe9c606c2a3a4ff8ec14365e4ff49b44e271405011b9962ca070319e91ef8c",
+    "assertion": "OnePDF draft8 exact current-contract source checks structure-element ActualText UP/W, glyph-derived GetText and zero ActualText properties in BDC; no renderer pixels."
+  },
+  {
+    "label": "logical-extraction",
+    "url": "https://github.com/pepkaro/onepdf-csharp/blob/832301b0d38ca04b93d5e26e62faaade9abb8c42/tests/OnePdf.Tests/Extraction/StructureActualTextLogicalExtractionTests.cs",
+    "git_blob_sha": "281bb1fd2bdb1b59e473468ba21b6195c934aebd",
+    "bytes": 11493,
+    "sha256": "e48305bd874a5e5a5d501f7a1d58ea51a0e06065b9767a99c481e359767abe88",
+    "assertion": "OnePDF draft10 exact opt-in extraction source checks structure-element replacements and unchanged glyph-derived APIs, not BDC pixel painting."
+  },
+  {
+    "label": "default-resolver-not-selected",
+    "url": "https://github.com/pepkaro/onepdf-csharp/blob/d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8/src/OnePdf/ColorSpaces/ColorSpaceResolver.cs",
+    "git_blob_sha": "9b71e9e8d9f116403ccb21ac39b16787b52f9278",
+    "bytes": 13237,
+    "sha256": "bb6db8818fd60cc8ee5d0a811deffac49899910477888fee38999776af5f3334",
+    "assertion": "Default-color-space candidate not authored: no comparable active route was established. Literal-name absence is not a rendered behavior or product-defect finding."
+  },
+  {
+    "label": "tounicode-design-and-nonoverlap",
+    "url": "https://github.com/pepkaro/oneimage-csharp/blob/5878ecaed58ee801ae241eb10f5676e44915b56e/tools/pdf-original-tounicode-ligature-paint-count/author.py",
+    "git_blob_sha": "044777e7f58e2c931ef978be6f456d674f05aba4",
+    "bytes": 4916,
+    "sha256": "cee263b991617335a004286744b7e9a11b034d80cd7c4d4cc38657a14f9a5381",
+    "assertion": "Exact original MIT fi design retained; no new font-design credit. Draft152 varies only optional ToUnicode mapping; source proof explicitly excludes ActualText equivalence."
+  },
+  {
+    "label": "latest-dash157",
+    "url": "https://github.com/pepkaro/oneimage-csharp/blob/9d2eacce91d12ddc259072d68a7d9f821ef57574/tests/OneImage.Pdf.Tests/ExtGStateDashReplacementTests.cs",
+    "git_blob_sha": "e90cadd7d5a7a1c5baefe04756bd1531066fa7dc",
+    "bytes": 28920,
+    "sha256": "69ba32b5ba9b9dbf9bac44ba405f6371006c9feef91796e7d7e027774a0c48f1",
+    "assertion": "Newest verified page-only ExtGState.D assertion is unrelated to text and marked-content replacement; no repeat or regrade."
+  }
+]
