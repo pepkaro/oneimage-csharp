@@ -1,0 +1,75 @@
+{
+  "main": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+  "onepdf_source": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+  "canonical": "e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd",
+  "standard": {
+    "url": "https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf",
+    "sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+    "clauses": [
+      "9.6.5/Table112: six-number FontMatrix maps glyph space to text space; Widths are glyph-space displacements",
+      "9.2.4: width is horizontal displacement, distinct from outline dimensions",
+      "9.4.4: encoded width and character spacing determine text advance"
+    ]
+  },
+  "exact_assertions": [
+    {
+      "source": "after144text",
+      "method": "NonUniformFontMatrix",
+      "matrix": [
+        0.05,
+        0,
+        0,
+        0.1,
+        0,
+        0
+      ],
+      "distinction": "Nonuniform linear scaling only; translation is zero."
+    },
+    {
+      "source": "after154_join",
+      "method": "Type3GlyphsRunAsContentWithTheFontMatrixInTheCtm",
+      "matrix": [
+        0.001,
+        0,
+        0,
+        0.001,
+        0,
+        0
+      ],
+      "distinction": "Default linear matrix, glyph counts and metric positioning; zero translation."
+    },
+    {
+      "source": "after155_proof",
+      "pr": 138,
+      "head": "74b1990a3ee12caa7cc687e1ef0bc32c20f8da9e",
+      "matrix": [
+        0.001,
+        0.001,
+        -0.001,
+        0.001,
+        0,
+        0
+      ],
+      "distinction": "Rotation/shear with horizontal-only transformed advance; e/f both0, not origin-offset semantics."
+    },
+    {
+      "source": "after155_author",
+      "pr": 138,
+      "distinction": "Confirms exact FontMatrix values, metrics and explicit-position controls from retained source rather than title."
+    },
+    {
+      "source": "after153_text",
+      "distinction": "Canonical original text generator uses default zero-translation FontMatrix."
+    },
+    {
+      "source": "draft152-owned-glyph-author",
+      "pr": 152,
+      "head": "5878ecaed58ee801ae241eb10f5676e44915b56e",
+      "distinction": "Exact owned fi outline design reused; those fonts use default zero-translation FontMatrix and test ToUnicode only."
+    }
+  ],
+  "novel_scope": "Only nonzero FontMatrix origin translation versus per-glyph metric advance. The exact inspected matrix assertions all use e=f0. No inference that inaccessible history lacks a witness; no upstream mapping or new glyph-design/linear-scale/rotation/positioning credit.",
+  "math": "For a glyph point, the matrix translation is0.2,0.1textunits; size40 moves ink8,4. A width is the difference of transformed positions, so the common translation cancels: horizontal width650*.001*40=26; plusTc6 gives32. Both glyphs share the8,4offset with no accumulating displacement.",
+  "legality": "Non-Tagged PDF1.7, complete explicit Type3 dictionaries and shared indirect Widths[650], matching d1 metrics, accurate BBoxes, normal one-byte Encoding. No special operators in BT/ET, external fonts, font repair, alternate resource graphs or malformed data.",
+  "scope": "Rendering-only glyph placement and advance, not text extraction, internal caching or drawing-call instrumentation. All existing source/reference/calibration holds unchanged."
+}
