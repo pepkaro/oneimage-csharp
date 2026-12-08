@@ -1,0 +1,49 @@
+{
+  "license": "MIT",
+  "iso": "ISO-TOUNICODE-LIGATURE-PAINT-01",
+  "font": {
+    "original_design": "Five newly authored rectangles depict an ordinary fi ligature; no borrowed font assets.",
+    "bbox": [
+      0,
+      0,
+      500,
+      700
+    ],
+    "width": 650,
+    "font_matrix": [
+      0.001,
+      0,
+      0,
+      0.001,
+      0,
+      0
+    ],
+    "size": 40,
+    "char_spacing": 6,
+    "code": 65,
+    "glyph_name": "fi"
+  },
+  "ToUnicode": {
+    "subject": "<41> maps to UTF16BE00660069 (f,i)",
+    "control": "<41> maps to UTF16BEFB01 (fi presentation character)",
+    "third_control": "Same font dictionary without optional ToUnicode",
+    "codespace": [
+      "00",
+      "FF"
+    ]
+  },
+  "literal_origins": [
+    [
+      48,
+      32
+    ],
+    [
+      80,
+      32
+    ]
+  ],
+  "advance_formula": "650*0.001*40 +6 =32 per encoded glyph, regardless of Unicode character count",
+  "controls": "Three identical Type3 encodings/metrics/CharProcs differ only in optional ToUnicode mapping; fourth panel independently paints flat geometry.",
+  "legality": "Simple-font ToUnicode codespaces are one byte and map to UTF16BE sequences as required by9.10.3. The Type3 encoding chooses CharProc/fi from each single-byte code under9.6.5. All dictionaries have explicit valid resources, metrics and CharProcs; non-Tagged PDF1.7. No external font parser or font repair.",
+  "scope": "Only visual encoded-glyph count and metric advance independence from a multicharacter ToUnicode value is new. Existing CMap sequence parsing is already covered and receives no credit. No extraction-string assertion or reading-order/ActualText equivalence claim."
+}
