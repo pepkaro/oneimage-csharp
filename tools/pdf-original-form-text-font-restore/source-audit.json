@@ -1,0 +1,16 @@
+{
+  "id": "form-text-font-restore",
+  "claim": "After ordinary Form Do selects another font and size, following page BT without Tf uses caller font and size; no intervening caller q/Q.",
+  "normative_basis": "ISO 32000-1:2008 8.10.1 (PDF page 226): Form execution saves/restores graphics state automatically; 9.3.1 puts font and size in graphics state. 8.10.2 defines complete Form resources. BT initializes text matrices, not text-state parameters.",
+  "standard_source": {
+    "file": "PDF32000_2008.pdf",
+    "sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+    "url": "https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf"
+  },
+  "exact_prior_source_hashes": "audited-source-hashes.json",
+  "novelty": "Exact canonical resources generator uses no BT/Tf. Exact original Form /Pen fixture has no Font/BT. TextFormsAndLayersTests covers path/pen under an explicit caller q/Q and explicit text-state q/Q, not implicit Form font and size restoration. AcroForm tests are unrelated. New Type3 code 0 has explicitly authored empty procedure; no missing-glyph fallback oracle.",
+  "ownership": "Black-box rendering assertion only; no claim about proprietary parser internals or resource-cache identity.",
+  "prior_holds": "All earlier holds preserved; no vertical Tz/TJ, ASCIIHex, alpha-group or other held-case credit.",
+  "provenance": "Original MIT page content and oracle; exact retained MIT geometric TrueType font, 840 bytes. New Type3 bar/empty charprocs are original MIT geometry where used.",
+  "scope": "One original PDF, two DPI rows, three independent reference captures per DPI, literal interior samples. Not full-image or upstream suite equivalence."
+}

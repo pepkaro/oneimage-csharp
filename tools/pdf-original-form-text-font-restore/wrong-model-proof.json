@@ -1,0 +1,121 @@
+{
+  "frozen_before_capture": true,
+  "models": {
+    "literal-correct": [
+      [
+        32,
+        64,
+        8,
+        12
+      ],
+      [
+        32,
+        96,
+        64,
+        16
+      ],
+      [
+        32,
+        32,
+        8,
+        12
+      ]
+    ],
+    "font-leaks-only": [
+      [
+        32,
+        64,
+        8,
+        12
+      ],
+      [
+        32,
+        96,
+        64,
+        16
+      ],
+      [
+        32,
+        32,
+        32,
+        8
+      ]
+    ],
+    "size-leaks-only": [
+      [
+        32,
+        64,
+        8,
+        12
+      ],
+      [
+        32,
+        96,
+        64,
+        16
+      ],
+      [
+        32,
+        32,
+        16,
+        24
+      ]
+    ],
+    "font-and-size-leak": [
+      [
+        32,
+        64,
+        8,
+        12
+      ],
+      [
+        32,
+        96,
+        64,
+        16
+      ],
+      [
+        32,
+        32,
+        64,
+        16
+      ]
+    ],
+    "missing-restored-font": [
+      [
+        32,
+        64,
+        8,
+        12
+      ],
+      [
+        32,
+        96,
+        64,
+        16
+      ]
+    ]
+  },
+  "subject_probe_pixel_mismatches": [
+    {
+      "dpi": 72,
+      "models": {
+        "literal-correct": 0,
+        "font-leaks-only": 32,
+        "size-leaks-only": 32,
+        "font-and-size-leak": 64,
+        "missing-restored-font": 16
+      }
+    },
+    {
+      "dpi": 144,
+      "models": {
+        "literal-correct": 0,
+        "font-leaks-only": 128,
+        "size-leaks-only": 128,
+        "font-and-size-leak": 256,
+        "missing-restored-font": 64
+      }
+    }
+  ]
+}
