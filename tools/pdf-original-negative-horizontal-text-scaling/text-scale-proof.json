@@ -1,0 +1,62 @@
+{
+  "license": "MIT",
+  "iso": "ISO-NEGATIVE-HORIZONTAL-TEXT-SCALING-01",
+  "glyph": {
+    "original_geometry": [
+      [
+        0,
+        0,
+        125,
+        750
+      ],
+      [
+        0,
+        0,
+        500,
+        125
+      ]
+    ],
+    "bbox": [
+      0,
+      0,
+      500,
+      750
+    ],
+    "width": 500,
+    "font_matrix": [
+      0.001,
+      0,
+      0,
+      0.001,
+      0,
+      0
+    ],
+    "size": 32,
+    "character_spacing": 4
+  },
+  "scaling": {
+    "negative_Tz": -150,
+    "Th": -1.5,
+    "glyph_width_before_scaling": 16,
+    "advance": "(0.5*32+4)*(-1.5)=-30",
+    "origins": [
+      128,
+      98
+    ],
+    "stem_width": 6,
+    "foot_width": 24,
+    "height": 24
+  },
+  "positive_control": {
+    "Tz": 150,
+    "origins": [
+      32,
+      62
+    ],
+    "advance": 30
+  },
+  "matrix_control": "Positive Tz150 with text matrix[-1 0 0 1 448 48] gives the same reflected shape and negative displacement; its original coordinates are calculated independently.",
+  "flat_control": "Independent filled rectangle unions at device origins608 and578, each stem[origin-6,48,6,24] and foot[origin-24,48,24,4].",
+  "legality": "Table105 sets Th=scale/100, with scale a number. 9.4.4 gives signed Trm horizontal entry Tfs*Th and tx=(w0*Tfs+Tc+Tw)*Th. Type3 in this ordinary non-Tagged PDF needs no FontDescriptor; all required entries and explicit Resources are supplied. d1 is first in each CharProc and widths/BBox match original glyph.",
+  "scope": "Signed horizontal glyph geometry and first-to-second spaced displacement only; no additional positive scaling, generic reflection, font-resource, extraction, vertical-scale or historical-hold credit."
+}

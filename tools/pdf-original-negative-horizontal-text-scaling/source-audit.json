@@ -1,0 +1,16 @@
+{
+  "id": "ISO-NEGATIVE-HORIZONTAL-TEXT-SCALING-01",
+  "clauses": "9.3.4,9.4.4; Type3 construction9.6.5",
+  "normative_source": {
+    "url": "https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf",
+    "sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff"
+  },
+  "normative_basis": "Table105: scale shall be a number and Th=scale/100, without a positive-only constraint. 9.3.4 affects glyph shape and horizontal displacement/spacing. 9.4.4 Trm includes signed Tfs*Th and horizontal tx=(w0*Tfs+Tc+Tw)*Th. For Tfs32,width0.5,Tc4 and Th-1.5, delta=-30.",
+  "novelty": "Exact main TextPositionTests.HorizontalScaling and HorizontalScalingAppliesToCharacterSpacing use50Tz; OnePDF TextFormsAndLayersTests.ShowTextAdvancesByWidthsAndSpacing uses50Tz. Canonical original textscale generator at e50bf uses100/150Tz and signed Ts/TJ, not negativeTz. Existing generic text-matrix rotation/reflection and rotated FontMatrix tests exercise separate parameters; this asserts the Tz sign on both shape and following glyph displacement. Current review ledger through143 has no equivalent signed horizontal Tz assertion. No claim that unavailable history was proved absent.",
+  "exact_prior_sources": "audited-source-hashes.json",
+  "writer_requirements": "Non-Tagged PDF1.7, ordinary valid Type3 with original d1 glyph and correct width500/BBox, explicit FontMatrix/Encoding/CharProcs/Widths/Resources and page resources. No copied/external font or private/upstream asset. All text operators legal in BT/ET; text-state is set explicitly.",
+  "oracle": "All45 subject/control/guard regions independently validated before capture using flat rectangle geometry; actual asymmetric glyph mirrored. Positive-scale, reflected-Tm and independent flat controls separate the signed Tz behavior. Wrong absolute scale, unmirrored glyph, positive advance and unscaled-positive Tc models fail interiors.",
+  "prior_holds": "All earlier holds frozen and ungraded, including SeparationAll calibration, vertical Tz/TJ and ASCIIHex. No held fixture rerendered or revised.",
+  "ownership": "One shipping OneImage/OneImage.Pdf1.11.1 with bundled OnePDF1.18. Current OnePDF source used for audit only.",
+  "limits": "One narrow signed horizontal text assertion with two DPI rows. No additional generic reflection, positive scaling, font-resource or vertical-scaling credit; no full-image/current-OnePDF-semantic/upstream parity. Product only after all references agree; normal project/full CI remains pending."
+}
