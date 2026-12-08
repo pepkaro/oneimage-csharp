@@ -1,0 +1,392 @@
+{
+  "id": "ISO-VERTICAL-TJ-ADVANCE-02",
+  "license": "MIT",
+  "provenance": "New independently authored normal-scale vertical TJ PDF/oracle; exact original MIT840-byte font reused from draft122, not a new font.",
+  "clauses": [
+    "ISO32000-1:2008 9.4.3 Table109",
+    "9.4.4 vertical displacement equation"
+  ],
+  "contract": "Signed vertical TJ displacement at normal horizontal scaling only; no nondefault-Tz, W2/default-metric, horizontal TJ or historical-held pass credit.",
+  "dimensions_points": [
+    576,
+    176
+  ],
+  "page": 0,
+  "dpis": [
+    72,
+    144
+  ],
+  "regions": 52,
+  "visits_72_144": [
+    12064,
+    48256
+  ],
+  "tolerance": 0,
+  "settings": {
+    "box": "CropBox",
+    "background": "opaque white",
+    "annotations": "view; none present",
+    "intent": "display",
+    "Tz": 100
+  },
+  "wrong_models": [
+    {
+      "model": "ignore-TJ",
+      "scope": "signed vertical target only; controls unchanged",
+      "wrong_pixel_visits_72_144": [
+        72,
+        288
+      ]
+    },
+    {
+      "model": "reverse-TJ-sign",
+      "scope": "signed vertical target only; controls unchanged",
+      "wrong_pixel_visits_72_144": [
+        72,
+        288
+      ]
+    },
+    {
+      "model": "ignore-positive-TJ",
+      "scope": "signed vertical target only; controls unchanged",
+      "wrong_pixel_visits_72_144": [
+        56,
+        224
+      ]
+    },
+    {
+      "model": "ignore-negative-TJ",
+      "scope": "signed vertical target only; controls unchanged",
+      "wrong_pixel_visits_72_144": [
+        32,
+        128
+      ]
+    }
+  ],
+  "font": {
+    "license": "MIT",
+    "origin": "All glyph outlines, metrics and names authored here; no borrowed fonts",
+    "fonttools": "4.61.1",
+    "font_sha256": "3b84fed754260e6ff2febebca17848ca39adc2840675cef8525e3a7f7b0ee3eb",
+    "font_bytes": 840,
+    "tables": [
+      "GlyphOrder",
+      "OS/2",
+      "glyf",
+      "head",
+      "hhea",
+      "hmtx",
+      "loca",
+      "maxp",
+      "name",
+      "post"
+    ],
+    "glyph_order": [
+      ".notdef",
+      "upright",
+      "wide"
+    ],
+    "units_per_em": 1000,
+    "cid_embedding": "No cmap/vhea/vmtx; PDF supplies explicit CIDToGIDMap and vertical metrics"
+  },
+  "new_qualifying_reference_captures": 6,
+  "prior_boundary_trial_reference_captures": 6,
+  "old_TJ_Tz_hold": "Unchanged/ungraded; not rerendered or retroactively qualified",
+  "oracle_revision": {
+    "chosen_before_revision02_capture": true,
+    "original_trial_status": "unchanged authoring-boundary hold; no product grade",
+    "prior_archive_sha256": "5054286f974f9cfc5a4c004cee97b97765dfa6441e3e0df559cd88772924271d",
+    "prior_pdf_sha256": "1eb60c2e572945d763d3851f22f01c5bf381739a8bb7688cd3937ec335e03565",
+    "current_pdf_sha256": "1eb60c2e572945d763d3851f22f01c5bf381739a8bb7688cd3937ec335e03565",
+    "pdf_and_font_bytes_identical": true,
+    "prior_oracle_sha256": "005e9a317a509badfa7584efb07d0207764c7d8a52e8b5f7d7760575a1094587",
+    "current_oracle_sha256": "3835cfeb2482332d62db6fe9905e93c3e0dec1e6343bdd30087be5ccf82728de",
+    "prior_source_sha256": "06c6aafe19680e3f09a7f89fa95cf9d93a77b6905a69063f60af264b78747285",
+    "current_source_sha256": "61c973de9fbc1356dee3ec85d9779a304e5f46207c67ecd12154a681ec5c7b63",
+    "rectangles_changed": [
+      {
+        "id": "signed-vertical/negative-TJ-origin",
+        "before": [
+          62,
+          44,
+          4,
+          6
+        ],
+        "after": [
+          62,
+          46,
+          4,
+          4
+        ]
+      },
+      {
+        "id": "positioned-control/negative-TJ-origin",
+        "before": [
+          206,
+          44,
+          4,
+          6
+        ],
+        "after": [
+          206,
+          46,
+          4,
+          4
+        ]
+      },
+      {
+        "id": "flat-control/negative-TJ-origin",
+        "before": [
+          350,
+          44,
+          4,
+          6
+        ],
+        "after": [
+          350,
+          46,
+          4,
+          4
+        ]
+      },
+      {
+        "id": "zero-TJ-control/negative-TJ-origin",
+        "before": [
+          494,
+          44,
+          4,
+          6
+        ],
+        "after": [
+          494,
+          46,
+          4,
+          4
+        ]
+      }
+    ],
+    "expected_colors_and_zero_tolerance_unchanged": true,
+    "remaining_48_regions_unchanged": true,
+    "normalized_assertion_algorithm_identical": true,
+    "geometry_basis": "zero control glyph ends at y44; revised white sample starts y46, two points outside it. Signed/positioned/flat glyph spans42..54; revised black sample46..50 is four points inside either y edge.",
+    "wrong_models": [
+      {
+        "model": "ignore-TJ",
+        "scope": "signed vertical target only; controls unchanged",
+        "wrong_pixel_visits_72_144": [
+          72,
+          288
+        ]
+      },
+      {
+        "model": "reverse-TJ-sign",
+        "scope": "signed vertical target only; controls unchanged",
+        "wrong_pixel_visits_72_144": [
+          72,
+          288
+        ]
+      },
+      {
+        "model": "ignore-positive-TJ",
+        "scope": "signed vertical target only; controls unchanged",
+        "wrong_pixel_visits_72_144": [
+          56,
+          224
+        ]
+      },
+      {
+        "model": "ignore-negative-TJ",
+        "scope": "signed vertical target only; controls unchanged",
+        "wrong_pixel_visits_72_144": [
+          32,
+          128
+        ]
+      }
+    ]
+  },
+  "selected_reference": "PDFium153.0.7999.0 after three pinned references pass all declared interiors; no whole-image equality",
+  "product": {
+    "unique_rows": 2,
+    "total_executions": 2,
+    "passed": 2,
+    "failed": 0,
+    "analyzers": 5,
+    "compiler_diagnostics": 0,
+    "source_sha256": "61c973de9fbc1356dee3ec85d9779a304e5f46207c67ecd12154a681ec5c7b63",
+    "source_embedded_bytes_verified": true,
+    "loaded": [
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OneImage",
+        "path": "/tmp/oneimage-vertical-tj-interior-n2uf5bw0/product/OneImage.dll",
+        "sha256": "27da9db1ace8d5bdfd7467e4117d8b7e29755178f7e66c85e144a2218a1115a5",
+        "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+        "framework": ".NET 10.0.14"
+      },
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OneImage.Pdf",
+        "path": "/tmp/oneimage-vertical-tj-interior-n2uf5bw0/product/OneImage.Pdf.dll",
+        "sha256": "861cffeeee8bdf0e41840a54127db63fd644d563adbfda1a7efcb8ac06204d63",
+        "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+        "framework": ".NET 10.0.14"
+      },
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OnePdf",
+        "path": "/tmp/oneimage-vertical-tj-interior-n2uf5bw0/product/OnePdf.dll",
+        "sha256": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce",
+        "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+        "framework": ".NET 10.0.14"
+      },
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OnePdf.Fonts",
+        "path": "/tmp/oneimage-vertical-tj-interior-n2uf5bw0/product/OnePdf.Fonts.dll",
+        "sha256": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17",
+        "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+        "framework": ".NET 10.0.14"
+      }
+    ],
+    "rows": [
+      {
+        "dpi": 72,
+        "width": 576,
+        "height": 176,
+        "visits": 12064,
+        "wrong": 0,
+        "rgba_sha256": "68a47b723c83d224416c70892a9fceeded757e4a9f0fbea0be901cfd904c63b1",
+        "png_sha256": "2aadfdee79b24d82f466d0b09874a558a1236a098ec0f9bc99fb728851d44ac0"
+      },
+      {
+        "dpi": 144,
+        "width": 1152,
+        "height": 352,
+        "visits": 48256,
+        "wrong": 0,
+        "rgba_sha256": "71386d1db391b9a9e581bee927ba71bb259ac5f963b45e79ee2985fc2cfc8f01",
+        "png_sha256": "1db174ac2e636fb2fa6d9a848a431998683e229ed5401f0beb848166254a9324"
+      }
+    ],
+    "normal_project_build": "Not run; existing full-project CI hold unchanged. Focused compilation only.",
+    "coverage": "One normal-scale signed vertical TJ behavior, two DPI rows; no upstream equivalence or separate current OnePDF semantic credit."
+  },
+  "source_audit": {
+    "id": "ISO-VERTICAL-TJ-ADVANCE-02",
+    "contract": "At normal horizontal scaling (Tz100), signed numeric TJ values translate the vertical text matrix by -(TJ/1000)*fontSize. Compare explicit horizontal glyph positions, flat rectangles and a zero-adjustment control.",
+    "scope": "One independently qualified normal-scale signed vertical TJ rendering assertion. No horizontal-scaling independence, W2/default-metric or horizontal-TJ credit. The prior nondefault-Tz hold remains unchanged and ungraded.",
+    "standard": {
+      "url": "https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf",
+      "sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+      "clauses": [
+        "9.4.3 Table109",
+        "9.4.4 vertical displacement equation",
+        "9.7.4.3 (control metrics)"
+      ],
+      "pdf_pages": [
+        259,
+        260
+      ]
+    },
+    "sources": [
+      {
+        "repository": "pepkaro/oneimage-csharp",
+        "pin": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+        "path": "tests/OneImage.Pdf.Tests/SpecTruth/TextPositionTests.cs",
+        "blob": "7a8b3e5851d71005b137ad2571118b56c3d2abf3",
+        "assertions": "TjArrayAdjustment and TjArrayAdjustmentWithHorizontalScaling use horizontal Type3 text; no Identity-V text."
+      },
+      {
+        "repository": "pepkaro/onepdf-csharp",
+        "pin": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+        "path": "tests/OnePdf.Tests/Content/TextFormsAndLayersTests.cs",
+        "blob": "1d67cb21287d450d2b1d9314c83bdfa1edb510b8",
+        "assertions": "TjArrayAdjustsPositionAndSplitsRuns uses horizontal /F1. VerticalFontAdvancesDownward uses Tj only, without TJ/Tz."
+      },
+      {
+        "repository": "pepkaro/oneimage-csharp",
+        "pin": "41e617bda4baa13851808163b0d9e5b89d5e5a88",
+        "path": "tests/OneImage.Pdf.Tests/VerticalCidMetricsTests.cs",
+        "blob": "ebc72bb7ae66752630bbd93650079d84fe5e2085",
+        "assertions": "#122 asserts Tj DW2/W2 origin/advance geometry, not TJ numbers or horizontal scaling."
+      },
+      {
+        "repository": "pepkaro/oneimage-csharp",
+        "pin": "e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd",
+        "path": "tools/pdf-original-corpus-v2/cases.json",
+        "blob": "a9a09eee2bb2ce8d9184cc6e5e3f9003d6f85811",
+        "assertions": "textscale-tz-tj-rise is horizontal; canonical index has no vertical CID/TJ case."
+      }
+    ],
+    "font": {
+      "origin": "Exact original MIT font from #122; no new font, font repair or external assets.",
+      "sha256": "3b84fed754260e6ff2febebca17848ca39adc2840675cef8525e3a7f7b0ee3eb",
+      "bytes": 840
+    },
+    "model_plan": {
+      "fontSize": 40,
+      "DW2": [
+        800,
+        -1000
+      ],
+      "Tz": 100,
+      "TJ": [
+        250,
+        -500
+      ],
+      "vertical_origins_y": [
+        144,
+        94,
+        74
+      ],
+      "paint_origins": [
+        [
+          60,
+          112
+        ],
+        [
+          60,
+          62
+        ],
+        [
+          60,
+          42
+        ]
+      ],
+      "zero_TJ_paint_origins": [
+        [
+          60,
+          112
+        ],
+        [
+          60,
+          72
+        ],
+        [
+          60,
+          32
+        ]
+      ]
+    },
+    "prior_hold": {
+      "id": "ISO-VERTICAL-TJ-HSCALE-01",
+      "status": "unchanged; zero product runs or credit",
+      "archive_sha256": "dcbe37ae4d5cb449a2a321e146c030214246273eaeddd9f6607dbdba96fb3d13",
+      "tracker": "https://github.com/pepkaro/oneimage-csharp/issues/6#issuecomment-7503216684",
+      "distinction": "New PDF identity/oracle; fixed normal scale only. No old capture rerendered or relabeled."
+    },
+    "current_title_screen": {
+      "returned": 52,
+      "relevant": "#122 vertical CID metrics; no TJ draft found",
+      "limit": "Metadata corroboration only."
+    },
+    "oracle_revision": {
+      "prior_id": "ISO-VERTICAL-TJ-ADVANCE-01",
+      "prior_status": "unchanged authoring-boundary hold; no product grade",
+      "prior_archive_sha256": "5054286f974f9cfc5a4c004cee97b97765dfa6441e3e0df559cd88772924271d",
+      "reason": "Place the shared third-glyph probe at y46..50. It is two points above zero-control top44 and four points inside the adjusted glyph42..54. Exact zero RGB tolerance remains. Four common probe rectangles change together; every other region is unchanged. No font/PDF/expected color modification.",
+      "chosen_before_new_captures": true
+    }
+  },
+  "limits": "One normal-scale signed vertical TJ behavior; no nondefault-Tz independence, W2/default-metric or horizontal-TJ credit, no separate current OnePDF semantic grade, upstream parity, production change or full-CI claim."
+}

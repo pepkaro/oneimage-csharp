@@ -1,0 +1,112 @@
+{
+  "chosen_before_revision02_capture": true,
+  "original_trial_status": "unchanged authoring-boundary hold; no product grade",
+  "prior_archive_sha256": "5054286f974f9cfc5a4c004cee97b97765dfa6441e3e0df559cd88772924271d",
+  "prior_pdf_sha256": "1eb60c2e572945d763d3851f22f01c5bf381739a8bb7688cd3937ec335e03565",
+  "current_pdf_sha256": "1eb60c2e572945d763d3851f22f01c5bf381739a8bb7688cd3937ec335e03565",
+  "pdf_and_font_bytes_identical": true,
+  "prior_oracle_sha256": "005e9a317a509badfa7584efb07d0207764c7d8a52e8b5f7d7760575a1094587",
+  "current_oracle_sha256": "3835cfeb2482332d62db6fe9905e93c3e0dec1e6343bdd30087be5ccf82728de",
+  "prior_source_sha256": "06c6aafe19680e3f09a7f89fa95cf9d93a77b6905a69063f60af264b78747285",
+  "current_source_sha256": "61c973de9fbc1356dee3ec85d9779a304e5f46207c67ecd12154a681ec5c7b63",
+  "rectangles_changed": [
+    {
+      "id": "signed-vertical/negative-TJ-origin",
+      "before": [
+        62,
+        44,
+        4,
+        6
+      ],
+      "after": [
+        62,
+        46,
+        4,
+        4
+      ]
+    },
+    {
+      "id": "positioned-control/negative-TJ-origin",
+      "before": [
+        206,
+        44,
+        4,
+        6
+      ],
+      "after": [
+        206,
+        46,
+        4,
+        4
+      ]
+    },
+    {
+      "id": "flat-control/negative-TJ-origin",
+      "before": [
+        350,
+        44,
+        4,
+        6
+      ],
+      "after": [
+        350,
+        46,
+        4,
+        4
+      ]
+    },
+    {
+      "id": "zero-TJ-control/negative-TJ-origin",
+      "before": [
+        494,
+        44,
+        4,
+        6
+      ],
+      "after": [
+        494,
+        46,
+        4,
+        4
+      ]
+    }
+  ],
+  "expected_colors_and_zero_tolerance_unchanged": true,
+  "remaining_48_regions_unchanged": true,
+  "normalized_assertion_algorithm_identical": true,
+  "geometry_basis": "zero control glyph ends at y44; revised white sample starts y46, two points outside it. Signed/positioned/flat glyph spans42..54; revised black sample46..50 is four points inside either y edge.",
+  "wrong_models": [
+    {
+      "model": "ignore-TJ",
+      "scope": "signed vertical target only; controls unchanged",
+      "wrong_pixel_visits_72_144": [
+        72,
+        288
+      ]
+    },
+    {
+      "model": "reverse-TJ-sign",
+      "scope": "signed vertical target only; controls unchanged",
+      "wrong_pixel_visits_72_144": [
+        72,
+        288
+      ]
+    },
+    {
+      "model": "ignore-positive-TJ",
+      "scope": "signed vertical target only; controls unchanged",
+      "wrong_pixel_visits_72_144": [
+        56,
+        224
+      ]
+    },
+    {
+      "model": "ignore-negative-TJ",
+      "scope": "signed vertical target only; controls unchanged",
+      "wrong_pixel_visits_72_144": [
+        32,
+        128
+      ]
+    }
+  ]
+}
