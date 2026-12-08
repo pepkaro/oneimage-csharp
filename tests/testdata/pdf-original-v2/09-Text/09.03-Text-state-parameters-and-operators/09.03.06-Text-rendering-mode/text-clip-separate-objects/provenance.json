@@ -1,0 +1,54 @@
+{
+  "id": "ISO-TEXT-CLIP-SEPARATE-OBJECTS-01",
+  "license": "MIT",
+  "original_authorship": "Original PDF corpus contributors",
+  "clauses": [
+    "ISO32000-1:2008 9.3.6 final paragraph; printed247/PDF255"
+  ],
+  "standard_sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+  "contract": "Two separate clipping text objects intersect their nonempty glyph outlines at successive ET operators.",
+  "scope": "One text-clip commit integration assertion; no new basic clipping, same-object glyph union, font, text-positioning or extraction claim.",
+  "fixture": {
+    "bytes": 3045,
+    "sha256": "f7b41cbc10579abf48afd1a1c0423f974b1af3f1f18310a636bce337073e2ad1"
+  },
+  "oracle_sha256": "dfc19a9b9ea8be758fbb6daa383b5bc99ee54ad590be2603e25ec8bfbd4fd32b",
+  "test_sha256": "0a6ecf5195d081c08fa87c4ea54623dc1fdb37c970668f79e44a0e582d69c83b",
+  "font": {
+    "license": "MIT",
+    "bytes": 1504,
+    "sha256": "f24cf6e412c758e3b3a3aba281c91b127d8fbcaf14b66601e7b4b1f9c8c32148",
+    "origin": "Exact independently authored rectangular marker font from draft159; generator and table/checksum proof included; no external assets"
+  },
+  "selected_reference": "pdfium",
+  "expected_images": [
+    {
+      "dpi": 72,
+      "sha256": "5ea61aaeac87f463299803ee60c6310d7009eb7c0d3733de42dc4762dcc4e2e5"
+    },
+    {
+      "dpi": 144,
+      "sha256": "d83711b91a114b2de8572eb1910debad80870c0bce70d45e2603e99938575988"
+    }
+  ],
+  "reference_settings": {
+    "background": "white",
+    "annotations": "off",
+    "box": "CropBox",
+    "dpi": [
+      72,
+      144
+    ]
+  },
+  "results": {
+    "reference_captures": 6,
+    "unique_product_rows": 2,
+    "actual_product_executions": 2,
+    "compile_invocations": 1,
+    "analyzers": 5,
+    "compiler_diagnostics": 0,
+    "full_CI": "pending"
+  },
+  "canonical": "tests/testdata/pdf-original-v2/09-Text/09.03-Text-state-parameters-and-operators/09.03.06-Text-rendering-mode/text-clip-separate-objects",
+  "executable_test": "tests/OneImage.Pdf.Tests/SeparateTextObjectClipTests.cs"
+}
