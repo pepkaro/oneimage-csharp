@@ -1,0 +1,57 @@
+{
+  "id": "ISO-FORM-SHADING-NAME-SCOPE-01",
+  "status": "Unrendered/uncompiled provisional preflight",
+  "primary_directory": "07-Syntax/07.08-Content-streams-and-resources/07.08.03-Resource-dictionaries",
+  "secondary_clauses": [
+    "8.7.4.2 Table77",
+    "8.10.2 Table95"
+  ],
+  "settings": {
+    "page": 0,
+    "dpis": [
+      72,
+      144
+    ],
+    "background": "opaque white",
+    "box": "CropBox",
+    "annotations": "off",
+    "intent": "display",
+    "rotation": 0,
+    "user_unit": 1
+  },
+  "dimensions": [
+    {
+      "dpi": 72,
+      "width": 448,
+      "height": 160
+    },
+    {
+      "dpi": 144,
+      "width": 896,
+      "height": 320
+    }
+  ],
+  "expected_reference_pins": {
+    "pdfium": "153.0.7999.0",
+    "pypdfium2": "5.13.0",
+    "mupdf": "1.26.11",
+    "pymupdf": "1.26.6",
+    "pdfjs": "6.5.438",
+    "build": "0a4153349",
+    "canvas": "1.1.1",
+    "node": "24.22.3"
+  },
+  "gates": [
+    "Verify exact capsule/member hashes and newest claims; this source-only reservation has no passing credit",
+    "Recheck primary clauses against recorded official PDF hash, including Form Resources and sh lookup; do not retry known failed web route",
+    "Run author.py in a new isolated scratch directory and require exact original.pdf/oracle.json/C# identities; then run model-check.py",
+    "Reuse generic ordinary page reference adapters and focused harness from verified draft171; verify loaded native/JS/product/analyzer hashes separately",
+    "Freeze all authored inputs/scorers before six fresh reference captures; all88literal regions and dimensions must pass all three engines before product grading",
+    "Use the independently authored flat panels as both positive controls and captured wrong-binding negatives; require recorded analytic mismatch counts at both DPIs",
+    "Only on reference agreement select two expected PNGs, compile with5vetted analyzers, discover and execute exactly2unique focused DPI rows; separate actual events from duplicated xUnit log messages",
+    "Record inspected OnePDF1.22 source separately from loaded OnePDF/Fonts1.18 product pins; no current-fork runtime claim without actual evidence",
+    "Preserve independently read-back complete evidence before sanitized independent draft publication; no merge or private recovery links"
+  ],
+  "known_reference_support": "PR113 proves endpoint DeviceGray bounded direct shading on the exact three reference routes; PR94 resource cases prove ordinary complete Form-local dictionary invocation. Their combination here remains unmeasured.",
+  "ordinary_adapters": "https://github.com/pepkaro/oneimage-csharp/tree/ce4c46788535b52ee9afff47ca740188747294b8/tools/pdf-original-sheared-butt-cap"
+}

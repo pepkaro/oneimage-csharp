@@ -1,0 +1,86 @@
+{
+  "status": "Analytic V8 evaluation only; no PDF engine, Python replay, C# compilation or tests.",
+  "shading_boxes": {
+    "A": [
+      8,
+      8,
+      40,
+      56
+    ],
+    "B": [
+      56,
+      8,
+      88,
+      56
+    ],
+    "P": [
+      8,
+      24,
+      88,
+      40
+    ]
+  },
+  "subject_order": [
+    "A",
+    "B",
+    "A",
+    "P"
+  ],
+  "flat_order": [
+    "A",
+    "B",
+    "A",
+    "P"
+  ],
+  "minimum_distance_points_to_finite_box": 4.25,
+  "model_bindings": {
+    "page-dictionary-everywhere": [
+      "P",
+      "P",
+      "P",
+      "P"
+    ],
+    "first-name-binding-everywhere": [
+      "A",
+      "A",
+      "A",
+      "A"
+    ],
+    "reuse-B-on-third-A": [
+      "A",
+      "B",
+      "B",
+      "P"
+    ],
+    "last-form-binding-leaks-page": [
+      "A",
+      "B",
+      "A",
+      "A"
+    ]
+  },
+  "checks": [
+    {
+      "dpi": 72,
+      "visits": 14848,
+      "oracle_model_mismatches": 0,
+      "wrong_models": {
+        "page-dictionary-everywhere": 1344,
+        "first-name-binding-everywhere": 1216,
+        "reuse-B-on-third-A": 768,
+        "last-form-binding-leaks-page": 448
+      }
+    },
+    {
+      "dpi": 144,
+      "visits": 59392,
+      "oracle_model_mismatches": 0,
+      "wrong_models": {
+        "page-dictionary-everywhere": 5376,
+        "first-name-binding-everywhere": 4864,
+        "reuse-B-on-third-A": 3072,
+        "last-form-binding-leaks-page": 1792
+      }
+    }
+  ]
+}

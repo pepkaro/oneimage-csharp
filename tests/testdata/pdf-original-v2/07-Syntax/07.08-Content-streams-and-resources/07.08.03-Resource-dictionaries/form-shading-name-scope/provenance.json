@@ -1,0 +1,26 @@
+{
+  "id": "ISO-FORM-SHADING-NAME-SCOPE-01",
+  "license": "MIT",
+  "original_fixture_sha256": "9015428ed06d323b9411fa1475215adcf4f3cd84fd586e0bb12643427dd5a870",
+  "oracle_sha256": "1d66672354ee2b6d641695234a77cb24109380d6364a63c328c79c428b937b6d",
+  "source_sha256": "59f7ea81d9580affec57450550561de432a8c81749cc1efa95fbffff699891f5",
+  "governing_standard": "ISO 32000-1:2008 7.8.3/Table33,8.7.4.2/Table77,8.10.2/Table95 Resources",
+  "reference_settings": {
+    "page": 0,
+    "dpis": [
+      72,
+      144
+    ],
+    "background": "opaque white",
+    "page_box": "CropBox",
+    "annotations": "off",
+    "intent": "display"
+  },
+  "expected_selection": "PDFium selected after all three pinned engines passed every literal region and dimension.",
+  "agreement_scope": "88 exact rectangular interiors only; unscored edges and full-image parity are not claimed.",
+  "product_scope": "OneImage1.11.1/main with loaded OnePDF/Fonts1.18; inspected OnePDF1.22 source is separate.",
+  "fresh_reference_captures": 6,
+  "fresh_product_rows": 2,
+  "full_ci": "pending",
+  "scope": "Only active Shading dictionary selection across A-B-A Form calls and restored page lookup; prior resource categories and shading geometry remain controls."
+}
