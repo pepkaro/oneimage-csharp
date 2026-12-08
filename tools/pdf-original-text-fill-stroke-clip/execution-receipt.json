@@ -1,0 +1,83 @@
+{
+  "id": "ISO-TEXT-FILL-STROKE-CLIP-01",
+  "unique_rows": 2,
+  "total_executions": 2,
+  "passed": 2,
+  "failed": 0,
+  "analyzers": 5,
+  "compiler_diagnostics": 0,
+  "source_sha256": "a4718f6f7751833e6c8eeb975ab3d554b59538e626a2044b3001875793749bc6",
+  "source_embedded_bytes_verified": true,
+  "loaded": [
+    {
+      "name": "OneImage",
+      "sha256": "27da9db1ace8d5bdfd7467e4117d8b7e29755178f7e66c85e144a2218a1115a5",
+      "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "name": "OneImage.Pdf",
+      "sha256": "861cffeeee8bdf0e41840a54127db63fd644d563adbfda1a7efcb8ac06204d63",
+      "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "name": "OnePdf",
+      "sha256": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce",
+      "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "name": "OnePdf.Fonts",
+      "sha256": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17",
+      "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "framework": ".NET 10.0.14"
+    }
+  ],
+  "rows": [
+    {
+      "dpi": 72,
+      "width": 640,
+      "height": 112,
+      "visits": 9840,
+      "wrong": 0,
+      "rgba_sha256": "10307a884e18a2034087e45fbaf5d9a063ba29a1896479de16694dd1a087e870",
+      "png_sha256": "7b55a3c01790ab17e4adef0f767e0b7b83c2c73ad835d46cb0205f79c6d26a63"
+    },
+    {
+      "dpi": 144,
+      "width": 1280,
+      "height": 224,
+      "visits": 39360,
+      "wrong": 0,
+      "rgba_sha256": "1c1ca27d99fe2733ac81f9fd2b6b0b9d51a123dc93994c861b6ffb9313a000d2",
+      "png_sha256": "8602070d257d1401ccc4245afc6946a124bd3aa42da3552acce6ea73525612ed"
+    }
+  ],
+  "test_case_ids": [
+    "4974fd92d597bbd57c10d69276a72a29eb35befb011a526aa5acb14a4f016acc",
+    "9861f7a1ebe826e82fbc11dc7801fb53c28cadb671b20c8cff6013ff43b022fa"
+  ],
+  "normal_project_build": "Not run; focused compilation only; existing full CI hold unchanged.",
+  "scope": "Only Tr6 retained fill/stroke roles with partial post-ET glyph-interior repaint is new; no generic Tr5/Tr7, new font or upstream parity credit.",
+  "accounting": {
+    "new_original_pdfs": 1,
+    "new_font_designs": 0,
+    "successful_reference_captures": 6,
+    "failed_reference_invocations": 0,
+    "repeated_successful_captures": 0,
+    "unique_discovered": 2,
+    "unique_started": 2,
+    "unique_passed": 2,
+    "actual_executions": 2,
+    "focused_compilations": 1,
+    "analyzers": 5,
+    "compiler_diagnostics": 0,
+    "clean_replay_primary_outputs": 3,
+    "clean_replay_font_outputs": 2,
+    "clean_replay_executions": 0,
+    "normal_project_build": "Not run",
+    "full_ci": "Pending"
+  },
+  "reference_agreement": "93 literal opaque interiors and dimensions per view; no full-image equality"
+}
