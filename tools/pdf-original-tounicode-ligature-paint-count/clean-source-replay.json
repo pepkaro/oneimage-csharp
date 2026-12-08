@@ -1,0 +1,42 @@
+{
+  "clean_directory": "/tmp/oneimage-fi-paint-replay-o8i9u7kz",
+  "output_files": [
+    {
+      "file": "original.pdf",
+      "sha256": "2d7f7eb01ae9fdbab102d1694bff86b990aeae37c455c03ba9fb8ab4cd3d8f2b",
+      "bytes": 3073
+    },
+    {
+      "file": "oracle.json",
+      "sha256": "9d4504b62af604278d717ff60e4f4442c83c6df4881f51d33264728747a2d16c",
+      "bytes": 15945
+    },
+    {
+      "file": "manifest.json",
+      "sha256": "bbbaa93e2e8d5d79f514a201d88c2d185f7368407285f3e8285be2f621aeab2f",
+      "bytes": 319
+    },
+    {
+      "file": "ToUnicodeLigaturePaintCountTests.cs",
+      "sha256": "0f66504026c8d10f19dc702fca2312a33c59525d92d30000752e49851a0e951d",
+      "bytes": 29469
+    },
+    {
+      "file": "wrong-model-proof.json",
+      "sha256": "ff43dc09fd974cc67f87ac1b7215d2c69226d20d5269ffda8e0f6077fa6ce062",
+      "bytes": 7490
+    },
+    {
+      "file": "all-probe-model-proof.json",
+      "sha256": "c27e7f2b327c26bab2730ce4dbd16decac485c1b8e76013b6b744732dc6071db",
+      "bytes": 6051
+    },
+    {
+      "file": "ligature-proof.json",
+      "sha256": "5e8d1d4c8aa8960a750774ef172cc3fa66ce31f9f23bceeb9194536929e0035d",
+      "bytes": 1658
+    }
+  ],
+  "exact": true,
+  "stdout": "{\"id\": \"tounicode-ligature-paint-count\", \"pdf_bytes\": 3073, \"pdf_sha256\": \"2d7f7eb01ae9fdbab102d1694bff86b990aeae37c455c03ba9fb8ab4cd3d8f2b\", \"oracle_sha256\": \"9d4504b62af604278d717ff60e4f4442c83c6df4881f51d33264728747a2d16c\", \"source_sha256\": \"0f66504026c8d10f19dc702fca2312a33c59525d92d30000752e49851a0e951d\", \"regions\": 85, \"visits72\": 13904, \"wrong_models\": [{\"dpi\": 72, \"models\": {\"literal-correct\": 0, \"expand-two-Unicode-characters-to-two-painted-glyphs\": 40, \"multiply-advance-by-Unicode-sequence-length\": 80, \"replace-encoded-glyph-selection-with-unmapped-Unicode\": 120}}, {\"dpi\": 144, \"models\": {\"literal-correct\": 0, \"expand-two-Unicode-characters-to-two-painted-glyphs\": 160, \"multiply-advance-by-Unicode-sequence-length\": 320, \"replace-encoded-glyph-selection-with-unmapped-Unicode\": 480}}]}\n"
+}

@@ -1,0 +1,55 @@
+{
+  "main": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+  "canonical": "e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd",
+  "onepdf_source": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+  "standard": {
+    "url": "https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf",
+    "sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+    "clauses": [
+      "9.10.1 distinguishes Unicode information content from glyph appearance",
+      "9.10.3 permits UTF16BE character sequences and requires simple-font one-byte codespace",
+      "9.6.5 selects Type3 glyph procedures by encoding and glyph name",
+      "9.4.4 computes displacement from encoded glyph metrics and text state"
+    ]
+  },
+  "exact_assertions": [
+    {
+      "source": "after154_cmap",
+      "method": "ToUnicodeCharsRangesArraysAndSurrogates",
+      "assertion": "code0007 maps to fi; code0021 maps to bc",
+      "distinction": "Exact sequence parsing already covered; no painting or metric-advance assertion."
+    },
+    {
+      "source": "after154_join",
+      "method": "Type3GlyphsRunAsContentWithTheFontMatrixInTheCtm",
+      "assertion": "Two encoded Type3 glyphs produce two begin/end glyph events and expected matrices",
+      "distinction": "Its Type3 dictionary has no ToUnicode entry; no sequence mapping in rendering."
+    },
+    {
+      "source": "after154_join",
+      "method": "Type3TextExtractsThroughTheGlyphNames",
+      "distinction": "Extraction through glyph names, not a multi-character ToUnicode rendering/advance assertion."
+    },
+    {
+      "source": "after154_fontdata",
+      "distinction": "AGL/encodings/core-font metrics, no ToUnicode sequence painting assertion."
+    },
+    {
+      "source": "after154_glyphprep",
+      "distinction": "Extraction glyph preparation does not join a ToUnicode font mapping to rendered Type3 painting."
+    },
+    {
+      "source": "after144text",
+      "methods": [
+        "TjAdvancesByTheGlyphWidth",
+        "D1GlyphUsesTheCurrentFillColor",
+        "RenderModeOnType3"
+      ],
+      "distinction": "Owned Type3 positioning/render modes without ToUnicode; no multicharacter sequence expansion boundary."
+    }
+  ],
+  "ledger": "The exact102-case canonical index has no ToUnicode/ligature expected-behavior entry; public review titles through151 contain none. This does not establish absence in inaccessible history or opaque datasets, which were not opened.",
+  "novel_scope": "One rendering-only witness that encoded Type3 glyph count and metric advance do not expand with the number of Unicode characters in a valid ToUnicode value. Existing CMap parsing, simple-font encoding, basic advance and ordinary Type3 glyph paint receive no new credit.",
+  "legality": "Non-Tagged PDF1.7 with complete Type3 resources/metrics, a genuinely authored fi ligature glyph and consistent code65 one-byte CMaps. fi sequence and U+FB01 mapping are both ordinary Unicode representations. No unrelated remapping, repair, external font, malformed code or asset.",
+  "scope": "No assertion about text extraction strings, reading order, ActualText, accessibility conformance or upstream suite equivalence. Earlier holds unchanged."
+}

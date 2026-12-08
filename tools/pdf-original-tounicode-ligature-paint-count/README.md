@@ -1,0 +1,15 @@
+# Unicode ligature sequences do not expand encoded glyph painting
+
+Original MIT rendering witness for ISO 32000-1:2008 §9.10.3, supported by §9.10.1, §9.6.5 and §9.4.4. Unicode describes character content; the simple-font encoding still selects the Type3 glyph procedure and its metrics for painting. A normal authored fi ligature is selected by code65. The subject maps that code to the UTF16BE sequence00660069; controls map it to U+FB01 or omit optional ToUnicode.
+
+All three fonts otherwise have identical explicit encodings, resources, metrics and shared original CharProcs. Size40, width650 and Tc6 give a32-unit advance per encoded glyph. Two encoded bytes paint at48,32 and80,32. The fourth panel paints independent flat glyph geometry. All85 fixed opaque black/white regions avoid edges and include guards for an incorrectly expanded third/fourth glyph. Frozen expansion, doubled-advance and wrong-selection models fail the probes.
+
+The five-rectangle glyph, CMaps, dictionaries and flat control are newly authored MIT, with no borrowed font data. A one-byte codespace matches the simple font; sequence and U+FB01 are ordinary Unicode representations of the same fi ligature. No font repair, unusual sanitization, malformed codes or upstream/private assets.
+
+Exact CMapTests already parses one code to fi and gets no new credit. FontJoinTests checks two ordinary Type3 glyph calls and advances with no ToUnicode mapping; stock Type3 positioning tests also lack that mapping. The inspected source identities and narrow difference are retained. No unseen-history absence or upstream equivalence claim.
+
+Six fresh reference captures pass all declared regions at72/144 DPI: PDFium153.0.7999.0/pypdfium2 5.13.0; PDF.js6.5.438 build0a4153349/Canvas1.1.1; MuPDF1.26.11/PyMuPDF1.26.6. Dimensions896×128/1792×256, white background, visible CropBox, display intent, annotation view (none present). Two selected expected images are actual PDFium captures; whole images are not asserted equal across engines.
+
+Two unique focused rendering DPI rows pass in two executions on the exact recorded OneImage/OneImage.Pdf1.11.1 and bundled OnePDF1.18 hashes. SDK10.0.403/.NET10.0.14 focused compilation runs five analyzers with zero compiler/analyzer diagnostics. Normal project/full CI remains pending. No extraction-string, reading-order, ActualText, narration or current OnePDF semantic result is inferred.
+
+Run `author.py` for exact original/oracle/test/model replay, then `references.py` with pinned PDFJS_ROOT and `verify-captures.py`. Focused harness/compile response/logs record product validation; absolute paths must be relocated on a new runner. Dependency binaries are not public. `tests/testdata/pdf-original-v2/09-Text/09.10-Extraction-of-text-content/09.10.03-ToUnicode-CMaps/tounicode-ligature-paint-count` contains the original and selected images; `tests/OneImage.Pdf.Tests/ToUnicodeLigaturePaintCountTests.cs` is the executable assertion. Earlier holds remain unchanged. No production changes, merge or upstream-suite parity claim.
