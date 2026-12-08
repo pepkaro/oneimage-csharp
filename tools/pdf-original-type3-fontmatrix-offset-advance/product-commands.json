@@ -1,0 +1,40 @@
+[
+  {
+    "log": "focused-compile.log",
+    "command": [
+      "/tmp/oneimage-runtime-restored-155-q8aslpl6/dotnet/dotnet",
+      "/tmp/oneimage-runtime-restored-155-q8aslpl6/dotnet/sdk/10.0.403/Roslyn/bincore/csc.dll",
+      "@/tmp/oneimage-type3-fontmatrix-offset-npjp96b7/focused-compile.rsp"
+    ],
+    "exit_code": 0
+  },
+  {
+    "log": "discovery.log",
+    "command": [
+      "/tmp/oneimage-runtime-restored-155-q8aslpl6/dotnet/dotnet",
+      "/tmp/oneimage-type3-fontmatrix-offset-npjp96b7/product/OneImage.Pdf.Tests.dll",
+      "-preEnumerateTheories",
+      "-list",
+      "full/json"
+    ],
+    "exit_code": 0
+  },
+  {
+    "log": "focused-execution.log",
+    "command": [
+      "/tmp/oneimage-runtime-restored-155-q8aslpl6/dotnet/dotnet",
+      "/tmp/oneimage-type3-fontmatrix-offset-npjp96b7/product/OneImage.Pdf.Tests.dll",
+      "-preEnumerateTheories",
+      "-automated"
+    ],
+    "exit_code": 0
+  },
+  {
+    "log": "product-grade.log",
+    "command": [
+      "python",
+      "/tmp/oneimage-type3-fontmatrix-offset-npjp96b7/grade-product.py"
+    ],
+    "exit_code": 0
+  }
+]

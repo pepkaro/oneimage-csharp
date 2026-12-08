@@ -1,0 +1,107 @@
+{
+  "id": "ISO-TYPE3-FONTMATRIX-OFFSET-01",
+  "title": "Type3 FontMatrix translation shifts ink without changing advance",
+  "license": "MIT",
+  "authorship": "All font dictionaries, matrix/metric arrangement and independent flat controls newly authored MIT. The exact owned fi glyph design is reused from draft152 without new glyph-design credit; no external/system/copied font, image or upstream/private PDF asset.",
+  "clauses": [
+    "ISO 32000-1:2008 9.6.5",
+    "9.2.4",
+    "9.4.4"
+  ],
+  "input": {
+    "file": "original.pdf",
+    "bytes": 1958,
+    "sha256": "e5f4d8369adf507e9d256d362c5ae842f220dc05613f5ee4cb2a860ce35666ab"
+  },
+  "oracle": {
+    "file": "oracle.json",
+    "sha256": "5a2f6e9b4841e81672aba68b94a819cfb33062529d54d30cd5a0d2d64819c38a",
+    "regions": 89,
+    "visits72": 13904
+  },
+  "test": {
+    "path": "tests/OneImage.Pdf.Tests/Type3FontMatrixOffsetAdvanceTests.cs",
+    "sha256": "eaf84de5dd44c2b7d699047123f3ba46712456bb4cbe6506bb08be0456936393"
+  },
+  "reference_pins": {
+    "pdfium": "153.0.7999.0",
+    "pypdfium2": "5.13.0",
+    "pymupdf": [
+      "1.26.6",
+      "1.26.11"
+    ],
+    "pdfjs": "6.5.438",
+    "build": "0a4153349",
+    "canvas": "1.1.1",
+    "node": "24.22.3"
+  },
+  "settings": {
+    "background": "white",
+    "annotations": "view",
+    "intent": "display",
+    "page_box": "CropBox falling back to MediaBox",
+    "physical_scale": "dpi/72 with declared page transform"
+  },
+  "reference_result": {
+    "captures": 6,
+    "all_declared_interiors_pass": true,
+    "full_image_equivalence_claim": false
+  },
+  "product_result": {
+    "unique_rows": 2,
+    "actual_executions": 2,
+    "passed": 2,
+    "analyzers": 5,
+    "compiler_diagnostics": 0,
+    "shipping_pins": [
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OneImage",
+        "path": "/tmp/oneimage-type3-fontmatrix-offset-npjp96b7/product/OneImage.dll",
+        "sha256": "27da9db1ace8d5bdfd7467e4117d8b7e29755178f7e66c85e144a2218a1115a5",
+        "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+        "framework": ".NET 10.0.14"
+      },
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OneImage.Pdf",
+        "path": "/tmp/oneimage-type3-fontmatrix-offset-npjp96b7/product/OneImage.Pdf.dll",
+        "sha256": "861cffeeee8bdf0e41840a54127db63fd644d563adbfda1a7efcb8ac06204d63",
+        "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+        "framework": ".NET 10.0.14"
+      },
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OnePdf",
+        "path": "/tmp/oneimage-type3-fontmatrix-offset-npjp96b7/product/OnePdf.dll",
+        "sha256": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce",
+        "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+        "framework": ".NET 10.0.14"
+      },
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OnePdf.Fonts",
+        "path": "/tmp/oneimage-type3-fontmatrix-offset-npjp96b7/product/OnePdf.Fonts.dll",
+        "sha256": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17",
+        "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+        "framework": ".NET 10.0.14"
+      }
+    ]
+  },
+  "normal_project_and_full_ci": "Pending; not run in this focused pass. No separate current OnePDF semantic qualification.",
+  "existing_holds": "Unchanged, including missing stencil-pattern source evidence.",
+  "selected_expected_images": [
+    {
+      "file": "expected-72.png",
+      "source_engine": "pdfium",
+      "source_file": "references/type3-fontmatrix-offset-advance-72-pdfium.png",
+      "sha256": "2f026846b3aecdab23ba2a50af8f5cfa007af61b8c32f7efb17df67ebfa3d7f4"
+    },
+    {
+      "file": "expected-144.png",
+      "source_engine": "pdfium",
+      "source_file": "references/type3-fontmatrix-offset-advance-144-pdfium.png",
+      "sha256": "739916d55a161cf829c09af452f70a8a75a56fdaf13091ea342b9182f942b130"
+    }
+  ]
+}

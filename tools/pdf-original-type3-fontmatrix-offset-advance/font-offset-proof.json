@@ -1,0 +1,56 @@
+{
+  "license": "MIT",
+  "iso": "ISO-TYPE3-FONTMATRIX-OFFSET-01",
+  "owned_glyph": "Original MIT five-rectangle fi design reused byte-for-byte from draft152 author; no external fonts and no new glyph-design credit.",
+  "font_matrix": [
+    0.001,
+    0,
+    0,
+    0.001,
+    0.2,
+    0.1
+  ],
+  "linear_control_matrix": [
+    0.001,
+    0,
+    0,
+    0.001,
+    0,
+    0
+  ],
+  "size": 40,
+  "width": 650,
+  "char_spacing": 6,
+  "artwork_offset": [
+    8,
+    4
+  ],
+  "text_origins": [
+    [
+      48,
+      32
+    ],
+    [
+      80,
+      32
+    ]
+  ],
+  "visible_glyph_origins": [
+    [
+      56,
+      36
+    ],
+    [
+      88,
+      36
+    ]
+  ],
+  "metric_displacement": [
+    32,
+    0
+  ],
+  "math": "F maps glyph point(x,y) to(.001x+.2,.001y+.1); fontsize40 gives(.04x+8,.04y+4). Width is a displacement:650*.001*40 +6 =32, independent of the matrix translation.",
+  "controls": "Linear FontMatrix with Tm shifted by8,4; untranslated linear-matrix negative; independent flat glyph rectangles at56,36 and88,36.",
+  "legality": "All six FontMatrix values are ordinary valid affine parameters. Accurate glyph/font BBoxes; consistent d1/Widths650 and shared indirect Widths array. Complete simple Type3 Encoding/Resources in non-Tagged PDF1.7. Only legal text operators inside BT/ET. No ToUnicode, font parser repair, external font or malformed construction.",
+  "novel_scope": "Only the separation of FontMatrix origin translation from per-glyph displacement is new. Rotation/linear scale, owned glyph shape, ordinary Tc and Tm translation are related controls and receive no new credit. No extraction or internal caching/call-count claim."
+}
