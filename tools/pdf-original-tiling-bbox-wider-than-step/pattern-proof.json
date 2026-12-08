@@ -1,0 +1,72 @@
+{
+  "license": "MIT",
+  "iso": "ISO-TILING-BBOX-WIDER-THAN-STEP-01",
+  "subject": {
+    "bbox": [
+      0,
+      0,
+      16,
+      8
+    ],
+    "step": [
+      8,
+      16
+    ],
+    "motif": [
+      10,
+      0,
+      4,
+      8
+    ],
+    "matrix": [
+      1,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "tiling_type": 2,
+    "resources": "explicit empty dictionary"
+  },
+  "compact_control": {
+    "bbox": [
+      0,
+      0,
+      8,
+      8
+    ],
+    "step": [
+      8,
+      16
+    ],
+    "motif": [
+      2,
+      0,
+      4,
+      8
+    ]
+  },
+  "wide_step_control": {
+    "bbox": [
+      0,
+      0,
+      16,
+      8
+    ],
+    "step": [
+      16,
+      16
+    ],
+    "motif": [
+      10,
+      0,
+      4,
+      8
+    ]
+  },
+  "equivalence": "10+8k=2+8(k+1), so the subject lattice equals the compact2..6 motif lattice. BBox clips a cell but does not replace XStep as its lattice interval.",
+  "nonoverlap_proof": "Painted x intervals[10+8k,14+8k] have width4 and a4-point horizontal gap. Painted y intervals[16j,16j+8] have an8-point vertical gap. Only bounding boxes overlap; no painted figures on adjacent tiles overlap, satisfying8.7.3.1 guidance. Paint order is irrelevant.",
+  "controls": "Compact-cell period8, wide-cell period16 and independently filled flat rectangles; all black/white interiors and white paint-boundary guards are fixed before capture.",
+  "scope": "Only BBox wider than XStep with disjoint artwork beyond the first step. Existing equal-step, larger-step gaps, negative steps, matrix reflection and parser metadata assertions get no duplicate credit."
+}

@@ -1,0 +1,20 @@
+{
+  "id": "ISO-TILING-BBOX-WIDER-THAN-STEP-01",
+  "clauses": "8.7.3.1",
+  "normative_source": {
+    "url": "https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf",
+    "sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff"
+  },
+  "exact_prior_sources": "audited-source-hashes.json",
+  "provenance": "Newly authored MIT page, path or pattern geometry. No fonts, external assets, copied/upstream/private PDF, malformed or security/stress input.",
+  "active_claims": "Exact relevant stock assertions, published source through141 and canonical102-case metadata at e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd (blob a9a09eee2bb2ce8d9184cc6e5e3f9003d6f85811) inspected. No equivalent active narrow assertion identified; no unavailable-history or suite-parity claim.",
+  "ownership": "One shipping OneImage/OneImage.Pdf1.11.1 raster path with bundled OnePDF1.18. Current OnePDF d813 source is audit context, not separately executed semantic qualification.",
+  "prior_holds": "Null-CropBox, singleton-dimension, color-space and other reference holds remain frozen/ungraded. Draft140 remains reader-compatibility evidence with writer-conformance scope held. No old input rerendered.",
+  "writer_requirements": "All required page/pattern resource dictionaries are explicit. Path graphics-state operators precede path construction. No obsolete resource omission, undefined geometry or painted-tile overlap.",
+  "oracle": "Fixed opaque black/white interiors and independent local controls. Every subject/control/guard is validated before capture by an independently listed paint model, in addition to subject wrong-model rejection. No full-image or antialiased-edge claim.",
+  "limits": "One narrow case with two DPI rows; product compilation only after all three pinned references agree. Normal project/full CI unvalidated; no merges or upstream parity.",
+  "normative_basis": "ISO32000-1:2008 PDF pages182-184 \u00a78.7.3.1 and Table75 distinguish cell BBox clipping from XStep/YStep lattice spacing and allow step sizes to differ from the BBox. The text advises painted figures on adjacent tiles not to overlap. Subject BBox[0 0 16 8],XStep8,YStep16, motif[10 0 4 8] has disjoint painted intervals separated by4 horizontally and8 vertically. Bounding boxes overlap, but painted figures do not. All resources and required pattern entries are explicit.",
+  "novelty": "Stock ColoredPatternRepeats/matrix cases use step=width4; StepLargerThanBBoxLeavesGaps and BBoxClipsTheCell use steps5/4 exceeding width2. #109 uses abs steps24/20 with BBox12; #135 reflection uses step32/BBox32. Ordinary OnePDF tiling tests record equal step/BBox and metadata; they do not grade periodic artwork beyond the first step. New assertion is BBox wider than XStep with disjoint artwork past XStep, including the neighboring cell required at the paint boundary.",
+  "controls": "10+8k=2+8(k+1), so a compact8-wide cell with artwork2..6 is an equivalent independent pattern control. A16-point-step control and separately painted flat rectangles distinguish using BBox as the lattice step, truncating artwork to one step and omitting the preceding neighbor cell.",
+  "discarded_proposal": "Actual opaque painted-cell overlap was dropped before authoring or rendering because8.7.3.1 advises against overlapping figures. Only cell bounding boxes overlap in the frozen fixture."
+}
