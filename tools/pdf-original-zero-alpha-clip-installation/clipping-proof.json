@@ -1,0 +1,33 @@
+{
+  "license": "MIT",
+  "iso": "ISO-ZERO-ALPHA-CLIP-INSTALLATION-01",
+  "clip_rectangle": [
+    40,
+    40,
+    96,
+    72
+  ],
+  "fill_rectangle": [
+    24,
+    24,
+    144,
+    104
+  ],
+  "intersection": [
+    40,
+    40,
+    96,
+    72
+  ],
+  "subject": "Both CA and ca are 0 before re W n. Both become 1 after the completed n and before the later fill.",
+  "controls": [
+    "Same W n under opacity1",
+    "Omitted W retains the larger fill rectangle",
+    "Independently painted flat intersection rectangle",
+    "Following page marker after all local Q restores"
+  ],
+  "normative": "8.5.4 installs the intersection clip after path termination, including n without painting. 11.6.4.4 defines alpha constants for painting/compositing, not clip construction.",
+  "legality": "q, gs and Q occur at page-description level with no unfinished paths. Each re is terminated by n or f before subsequent state operations. No font, image, external asset, mask, transparency group or optional content.",
+  "scope": "Only clip installation while paint opacity is zero is new; basic clipping, alpha endpoints and q/Q restoration receive no additional credit.",
+  "oracle": "All probes are rectangular opaque black/white interiors at least four page units from relevant clipping/paint boundaries. No antialiasing or color-rounding tolerance."
+}

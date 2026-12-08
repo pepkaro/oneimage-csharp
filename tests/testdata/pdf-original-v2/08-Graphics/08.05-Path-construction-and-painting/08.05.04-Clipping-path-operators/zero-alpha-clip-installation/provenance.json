@@ -1,0 +1,140 @@
+{
+  "id": "ISO-ZERO-ALPHA-CLIP-INSTALLATION-01",
+  "title": "Clip installation is independent of paint opacity",
+  "license": "MIT",
+  "authorship": "All PDF dictionaries, path operators and flat controls newly authored; no external fonts, images or upstream/private PDF assets.",
+  "clauses": [
+    "ISO 32000-1:2008 8.5.4",
+    "11.6.4.4"
+  ],
+  "input": {
+    "file": "original.pdf",
+    "bytes": 997,
+    "sha256": "431ca340b12d7360d01e82fadaadb92b29b43d804c6064d10c165d7b5e892029"
+  },
+  "oracle": {
+    "file": "oracle.json",
+    "sha256": "a4fe58fbaa990a918652b645ab8692c436d06a9eedf28a505c71e742d2b54292",
+    "regions": 37,
+    "visits72": 35856
+  },
+  "test": {
+    "path": "tests/OneImage.Pdf.Tests/ZeroAlphaClipInstallationTests.cs",
+    "sha256": "dfe39dd6f79b5b4e37d63cb68aa100d90014037093d0cc184c151a873ee57537"
+  },
+  "reference_pins": {
+    "pdfium": "153.0.7999.0",
+    "pypdfium2": "5.13.0",
+    "pymupdf": [
+      "1.26.6",
+      "1.26.11"
+    ],
+    "pdfjs": "6.5.438",
+    "build": "0a4153349",
+    "canvas": "1.1.1",
+    "node": "24.22.3"
+  },
+  "settings": {
+    "background": "white",
+    "annotations": "view",
+    "intent": "display",
+    "page_box": "CropBox falling back to MediaBox",
+    "physical_scale": "dpi/72 with declared page transform"
+  },
+  "reference_result": {
+    "captures": 6,
+    "all_declared_interiors_pass": true,
+    "full_image_equivalence_claim": false
+  },
+  "product_result": {
+    "unique_rows": 2,
+    "actual_executions": 2,
+    "passed": 2,
+    "analyzers": 5,
+    "compiler_diagnostics": 0,
+    "shipping_pins": [
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OneImage",
+        "path": "/tmp/oneimage-zero-alpha-clip-9wexz_0d/product/OneImage.dll",
+        "sha256": "27da9db1ace8d5bdfd7467e4117d8b7e29755178f7e66c85e144a2218a1115a5",
+        "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+        "framework": ".NET 10.0.14"
+      },
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OneImage.Pdf",
+        "path": "/tmp/oneimage-zero-alpha-clip-9wexz_0d/product/OneImage.Pdf.dll",
+        "sha256": "861cffeeee8bdf0e41840a54127db63fd644d563adbfda1a7efcb8ac06204d63",
+        "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+        "framework": ".NET 10.0.14"
+      },
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OnePdf",
+        "path": "/tmp/oneimage-zero-alpha-clip-9wexz_0d/product/OnePdf.dll",
+        "sha256": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce",
+        "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+        "framework": ".NET 10.0.14"
+      },
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OnePdf.Fonts",
+        "path": "/tmp/oneimage-zero-alpha-clip-9wexz_0d/product/OnePdf.Fonts.dll",
+        "sha256": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17",
+        "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+        "framework": ".NET 10.0.14"
+      }
+    ]
+  },
+  "normal_project_and_full_ci": "Pending; not run in this focused pass. No separate current OnePDF semantic qualification.",
+  "existing_holds": "Unchanged, including missing stencil-pattern source evidence.",
+  "selected_expected_images": [
+    {
+      "file": "expected-72.png",
+      "source_engine": "pdfium",
+      "source_file": "references/zero-alpha-clip-installation-72-pdfium.png",
+      "sha256": "5924ac6b4f549c5b510771f83cf8ce6e6af1ec15859d20eab122436c227b2b81"
+    },
+    {
+      "file": "expected-144.png",
+      "source_engine": "pdfium",
+      "source_file": "references/zero-alpha-clip-installation-144-pdfium.png",
+      "sha256": "20c7d6ecf6af18f65950345809ffaabbf6993ff92983d33ce74e9fea1370c1b7"
+    }
+  ],
+  "audited_source_locations": [
+    {
+      "key": "after143geom",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12/tests/OneImage.Pdf.Tests/SpecTruth/GeometryTests.cs"
+    },
+    {
+      "key": "after147transparency",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12/tests/OneImage.Pdf.Tests/SpecTruth/TransparencyTests.cs"
+    },
+    {
+      "key": "after147alphagen",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd/tools/pdf-original-corpus-v2/alpha/generate.py"
+    },
+    {
+      "key": "after150audit0",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd/tools/pdf-original-corpus-v2/geometry/generate.py"
+    },
+    {
+      "key": "after144textforms",
+      "url": "https://github.com/pepkaro/onepdf-csharp/blob/d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8/tests/OnePdf.Tests/Content/TextFormsAndLayersTests.cs"
+    },
+    {
+      "key": "after147case95_0",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/437f10e504259e984e29073702d8340b6b9509c6/tests/OneImage.Pdf.Tests/ReconstructedPathLifetimeTests.cs"
+    },
+    {
+      "key": "after147case95_1",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/437f10e504259e984e29073702d8340b6b9509c6/tests/OneImage.Pdf.Tests/IndependentAlphaSparseStateTests.cs"
+    },
+    {
+      "key": "after150audit1",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/10059704627bfab1c136d8596a8e395fecd7020a/tests/OneImage.Pdf.Tests/ClipImplicitClosureStrokeTests.cs"
+    }
+  ]
+}

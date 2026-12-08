@@ -1,0 +1,68 @@
+{
+  "unique_rows": 2,
+  "total_executions": 2,
+  "passed": 2,
+  "failed": 0,
+  "analyzers": 5,
+  "compiler_diagnostics": 0,
+  "source_sha256": "dfe39dd6f79b5b4e37d63cb68aa100d90014037093d0cc184c151a873ee57537",
+  "source_embedded_bytes_verified": true,
+  "loaded": [
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OneImage",
+      "path": "/tmp/oneimage-zero-alpha-clip-9wexz_0d/product/OneImage.dll",
+      "sha256": "27da9db1ace8d5bdfd7467e4117d8b7e29755178f7e66c85e144a2218a1115a5",
+      "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OneImage.Pdf",
+      "path": "/tmp/oneimage-zero-alpha-clip-9wexz_0d/product/OneImage.Pdf.dll",
+      "sha256": "861cffeeee8bdf0e41840a54127db63fd644d563adbfda1a7efcb8ac06204d63",
+      "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OnePdf",
+      "path": "/tmp/oneimage-zero-alpha-clip-9wexz_0d/product/OnePdf.dll",
+      "sha256": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce",
+      "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OnePdf.Fonts",
+      "path": "/tmp/oneimage-zero-alpha-clip-9wexz_0d/product/OnePdf.Fonts.dll",
+      "sha256": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17",
+      "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "framework": ".NET 10.0.14"
+    }
+  ],
+  "rows": [
+    {
+      "dpi": 72,
+      "width": 848,
+      "height": 160,
+      "visits": 35856,
+      "wrong": 0,
+      "rgba_sha256": "b5d8a557d6ad051a0f31bd203c1bcefeb2c03c3bc3522f39e2e95252a2da3360",
+      "png_sha256": "9aad30d3de080eee72a21484b679177b5f76a95dc37bbce21aca66836ec2858f"
+    },
+    {
+      "dpi": 144,
+      "width": 1696,
+      "height": 320,
+      "visits": 143424,
+      "wrong": 0,
+      "rgba_sha256": "28f1bd6b170a2c13f7abcdc3d59f30314972adb16389b46157986dc70b8ff6c6",
+      "png_sha256": "f54a47c50b6c3e05f7180bb7afd7a650073166ac5d3b8157665b0c19b8c6de41"
+    }
+  ],
+  "normal_project_build": "Not run; existing full-project CI hold unchanged. Focused compilation only.",
+  "coverage": "One independently authored ISO-ZERO-ALPHA-CLIP-INSTALLATION-01 rendering assertion. Two DPI rows; no current OnePDF semantic or upstream parity claim; existing holds unchanged."
+}
+/tmp/oneimage-zero-alpha-clip-9wexz_0d/grade-product.py:29: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  wrong+=sum(v!=tuple(r['rgb']+[255]) for v in pixels.getdata());visits+=rw*rh*s*s

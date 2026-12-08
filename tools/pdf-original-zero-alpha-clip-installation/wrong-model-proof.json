@@ -1,0 +1,57 @@
+{
+  "frozen_before_capture": true,
+  "models": {
+    "literal-correct": [
+      {
+        "rect": [
+          40,
+          40,
+          96,
+          72
+        ],
+        "rgb": [
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "skip-clip-at-zero-opacity": [
+      {
+        "rect": [
+          24,
+          24,
+          144,
+          104
+        ],
+        "rgb": [
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "install-empty-clip-at-zero-opacity": [],
+    "fail-to-restore-opaque-paint": []
+  },
+  "subject_probe_pixel_mismatches": [
+    {
+      "dpi": 72,
+      "models": {
+        "literal-correct": 0,
+        "skip-clip-at-zero-opacity": 2432,
+        "install-empty-clip-at-zero-opacity": 2560,
+        "fail-to-restore-opaque-paint": 2560
+      }
+    },
+    {
+      "dpi": 144,
+      "models": {
+        "literal-correct": 0,
+        "skip-clip-at-zero-opacity": 9728,
+        "install-empty-clip-at-zero-opacity": 10240,
+        "fail-to-restore-opaque-paint": 10240
+      }
+    }
+  ]
+}
