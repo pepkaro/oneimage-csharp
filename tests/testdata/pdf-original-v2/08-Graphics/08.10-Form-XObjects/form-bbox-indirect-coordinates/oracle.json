@@ -1,0 +1,573 @@
+{
+  "schema": 1,
+  "id": "ISO-FORM-BBOX-INDIRECT-COORDINATES-01",
+  "width": 384,
+  "height": 128,
+  "coordinate_system": "PDF bottom-left; exact opaque black/white interiors, away from boundaries",
+  "clauses": [
+    "7.3.6",
+    "7.3.10",
+    "8.10.1",
+    "8.10.2/Table95"
+  ],
+  "contract": "Four indirect numeric elements of a normal Form BBox resolve to [8 12 44 36] and clip to the same asymmetric 36x24 rectangle as direct numbers and independent flat paths. Caller and page witnesses are controls; no new generic rectangle or restoration credit.",
+  "panels": [
+    {
+      "x": 16,
+      "y": 24,
+      "kind": "direct"
+    },
+    {
+      "x": 144,
+      "y": 24,
+      "kind": "indirect-coordinates"
+    },
+    {
+      "x": 272,
+      "y": 24,
+      "kind": "flat"
+    }
+  ],
+  "bbox": [
+    8,
+    12,
+    44,
+    36
+  ],
+  "regions": [
+    {
+      "id": "panel-0-direct/centre",
+      "rect": [
+        32,
+        44,
+        16,
+        8
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "panel-0-direct/lower-inside",
+      "rect": [
+        32,
+        38,
+        16,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "panel-0-direct/upper-inside",
+      "rect": [
+        32,
+        54,
+        16,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "panel-0-direct/left-inside",
+      "rect": [
+        26,
+        44,
+        4,
+        8
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "panel-0-direct/right-inside",
+      "rect": [
+        54,
+        44,
+        4,
+        8
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "panel-0-direct/left-outside",
+      "rect": [
+        18,
+        44,
+        4,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "panel-0-direct/right-outside",
+      "rect": [
+        62,
+        44,
+        8,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "panel-0-direct/below",
+      "rect": [
+        32,
+        28,
+        16,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "panel-0-direct/above",
+      "rect": [
+        32,
+        64,
+        16,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "panel-0-direct/far-form-paint",
+      "rect": [
+        72,
+        72,
+        4,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "panel-0-direct/caller-marker",
+      "rect": [
+        82,
+        34,
+        8,
+        8
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "panel-0-direct/caller-paper",
+      "rect": [
+        96,
+        34,
+        8,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "panel-1-indirect-coordinates/centre",
+      "rect": [
+        160,
+        44,
+        16,
+        8
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "panel-1-indirect-coordinates/lower-inside",
+      "rect": [
+        160,
+        38,
+        16,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "panel-1-indirect-coordinates/upper-inside",
+      "rect": [
+        160,
+        54,
+        16,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "panel-1-indirect-coordinates/left-inside",
+      "rect": [
+        154,
+        44,
+        4,
+        8
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "panel-1-indirect-coordinates/right-inside",
+      "rect": [
+        182,
+        44,
+        4,
+        8
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "panel-1-indirect-coordinates/left-outside",
+      "rect": [
+        146,
+        44,
+        4,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "panel-1-indirect-coordinates/right-outside",
+      "rect": [
+        190,
+        44,
+        8,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "panel-1-indirect-coordinates/below",
+      "rect": [
+        160,
+        28,
+        16,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "panel-1-indirect-coordinates/above",
+      "rect": [
+        160,
+        64,
+        16,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "panel-1-indirect-coordinates/far-form-paint",
+      "rect": [
+        200,
+        72,
+        4,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "panel-1-indirect-coordinates/caller-marker",
+      "rect": [
+        210,
+        34,
+        8,
+        8
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "panel-1-indirect-coordinates/caller-paper",
+      "rect": [
+        224,
+        34,
+        8,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "panel-2-flat/centre",
+      "rect": [
+        288,
+        44,
+        16,
+        8
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "panel-2-flat/lower-inside",
+      "rect": [
+        288,
+        38,
+        16,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "panel-2-flat/upper-inside",
+      "rect": [
+        288,
+        54,
+        16,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "panel-2-flat/left-inside",
+      "rect": [
+        282,
+        44,
+        4,
+        8
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "panel-2-flat/right-inside",
+      "rect": [
+        310,
+        44,
+        4,
+        8
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "panel-2-flat/left-outside",
+      "rect": [
+        274,
+        44,
+        4,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "panel-2-flat/right-outside",
+      "rect": [
+        318,
+        44,
+        8,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "panel-2-flat/below",
+      "rect": [
+        288,
+        28,
+        16,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "panel-2-flat/above",
+      "rect": [
+        288,
+        64,
+        16,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "panel-2-flat/far-form-paint",
+      "rect": [
+        328,
+        72,
+        4,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "panel-2-flat/caller-marker",
+      "rect": [
+        338,
+        34,
+        8,
+        8
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "panel-2-flat/caller-paper",
+      "rect": [
+        352,
+        34,
+        8,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "following-page-black",
+      "rect": [
+        370,
+        114,
+        4,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "following-page-white",
+      "rect": [
+        358,
+        114,
+        4,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    }
+  ],
+  "visits_at_72": 2336,
+  "scope": "Form BBox numeric coordinates only; distinct from Form Matrix coefficients, page-box coordinates, whole-array indirection and transform/bounds geometry already covered."
+}

@@ -1,0 +1,183 @@
+{
+  "schema": 1,
+  "id": "ISO-FORM-BBOX-INDIRECT-COORDINATES-01",
+  "status": "Qualified numeric-coordinate Form BBox assertion; six reference views and two focused product rows passed.",
+  "pins": {
+    "oneimage": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+    "onepdf_runtime": "7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+    "onepdf_inspected_tests": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+    "canonical": "e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd",
+    "latest_draft": 182
+  },
+  "upstream": {
+    "project": "mozilla/pdf.js",
+    "pin": "45a902c03843b5300dc799d535ad8f4fcdac0b30",
+    "manifest": "test/test_manifest.json",
+    "manifest_blob": "f78b1186f3da8dcd5bcfba2d00ce341e41084006",
+    "row": 182,
+    "id": "franz_2",
+    "type": "eq",
+    "rounds": 1,
+    "about": "XObject with BBox array containing indirect object.",
+    "maintainer_commit": "1b8cb5255508f8d719fd16f19fc1fcb3fc035ba1",
+    "maintainer_pr": 6485,
+    "code_route": "Pinned evaluator buildFormXObject reads lookupNormalRect(dict.getArray('BBox')); maintainer metadata describes fetching references in arrays before using Form BBox.",
+    "scope": "Narrow correspondence to numeric-coordinate resolution of Form BBox only. No upstream asset, scene, unknown file conformance, image decoder, full-row or suite parity claim."
+  },
+  "sources": [
+    {
+      "key": "formStock",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12/tests/OneImage.Pdf.Tests/FormTests.cs",
+      "git_blob": "8793caf94892479a4450147dabebb705d586de21",
+      "sha256": "291c6b503725dc2045c3d08d4ac5a8ec83b3d2d784e9b506fe806be9295c5e5b"
+    },
+    {
+      "key": "formImpl",
+      "url": "https://github.com/pepkaro/onepdf-csharp/blob/7dfb0e36ef830358c9d854328564e4e7cdd4a924/src/OnePdf/Content/ContentInterpreter.Forms.cs",
+      "git_blob": "b3d32ceac595440403fb47a00f4e3fd19f0f46e6",
+      "sha256": "c4bdf170d9853724f97bf16ba31385b7352f352f76f0b6190fb6c7a3fd925bf3"
+    },
+    {
+      "key": "matrix176",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/a15e8d3b6763a0df5bde62949d709098dd2f7c68/tests/OneImage.Pdf.Tests/FormMatrixIndirectNumbersTests.cs",
+      "git_blob": "6205c1bc32331e7a8f6142721dbb1c2f7dfdb6a8",
+      "sha256": "0c7a0bc5a2a2eb94c53f42d67d853e2aeaa1cf3dfda1d6b3f77dfa9815ffbea9"
+    },
+    {
+      "key": "audit176",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/a15e8d3b6763a0df5bde62949d709098dd2f7c68/tools/pdf-original-form-matrix-indirect-numbers/source-audit.json",
+      "git_blob": "690907d52c9c18bd2ed8aecb66813462cf86461f",
+      "sha256": "42b74a83e93ec220a23be3fd8fe81d428b4291bf1d2b5f2a106a0679e9e744c0"
+    },
+    {
+      "key": "standard176",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/a15e8d3b6763a0df5bde62949d709098dd2f7c68/tools/pdf-original-form-matrix-indirect-numbers/standard-verification.json",
+      "git_blob": "e373ed55e5478a3b0ea139eb514097f3beb175a4",
+      "sha256": "01d34793eb492b7ea74dac93b02edcaa313c15b3a89aa5797b6174df36382869"
+    },
+    {
+      "key": "shear95",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/6882e774ac702b3937c9749340c6bc9866c2dd8f/tests/OneImage.Pdf.Tests/FormShearedBBoxClipTests.cs",
+      "git_blob": "71d497abcd9a7c21aac1ecc80f78b74a8e020fd9",
+      "sha256": "74b9771c17618c4bde20c3085405ec7d7b02a74ef65558ce99ad8e9d24496ebc"
+    },
+    {
+      "key": "reflect95",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/6882e774ac702b3937c9749340c6bc9866c2dd8f/tests/OneImage.Pdf.Tests/NonzeroReflectedFormBBoxTests.cs",
+      "git_blob": "f48879e472c42c88fcde5591f67e4780920cb938",
+      "sha256": "b24c4ff1c1b29221ae6b308097a10bc950dec5f26e860a27305b3ff4cd5d635f"
+    },
+    {
+      "key": "containers",
+      "url": "https://github.com/pepkaro/onepdf-csharp/blob/7dfb0e36ef830358c9d854328564e4e7cdd4a924/src/OnePdf/PdfContainers.cs",
+      "git_blob": "30dd13e5a774c6bb5df8561c27d3b75d970fb254",
+      "sha256": "8ad954fe0f826a9686b100e1d2fcac03a760ee500dfcc873c562a365e56e1dc5"
+    },
+    {
+      "key": "resources",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd/tools/pdf-original-corpus-v2/resources/generator.py",
+      "git_blob": "7ee7d6a5c2c4f49be5491fc3096256bf6971f615",
+      "sha256": "081f55e8b0466c0d3ed169c7cdac70271b044138e4a8c4bc7064a8eba94466f6"
+    },
+    {
+      "key": "indirectBoxes",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd/tools/pdf-original-corpus-v2/indirectboxes/generate.py",
+      "git_blob": "b929b75f1e35f6a5754d9b00e43850227ab097dd",
+      "sha256": "47ec42c0f13b780ad9656d9c39459ee898e88a4dcc6e45a3dac77afc53534b42"
+    },
+    {
+      "key": "structure",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12/tests/OneImage.Pdf.Tests/SpecTruth/StructureTests.cs",
+      "git_blob": "4358860e445cf8243fb6ea73543526075f7bf70d",
+      "sha256": "1005d99e4199c7727f6b0164a3959cc61535e4082d0b62bc07076d7a9f113a91"
+    },
+    {
+      "key": "prior99",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/6356bae898da27ced4be4eb73c9d7288b55ecd73/tests/OneImage.Pdf.Tests/OpaqueGroupBBoxTests.cs",
+      "git_blob": "83b4c409f32c75818fe8ed05274cfee5cf457880",
+      "sha256": "fafe7af4c3d4971657416a13594ca0a2e2e10d5bcf2282b97db009bd20a7dc5a",
+      "original_pdf_sha256": "3b1063c54db0a3d5d1842f6d061121e43c9e2d1aff24d05e05aa1fdeceff573a"
+    },
+    {
+      "key": "prior97",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/2dc1c77fc039fd099ba25b538faaaef4b3761d64/tests/OneImage.Pdf.Tests/FormExtGStatePenScopeTests.cs",
+      "git_blob": "cd2173c09e7f8acddba4f8016f40c6e9aa7a4ec3",
+      "sha256": "2341fa29925fb86f1581487954948fc58bb51b0571e1b7a1bac974722c9dd1c9",
+      "original_pdf_sha256": "1f63c6767b2ffb28d311c86e832bfdf1adc828bffb240fd7d1fb61bed8b03257"
+    },
+    {
+      "key": "prior178",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/9330f04a1f2dfb73f1c8934807b3dcefb08aebe8/tests/OneImage.Pdf.Tests/FormFontResourceScopeTests.cs",
+      "git_blob": "3233fb37f90d76d04fbb4abccf5148de8c7642b0",
+      "sha256": "674a551bf143c076a8aca0ae576ea8c9659f7b172f57a4cbade90fe99425eab7",
+      "original_pdf_sha256": "a9c77bce1d8cc9f7d6b613d4bda4b278e93a04f0ed09b55ae452e90ff5327f07"
+    },
+    {
+      "key": "prior172",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/3eb222907a3ee6c9100700a1c2743e7b2cf236c8/tests/OneImage.Pdf.Tests/FormShadingNameScopeTests.cs",
+      "git_blob": "2b4f8e02b3c5e0cc0c3496ecbc4ac416fb021cfd",
+      "sha256": "59f7ea81d9580affec57450550561de432a8c81749cc1efa95fbffff699891f5",
+      "original_pdf_sha256": "9015428ed06d323b9411fa1475215adcf4f3cd84fd586e0bb12643427dd5a870"
+    },
+    {
+      "key": "prior131",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/669333b7f728cdfbfb56a6b7600aaaea95a470fd/tests/OneImage.Pdf.Tests/FormTextFontRestoreTests.cs",
+      "git_blob": "35882cbd59cbcdb8d3ca72ca8c4cde0900710d87",
+      "sha256": "6373a2a2782bae21ead3bd5122abbc6e4d18ce90d13718617c1216929c648292",
+      "original_pdf_sha256": "8df28da6f8fa663fe693dcb4e56982322683380527c0a33d5bb1ad4e08aeef8a"
+    },
+    {
+      "key": "pdfjsEvaluator",
+      "url": "https://github.com/mozilla/pdf.js/blob/45a902c03843b5300dc799d535ad8f4fcdac0b30/src/core/evaluator.js",
+      "git_blob": "a02cf78da6ba522326477f89d6cec3348e5ddaee",
+      "sha256": "625da95ad762bfc5221764fd26bf83cca603489c64e33fc4f1ffd71e6daf32be"
+    },
+    {
+      "key": "onepdfTextFormAssertions",
+      "url": "https://github.com/pepkaro/onepdf-csharp/blob/d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8/tests/OnePdf.Tests/Content/TextFormsAndLayersTests.cs",
+      "git_blob": "1d67cb21287d450d2b1d9314c83bdfa1edb510b8",
+      "sha256": "4c4c8078ad7368111692267385370a036107931459b53b5832a2ce0471e7e38b"
+    }
+  ],
+  "exact_prior_assertions": [
+    {
+      "source": "Draft176 exact PDF and C#",
+      "result": "Four Form BBoxes are literal[0 0 40 40]; only Matrix varies between direct, whole-array reference, six numeric references and identity. Its passing results do not prove BBox-element references; no Matrix credit is added."
+    },
+    {
+      "source": "Draft95 exact sheared and reflected originals",
+      "result": "PDF hashes c71de83e... and f0b20b31... reverified from exact C# embedded bytes. BBoxes[0 0 32 24] and[6 10 30 26] contain literal numbers; affine clipping/restoration already covered."
+    },
+    {
+      "source": "Draft99 exact original",
+      "result": "Hash3b1063c54db0a3d5d1842f6d061121e43c9e2d1aff24d05e05aa1fdeceff573a is asserted in exact C#. Both group/plain Form BBoxes[8 12 48 44] are direct numbers. Opaque-group boundaries receive no new credit."
+    },
+    {
+      "source": "Draft97 exact original",
+      "result": "Hash1f63c6767b2ffb28d311c86e832bfdf1adc828bffb240fd7d1fb61bed8b03257 is asserted in exact C#. Both Pen-scope Form BBoxes[0 -12 80 12] are direct. No pen/resource credit."
+    },
+    {
+      "source": "Drafts178,172,131 exact source and decoded originals",
+      "result": "All Form BBox arrays contain literal numbers. Font/shading names and caller font restoration are separate assertions."
+    },
+    {
+      "source": "OneImage stock StructureTests RotatedFormClipsInFormSpace",
+      "result": "Direct BBox[0 0 10 6] and direct rotated Matrix. No numeric-reference field."
+    },
+    {
+      "source": "OnePDF TextFormsAndLayersTests FormXObjectAppliesMatrixBBoxAndOwnResources",
+      "result": "Direct BBox[0 0 50 50], Matrix/resource and caller state display-list assertions. No BBox numeric references."
+    },
+    {
+      "source": "Canonical resources generator",
+      "result": "Form BBox strings default to ordinary literal numbers and remain direct in the five resource-isolation cases."
+    },
+    {
+      "source": "Canonical indirectboxes generator",
+      "result": "Individual coordinate and whole-array references are covered for MediaBox/CropBox only. No Form object is authored there; no new generic rectangle/indirection credit."
+    }
+  ],
+  "supported_route": "OnePDF runtime Forms.ReadRect validates resolved array elements then GetDouble; PdfArray indexer unwraps references. Form invocation uses ReadRect(fd.GetArray('BBox')). Same recorded Forms/Containers blobs as the inspected1.22 source. Source routing was checked separately from the measured focused product results.",
+  "normative_basis": "Except explicit restrictions, direct and indirect values have equivalent semantics. Form BBox is a four-number rectangle without a direct-only constraint and clips Form content. The original numeric references resolve to[8,12,44,36]; ordinary opaque paint and independent flat controls provide the oracle.",
+  "controls": "Direct numeric BBox and independent filled36x24 paths; following-page/Form-return markers are existing primitives and earn no new credit. No whole-BBox-object control is counted; that route is distinct from coordinate references."
+}

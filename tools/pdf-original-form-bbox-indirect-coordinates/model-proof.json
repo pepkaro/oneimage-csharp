@@ -1,0 +1,218 @@
+{
+  "schema": 1,
+  "id": "ISO-FORM-BBOX-INDIRECT-COORDINATES-01",
+  "kind": "Analytic wrong-result predictions, not generated counterexample PDFs or execution results",
+  "models": [
+    {
+      "model": "ignore-bbox",
+      "bbox_prediction": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "rows": [
+        {
+          "dpi": 72,
+          "wrong": 320,
+          "guards": [
+            {
+              "id": "panel-1-indirect-coordinates/left-outside",
+              "wrong": 32
+            },
+            {
+              "id": "panel-1-indirect-coordinates/right-outside",
+              "wrong": 64
+            },
+            {
+              "id": "panel-1-indirect-coordinates/below",
+              "wrong": 64
+            },
+            {
+              "id": "panel-1-indirect-coordinates/above",
+              "wrong": 128
+            },
+            {
+              "id": "panel-1-indirect-coordinates/far-form-paint",
+              "wrong": 32
+            }
+          ]
+        },
+        {
+          "dpi": 144,
+          "wrong": 1280,
+          "guards": [
+            {
+              "id": "panel-1-indirect-coordinates/left-outside",
+              "wrong": 128
+            },
+            {
+              "id": "panel-1-indirect-coordinates/right-outside",
+              "wrong": 256
+            },
+            {
+              "id": "panel-1-indirect-coordinates/below",
+              "wrong": 256
+            },
+            {
+              "id": "panel-1-indirect-coordinates/above",
+              "wrong": 512
+            },
+            {
+              "id": "panel-1-indirect-coordinates/far-form-paint",
+              "wrong": 128
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "model": "zero-unresolved-coordinates",
+      "bbox_prediction": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "rows": [
+        {
+          "dpi": 72,
+          "wrong": 320,
+          "guards": [
+            {
+              "id": "panel-1-indirect-coordinates/centre",
+              "wrong": 128
+            },
+            {
+              "id": "panel-1-indirect-coordinates/lower-inside",
+              "wrong": 64
+            },
+            {
+              "id": "panel-1-indirect-coordinates/upper-inside",
+              "wrong": 64
+            },
+            {
+              "id": "panel-1-indirect-coordinates/left-inside",
+              "wrong": 32
+            },
+            {
+              "id": "panel-1-indirect-coordinates/right-inside",
+              "wrong": 32
+            }
+          ]
+        },
+        {
+          "dpi": 144,
+          "wrong": 1280,
+          "guards": [
+            {
+              "id": "panel-1-indirect-coordinates/centre",
+              "wrong": 512
+            },
+            {
+              "id": "panel-1-indirect-coordinates/lower-inside",
+              "wrong": 256
+            },
+            {
+              "id": "panel-1-indirect-coordinates/upper-inside",
+              "wrong": 256
+            },
+            {
+              "id": "panel-1-indirect-coordinates/left-inside",
+              "wrong": 128
+            },
+            {
+              "id": "panel-1-indirect-coordinates/right-inside",
+              "wrong": 128
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "model": "lower-left-x-unresolved",
+      "bbox_prediction": [
+        0,
+        12,
+        44,
+        36
+      ],
+      "rows": [
+        {
+          "dpi": 72,
+          "wrong": 32,
+          "guards": [
+            {
+              "id": "panel-1-indirect-coordinates/left-outside",
+              "wrong": 32
+            }
+          ]
+        },
+        {
+          "dpi": 144,
+          "wrong": 128,
+          "guards": [
+            {
+              "id": "panel-1-indirect-coordinates/left-outside",
+              "wrong": 128
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "model": "coordinate-order-swapped",
+      "bbox_prediction": [
+        12,
+        8,
+        36,
+        44
+      ],
+      "rows": [
+        {
+          "dpi": 72,
+          "wrong": 112,
+          "guards": [
+            {
+              "id": "panel-1-indirect-coordinates/left-inside",
+              "wrong": 16
+            },
+            {
+              "id": "panel-1-indirect-coordinates/right-inside",
+              "wrong": 32
+            },
+            {
+              "id": "panel-1-indirect-coordinates/above",
+              "wrong": 64
+            }
+          ]
+        },
+        {
+          "dpi": 144,
+          "wrong": 448,
+          "guards": [
+            {
+              "id": "panel-1-indirect-coordinates/left-inside",
+              "wrong": 64
+            },
+            {
+              "id": "panel-1-indirect-coordinates/right-inside",
+              "wrong": 128
+            },
+            {
+              "id": "panel-1-indirect-coordinates/above",
+              "wrong": 256
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "minimum_correct_boundary_clearance_points": 2,
+  "no_duplicate_credit_for": [
+    "direct and whole-array object indirection",
+    "page-box coordinate references",
+    "Form Matrix coefficient references",
+    "Form clip geometry and restoration controls"
+  ]
+}

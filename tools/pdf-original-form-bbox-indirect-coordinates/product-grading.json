@@ -1,0 +1,63 @@
+{
+  "id": "ISO-FORM-BBOX-INDIRECT-COORDINATES-01",
+  "unique_rows": 2,
+  "total_executions": 2,
+  "passed": 2,
+  "failed": 0,
+  "analyzers": 5,
+  "compiler_diagnostics": 0,
+  "source_sha256": "e4fd07b1297e875960a070da0e159b621d3c4b33cd68f91177f95d58d14b1d66",
+  "source_embedded_bytes_verified": true,
+  "loaded": [
+    {
+      "name": "OneImage",
+      "sha256": "27da9db1ace8d5bdfd7467e4117d8b7e29755178f7e66c85e144a2218a1115a5",
+      "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "name": "OneImage.Pdf",
+      "sha256": "861cffeeee8bdf0e41840a54127db63fd644d563adbfda1a7efcb8ac06204d63",
+      "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "name": "OnePdf",
+      "sha256": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce",
+      "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "name": "OnePdf.Fonts",
+      "sha256": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17",
+      "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "framework": ".NET 10.0.14"
+    }
+  ],
+  "rows": [
+    {
+      "dpi": 72,
+      "width": 384,
+      "height": 128,
+      "visits": 2336,
+      "wrong": 0,
+      "rgba_sha256": "806f4638793689294b14b2966b0c33aba284a39a642bec2b1fb13b105110c726",
+      "png_sha256": "b326813ee45138a7fa0c8237e4ee7e57d85ab4cdde31fa8bd5e78477ebea9c9e"
+    },
+    {
+      "dpi": 144,
+      "width": 768,
+      "height": 256,
+      "visits": 9344,
+      "wrong": 0,
+      "rgba_sha256": "91bd6d606fe784deecd20cd56d9fd3470c57fa338513a2a7c2ffc1ae2538764b",
+      "png_sha256": "d96d03d858a61893ec3b5e1639cf32bf014a0747e132b66aa9c2dac13382ce91"
+    }
+  ],
+  "test_case_ids": [
+    "b14b89808ed52b15104c6d0eaf7be2fbc9e1435f244bb4a4c30d19704a1c7069",
+    "fa08ce01aa39d09ca60889152a9eefd6ad93f46b5ff7216288e7c0a7061914a8"
+  ],
+  "normal_project_build": "Not run; focused compilation only; existing full CI hold unchanged.",
+  "scope": "Only numeric elements of a Form BBox are the proposed new assertion; prior page-box/Matrix/whole-array indirection, direct bounds, restoration and flat controls receive no duplicate credit."
+}
