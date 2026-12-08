@@ -1,0 +1,53 @@
+# SPDX-License-Identifier: MIT
+from pathlib import Path
+import base64,hashlib,json,re
+P=Path(__file__).resolve().parent
+H=lambda b:hashlib.sha256(b).hexdigest()
+def dump(name,value): (P/name).write_text(json.dumps(value,indent=2)+"\n")
+def stream(data,extra=""):
+ if isinstance(data,str):data=data.encode("ascii")
+ return f"<< {extra} /Length {len(data)} >>\nstream\n".encode()+data+b"\nendstream"
+def pdf(objects,title):
+ b=b"%PDF-1.7\n% Original MIT "+title.encode()+b"\n";offset=[0]
+ for i,v in enumerate(objects,1):
+  offset.append(len(b));b+=f"{i} 0 obj\n".encode()+(v.encode() if isinstance(v,str) else v)+b"\nendobj\n"
+ x=len(b);b+=f"xref\n0 {len(offset)}\n0000000000 65535 f \n".encode()
+ b+=b"".join(f"{v:010} 00000 n \n".encode() for v in offset[1:])
+ b+=f"trailer\n<< /Size {len(offset)} /Root 1 0 R >>\nstartxref\n{x}\n%%EOF\n".encode()
+ for i,v in enumerate(offset[1:],1):assert b[v:].startswith(f"{i} 0 obj\n".encode())
+ assert b[x:].startswith(b"xref");return b
+def finish(cfg,objects,oracle,models):
+ b=pdf(objects,cfg["title"]);(P/"original.pdf").write_bytes(b);dump("oracle.json",oracle);o=(P/"oracle.json").read_bytes()
+ visits=sum(r["rect"][2]*r["rect"][3] for r in oracle["regions"])
+ s=(P/"author-template.cs.txt").read_text()
+ s=s.replace("VerticalCharacterSpacingTests",cfg["class"]).replace("SignedVerticalCharacterSpacingMatchesLiteralPositions",cfg["method"]).replace("vertical-character-spacing",cfg["id"])
+ s=s.replace("9.3.2/9.4.4: signed vertical Tc at normal horizontal scale.",cfg["comment"]).replace('[Trait("Section", "9.3.2")]',f'[Trait("Section", "{cfg["section"]}")]')
+ for var,data in [("Pdf",b),("Oracle",o)]:
+  s=re.sub(r'(private const string '+var+r' = ")[^"]*(";)',lambda m:m[1]+base64.b64encode(data).decode()+m[2],s)
+  s=re.sub(r'(Decode\('+var+r', ")[^"]*("\))',lambda m:m[1]+H(data)+m[2],s)
+ s=s.replace("1008 * scale",str(oracle["width"])+" * scale").replace("176 * scale",str(oracle["height"])+" * scale").replace("int expectedVisits = 36240;",f"int expectedVisits = {visits};")
+ (P/(cfg["class"]+".cs")).write_text(s)
+ dump("manifest.json",dict(license="MIT",cases=[dict(id=cfg["id"],file="original.pdf",sha256=H(b),dpis=[72,144],page=0,width=oracle["width"],height=oracle["height"]) ]))
+ # Independent literal rectangle models; only subject panel scored here.
+ rows=[]
+ for dpi in [72,144]:
+  scale=dpi//72;row=dict(dpi=dpi,models={})
+  for name,rects in models.items():
+   wrong=0
+   for r in oracle["regions"]:
+    if not r["id"].startswith("subject/"):continue
+    x,y,w,h=r["rect"]
+    for iy in range(y*scale,(y+h)*scale):
+     for ix in range(x*scale,(x+w)*scale):
+      px=(ix+.5)/scale;py=(iy+.5)/scale
+      rgb=[255,255,255]
+      for item in rects:
+       a,z,c,d=item["rect"]
+       if a<=px<a+c and z<=py<z+d:rgb=item["rgb"]
+      wrong+=(rgb!=r["rgb"])
+   row["models"][name]=wrong
+  assert row["models"]["literal-correct"]==0
+  assert all(n>0 for k,n in row["models"].items() if k!="literal-correct")
+  rows.append(row)
+ dump("wrong-model-proof.json",dict(frozen_before_capture=True,models=models,subject_probe_pixel_mismatches=rows))
+ print(json.dumps(dict(id=cfg["id"],pdf_bytes=len(b),pdf_sha256=H(b),oracle_sha256=H(o),source_sha256=H(s.encode()),regions=len(oracle["regions"]),visits72=visits,wrong_models=rows)))

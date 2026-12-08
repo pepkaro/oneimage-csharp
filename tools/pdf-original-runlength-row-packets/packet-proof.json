@@ -1,0 +1,50 @@
+{
+  "raw_hex": "ffffff000000000000000000000000ffffffffffff000000ffffff",
+  "raw_sha256": "3b2a04cb6bd9d718b6ae59cee1af1ecc44ac386266fb925a4338f44f026d29b7",
+  "cross_encoded_hex": "fefff500fbfffe00feff80",
+  "split_encoded_hex": "fefffb00fb00fefffefffe00feff80",
+  "cross_packets": [
+    {
+      "decoded_start": 0,
+      "decoded_count": 3,
+      "value": 255
+    },
+    {
+      "decoded_start": 3,
+      "decoded_count": 12,
+      "value": 0
+    },
+    {
+      "decoded_start": 15,
+      "decoded_count": 6,
+      "value": 255
+    },
+    {
+      "decoded_start": 21,
+      "decoded_count": 3,
+      "value": 0
+    },
+    {
+      "decoded_start": 24,
+      "decoded_count": 3,
+      "value": 255
+    }
+  ],
+  "strict_row_crossings": [
+    {
+      "decoded_start": 3,
+      "decoded_count": 12,
+      "value": 0,
+      "row_boundary": 9
+    },
+    {
+      "decoded_start": 15,
+      "decoded_count": 6,
+      "value": 255,
+      "row_boundary": 18
+    }
+  ],
+  "cross_and_row_split_decode_identically": true,
+  "eod_exact": true,
+  "negative_models": "Hypothetical row clipping and off-by-one length models; all actual fixture streams are complete and valid."
+}

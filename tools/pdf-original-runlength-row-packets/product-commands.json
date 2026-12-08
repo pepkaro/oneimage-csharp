@@ -1,0 +1,49 @@
+{
+  "environment": {
+    "ORIGINAL_PDF_CASE_CAPTURE_DIR": "/tmp/oneimage-runlength-row-packets-wfaeqqcw/product-captures"
+  },
+  "commands": [
+    {
+      "name": "focused-compile",
+      "argv": [
+        "/tmp/oneimage-vertical-tc-9m1u16av/dotnet/dotnet",
+        "/tmp/oneimage-vertical-tc-9m1u16av/dotnet/sdk/10.0.403/Roslyn/bincore/csc.dll",
+        "@/tmp/oneimage-runlength-row-packets-wfaeqqcw/focused-compile.rsp"
+      ],
+      "exit": 0,
+      "log": "focused-compile.log"
+    },
+    {
+      "name": "discovery",
+      "argv": [
+        "/tmp/oneimage-vertical-tc-9m1u16av/dotnet/dotnet",
+        "/tmp/oneimage-runlength-row-packets-wfaeqqcw/product/OneImage.Pdf.Tests.dll",
+        "-preEnumerateTheories",
+        "-list",
+        "full/json"
+      ],
+      "exit": 0,
+      "log": "discovery.log"
+    },
+    {
+      "name": "focused-execution",
+      "argv": [
+        "/tmp/oneimage-vertical-tc-9m1u16av/dotnet/dotnet",
+        "/tmp/oneimage-runlength-row-packets-wfaeqqcw/product/OneImage.Pdf.Tests.dll",
+        "-preEnumerateTheories",
+        "-automated"
+      ],
+      "exit": 0,
+      "log": "focused-execution.log"
+    },
+    {
+      "name": "product-grade",
+      "argv": [
+        "python",
+        "/tmp/oneimage-runlength-row-packets-wfaeqqcw/grade-product.py"
+      ],
+      "exit": 0,
+      "log": "product-grade.log"
+    }
+  ]
+}

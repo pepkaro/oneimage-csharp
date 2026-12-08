@@ -1,0 +1,73 @@
+{
+  "id": "ISO-RUNLENGTH-ROW-PACKETS-01",
+  "license": "MIT",
+  "authorship": "New original complete PDF, encoded image bytes, flat cell controls and oracle; no upstream asset, external font or malformed input.",
+  "clauses": [
+    "ISO 32000-1:2008 7.4.5",
+    "8.9.3"
+  ],
+  "source_audit": "source-audit.json",
+  "input": {
+    "file": "original.pdf",
+    "bytes": 1934,
+    "sha256": "97813735a7c58f74235c793bdc17eba9ec7c6e23c3cf0c567a9ed9f09f608d1f"
+  },
+  "oracle": {
+    "file": "oracle.json",
+    "sha256": "84b62966881978c57003e89e371a423c24f854cebb8a9dcd6800adb0a6f2c2f1",
+    "regions": 89,
+    "visits72": 24240
+  },
+  "packet_proof": "packet-proof.json",
+  "settings": {
+    "page": 0,
+    "dpis": [
+      72,
+      144
+    ],
+    "background": "opaque white",
+    "box": "CropBox",
+    "annotations": "view; fixture has none",
+    "intent": "display"
+  },
+  "reference_pins": {
+    "pdfium": "153.0.7999.0",
+    "pypdfium2": "5.13.0",
+    "mupdf": "1.26.11",
+    "pymupdf": "1.26.6",
+    "pdfjs": "6.5.438",
+    "build": "0a4153349",
+    "canvas": "1.1.1",
+    "node": "24.22.3"
+  },
+  "reference_result": {
+    "captures": 6,
+    "all_declared_interiors_pass": true,
+    "full_image_equivalence_claim": false
+  },
+  "product_result": {
+    "unique_rows": 2,
+    "actual_executions": 2,
+    "passed": 2,
+    "analyzers": 5,
+    "diagnostics": 0,
+    "runtime": "OneImage/OneImage.Pdf 1.11.1 at eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12, bundled OnePDF 1.18"
+  },
+  "limits": "Narrow image packet-repartition integration assertion. Generic RunLength parsing already has OnePDF baseline coverage. No independent current OnePDF semantic/upstream parity claim. Normal project/full CI pending; previous holds unchanged.",
+  "expected_images": [
+    {
+      "file": "expected-72.png",
+      "dpi": 72,
+      "selected_engine": "PDFium",
+      "bytes": 745,
+      "sha256": "6e83d0bf60913f9045c9f57bbe43dd8dcaf63d7a15bc8a55fd7ea68c26e87ba8"
+    },
+    {
+      "file": "expected-144.png",
+      "dpi": 144,
+      "selected_engine": "PDFium",
+      "bytes": 1678,
+      "sha256": "b14c975dbd614479a5fbff3436d467b1800b51e81792a83d466c23f298046eed"
+    }
+  ]
+}
