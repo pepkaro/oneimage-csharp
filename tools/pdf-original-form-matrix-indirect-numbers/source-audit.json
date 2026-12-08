@@ -1,0 +1,164 @@
+{
+  "id": "ISO-FORM-MATRIX-INDIRECT-NUMBERS-01",
+  "status": "Source-backed preflight followed by six agreed reference captures and two focused product executions",
+  "pins": {
+    "oneimage": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+    "inspected_onepdf": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+    "canonical": "e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd",
+    "latest_draft": 175,
+    "latest_head": "9bb26cf1d3dc570fd496c6cf6a918c0365a5414d"
+  },
+  "sources": [
+    {
+      "key": "onepdfForms",
+      "url": "https://github.com/pepkaro/onepdf-csharp/blob/d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8/src/OnePdf/Content/ContentInterpreter.Forms.cs",
+      "git_blob": "b3d32ceac595440403fb47a00f4e3fd19f0f46e6",
+      "sha256": "c4bdf170d9853724f97bf16ba31385b7352f352f76f0b6190fb6c7a3fd925bf3",
+      "bytes": 26190
+    },
+    {
+      "key": "pdfContainers",
+      "url": "https://github.com/pepkaro/onepdf-csharp/blob/d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8/src/OnePdf/PdfContainers.cs",
+      "git_blob": "30dd13e5a774c6bb5df8561c27d3b75d970fb254",
+      "sha256": "8ad954fe0f826a9686b100e1d2fcac03a760ee500dfcc873c562a365e56e1dc5",
+      "bytes": 12783
+    },
+    {
+      "key": "interpreterTests",
+      "url": "https://github.com/pepkaro/onepdf-csharp/blob/d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8/tests/OnePdf.Tests/Content/InterpreterTests.cs",
+      "git_blob": "41a57b97a16c51637fa7cd34e8052bedd9fcc99a",
+      "sha256": "10d7f9071b81049992dca1411b3059c871c225eb2e5f7b52fc356a3a76c5069e",
+      "bytes": 16032
+    },
+    {
+      "key": "dataTests",
+      "url": "https://github.com/pepkaro/onepdf-csharp/blob/d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8/tests/OnePdf.Tests/Content/DataSetTests.cs",
+      "git_blob": "e862f3477bc82d00b98984653863579f5b7db496",
+      "sha256": "232e9a36ad9de2f444e17b992a2a4ad511745a93a5dd437c9e4ebffd34015a4f",
+      "bytes": 6913
+    },
+    {
+      "key": "modelTests",
+      "url": "https://github.com/pepkaro/onepdf-csharp/blob/d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8/tests/OnePdf.Tests/DocumentModelStructureTests.cs",
+      "git_blob": "c3750fe21d62ec559543905800bb942f4fb67a62",
+      "sha256": "894dbe732c35d6ddc46626c4f9f3fae921a1f7fe50a2c5f5f971d7f96cc37f51",
+      "bytes": 19480
+    },
+    {
+      "key": "modelGenerated",
+      "url": "https://github.com/pepkaro/onepdf-csharp/blob/d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8/tests/OnePdf.Tests/DocumentModelGeneratedTests.cs",
+      "git_blob": "bfe5316cc398f69a25998bbb59b1c74749cfa6a5",
+      "sha256": "b51b004dbd8b876632b4407ee3dda125f3891ff60e78513d1d8333cb67f6e533",
+      "bytes": 14978
+    },
+    {
+      "key": "structureTests",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12/tests/OneImage.Pdf.Tests/SpecTruth/StructureTests.cs",
+      "git_blob": "4358860e445cf8243fb6ea73543526075f7bf70d",
+      "sha256": "1005d99e4199c7727f6b0164a3959cc61535e4082d0b62bc07076d7a9f113a91",
+      "bytes": 10200
+    },
+    {
+      "key": "geometryTests",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12/tests/OneImage.Pdf.Tests/SpecTruth/GeometryTests.cs",
+      "git_blob": "73db589cb4cbc4031e3fe81fc30a223e97ebe435",
+      "sha256": "80786ff5d3300aaf52fb2c9c68911f61cfe05754216e4fca18bb426eb57c7b0c",
+      "bytes": 26310
+    },
+    {
+      "key": "resourceGeneratorExact",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd/tools/pdf-original-corpus-v2/resources/generator.py",
+      "git_blob": "7ee7d6a5c2c4f49be5491fc3096256bf6971f615",
+      "sha256": "081f55e8b0466c0d3ed169c7cdac70271b044138e4a8c4bc7064a8eba94466f6",
+      "bytes": 5552
+    },
+    {
+      "key": "indirectboxesAuthor",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd/tools/pdf-original-corpus-v2/indirectboxes/generate.py",
+      "git_blob": "b929b75f1e35f6a5754d9b00e43850227ab097dd",
+      "sha256": "47ec42c0f13b780ad9656d9c39459ee898e88a4dcc6e45a3dac77afc53534b42",
+      "bytes": 4553
+    },
+    {
+      "key": "appearance164Author",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/e2828affb5e3e0c73f30e111a6ba0a96e7cd5a5d/tools/pdf-original-annotation-alpha-one/author.py",
+      "git_blob": "860024327184f9ddd17c7c9bc0324c38d1010477",
+      "sha256": "6c7bc7faa705dc9f562ae99457ac56a645721ceae2005524bc42110154105055",
+      "bytes": 3249
+    },
+    {
+      "key": "formShear95",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/6882e774ac702b3937c9749340c6bc9866c2dd8f/tests/OneImage.Pdf.Tests/FormShearedBBoxClipTests.cs",
+      "git_blob": "71d497abcd9a7c21aac1ecc80f78b74a8e020fd9",
+      "sha256": "74b9771c17618c4bde20c3085405ec7d7b02a74ef65558ce99ad8e9d24496ebc",
+      "bytes": 3706
+    },
+    {
+      "key": "formReflect95",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/6882e774ac702b3937c9749340c6bc9866c2dd8f/tests/OneImage.Pdf.Tests/NonzeroReflectedFormBBoxTests.cs",
+      "git_blob": "f48879e472c42c88fcde5591f67e4780920cb938",
+      "sha256": "b24c4ff1c1b29221ae6b308097a10bc950dec5f26e860a27305b3ff4cd5d635f",
+      "bytes": 3883
+    }
+  ],
+  "exact_assertions": [
+    {
+      "source": "structureTests",
+      "lines": "39-46",
+      "covered": "Single-stream Form clipping with direct numeric Matrix[0,1,-1,0,20,0]."
+    },
+    {
+      "source": "formShear95",
+      "covered": "Hash-verified sheared Form original has direct Matrix[1,.5,.5,1,12,16]; geometric BBox and clip restoration controls."
+    },
+    {
+      "source": "formReflect95",
+      "covered": "Hash-verified reflected nonzero BBox original has direct Matrix[-2,0,0,1,100,12]."
+    },
+    {
+      "source": "indirectboxesAuthor",
+      "covered": "Both whole-array and numeric-coordinate references for MediaBox/CropBox, not Form Matrix. No new whole-array or rectangle-indirection credit."
+    },
+    {
+      "source": "resourceGeneratorExact",
+      "covered": "Canonical Form/page resource-name isolation generator has no Matrix entry."
+    },
+    {
+      "source": "appearance164Author",
+      "covered": "Explicit identity Matrix[1,0,0,1,0,0] in annotation-alpha controls; no indirect coefficients."
+    },
+    {
+      "source": "interpreterTests,dataTests,modelTests,modelGenerated",
+      "covered": "Exact available baseline assertion sources searched for ReadMatrix, Matrix and relevant indirect-array witnesses; no Form Matrix coefficient-reference assertion identified. No claim about inaccessible historical sources."
+    }
+  ],
+  "implementation": {
+    "matrix_reader": "ContentInterpreter.Forms.cs265-280 checks resolved PdfArray elements are numeric and reads their doubles;409,453-456 uses it for Form invocation.",
+    "array_reader": "PdfContainers.cs272-278,332-333,360-365: indexer resolves references before GetDouble; direct and indirect entry routes have a supported path.",
+    "qualification_limit": "Inspected OnePDF1.22 source differs from the loaded OnePDF1.18 product dependency; verify actual loaded versions during focused test."
+  },
+  "normative": {
+    "standard": "ISO32000-1:2008",
+    "primary_sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+    "primary_pages": [
+      29,
+      30,
+      226
+    ],
+    "clauses": [
+      "7.3.10",
+      "8.10.1",
+      "8.10.2/Table95 Matrix"
+    ],
+    "rule": "Direct/indirect object values are semantically equivalent unless explicitly restricted. Form Matrix is an array of six numbers without a direct-only restriction; Form Do concatenates it with the caller CTM.",
+    "verified_from_primary": true,
+    "construction": "Only finite, ordinary integer coefficients resolving to[2,0,0,1,16,8]. Small acyclic objects; no content-stream indirect operands, invalid graph, missing references or unusual number."
+  },
+  "new_narrow_assertion": "Six indirect numeric entries in a legal Form Matrix must resolve before numeric validation and preserve both scaling and translation of ordinary vector interiors.",
+  "controls": "Direct Matrix, whole-array indirect Matrix, explicit identity Matrix and independent flat paths. Whole-array lookup, affine geometry, Form clipping/resources/qQ are controls, not added cases.",
+  "upstream_mapping": {
+    "classification": "ISO-only original",
+    "verified_exact_id": null,
+    "reason": "The available indirect-page-box source lead is only a related general rule; no exact upstream Form Matrix case scope is verified and no parity/association is claimed."
+  }
+}

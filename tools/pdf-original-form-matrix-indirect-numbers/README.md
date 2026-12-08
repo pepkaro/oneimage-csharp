@@ -1,0 +1,17 @@
+# Indirect numeric Form Matrix entries
+
+Original MIT PDF 1.7 and executable regression for ISO 32000-1:2008 §8.10.2/Table 95, together with §7.3.10. A legal Form Matrix contains six indirect numbers resolving to `[2 0 0 1 16 8]`. They must preserve the same scaling and translation as the direct Matrix and independent flat-path controls. Direct numeric and whole-array Matrix forms, explicit identity, ordinary BBox and invocation state are controls rather than additional cases.
+
+Five panels show direct, whole-array, coefficient references, identity and flat paths. The subject uses 14 small acyclic ordinary objects and finite integer coefficients. There are no fonts, image decoders, transparency or annotation layers. All 55 opaque black/white probe rectangles avoid finite outlines by at least 2.25 points. Dimensions are 560×72 and 1120×144 pixels at 72 and 144 DPI.
+
+Six captures passed the frozen oracle: PDFium 153.0.7999.0 with pypdfium2 5.13.0; native MuPDF 1.26.11 through PyMuPDF 1.26.6; PDF.js 6.5.438 build 0a4153349 through Node 24.22.3 and Canvas 1.1.1. White background, CropBox, annotations off, display intent. Expected images are the two recorded PDFium captures. Agreement means the declared interiors and dimensions, not identical PNG bytes or antialiased edges.
+
+Two unique focused xUnit rows were discovered and executed once each, both passing. The focused compiler used five pinned analyzers with warnings treated as errors and zero diagnostics. Loaded OneImage/OneImage.Pdf 1.11.1 main commit eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12 and OnePDF/Fonts 1.18.0 commit 7dfb0e36ef830358c9d854328564e4e7cdd4a924. Inspected OnePDF 1.22 source is distinct from the runtime dependency. Normal project build and full CI remain pending. No production change or current OnePDF 1.22 execution claim.
+
+Ignoring the subject numeric references fails 200/800 interior pixels at 72/144 DPI. Lost translation and omitted subject also fail; see captured-wrong-models.json. Python generation replay recreated the exact PDF, oracle and C# source with no additional captures or product executions. The whole-array negative checks a control only.
+
+## Files and replay
+
+The fixture, oracle and selected images are in `tests/testdata/pdf-original-v2/08-Graphics/08.10-Form-XObjects/08.10.02-Form-dictionaries/form-matrix-indirect-numbers`. The self-contained test is `tests/OneImage.Pdf.Tests/FormMatrixIndirectNumbersTests.cs`. This directory contains the generator, flat geometry proof, source audit, six reference captures, grading receipts and public runtime hashes. No exact upstream test mapping is verified; this is an ISO-only original, without suite parity credit.
+
+For source replay, copy author.py and author-template.cs.txt into an empty directory and run Python author.py. For reference replay, place original.pdf and oracle.json beside these tools, install the exact versions in pdfjs-package-lock.json and runtime-public-pins.json, set PDFJS_ROOT to the npm installation directory, then run references.py followed by verify-captures.py. The frozen 14 files must be colocated; copy the C# file alongside the tools as well. The focused execution receipt records the actual tested assemblies. grade-product.py additionally expects locally configured runtime-pins.json and focused runner logs; it is an evidence grader, not a standalone installer. The C# test uses the repository test project and embeds hash-checked fixture/oracle bytes.

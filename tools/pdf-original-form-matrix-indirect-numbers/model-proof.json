@@ -1,0 +1,64 @@
+{
+  "status": "Analytic only; not PDF/product rendering",
+  "matrix": [
+    2,
+    0,
+    0,
+    1,
+    16,
+    8
+  ],
+  "untransformed_rectangles": [
+    [
+      8,
+      8,
+      24,
+      8
+    ],
+    [
+      8,
+      16,
+      8,
+      16
+    ]
+  ],
+  "independent_transformed_rectangles": [
+    [
+      32,
+      16,
+      48,
+      8
+    ],
+    [
+      32,
+      24,
+      16,
+      16
+    ]
+  ],
+  "minimum_finite_outline_clearance_points": 2.25,
+  "checks": [
+    {
+      "dpi": 72,
+      "visits": 6584,
+      "oracle_model_mismatches": 0,
+      "wrong_models": {
+        "ignore-indirect-numbers": 200,
+        "ignore-array-control": 200,
+        "drop-subject-translation": 232,
+        "omit-subject": 144
+      }
+    },
+    {
+      "dpi": 144,
+      "visits": 26336,
+      "oracle_model_mismatches": 0,
+      "wrong_models": {
+        "ignore-indirect-numbers": 800,
+        "ignore-array-control": 800,
+        "drop-subject-translation": 928,
+        "omit-subject": 576
+      }
+    }
+  ]
+}
