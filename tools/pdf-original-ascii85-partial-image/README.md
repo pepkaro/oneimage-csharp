@@ -1,0 +1,21 @@
+# ASCII85 partial-group output painted as an image
+
+One original MIT visual integration case under ISO 32000-1:2008 section 7.4.3 with ordinary image sample rules in8.9.3/8.9.5.1. The authored sample bytes are00 00 00 00 FF 00 FF. A normal complete zero-group uses z, followed by a legal four-character final group encoding the last three bytes, then ~>. The resulting stream is zrrE'~>. Its expanded-zero control is !!!!!rrE'~>. Both decode to exactly the same seven bytes. The author independently calculates the base85 groups and cross-checks them with Python's ordinary standard-library ASCII85 encoder/decoder. No unusual encoding, overflow, damaged data, missing terminator or recovery path is used.
+
+The page has four panels: ASCII85 short-zero, ASCII85 expanded-zero, raw samples and independently filled flat black/white rectangles. Each image is7x1 DeviceGray8 with Decode[0 1], Interpolate false, and an integer168x32-point placement. Opaque blue strips behind all panels expose missing paint. Forty-nine exact endpoint/blue/white regions score19,152/76,608 RGBA pixel visits at72/144 DPI, avoiding every sample and geometry edge. Modelled loss of the final group's nonzero samples fails256/1024 visits; ignoring z and left-aligning the tail, or expanding z to one byte, each fails512/2048. wrong-model-evidence.json verifies these differences against the actually captured subject interiors. No invalid negative stream is generated and no oracle was changed after capture.
+
+## Overlap and held work
+
+The earlier odd-length PDF hex-string proposal remains held; its unavailable original/catalog source was not retried or reconstructed. The proposed ASCIIHex image variant was not generated or run. The current pinned OnePDF baseline already has HexOddDigitPadsWithZero, so padding itself cannot earn new parser credit. No old hold is resolved or regraded here.
+
+The same OnePDF baseline already has Ascii85RoundTripsAllTailLengths, Ascii85ZeroGroupsAndWhitespace and Ascii85KnownVector. Those byte-level semantics also receive zero new credit. This case tests their integration into an ordinary visible image path. Exact stock StructureTests uses an even-length AHx inline image. The canonical filter generator creates raw, FlateDecode and RunLengthDecode routes; the exact draft100 originals use Flate only. Draft95's1186-byte padding PDF uses raw1-bit images. Source hashes, pins and exact scope are retained. This is a scoped visual-source audit, not a claim that no unavailable historical test exists or that an upstream row is equivalent.
+
+## Actual validation
+
+All six fresh captures pass every frozen interior at72/144 DPI: PDFium153.0.7999.0/pypdfium2 5.13.0; native MuPDF1.26.11/PyMuPDF1.26.6; PDF.js6.5.438/build0a4153349 with Canvas1.1.1/Node24.22.3. The two selected expected PNGs come from PDFium only after all three pass the independently frozen criterion. Output dimensions/settings/hashes and all six captures are retained; whole-image equality is not asserted.
+
+Two unique focused product rows/two actual executions pass using shipping OneImage/OneImage.Pdf1.11.1 at eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12 with bundled OnePDF1.18. Loaded hashes are recorded. One focused compile ran all five pinned analyzers with warnings as errors and zero diagnostics on SDK10.0.403/.NET10.0.14. Normal project build/full CI remains pending and was not rerun. This is one original visual integration fixture, not two new filter rules, a current OnePDF1.22 semantic qualification, production change, merge or parity claim. All existing reference holds remain unchanged.
+
+## Replay
+
+Ascii85PartialImageTests.cs embeds SHA-256-checked original PDF/oracle bytes and uses public rendering APIs. Clean replay of author.py plus the prior original MIT harness template reproduces the PDF/oracle/manifest/test exactly. The template is not another registered test. Verify all12 frozen inputs, restore SDK/npm pins only in an authorized scratch workspace, set PDFJS_ROOT, run references.py and verify-captures.py. Only on agreement compile/run the focused test and grade-product.py. Response/runtime files record actual machine paths and require rebasing on a different authorized runner. The recovery archive additionally includes product/analyzer binaries and raw RGBA, intentionally excluded from GitHub.
