@@ -1,0 +1,32 @@
+[
+  {
+    "argv": [
+      "/tmp/oneimage-open-clip-stroke-o3pfsgfo/dotnet/dotnet",
+      "/tmp/oneimage-open-clip-stroke-o3pfsgfo/dotnet/sdk/10.0.403/Roslyn/bincore/csc.dll",
+      "@/tmp/oneimage-open-clip-stroke-o3pfsgfo/focused-compile.rsp"
+    ],
+    "log": "focused-compile.log",
+    "exit": 0
+  },
+  {
+    "argv": [
+      "/tmp/oneimage-open-clip-stroke-o3pfsgfo/dotnet/dotnet",
+      "/tmp/oneimage-open-clip-stroke-o3pfsgfo/product/OneImage.Pdf.Tests.dll",
+      "-preEnumerateTheories",
+      "-list",
+      "full/json"
+    ],
+    "log": "discovery.log",
+    "exit": 0
+  },
+  {
+    "argv": [
+      "/tmp/oneimage-open-clip-stroke-o3pfsgfo/dotnet/dotnet",
+      "/tmp/oneimage-open-clip-stroke-o3pfsgfo/product/OneImage.Pdf.Tests.dll",
+      "-preEnumerateTheories",
+      "-automated"
+    ],
+    "log": "focused-execution.log",
+    "exit": 0
+  }
+]
