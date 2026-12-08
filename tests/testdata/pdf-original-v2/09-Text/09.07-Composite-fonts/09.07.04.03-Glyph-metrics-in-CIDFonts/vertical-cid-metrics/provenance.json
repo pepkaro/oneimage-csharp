@@ -1,0 +1,243 @@
+{
+  "id": "ISO-CID-VERTICAL-METRICS-01",
+  "license": "MIT",
+  "provenance": "Original rectangular glyph outlines, font metrics, PDF and flat controls; no external fonts, upstream or private assets.",
+  "clauses": [
+    "ISO32000-1:2008 9.2.4 Figure40",
+    "9.7.4.3",
+    "9.7.5",
+    "9.9"
+  ],
+  "contract": "Vertical DW2/W2 origin and advance geometry, separately from existing semantic font metrics and reading order.",
+  "dimensions_points": [
+    432,
+    160
+  ],
+  "page": 0,
+  "dpis": [
+    72,
+    144
+  ],
+  "regions": 36,
+  "visits_72_144": [
+    6024,
+    24096
+  ],
+  "tolerance": 0,
+  "settings": {
+    "box": "CropBox",
+    "background": "opaque white",
+    "annotations": "view; none present",
+    "intent": "display"
+  },
+  "wrong_models": [
+    {
+      "model": "ignore-W2",
+      "scope": "vertical panel only",
+      "wrong_pixel_visits_72_144": [
+        96,
+        384
+      ]
+    },
+    {
+      "model": "ignore-position-vectors",
+      "scope": "vertical panel only",
+      "wrong_pixel_visits_72_144": [
+        108,
+        432
+      ]
+    },
+    {
+      "model": "use-half-width-for-override-x",
+      "scope": "vertical panel only",
+      "wrong_pixel_visits_72_144": [
+        32,
+        128
+      ]
+    },
+    {
+      "model": "ignore-override-advance",
+      "scope": "vertical panel only",
+      "wrong_pixel_visits_72_144": [
+        64,
+        256
+      ]
+    }
+  ],
+  "font": {
+    "license": "MIT",
+    "origin": "All glyph outlines, metrics and names authored here; no borrowed fonts",
+    "fonttools": "4.61.1",
+    "font_sha256": "3b84fed754260e6ff2febebca17848ca39adc2840675cef8525e3a7f7b0ee3eb",
+    "font_bytes": 840,
+    "tables": [
+      "GlyphOrder",
+      "OS/2",
+      "glyf",
+      "head",
+      "hhea",
+      "hmtx",
+      "loca",
+      "maxp",
+      "name",
+      "post"
+    ],
+    "glyph_order": [
+      ".notdef",
+      "upright",
+      "wide"
+    ],
+    "units_per_em": 1000,
+    "cid_embedding": "No cmap/vhea/vmtx; PDF supplies explicit CIDToGIDMap and vertical metrics"
+  },
+  "font_inspection": {
+    "font_sha256": "3b84fed754260e6ff2febebca17848ca39adc2840675cef8525e3a7f7b0ee3eb",
+    "OS2_fsType": 4,
+    "embedding_flag": "Preview & Print embedding (FontBuilder default); ordinary view rendering permitted",
+    "rights": "Glyph geometry, metrics, names and font program authored for this fixture and distributed under the accompanying MIT license; no external font rights relied on.",
+    "cmap_present": false,
+    "vhea_present": false,
+    "vmtx_present": false
+  },
+  "new_reference_captures": 6,
+  "selected_reference": "PDFium153.0.7999.0 after all three pins pass every frozen interior; no full-image equality",
+  "product": {
+    "unique_rows": 2,
+    "total_executions": 2,
+    "passed": 2,
+    "failed": 0,
+    "analyzers": 5,
+    "compiler_diagnostics": 0,
+    "source_sha256": "a9f80c9cf2d093ea359e5d6037caf0e3857df606591935c406d2a48e02899078",
+    "source_embedded_bytes_verified": true,
+    "loaded": [
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OneImage",
+        "path": "/tmp/oneimage-vertical-cid-b00ia5e0/product/OneImage.dll",
+        "sha256": "27da9db1ace8d5bdfd7467e4117d8b7e29755178f7e66c85e144a2218a1115a5",
+        "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+        "framework": ".NET 10.0.14"
+      },
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OneImage.Pdf",
+        "path": "/tmp/oneimage-vertical-cid-b00ia5e0/product/OneImage.Pdf.dll",
+        "sha256": "861cffeeee8bdf0e41840a54127db63fd644d563adbfda1a7efcb8ac06204d63",
+        "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+        "framework": ".NET 10.0.14"
+      },
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OnePdf",
+        "path": "/tmp/oneimage-vertical-cid-b00ia5e0/product/OnePdf.dll",
+        "sha256": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce",
+        "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+        "framework": ".NET 10.0.14"
+      },
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OnePdf.Fonts",
+        "path": "/tmp/oneimage-vertical-cid-b00ia5e0/product/OnePdf.Fonts.dll",
+        "sha256": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17",
+        "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+        "framework": ".NET 10.0.14"
+      }
+    ],
+    "rows": [
+      {
+        "dpi": 72,
+        "width": 432,
+        "height": 160,
+        "visits": 6024,
+        "wrong": 0,
+        "rgba_sha256": "8e99bb47436f633ea80032c4d9369e3e4beeaa14ab9934fe44404f31cd6e86d9",
+        "png_sha256": "128de6562ae2cdd1abc83aa03a27523af2f102d897abd553ecefa61952b470ea"
+      },
+      {
+        "dpi": 144,
+        "width": 864,
+        "height": 320,
+        "visits": 24096,
+        "wrong": 0,
+        "rgba_sha256": "9ae9818b7b9fd158c882bf6d0ae3aa2c3a8fd34501deb9a13140beaa5c5c2012",
+        "png_sha256": "77eaee0e2bcfbb8125f57b68c234e348c527be83ad0ed38ccd2846294bc02b8c"
+      }
+    ],
+    "normal_project_build": "Not run; existing full-project CI hold unchanged. Focused compilation only.",
+    "coverage": "One CID vertical-metric painting integration behavior, two DPI rows; no upstream equivalence or separate current OnePDF semantic credit."
+  },
+  "source_audit": {
+    "id": "ISO-CID-VERTICAL-METRICS-01",
+    "contract": "Identity-V text uses DW2 defaults for CID1, W2 overrides for CID2, then CID1 is placed using CID2's explicit vertical displacement. Compare independently positioned Identity-H glyphs and flat rectangles.",
+    "scope": "One visible rendering integration assertion in the accessible baseline/canonical/recent evidence. Existing OnePDF W2/DW2 semantic assertions are preserved and not counted again; no exhaustive unavailable-history or upstream parity claim.",
+    "standard": {
+      "url": "https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf",
+      "sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+      "clauses": [
+        "9.2.4 Figure40",
+        "9.7.4.3 Table117",
+        "9.7.5 Table118",
+        "9.9 FontFile2"
+      ],
+      "pdf_pages": [
+        250,
+        278,
+        279,
+        280,
+        299
+      ]
+    },
+    "sources": [
+      {
+        "repository": "pepkaro/onepdf-csharp",
+        "pin": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+        "path": "tests/OnePdf.Tests/PdfFonts/PdfFontTests.cs",
+        "blob": "65e0e73ed933bdef643369b845b39227e4db3a26",
+        "assertion": "VerticalWritingModeCarriesW2AndDw2 checks WMode, decoded advances and origin vectors through PdfFont; it does not paint glyphs."
+      },
+      {
+        "repository": "pepkaro/oneimage-csharp",
+        "pin": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+        "path": "tests/OneImage.Pdf.Tests/SpecTruth/TextPositionTests.cs",
+        "blob": "7a8b3e5851d71005b137ad2571118b56c3d2abf3",
+        "assertion": "Horizontal/Type3 text position, rise, scaling and clip tests; no Identity-V/W2/DW2 paint assertions."
+      },
+      {
+        "repository": "pepkaro/onepdf-csharp",
+        "pin": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+        "path": "tests/OnePdf.Tests/PdfFonts/GeneratedTruthTests.cs",
+        "blob": "d5d27fdf0f707c023d0c2881c75058296086aace",
+        "assertion": "No Identity-V/W2/DW2/VerticalAdvance assertions."
+      },
+      {
+        "repository": "pepkaro/oneimage-csharp",
+        "pin": "e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd",
+        "path": "tools/pdf-original-corpus-v2/cases.json",
+        "blob": "a9a09eee2bb2ce8d9184cc6e5e3f9003d6f85811",
+        "assertion": "Canonical102-case index has no vertical-CID font case."
+      }
+    ],
+    "metadata_screen": {
+      "returned_pull_titles": 51,
+      "vertical_cid_metric_title_matches": 0,
+      "limits": "Title screen corroborates only; does not prove assertion absence."
+    },
+    "font_plan": {
+      "provenance": "New MIT rectangular glyph data generated without borrowed font assets; not a font-repair or substitute-font test.",
+      "glyphs": [
+        ".notdef",
+        "upright",
+        "wide"
+      ],
+      "upm": 1000,
+      "horizontal_widths": [
+        600,
+        600,
+        800
+      ],
+      "cid_embedding": "CIDToGIDMap Identity; no cmap, vhea or vmtx in FontFile2, per PDF1.7 embedded CIDFont requirements."
+    }
+  },
+  "limits": "One visible vertical CID integration assertion. Existing OnePDF W2/DW2 semantic assertions are not re-credited; no separate current OnePDF semantic result, reading-order, upstream parity, exhaustive historical absence, production change or full-CI claim."
+}
