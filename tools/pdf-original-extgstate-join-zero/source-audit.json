@@ -1,0 +1,151 @@
+{
+  "id": "ISO-EXTGSTATE-LJ-ZERO-01",
+  "status": "Qualified focused test-only original",
+  "main": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+  "latest_draft": {
+    "number": 172,
+    "head": "3eb222907a3ee6c9100700a1c2743e7b2cf236c8"
+  },
+  "backlog_scope": "Adjacent to the completed ISO-GEOMETRY-STROKE-02 direct-join slice. Existing five stale unclaimed labels are not reopened. No exact upstream mapping is established; only the separately inspected serialized LJ=0 obligation is provisionally missing.",
+  "evidence": [
+    {
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12/tests/OneImage.Pdf.Tests/SpecTruth/StrokeTests.cs",
+      "blob": "1e847f6bd7c18eabf10a73ae886e765e893d2718",
+      "sha256": "58cb3cb1983c70596076c5377509fc03169acda6bb97ea7b01d8d0727820b964"
+    },
+    {
+      "url": "https://github.com/pepkaro/onepdf-csharp/blob/d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8/tests/OnePdf.Tests/Content/InterpreterTests.cs",
+      "blob": "41a57b97a16c51637fa7cd34e8052bedd9fcc99a",
+      "sha256": "10d7f9071b81049992dca1411b3059c871c225eb2e5f7b52fc356a3a76c5069e"
+    },
+    {
+      "url": "https://github.com/pepkaro/onepdf-csharp/blob/d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8/src/OnePdf/Content/ContentInterpreter.Forms.cs",
+      "blob": "b3d32ceac595440403fb47a00f4e3fd19f0f46e6",
+      "sha256": "c4bdf170d9853724f97bf16ba31385b7352f352f76f0b6190fb6c7a3fd925bf3"
+    },
+    {
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/2ce745c6f0f50ba84c83f632be8274562aef01b1/tools/pdf-original-extgstate-cap-zero/author.py",
+      "blob": "4d1da14a011b0e7e6b45e7caf3969a24fda3108c",
+      "sha256": "da1325a9356f93d605472862803a6c1b4b0ed444ab3a489e2477ef41e9d9ce7b"
+    },
+    {
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/05fcc9aece8a2744c80825a37217438ff3e6f4ab/tools/pdf-original-closed-round-join-ignores-projecting-caps/author.py",
+      "blob": "36bfa62dd9cf5010fe68b1300a24ba6ee937e088",
+      "sha256": "2d1b2e6c9700880b00a3c4ad50b2910073c5091428261e0634f70d07846d7448"
+    },
+    {
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/9d2eacce91d12ddc259072d68a7d9f821ef57574/tools/pdf-original-extgstate-dash-replacement/author.py",
+      "blob": "eb88ef335b0eb3e1009aaed3ba82202b2670329e",
+      "sha256": "6d9cc1441972e76bbc9ae5ab20a602d92691589ae5775e0ab8ac3a287c0079d9"
+    },
+    {
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd/tools/pdf-original-corpus-v2/joins/generate.py",
+      "blob": "a75106e4485d0583ab067cfc9b14c7766547c3b9",
+      "sha256": "ff9ffcce6eb16a5ca7276150d068a6ae70de7193124c92ea1cbfa2828d54eb52"
+    },
+    {
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12/tests/OneImage.Pdf.Tests/SpecTruth/TransparencyTests.cs",
+      "blob": "80cbbdc404b382071e8365f090ea9fbc94283c47",
+      "sha256": "62ad72b5836c4fb2730f1fb0beaae688080f09cacbb07b48736d19f38788f1d2"
+    },
+    {
+      "url": "https://github.com/mozilla/pdf.js/blob/0a4153349dc473ba950fc17941c5ca7eda43c1de/src/core/evaluator.js",
+      "blob": "27522fdae97dd4c256cdda9128400d894e33fa1b",
+      "sha256": "1fd33fcf135b2ee225ec90ba0e4e6528a5b0d6ed856f95d7d316f16e6d1a754e"
+    },
+    {
+      "url": "https://github.com/mozilla/pdf.js/blob/0a4153349dc473ba950fc17941c5ca7eda43c1de/src/display/canvas.js",
+      "blob": "eef2ed01345854ae20fe7d966ac9d28287b7899c",
+      "sha256": "d3ee050b84a0924f168cc10ce5bedb96080de1ad0ae4ca61f62b4bbaa379d44d"
+    },
+    {
+      "url": "https://github.com/pepkaro/onepdf-csharp/blob/d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8/tests/OnePdf.Tests/Functions/FunctionTests.cs",
+      "blob": "98d33b87f2bfaa39486fbdb03a08db03874eaa3c",
+      "sha256": "989e891d1801f31d205aa9e80d891c83f0558e01d53ccc710e2df0627b84dc0d"
+    }
+  ],
+  "prior_assertions": [
+    {
+      "source": "OnePDF Content/InterpreterTests.cs:129-133",
+      "assertion": "GeneralGraphicsStateAndExtGState sets prior2j and applies /G1 without LJ, asserting join=2. Omission retention is already covered and is only a control here."
+    },
+    {
+      "source": "Main SpecTruth/StrokeTests.cs:96-133,243-247",
+      "assertion": "Direct j values cover ordinary joins and fixed miter-limit geometry. The q/Q line-parameter test changes width, caps and dash, without serialized LJ."
+    },
+    {
+      "source": "PR94 joins/generate.py",
+      "assertion": "All3ordinaryjoin PDFs use direct j, width20, cap0 and M10; no LJ entry."
+    },
+    {
+      "source": "PR161 author.py",
+      "assertion": "Zero/default versus omitted state is specifically LC, using Square/Butt/Width resources; no LJ entry. Basic cap reset is not re-credited."
+    },
+    {
+      "source": "PR157 author.py",
+      "assertion": "D array/phase replacement, solid reset and LW retention; no LJ entry."
+    },
+    {
+      "source": "PR146 author.py",
+      "assertion": "Closed round-join independence from projecting caps uses direct1j; no LJ entry."
+    },
+    {
+      "source": "Main SpecTruth/TransparencyTests.cs:69-78",
+      "assertion": "Cumulative gs omission is tested on ca/CA only; no LJ entry."
+    }
+  ],
+  "discarded_candidate": {
+    "behavior": "Type2 omitted C0/C1 defaults",
+    "source": "OnePDF Functions/FunctionTests.cs:535-555",
+    "blob": "98d33b87f2bfaa39486fbdb03a08db03874eaa3c",
+    "assertion": "Exponential creates /FunctionType2 /Domain[0 1] /N1 and asserts Eval(0.3)=0.3 with defaultC0=0,C1=1.",
+    "disposition": "Prior semantic assertion exists; no new PDF, render run, coverage or equivalence credit for this lead."
+  },
+  "active_routes": [
+    {
+      "source": "OnePDF ContentInterpreter.Forms.cs:31-41",
+      "pin": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+      "behavior": "ApplyExtGState enumerates dictionary entries; caseLJ assigns clamped integer0..2 to _g.LineJoin."
+    },
+    {
+      "source": "PDF.js evaluator.js:1160-1173 and canvas.js:1198-1201,1234-1237",
+      "pin": "0a4153349dc473ba950fc17941c5ca7eda43c1de",
+      "behavior": "LJ is forwarded without a truthiness filter and setLineJoin selects LINE_JOIN_STYLES[style], including0."
+    }
+  ],
+  "standard": {
+    "governing": "ISO32000-1:2008 8.4.5/Table58 LJ and cumulative gs",
+    "controls": "8.4.3.4/Table55 ordinary miter/bevel joins;8.4.3.3 butt caps",
+    "primary_url": "https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf",
+    "primary_sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+    "accessible_transcription": "https://gist.github.com/tysonjf/3a67b6ee61a0c08f35475517dfaf30fb",
+    "verified_transcription_lines": [
+      [
+        4737,
+        4756
+      ],
+      [
+        4649,
+        4668
+      ]
+    ],
+    "paraphrase": "Each named parameter entry specifies its state value and gs accumulates specified changes. LJ is an optional integer selecting join style. Consequently explicit0 selects miter even after bevel, while a dictionary omitting LJ retains bevel.",
+    "primary_recheck": "Verified against hash-pinned official2008PDF pages133,134,136; see standard-verification.json.",
+    "legality": "PDF1.7 with4acyclic ordinary objects, complete ExtGState resources, legal LW40 and LJ0, direct prior2j, cap0, fixed miter limit10 and a right-angle path. All state operators precede path construction; q/Q balanced. No threshold equality, transformed path, degenerate stroke, font, image, codec or borrowed asset."
+  },
+  "novelty_limit": "No exact explicit serialized LJ0 reset found in inspected accessible relevant sources. No claim unseen historical sources are absent. Existing omission retention, join geometry, line-width retention and LC reset receive no new credit.",
+  "ownership_limit": "Inspected OnePDF1.22/PDF.js source is separate from actual loaded products. Fresh execution verified OneImage1.11.1/main and OnePDF/Fonts1.18; no defect or internal attribution.",
+  "gates": {
+    "python_replay": true,
+    "primary_standard_verified": true,
+    "csharp_compilation": true,
+    "analyzers": 5,
+    "compiler_diagnostics": 0,
+    "reference_captures": 6,
+    "reference_passed": 6,
+    "unique_product_rows": 2,
+    "actual_product_executions": 2,
+    "product_passed": 2,
+    "full_ci": "pending"
+  }
+}

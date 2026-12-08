@@ -1,0 +1,116 @@
+{
+  "status": "Analytic V8 only; no PDF rendering, Python execution or C# compilation.",
+  "path": [
+    [
+      24,
+      32
+    ],
+    [
+      88,
+      32
+    ],
+    [
+      88,
+      96
+    ]
+  ],
+  "width": 40,
+  "cap": 0,
+  "miter_limit": 10,
+  "initial_join": 2,
+  "resources": {
+    "Width": {
+      "LW": 40
+    },
+    "Miter": {
+      "LJ": 0
+    }
+  },
+  "subject_sequence": [
+    "2 j",
+    "Width gs",
+    "Miter gs",
+    "stroke"
+  ],
+  "omission_sequence": [
+    "2 j",
+    "Width gs",
+    "stroke"
+  ],
+  "flat_miter_rectangles": [
+    [
+      24,
+      12,
+      84,
+      40
+    ],
+    [
+      68,
+      52,
+      40,
+      44
+    ]
+  ],
+  "flat_bevel_polygon": [
+    [
+      24,
+      12
+    ],
+    [
+      88,
+      12
+    ],
+    [
+      108,
+      32
+    ],
+    [
+      108,
+      96
+    ],
+    [
+      68,
+      96
+    ],
+    [
+      68,
+      52
+    ],
+    [
+      24,
+      52
+    ]
+  ],
+  "bevel_excluded_triangle": [
+    [
+      88,
+      12
+    ],
+    [
+      108,
+      12
+    ],
+    [
+      108,
+      32
+    ]
+  ],
+  "minimum_distance_points_to_actual_finite_outline": 3.1819805153394642,
+  "checks": [
+    {
+      "dpi": 72,
+      "visits": 10400,
+      "oracle_model_mismatches": 0,
+      "explicit_zero_ignored_mismatches": 16,
+      "omission_defaulted_mismatches": 16
+    },
+    {
+      "dpi": 144,
+      "visits": 41600,
+      "oracle_model_mismatches": 0,
+      "explicit_zero_ignored_mismatches": 64,
+      "omission_defaulted_mismatches": 64
+    }
+  ],
+  "scope": "Only explicit serialized LJ=0 reset is provisionally missing; omission retention and join shapes are already-covered controls."
+}
