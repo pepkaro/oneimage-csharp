@@ -1,0 +1,54 @@
+{
+  "id": "ISO-TYPE3-FONTMATRIX-CHAR-SPACING-01",
+  "status": "All six reference views agree on dimensions and149literal interiors; focused product rows passed",
+  "primary_directory": "09-Text/09.03-Text-state-parameters-and-operators/09.03.02-Character-spacing",
+  "secondary_clauses": [
+    "9.4.4",
+    "9.6.5/Table112"
+  ],
+  "settings": {
+    "page": 0,
+    "dpis": [
+      72,
+      144
+    ],
+    "background": "opaque white",
+    "box": "CropBox",
+    "annotations": "off",
+    "intent": "display",
+    "rotation": 0,
+    "user_unit": 1
+  },
+  "dimensions": [
+    {
+      "dpi": 72,
+      "width": 576,
+      "height": 80
+    },
+    {
+      "dpi": 144,
+      "width": 1152,
+      "height": 160
+    }
+  ],
+  "expected_reference_pins": {
+    "pdfium": "153.0.7999.0",
+    "pypdfium2": "5.13.0",
+    "mupdf": "1.26.11",
+    "pymupdf": "1.26.6",
+    "pdfjs": "6.5.438",
+    "pdfjs_build": "0a4153349",
+    "canvas": "1.1.1",
+    "node": "24.22.3",
+    "dotnet_sdk": "10.0.403",
+    "dotnet_runtime": "10.0.14",
+    "analyzer_config_sha256": "e12982fbdfe40ca25d782f67e9d9b094d9fa1b89ab83e0ad1b4b116a0783643a"
+  },
+  "scope": "Nonuniform Type3 FontMatrix and unscaled Tc only; other spacing basics and geometry are controls",
+  "gates": [
+    "Freeze all fixture/oracle/source and helper hashes",
+    "Require six dimensions and149literal regions before product grading",
+    "Five analyzers, two unique focused xUnit rows",
+    "Clean three-output replay, independently readback archive before sanitized draft; no merge"
+  ]
+}

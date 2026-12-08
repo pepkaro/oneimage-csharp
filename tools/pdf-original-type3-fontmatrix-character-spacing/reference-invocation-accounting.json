@@ -1,0 +1,44 @@
+{
+  "successful_captures": 6,
+  "failed_adapter_invocations": 1,
+  "failed_reason": "PDFJS_ROOT initially selected npm project directory; module import failed before image creation. Corrected runtime path only; frozen files unchanged.",
+  "repeated_successful_captures": 0,
+  "records": [
+    {
+      "engine": "pdfium",
+      "dpi": 72,
+      "status": "retained-successful-first-attempt",
+      "sha256": "25614c49fa1333b59cdd303703ca852929f1f751c1fe3a91a0960813521cea6f"
+    },
+    {
+      "engine": "mupdf",
+      "dpi": 72,
+      "status": "retained-successful-first-attempt",
+      "sha256": "1d3a23468246ba1f2f57fb4cad8ab7e711a7eccdaec208f37b176673e9aa9f7a"
+    },
+    {
+      "engine": "pdfjs",
+      "dpi": 72,
+      "status": "new-successful-missing-view",
+      "sha256": "3430ad0077c9e737854e0fbcc9a6b9ea61ccce807c97aa8ac0d4891af7abeb63"
+    },
+    {
+      "engine": "pdfium",
+      "dpi": 144,
+      "status": "new-successful-missing-view",
+      "sha256": "3cbf982cb99a6eec20f7b07686d98afd87ec3ffec5110805b74909e248fa4b4c"
+    },
+    {
+      "engine": "mupdf",
+      "dpi": 144,
+      "status": "new-successful-missing-view",
+      "sha256": "86c05662ad8743b05a4073f2ba9ae51af9e5cb55fc313b006feca57799147e30"
+    },
+    {
+      "engine": "pdfjs",
+      "dpi": 144,
+      "status": "new-successful-missing-view",
+      "sha256": "2519fab8e360cc13664b7e7e1487aa38e23cfe078d4d7dc9d4584dbc0a01ca73"
+    }
+  ]
+}

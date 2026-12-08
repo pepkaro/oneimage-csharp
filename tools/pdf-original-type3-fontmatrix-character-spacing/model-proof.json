@@ -1,0 +1,71 @@
+{
+  "status": "Analytic only; not rendering",
+  "FontMatrix": [
+    0.002,
+    0,
+    0,
+    0.001,
+    0,
+    0
+  ],
+  "width": 500,
+  "font_size": 20,
+  "Tc": 8,
+  "scaled_width": 20,
+  "advance": 28,
+  "subject_origins": [
+    16,
+    44,
+    72
+  ],
+  "zero_Tc_origins": [
+    16,
+    36,
+    56
+  ],
+  "glyph_rectangles": [
+    [
+      16,
+      32,
+      16,
+      8
+    ],
+    [
+      44,
+      32,
+      16,
+      8
+    ],
+    [
+      72,
+      32,
+      16,
+      8
+    ]
+  ],
+  "minimum_glyph_outline_clearance_points": 1.25,
+  "checks": [
+    {
+      "dpi": 72,
+      "visits": 5764,
+      "oracle_model_mismatches": 0,
+      "wrong_models": {
+        "scale-Tc-with-fontmatrix": 96,
+        "omit-Tc": 80,
+        "normalize-Type3-width": 72,
+        "omit-subject": 96
+      }
+    },
+    {
+      "dpi": 144,
+      "visits": 23056,
+      "oracle_model_mismatches": 0,
+      "wrong_models": {
+        "scale-Tc-with-fontmatrix": 384,
+        "omit-Tc": 320,
+        "normalize-Type3-width": 288,
+        "omit-subject": 384
+      }
+    }
+  ]
+}
