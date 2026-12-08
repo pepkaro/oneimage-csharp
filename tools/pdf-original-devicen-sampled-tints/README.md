@@ -1,0 +1,19 @@
+# DeviceN sampled tint endpoint rendering
+
+Original MIT integration case for ISO 32000-1:2008 §8.6.6.5 and §7.10.2. A two-colorant DeviceN space names OriginalGreenInk and OriginalRedInk, with DeviceRGB alternate space and a two-input, three-output Type 0 sampled tint transform. The sample table has Size[2 2], BitsPerSample8, Order1, ordinary [0,1] domains/encodings/ranges/decodings and exactly12 sample bytes. The first input varies fastest; consecutive output values form each RGB tuple.
+
+The four input corners are (0,0), (1,0), (0,1), (1,1). Their literal RGB outputs are black, red, green, white. Both full colorants give black; either remaining full colorant gives red/green; neither gives white. There are no special None/All names, NChannel attributes, transparency, overprint, gradients or fonts. On these RGB display routes the named colorants use the specified alternate-space transform. This does not assert physical spot-plate behavior or general color-management equivalence.
+
+The upper row paints DeviceN cells; the lower row paints independent DeviceRGB rectangles. Opaque blue backdrops and inset blue guards make white output and omitted painting separately visible. Forty-six exact-color regions avoid cell and backdrop edges; guards have at least two-point margins. There are18,576/74,304 pixel visits per frame at72/144 DPI. Swapped input axes, ignored second input and planar output storage each fail2,048/8,192 target-interior visits; omitted painting fails4,096/16,384. Endpoint mapping only is tested; no interpolation assertion is made.
+
+## Audit and actual qualification
+
+The source audit pins stock OneImage Separation (one-input Type2) and sampled shading (one-input Type0) tests, plus canonical metadata and the recent calculator-shading case. OnePDF FunctionTests.SampledTwoDimensional8Bit already tests first-input-fastest scalar evaluation, and SampledMultipleOutputsEncodeAndDecode tests output tuples. Those semantic obligations are not re-credited. This addition tests their DeviceN painted integration. The title screen corroborates metadata only; no exhaustive unavailable-history absence or upstream-equivalence claim is made.
+
+Six fresh captures pass every frozen interior: PDFium153.0.7999.0/pypdfium2 5.13.0; native MuPDF1.26.11/PyMuPDF1.26.6; PDF.js6.5.438/build0a4153349, Canvas1.1.1 and Node24.22.3. Two selected expected PNGs use PDFium after all three references agree on the declared interiors. Actual settings, dimensions and all output hashes are retained. Full images need not be byte-identical across engines. Existing reference holds are unchanged and were not rerendered.
+
+Two unique focused product rows/two actual executions pass on shipping OneImage/OneImage.Pdf1.11.1 at eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12 with bundled OnePDF1.18. Actual loaded hashes are logged. One focused compile ran all five pinned analyzers with warnings as errors and zero diagnostics on SDK10.0.403/.NET10.0.14. Normal project build/full CI remains pending and was not retried. No production change or separate current OnePDF1.22 semantic execution is included.
+
+## Replay
+
+DeviceNSampledTintTests.cs embeds SHA-256-checked PDF/oracle bytes and uses public APIs. author.py and author-template.cs.txt reproduce the exact PDF, oracle, manifest and test in clean scratch storage; clean-source-replay.json records identity. The template is previously authored MIT public rendering harness source, not another registered fixture/test. Verify all ten frozen inputs before capture. Restore exact SDK/npm pins only where authorized, run references.py with PDFJS_ROOT pointing at pdfjs-dist, then verify-captures.py. Only after agreement run the focused compile/execution and grade-product.py. Runtime receipts and the response file preserve actual machine paths; rebase them for another authorized environment. The separate durable packet additionally retains product/analyzer binaries and raw RGBA, which are not committed here.

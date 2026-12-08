@@ -1,0 +1,248 @@
+{
+  "id": "ISO-DEVICEN-SAMPLED-CORNERS-01",
+  "license": "MIT",
+  "provenance": "Original independently authored 12-byte sample table, PDF, endpoint oracle and flat controls; no external fonts, private/upstream/copied fixtures or security inputs.",
+  "clauses": [
+    "ISO32000-1:2008 8.6.6.5",
+    "7.10.2",
+    "8.6.8"
+  ],
+  "contract": "DeviceN two-input sampled tintTransform maps four corners through DeviceRGB alternate space, matching independent flat RGB cells. Endpoint integration only; no interpolation, spot-plate or separate sampled-function parser credit.",
+  "dimensions_points": [
+    304,
+    176
+  ],
+  "page": 0,
+  "dpis": [
+    72,
+    144
+  ],
+  "regions": 46,
+  "visits_72_144": [
+    18576,
+    74304
+  ],
+  "tolerance": 0,
+  "settings": {
+    "box": "CropBox",
+    "background": "opaque white plus authored opaque blue cell backdrops",
+    "annotations": "view; none present",
+    "intent": "display",
+    "overprint": "default false",
+    "opacity": "default opaque",
+    "alternate_space": "DeviceRGB on RGB display routes"
+  },
+  "sample_bytes_hex": "000000ff000000ff00ffffff",
+  "wrong_models": [
+    {
+      "model": "transpose-input-axes",
+      "scope": "four DeviceN endpoint interiors only; flat and guard controls unchanged",
+      "wrong_pixel_visits_72_144": [
+        2048,
+        8192
+      ]
+    },
+    {
+      "model": "ignore-second-input",
+      "scope": "four DeviceN endpoint interiors only; flat and guard controls unchanged",
+      "wrong_pixel_visits_72_144": [
+        2048,
+        8192
+      ]
+    },
+    {
+      "model": "planar-output-storage",
+      "scope": "four DeviceN endpoint interiors only; flat and guard controls unchanged",
+      "wrong_pixel_visits_72_144": [
+        2048,
+        8192
+      ]
+    },
+    {
+      "model": "omit-paint",
+      "scope": "four DeviceN endpoint interiors only; flat and guard controls unchanged",
+      "wrong_pixel_visits_72_144": [
+        4096,
+        16384
+      ]
+    }
+  ],
+  "new_reference_captures": 6,
+  "selected_reference": "PDFium153.0.7999.0 after all three references pass every declared interior; no whole-image equality",
+  "product": {
+    "unique_rows": 2,
+    "total_executions": 2,
+    "passed": 2,
+    "failed": 0,
+    "analyzers": 5,
+    "compiler_diagnostics": 0,
+    "source_sha256": "01ce4abb985430955edfb6e504055436ae8b45bff462dfdab43780c03302a3b9",
+    "source_embedded_bytes_verified": true,
+    "loaded": [
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OneImage",
+        "path": "/tmp/oneimage-devicen-sampled-n29ju34v/product/OneImage.dll",
+        "sha256": "27da9db1ace8d5bdfd7467e4117d8b7e29755178f7e66c85e144a2218a1115a5",
+        "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+        "framework": ".NET 10.0.14"
+      },
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OneImage.Pdf",
+        "path": "/tmp/oneimage-devicen-sampled-n29ju34v/product/OneImage.Pdf.dll",
+        "sha256": "861cffeeee8bdf0e41840a54127db63fd644d563adbfda1a7efcb8ac06204d63",
+        "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+        "framework": ".NET 10.0.14"
+      },
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OnePdf",
+        "path": "/tmp/oneimage-devicen-sampled-n29ju34v/product/OnePdf.dll",
+        "sha256": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce",
+        "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+        "framework": ".NET 10.0.14"
+      },
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OnePdf.Fonts",
+        "path": "/tmp/oneimage-devicen-sampled-n29ju34v/product/OnePdf.Fonts.dll",
+        "sha256": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17",
+        "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+        "framework": ".NET 10.0.14"
+      }
+    ],
+    "rows": [
+      {
+        "dpi": 72,
+        "width": 304,
+        "height": 176,
+        "visits": 18576,
+        "wrong": 0,
+        "rgba_sha256": "5f9593f668ad2cd3f649b6e7acab5c46067b7c5faf9a71bddfe0ea79a973a456",
+        "png_sha256": "b02492e6b30b609d686111efd0450f6bcffd4364f377e64a97ceb7daa1b18b09"
+      },
+      {
+        "dpi": 144,
+        "width": 608,
+        "height": 352,
+        "visits": 74304,
+        "wrong": 0,
+        "rgba_sha256": "b79f910763f5df485ca03974f8619a7be61b20da05b4a8132a99889bc7ed2962",
+        "png_sha256": "1057a11789aecc2b5ac6d45124ab15b47057d3a389d765da911cae2b8cf15a9d"
+      }
+    ],
+    "normal_project_build": "Not run; existing full-project CI hold unchanged. Focused compilation only.",
+    "coverage": "One DeviceN sampled tint endpoint integration behavior, two DPI rows; no upstream equivalence or separate current OnePDF semantic credit."
+  },
+  "source_audit": {
+    "id": "ISO-DEVICEN-SAMPLED-CORNERS-01",
+    "contract": "An ordinary two-colorant DeviceN space uses its two-input sampled RGB tint transform on RGB display routes. At the four input corners, first input varies fastest in storage and each sample's RGB outputs remain grouped. Compare independently authored flat RGB controls on blue backdrops.",
+    "scope": "One DeviceN-to-sampled-function rendering integration assertion. Endpoint mapping only: no interpolation, spot-plate, color-management, transparency, None/All, upstream parity or exhaustive missing-history claim. Existing OnePDF sampled-function semantic coverage is not re-credited.",
+    "standard": {
+      "url": "https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf",
+      "sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+      "clauses": [
+        "8.6.6.5",
+        "7.10.2",
+        "8.6.8"
+      ],
+      "pdf_pages": [
+        103,
+        167,
+        168,
+        169
+      ]
+    },
+    "sources": [
+      {
+        "repository": "pepkaro/oneimage-csharp",
+        "pin": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+        "path": "tests/OneImage.Pdf.Tests/SpecTruth/GeometryTests.cs",
+        "blob": "73db589cb4cbc4031e3fe81fc30a223e97ebe435",
+        "assertion": "ColorFillTests.SeparationTintTransform uses one input with a Type2 transform; no DeviceN literal or two-input sampled tint transform."
+      },
+      {
+        "repository": "pepkaro/oneimage-csharp",
+        "pin": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+        "path": "tests/OneImage.Pdf.Tests/SpecTruth/ShadingTests.cs",
+        "blob": "3d3d10cf27ae8c1e0270cfb7ba35d190b6464c8f",
+        "assertion": "SampledFunction renders one-input RGB Type0 via axial shading. No DeviceN/two-input endpoint integration."
+      },
+      {
+        "repository": "pepkaro/onepdf-csharp",
+        "pin": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+        "path": "tests/OnePdf.Tests/Functions/FunctionTests.cs",
+        "blob": "98d33b87f2bfaa39486fbdb03a08db03874eaa3c",
+        "assertion": "SampledTwoDimensional8Bit already asserts first-input-fastest scalar evaluation; SampledMultipleOutputsEncodeAndDecode asserts multi-output tuples. They do not paint DeviceN rectangles, and receive no new semantic credit."
+      },
+      {
+        "repository": "pepkaro/oneimage-csharp",
+        "pin": "e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd",
+        "path": "tools/pdf-original-corpus-v2/cases.json",
+        "blob": "a9a09eee2bb2ce8d9184cc6e5e3f9003d6f85811",
+        "assertion": "102-case index has no DeviceN sampled-transform endpoint case; stencil current-tint cases are unrelated."
+      },
+      {
+        "repository": "pepkaro/oneimage-csharp",
+        "pin": "e4eb58eaa1768690a478dd98188aa6197669c373",
+        "path": "tests/OneImage.Pdf.Tests/CalculatorShadingBranchTests.cs",
+        "assertion": "#121 uses a one-input Type4 calculator with axial shading, not DeviceN or multidimensional sample storage.",
+        "source_sha256": "365a24816b2f34f5e39963524e26d4fd0b9a55a73b1da399def791685e09de7c"
+      }
+    ],
+    "title_screen": {
+      "returned": 53,
+      "matching_DeviceN_sampled_titles": 0,
+      "limit": "Metadata corroboration only."
+    },
+    "original_data": {
+      "colorant_names": [
+        "OriginalGreenInk",
+        "OriginalRedInk"
+      ],
+      "samples_input_order": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "samples_rgb": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          255,
+          0,
+          0
+        ],
+        [
+          0,
+          255,
+          0
+        ],
+        [
+          255,
+          255,
+          255
+        ]
+      ],
+      "colorant_rationale": "Both full=black; only second full=red; only first full=green; neither full=white. No special colorant names or overprint."
+    }
+  },
+  "limits": "One DeviceN sampled-tint endpoint rendering integration assertion. No interpolation, printer spot-plate, color-management, overprint, None/All, separate current OnePDF semantic, upstream parity or full-CI claim; existing sampled-function mathematics is not re-credited."
+}

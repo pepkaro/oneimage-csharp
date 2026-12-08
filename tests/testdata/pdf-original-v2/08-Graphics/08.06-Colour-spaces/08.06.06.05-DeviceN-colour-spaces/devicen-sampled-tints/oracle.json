@@ -1,0 +1,731 @@
+{
+  "id": "ISO-DEVICEN-SAMPLED-CORNERS-01",
+  "width": 304,
+  "height": 176,
+  "coordinate_system": "PDF bottom-left x,y,width,height; exact primary/white/black/blue interiors, >=2pt guard margins",
+  "input_corners": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      1
+    ]
+  ],
+  "sample_tuples_rgb": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      255,
+      0,
+      0
+    ],
+    [
+      0,
+      255,
+      0
+    ],
+    [
+      255,
+      255,
+      255
+    ]
+  ],
+  "sample_bytes_hex": "000000ff000000ff00ffffff",
+  "sample_index": "first input varies fastest: i=a+2*b; each sample stores consecutive RGB outputs",
+  "regions": [
+    {
+      "id": "devicen/corner-0-0",
+      "rect": [
+        24,
+        112,
+        32,
+        32
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "devicen/corner-0-0-left-guard",
+      "rect": [
+        10,
+        116,
+        3,
+        24
+      ],
+      "rgb": [
+        0,
+        0,
+        255
+      ]
+    },
+    {
+      "id": "devicen/corner-0-0-right-guard",
+      "rect": [
+        67,
+        116,
+        3,
+        24
+      ],
+      "rgb": [
+        0,
+        0,
+        255
+      ]
+    },
+    {
+      "id": "devicen/corner-0-0-bottom-guard",
+      "rect": [
+        28,
+        98,
+        24,
+        3
+      ],
+      "rgb": [
+        0,
+        0,
+        255
+      ]
+    },
+    {
+      "id": "devicen/corner-0-0-top-guard",
+      "rect": [
+        28,
+        155,
+        24,
+        3
+      ],
+      "rgb": [
+        0,
+        0,
+        255
+      ]
+    },
+    {
+      "id": "devicen/corner-1-0",
+      "rect": [
+        96,
+        112,
+        32,
+        32
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "devicen/corner-1-0-left-guard",
+      "rect": [
+        82,
+        116,
+        3,
+        24
+      ],
+      "rgb": [
+        0,
+        0,
+        255
+      ]
+    },
+    {
+      "id": "devicen/corner-1-0-right-guard",
+      "rect": [
+        139,
+        116,
+        3,
+        24
+      ],
+      "rgb": [
+        0,
+        0,
+        255
+      ]
+    },
+    {
+      "id": "devicen/corner-1-0-bottom-guard",
+      "rect": [
+        100,
+        98,
+        24,
+        3
+      ],
+      "rgb": [
+        0,
+        0,
+        255
+      ]
+    },
+    {
+      "id": "devicen/corner-1-0-top-guard",
+      "rect": [
+        100,
+        155,
+        24,
+        3
+      ],
+      "rgb": [
+        0,
+        0,
+        255
+      ]
+    },
+    {
+      "id": "devicen/corner-0-1",
+      "rect": [
+        168,
+        112,
+        32,
+        32
+      ],
+      "rgb": [
+        0,
+        255,
+        0
+      ]
+    },
+    {
+      "id": "devicen/corner-0-1-left-guard",
+      "rect": [
+        154,
+        116,
+        3,
+        24
+      ],
+      "rgb": [
+        0,
+        0,
+        255
+      ]
+    },
+    {
+      "id": "devicen/corner-0-1-right-guard",
+      "rect": [
+        211,
+        116,
+        3,
+        24
+      ],
+      "rgb": [
+        0,
+        0,
+        255
+      ]
+    },
+    {
+      "id": "devicen/corner-0-1-bottom-guard",
+      "rect": [
+        172,
+        98,
+        24,
+        3
+      ],
+      "rgb": [
+        0,
+        0,
+        255
+      ]
+    },
+    {
+      "id": "devicen/corner-0-1-top-guard",
+      "rect": [
+        172,
+        155,
+        24,
+        3
+      ],
+      "rgb": [
+        0,
+        0,
+        255
+      ]
+    },
+    {
+      "id": "devicen/corner-1-1",
+      "rect": [
+        240,
+        112,
+        32,
+        32
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "devicen/corner-1-1-left-guard",
+      "rect": [
+        226,
+        116,
+        3,
+        24
+      ],
+      "rgb": [
+        0,
+        0,
+        255
+      ]
+    },
+    {
+      "id": "devicen/corner-1-1-right-guard",
+      "rect": [
+        283,
+        116,
+        3,
+        24
+      ],
+      "rgb": [
+        0,
+        0,
+        255
+      ]
+    },
+    {
+      "id": "devicen/corner-1-1-bottom-guard",
+      "rect": [
+        244,
+        98,
+        24,
+        3
+      ],
+      "rgb": [
+        0,
+        0,
+        255
+      ]
+    },
+    {
+      "id": "devicen/corner-1-1-top-guard",
+      "rect": [
+        244,
+        155,
+        24,
+        3
+      ],
+      "rgb": [
+        0,
+        0,
+        255
+      ]
+    },
+    {
+      "id": "flat/corner-0-0",
+      "rect": [
+        24,
+        32,
+        32,
+        32
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "flat/corner-0-0-left-guard",
+      "rect": [
+        10,
+        36,
+        3,
+        24
+      ],
+      "rgb": [
+        0,
+        0,
+        255
+      ]
+    },
+    {
+      "id": "flat/corner-0-0-right-guard",
+      "rect": [
+        67,
+        36,
+        3,
+        24
+      ],
+      "rgb": [
+        0,
+        0,
+        255
+      ]
+    },
+    {
+      "id": "flat/corner-0-0-bottom-guard",
+      "rect": [
+        28,
+        18,
+        24,
+        3
+      ],
+      "rgb": [
+        0,
+        0,
+        255
+      ]
+    },
+    {
+      "id": "flat/corner-0-0-top-guard",
+      "rect": [
+        28,
+        75,
+        24,
+        3
+      ],
+      "rgb": [
+        0,
+        0,
+        255
+      ]
+    },
+    {
+      "id": "flat/corner-1-0",
+      "rect": [
+        96,
+        32,
+        32,
+        32
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "flat/corner-1-0-left-guard",
+      "rect": [
+        82,
+        36,
+        3,
+        24
+      ],
+      "rgb": [
+        0,
+        0,
+        255
+      ]
+    },
+    {
+      "id": "flat/corner-1-0-right-guard",
+      "rect": [
+        139,
+        36,
+        3,
+        24
+      ],
+      "rgb": [
+        0,
+        0,
+        255
+      ]
+    },
+    {
+      "id": "flat/corner-1-0-bottom-guard",
+      "rect": [
+        100,
+        18,
+        24,
+        3
+      ],
+      "rgb": [
+        0,
+        0,
+        255
+      ]
+    },
+    {
+      "id": "flat/corner-1-0-top-guard",
+      "rect": [
+        100,
+        75,
+        24,
+        3
+      ],
+      "rgb": [
+        0,
+        0,
+        255
+      ]
+    },
+    {
+      "id": "flat/corner-0-1",
+      "rect": [
+        168,
+        32,
+        32,
+        32
+      ],
+      "rgb": [
+        0,
+        255,
+        0
+      ]
+    },
+    {
+      "id": "flat/corner-0-1-left-guard",
+      "rect": [
+        154,
+        36,
+        3,
+        24
+      ],
+      "rgb": [
+        0,
+        0,
+        255
+      ]
+    },
+    {
+      "id": "flat/corner-0-1-right-guard",
+      "rect": [
+        211,
+        36,
+        3,
+        24
+      ],
+      "rgb": [
+        0,
+        0,
+        255
+      ]
+    },
+    {
+      "id": "flat/corner-0-1-bottom-guard",
+      "rect": [
+        172,
+        18,
+        24,
+        3
+      ],
+      "rgb": [
+        0,
+        0,
+        255
+      ]
+    },
+    {
+      "id": "flat/corner-0-1-top-guard",
+      "rect": [
+        172,
+        75,
+        24,
+        3
+      ],
+      "rgb": [
+        0,
+        0,
+        255
+      ]
+    },
+    {
+      "id": "flat/corner-1-1",
+      "rect": [
+        240,
+        32,
+        32,
+        32
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "flat/corner-1-1-left-guard",
+      "rect": [
+        226,
+        36,
+        3,
+        24
+      ],
+      "rgb": [
+        0,
+        0,
+        255
+      ]
+    },
+    {
+      "id": "flat/corner-1-1-right-guard",
+      "rect": [
+        283,
+        36,
+        3,
+        24
+      ],
+      "rgb": [
+        0,
+        0,
+        255
+      ]
+    },
+    {
+      "id": "flat/corner-1-1-bottom-guard",
+      "rect": [
+        244,
+        18,
+        24,
+        3
+      ],
+      "rgb": [
+        0,
+        0,
+        255
+      ]
+    },
+    {
+      "id": "flat/corner-1-1-top-guard",
+      "rect": [
+        244,
+        75,
+        24,
+        3
+      ],
+      "rgb": [
+        0,
+        0,
+        255
+      ]
+    },
+    {
+      "id": "left-page",
+      "rect": [
+        1,
+        4,
+        4,
+        168
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "right-page",
+      "rect": [
+        299,
+        4,
+        4,
+        168
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "row-gap",
+      "rect": [
+        8,
+        84,
+        280,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "orientation",
+      "rect": [
+        293,
+        165,
+        4,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "above",
+      "rect": [
+        8,
+        164,
+        280,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "below",
+      "rect": [
+        8,
+        4,
+        280,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    }
+  ],
+  "tolerance": 0,
+  "visits_72": 18576,
+  "models": [
+    {
+      "model": "transpose-input-axes",
+      "scope": "four DeviceN endpoint interiors only; flat and guard controls unchanged",
+      "wrong_pixel_visits_72_144": [
+        2048,
+        8192
+      ]
+    },
+    {
+      "model": "ignore-second-input",
+      "scope": "four DeviceN endpoint interiors only; flat and guard controls unchanged",
+      "wrong_pixel_visits_72_144": [
+        2048,
+        8192
+      ]
+    },
+    {
+      "model": "planar-output-storage",
+      "scope": "four DeviceN endpoint interiors only; flat and guard controls unchanged",
+      "wrong_pixel_visits_72_144": [
+        2048,
+        8192
+      ]
+    },
+    {
+      "model": "omit-paint",
+      "scope": "four DeviceN endpoint interiors only; flat and guard controls unchanged",
+      "wrong_pixel_visits_72_144": [
+        4096,
+        16384
+      ]
+    }
+  ],
+  "contract": "DeviceN two-input sampled tintTransform maps four corners through DeviceRGB alternate space, matching independent flat RGB cells. Endpoint integration only; no interpolation, spot-plate or separate sampled-function parser credit."
+}
