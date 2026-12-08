@@ -1,0 +1,81 @@
+{
+  "id": "ISO-FORM-FONT-RESOURCE-SCOPE-01",
+  "unique_rows": 2,
+  "total_executions": 2,
+  "passed": 2,
+  "failed": 0,
+  "analyzers": 5,
+  "compiler_diagnostics": 0,
+  "source_sha256": "674a551bf143c076a8aca0ae576ea8c9659f7b172f57a4cbade90fe99425eab7",
+  "source_embedded_bytes_verified": true,
+  "rows": [
+    {
+      "dpi": 72,
+      "width": 1152,
+      "height": 96,
+      "visits": 5412,
+      "wrong": 0,
+      "rgba_sha256": "ea880a80057c13fce6c81e0d34ed9631c6a1a12ceb45e8c47df099997228fbfc",
+      "png_sha256": "d014b08c2fcd4c1b65ac4cf3340a35976e576175023ed375b9854387af33ebd0"
+    },
+    {
+      "dpi": 144,
+      "width": 2304,
+      "height": 192,
+      "visits": 21648,
+      "wrong": 0,
+      "rgba_sha256": "f342c2bf51c9e19dbe4f4669eb5185d2a839fc6b9096506f699c51614003d955",
+      "png_sha256": "ac33fbd13c92a26d5bad015abc1c57a13c7039eb608b7f3b58f45a9d1d4451f9"
+    }
+  ],
+  "test_case_ids": [
+    "6024c19afe987fb6247388fed0924ac4e77f88cf371f045ecc675d2451830fd5",
+    "88cd1d68a3dfd9f83572073cce5b30aa09288e6c673e5f9a33375e2d0a8e8cf6"
+  ],
+  "normal_project_build": "Not run; focused compilation only; existing full CI hold unchanged.",
+  "scope": "Only Font-category name resolution in independent Form/page resource dictionaries is new; no font-state restoration, internal cache or upstream parity credit.",
+  "loaded": [
+    {
+      "name": "OneImage",
+      "sha256": "27da9db1ace8d5bdfd7467e4117d8b7e29755178f7e66c85e144a2218a1115a5",
+      "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "name": "OneImage.Pdf",
+      "sha256": "861cffeeee8bdf0e41840a54127db63fd644d563adbfda1a7efcb8ac06204d63",
+      "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "name": "OnePdf",
+      "sha256": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce",
+      "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "name": "OnePdf.Fonts",
+      "sha256": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17",
+      "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "framework": ".NET 10.0.14"
+    }
+  ],
+  "accounting": {
+    "new_original_pdfs": 1,
+    "successful_reference_captures": 6,
+    "failed_reference_invocations": 0,
+    "repeated_successful_captures": 0,
+    "unique_discovered": 2,
+    "unique_started": 2,
+    "unique_passed": 2,
+    "actual_executions": 2,
+    "focused_compilations": 1,
+    "analyzers": 5,
+    "compiler_diagnostics": 0,
+    "clean_replay_outputs": 3,
+    "clean_replay_executions": 0,
+    "normal_project_build": "Not run",
+    "full_ci": "Pending"
+  },
+  "reference_agreement": "137 literal opaque interiors and dimensions per view; no full-image equality"
+}

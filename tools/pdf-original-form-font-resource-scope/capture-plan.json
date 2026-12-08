@@ -1,0 +1,55 @@
+{
+  "id": "ISO-FORM-FONT-RESOURCE-SCOPE-01",
+  "status": "All six reference views agree on137literal regions and dimensions; two product rows pass",
+  "primary_directory": "07-Syntax/07.08-Content-streams-and-resources/07.08.03-Resource-dictionaries",
+  "secondary_clauses": [
+    "8.10.2/Table95",
+    "9.3.1",
+    "9.6.5"
+  ],
+  "settings": {
+    "page": 0,
+    "dpis": [
+      72,
+      144
+    ],
+    "background": "opaque white",
+    "box": "CropBox",
+    "annotations": "off",
+    "intent": "display",
+    "rotation": 0,
+    "user_unit": 1
+  },
+  "dimensions": [
+    {
+      "dpi": 72,
+      "width": 1152,
+      "height": 96
+    },
+    {
+      "dpi": 144,
+      "width": 2304,
+      "height": 192
+    }
+  ],
+  "expected_reference_pins": {
+    "pdfium": "153.0.7999.0",
+    "pypdfium2": "5.13.0",
+    "mupdf": "1.26.11",
+    "pymupdf": "1.26.6",
+    "pdfjs": "6.5.438",
+    "pdfjs_build": "0a4153349",
+    "canvas": "1.1.1",
+    "node": "24.22.3",
+    "dotnet_sdk": "10.0.403",
+    "dotnet_runtime": "10.0.14",
+    "analyzer_config_sha256": "e12982fbdfe40ca25d782f67e9d9b094d9fa1b89ab83e0ad1b4b116a0783643a"
+  },
+  "scope": "Only Font-category local name resolution; explicit Tf means font restoration is not the subject",
+  "gates": [
+    "Freeze source/oracle/helpers before capture",
+    "Require six dimensions and137literal regions before product grading",
+    "Five pinned analyzers and exactly two unique focused rows",
+    "Exact clean-source replay and independent durable readback before sanitized draft; no merge"
+  ]
+}
