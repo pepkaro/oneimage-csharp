@@ -1,0 +1,18 @@
+{
+  "id": "ISO-TILING-PATTERN-REFLECTION-01",
+  "clauses": "8.7.2; supporting8.7.3.1",
+  "normative_source": {
+    "url": "https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf",
+    "sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff"
+  },
+  "normative_basis": "PDF32000-1:2008 PDF page182 defines the pattern Matrix as mapping the pattern internal coordinate system into the parent default space. A negative x scale reflects the cell graphics; cell replication retains the declared positive XStep/YStep.",
+  "exact_prior_sources": "audited-source-hashes.json",
+  "novelty": "Exact stock pattern tests translate or positively scale the Matrix. Draft109 signed-step source uses an identity linear Matrix and explicitly rejects reflecting the motif merely because a step is negative. The exact translated-stencil source states Matrix[1 0 0 1 3 5]. New credit is only actual artwork reflection by Matrix[-1 0 0 1 0 0], with unchanged positive steps and independent flat tiles. Page-anchored phase, gaps and stencil polarity already have separate coverage.",
+  "duplicate_disposition": "No equivalent source-backed artwork-reflection assertion found in the inspected sources. No claim that inaccessible historical files were exhaustively searched.",
+  "provenance": "New original MIT page content and independent literal flat geometry. No external font, copied/upstream/private PDF, malformed data or recovery-dependent input.",
+  "ownership": "Black-box shipping OneImage/OneImage.Pdf1.11.1 raster path with bundled OnePDF1.18. No standalone current OnePDF semantic claim or internal root-cause attribution.",
+  "prior_holds": "Packed12 sampled-shading and inline RGB holds remain frozen and ungraded: issue6 comments7506457734 and7506640510. No old reference rerender or product check.",
+  "active_claims": "Current draft descriptions through134, exact relevant source assertions and canonical102-case index checked. No equivalent active assertion identified; no exhaustive unseen-history claim.",
+  "oracle": "Frozen exact opaque endpoint interiors, independent flat controls and wrong-result models; no edge antialiasing or gradient rounding acceptance.",
+  "limits": "Two DPI rows for one narrow assertion. Normal project/full CI pending; no full-image or upstream-suite parity claim."
+}

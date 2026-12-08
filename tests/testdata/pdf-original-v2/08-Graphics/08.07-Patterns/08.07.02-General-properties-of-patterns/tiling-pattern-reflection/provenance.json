@@ -1,0 +1,71 @@
+{
+  "id": "ISO-TILING-PATTERN-REFLECTION-01",
+  "title": "Tiling-pattern Matrix reflection",
+  "license": "MIT",
+  "authorship": "New original MIT page content, function or pattern data and independent flat geometry; no external font, copied/upstream/private PDF or third-party test asset.",
+  "primary_clause": "ISO 32000-1:2008 8.7.2",
+  "source_audit": "source-audit.json",
+  "input": {
+    "file": "original.pdf",
+    "bytes": 1770,
+    "sha256": "3b0579174412d290a7b06a8e98cd01c2f1780aad716da7d58a75ed712a343dc6"
+  },
+  "oracle": {
+    "file": "oracle.json",
+    "sha256": "fb8cb26e896a53a8eaa2aa41a29e631f67f20daf413a8c641a8724171759a6b9",
+    "regions": 133,
+    "visits72": 21104
+  },
+  "settings": {
+    "page": 0,
+    "dpis": [
+      72,
+      144
+    ],
+    "background": "opaque white",
+    "box": "CropBox",
+    "annotations": "view; fixture has none",
+    "intent": "display"
+  },
+  "reference_pins": {
+    "pdfium": "153.0.7999.0",
+    "pypdfium2": "5.13.0",
+    "mupdf": "1.26.11",
+    "pymupdf": "1.26.6",
+    "pdfjs": "6.5.438",
+    "build": "0a4153349",
+    "canvas": "1.1.1",
+    "node": "24.22.3"
+  },
+  "reference_result": {
+    "captures": 6,
+    "all_declared_interiors_pass": true,
+    "full_image_equivalence_claim": false
+  },
+  "product_result": {
+    "unique_rows": 2,
+    "actual_executions": 2,
+    "passed": 2,
+    "analyzers": 5,
+    "diagnostics": 0,
+    "runtime": "OneImage/OneImage.Pdf1.11.1 at eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12; bundled OnePDF1.18"
+  },
+  "scope": "A negative-x pattern Matrix reflects an asymmetric cell motif with positive tiling steps. Reflected and plain flat tiles plus an unreflected pattern distinguish the cell artwork from merely changing the lattice period. Draft109 negative steps and the translated stencil are related, separately credited cases.",
+  "limits": "One narrow raster assertion. No standalone current OnePDF semantic, full-image, normal project/full CI or upstream parity claim. All prior holds remain frozen and ungraded.",
+  "expected_images": [
+    {
+      "file": "expected-72.png",
+      "dpi": 72,
+      "selected_engine": "PDFium",
+      "bytes": 845,
+      "sha256": "89b5bda797d4b8127ffa974ebfe76d08f9cab28bb8d4c7a3a8b9ac15d29909b0"
+    },
+    {
+      "file": "expected-144.png",
+      "dpi": 144,
+      "selected_engine": "PDFium",
+      "bytes": 2009,
+      "sha256": "1ba29590a57c74fd0d8fab543a90d49f42756f107076c31f21f692ecd5439baf"
+    }
+  ]
+}
