@@ -1,0 +1,29 @@
+{
+  "standard": "ISO32000-1:2008",
+  "url": "https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf",
+  "bytes": 22491828,
+  "sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+  "pages_1based": [
+    101,
+    105,
+    106,
+    165,
+    166,
+    167
+  ],
+  "page_text_sha256": {
+    "101": "744fd8509166bafd22e0f34c2dc814ab992dbc83973df8dfcea8c97d0c044043",
+    "105": "c9c6482160f446e61ebaf6b64245e2b0c7ef55f45215debeabf774e0744b9782",
+    "106": "7c9042550a67bfaba97a517b7be34a57b19211cb57ac74c1070b33e94ea6515e",
+    "165": "cc70b22d7f9b63cce008d9465f68a78ead31fcfbf41c83f8668c7a8f6c24b805",
+    "166": "423710590b399c1900dd69a64f2fe351fde5ebe1aaba60e160a999db8a8a03d3",
+    "167": "9dc7c0534449e18ac2ac1f89399156884f6153890cf44ff2fedf5cb9b29c08f1"
+  },
+  "primary_reread": true,
+  "clauses": [
+    "7.10.5/Table42",
+    "8.6.6.4"
+  ],
+  "rule": "Type4 streams use the listed PostScript arithmetic, integer conversion, bitwise, comparison and conditional operators; Table42 includes bitshift/cvi/ge/ifelse and adopts the corresponding PostScript semantics. Input/output arities and finite Domain/Range are explicit. Ordinary Separation uses its tint transform to the alternate space. All authored shifted operands are bounded nonnegative integers and the shift counts are fixed3/-2; all outputs are0/1. No overflow or extreme shift is exercised.",
+  "original_and_oracle_unchanged": true
+}

@@ -1,0 +1,89 @@
+{
+  "status": "Pure authoring and analytic checks only; no PDF decoder, reference render, compile or product execution",
+  "structure": {
+    "objects": 7,
+    "offsets": [
+      61,
+      110,
+      167,
+      493,
+      1073,
+      1215,
+      1358
+    ],
+    "startxref": 1430,
+    "all_stream_lengths_verified": true,
+    "ascii": true,
+    "maximum_line_bytes": 75
+  },
+  "literal_cells": [
+    {
+      "name": "left-shift-black",
+      "space": "Left",
+      "t": 0.25,
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "left-shift-white",
+      "space": "Left",
+      "t": 0.5,
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "right-shift-black",
+      "space": "Right",
+      "t": 0.25,
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "right-shift-white",
+      "space": "Right",
+      "t": 0.5,
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    }
+  ],
+  "domain_proof": "For every t in[0,1], cvi(8t) is an integer0..8 and cvi(32t) an integer0..32. Shift amounts3 and-2 are fixed; all results0..64 and0..8 are bounded. ge/ifelse yield exactly0or1. Painted tints.25/.5 produce left16/32 and right2/4, literal black/white. No negative integer values, overflow, extreme shift, or error recovery.",
+  "left_program": "{ 8 mul cvi 3 bitshift 32 ge { 1 } { 0 } ifelse }",
+  "right_program": "{ 32 mul cvi -2 bitshift 4 ge { 1 } { 0 } ifelse }",
+  "checks": [
+    {
+      "dpi": 72,
+      "visits": 26240,
+      "oracle_model_mismatches": 0,
+      "wrong_models": {
+        "reverse-shift-direction": 2048,
+        "omit-shift": 2048,
+        "use-positive-right-shift": 1024,
+        "omit-subject-paint": 4096
+      }
+    },
+    {
+      "dpi": 144,
+      "visits": 104960,
+      "oracle_model_mismatches": 0,
+      "wrong_models": {
+        "reverse-shift-direction": 8192,
+        "omit-shift": 8192,
+        "use-positive-right-shift": 4096,
+        "omit-subject-paint": 16384
+      }
+    }
+  ],
+  "minimum_boundary_clearance_points": 2.25
+}

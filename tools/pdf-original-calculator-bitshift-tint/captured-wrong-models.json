@@ -1,0 +1,66 @@
+{
+  "records": [
+    {
+      "engine": "pdfium",
+      "dpi": 72,
+      "wrong_model_mismatches": {
+        "reverse-shift-direction": 2048,
+        "omit-shift": 2048,
+        "use-positive-right-shift": 1024,
+        "omit-subject-paint": 4096
+      }
+    },
+    {
+      "engine": "mupdf",
+      "dpi": 72,
+      "wrong_model_mismatches": {
+        "reverse-shift-direction": 2048,
+        "omit-shift": 2048,
+        "use-positive-right-shift": 1024,
+        "omit-subject-paint": 4096
+      }
+    },
+    {
+      "engine": "pdfjs",
+      "dpi": 72,
+      "wrong_model_mismatches": {
+        "reverse-shift-direction": 2048,
+        "omit-shift": 2048,
+        "use-positive-right-shift": 1024,
+        "omit-subject-paint": 4096
+      }
+    },
+    {
+      "engine": "pdfium",
+      "dpi": 144,
+      "wrong_model_mismatches": {
+        "reverse-shift-direction": 8192,
+        "omit-shift": 8192,
+        "use-positive-right-shift": 4096,
+        "omit-subject-paint": 16384
+      }
+    },
+    {
+      "engine": "mupdf",
+      "dpi": 144,
+      "wrong_model_mismatches": {
+        "reverse-shift-direction": 8192,
+        "omit-shift": 8192,
+        "use-positive-right-shift": 4096,
+        "omit-subject-paint": 16384
+      }
+    },
+    {
+      "engine": "pdfjs",
+      "dpi": 144,
+      "wrong_model_mismatches": {
+        "reverse-shift-direction": 8192,
+        "omit-shift": 8192,
+        "use-positive-right-shift": 4096,
+        "omit-subject-paint": 16384
+      }
+    }
+  ],
+  "models_rejected": 24,
+  "scope": "Frozen wrong-result models compared with actual qualified subject interiors; no new renders"
+}
