@@ -1,0 +1,111 @@
+{
+  "id": "ISO-EXTGSTATE-CAP-ZERO-01",
+  "title": "Explicit ExtGState LC zero resets the active line cap",
+  "license": "MIT",
+  "authorship": "Independently authored MIT geometric PDF, direct-operator and flat controls; no upstream, external, private, font or image asset.",
+  "clauses": [
+    "ISO 32000-1:2008 8.4.5 Table58 LC and cumulative gs paragraph",
+    "8.4.3.3 Table54"
+  ],
+  "new_integration_assertions": 1,
+  "new_basic_line_cap_rule_credit": 0,
+  "new_generic_sparse_state_rule_credit": 0,
+  "upstream_equivalence_credit": 0,
+  "input": {
+    "file": "original.pdf",
+    "bytes": 995,
+    "sha256": "e861aa9657896c478a10e7e653c83d18bfa84939fea94cfc8bf1903dc47177b5"
+  },
+  "oracle": {
+    "file": "oracle.json",
+    "sha256": "79c5392d0f70bc757ad2bf14a67cd016443c584d85751052f67589df5b705ddb",
+    "regions": 86,
+    "visits72": 12112
+  },
+  "test": {
+    "path": "tests/OneImage.Pdf.Tests/ExtGStateCapZeroTests.cs",
+    "sha256": "2cdeb0bb3163176d64a22501253bfcbee45a795dd9d7d1d6c77b6367309eef94"
+  },
+  "reference_pins": {
+    "pdfium": "153.0.7999.0",
+    "pypdfium2": "5.13.0",
+    "pymupdf": [
+      "1.26.6",
+      "1.26.11"
+    ],
+    "pdfjs": "6.5.438",
+    "build": "0a4153349",
+    "canvas": "1.1.1",
+    "node": "24.22.3"
+  },
+  "settings": {
+    "background": "white",
+    "annotations": "view",
+    "intent": "display",
+    "page_box": "CropBox falling back to MediaBox",
+    "physical_scale": "dpi/72 with declared page transform"
+  },
+  "reference_result": {
+    "captures": 6,
+    "all_declared_interiors_pass": true,
+    "full_image_equivalence_claim": false
+  },
+  "product_result": {
+    "unique_rows": 2,
+    "actual_executions": 2,
+    "passed": 2,
+    "analyzers": 5,
+    "compiler_diagnostics": 0,
+    "shipping_pins": [
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OneImage",
+        "path": "/tmp/oneimage-extgstate-cap-zero-cn8uoom0/product/OneImage.dll",
+        "sha256": "27da9db1ace8d5bdfd7467e4117d8b7e29755178f7e66c85e144a2218a1115a5",
+        "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+        "framework": ".NET 10.0.14"
+      },
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OneImage.Pdf",
+        "path": "/tmp/oneimage-extgstate-cap-zero-cn8uoom0/product/OneImage.Pdf.dll",
+        "sha256": "861cffeeee8bdf0e41840a54127db63fd644d563adbfda1a7efcb8ac06204d63",
+        "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+        "framework": ".NET 10.0.14"
+      },
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OnePdf",
+        "path": "/tmp/oneimage-extgstate-cap-zero-cn8uoom0/product/OnePdf.dll",
+        "sha256": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce",
+        "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+        "framework": ".NET 10.0.14"
+      },
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OnePdf.Fonts",
+        "path": "/tmp/oneimage-extgstate-cap-zero-cn8uoom0/product/OnePdf.Fonts.dll",
+        "sha256": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17",
+        "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+        "framework": ".NET 10.0.14"
+      }
+    ]
+  },
+  "normal_project_and_full_ci": "Pending; not run in this focused pass. No separate current OnePDF semantic qualification.",
+  "coverage_limit": "One serialized LC-zero versus omission integration assertion. Basic cap geometry, line-width, generic sparse gs, Form scope and parser-only rules receive no extra credit.",
+  "existing_holds": "Unchanged; space-only clipping and combined text-opacity holds not rerendered or graded.",
+  "selected_expected_images": [
+    {
+      "file": "expected-72.png",
+      "source_engine": "pdfium",
+      "source_file": "references/extgstate-cap-zero-72-pdfium.png",
+      "sha256": "1d82287990cb2c3a1fd5bf297137538ae47a3014c999309413f450569519b546"
+    },
+    {
+      "file": "expected-144.png",
+      "source_engine": "pdfium",
+      "source_file": "references/extgstate-cap-zero-144-pdfium.png",
+      "sha256": "db759e6712894464cd79372c4883b173b448644c698e899e1f5c7e42d94b5d85"
+    }
+  ]
+}

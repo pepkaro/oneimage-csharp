@@ -1,0 +1,71 @@
+{
+  "license": "MIT",
+  "clause": "8.4.5 Table58 LC and cumulative gs;8.4.3.3 Table54",
+  "initial": {
+    "J": 0,
+    "width": 2
+  },
+  "dictionaries": {
+    "Square": {
+      "LC": 2
+    },
+    "Butt": {
+      "LC": 0
+    },
+    "Width": {
+      "LW": 12
+    }
+  },
+  "operations": [
+    "Square gs",
+    "Width gs omits LC",
+    "stroke row0",
+    "Butt gs explicitly resets LC to zero",
+    "stroke row1",
+    "Square gs reapplies LC2",
+    "stroke row2"
+  ],
+  "line_width": 12,
+  "centerline_x": [
+    32,
+    96
+  ],
+  "row_y": [
+    100,
+    64,
+    28
+  ],
+  "expected_caps": [
+    2,
+    0,
+    2
+  ],
+  "flat_rectangles": [
+    [
+      26,
+      94,
+      76,
+      12
+    ],
+    [
+      32,
+      58,
+      64,
+      12
+    ],
+    [
+      26,
+      22,
+      76,
+      12
+    ]
+  ],
+  "literal_geometry": "Butt cap stops at32/96. Projecting square extends6 points to26/102. All body/cap probes are at least2 points from stroke and endpoint boundaries.",
+  "controls": [
+    "direct J sequence2,0,2 with matched width",
+    "independent filled rectangles",
+    "valid direct always-square negative"
+  ],
+  "minimum_probe_margin_points": 2,
+  "scope": "One serialized LC-zero versus omission integration assertion; no new basic cap geometry, generic gs accumulation, line-width, q/Q, parser-only or upstream-equivalence credit."
+}
