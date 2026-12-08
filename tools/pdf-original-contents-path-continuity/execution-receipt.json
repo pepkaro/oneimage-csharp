@@ -1,0 +1,93 @@
+{
+  "commands": [
+    {
+      "step": "focused-compile",
+      "exit_code": 0,
+      "stdout_sha256": "d7365aa1f02f51ec2cb9e170412c763151f4309e83c830e5f6d4ad34f2cf29c5",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "step": "discovery",
+      "exit_code": 0,
+      "stdout_sha256": "9cd9f30312f8b124f614b8ae44a621d7033a45538c764cad11285d9aaa73323e",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "step": "focused-execution",
+      "exit_code": 0,
+      "stdout_sha256": "10cd68904995b5b9250f02e53f46e9f91116e8ed6b4607166d15d9bb77bdc529",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "compile_count": 1,
+  "normal_project_build": "Not run; focused standalone compilation only; full CI pending.",
+  "accounting": {
+    "discovered_rows": 2,
+    "unique_rows": 2,
+    "actual_test_starting_events": 2,
+    "actual_test_passed_events": 2,
+    "compile_count": 1,
+    "additional_replay_executions": 0
+  },
+  "focused_result": {
+    "unique_rows": 2,
+    "total_executions": 2,
+    "passed": 2,
+    "failed": 0,
+    "analyzers": 5,
+    "compiler_diagnostics": 0,
+    "source_sha256": "60f43a9f27c16a10571a0d3b700c9204f50e4a72d0b2281929595cd3ec2b2a74",
+    "source_embedded_bytes_verified": true,
+    "rows": [
+      {
+        "dpi": 72,
+        "width": 384,
+        "height": 136,
+        "visits": 6336,
+        "wrong": 0,
+        "rgba_sha256": "0428308cfae9b02ccd224909cd445899e89a4d72cb61f9da1933c6528283cb4b",
+        "png_sha256": "04ecf49143c5167b132de052b49ba5be5500ada48fb5e8236ff5a3f06c64e583"
+      },
+      {
+        "dpi": 144,
+        "width": 768,
+        "height": 272,
+        "visits": 25344,
+        "wrong": 0,
+        "rgba_sha256": "9bb1d24463acc1e6e4de9c05381b2a227f426d1b3cb9151382e05de448cb73aa",
+        "png_sha256": "f63557f54237759d5227ba2a3f03ab1890532e5b8c9458a68224957d5a69a352"
+      }
+    ],
+    "test_case_ids": [
+      "b9481a738a5de3983cb1fad3dd870341f765fd5898bc6b055fefd0a80bc20c36",
+      "d1d687ceb4dc17d0b144b95ac63568b6ac578d0c0c59342a57f59cc20416c675"
+    ],
+    "scope": "Pending current path/current point continuity across Contents streams only; generic concatenation and cap/join geometry are controls; no current OnePDF1.22 or suite-parity credit."
+  },
+  "loaded_product": [
+    {
+      "name": "OneImage",
+      "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "sha256": "27da9db1ace8d5bdfd7467e4117d8b7e29755178f7e66c85e144a2218a1115a5",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "name": "OneImage.Pdf",
+      "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "sha256": "861cffeeee8bdf0e41840a54127db63fd644d563adbfda1a7efcb8ac06204d63",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "name": "OnePdf",
+      "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "sha256": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "name": "OnePdf.Fonts",
+      "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "sha256": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17",
+      "framework": ".NET 10.0.14"
+    }
+  ]
+}

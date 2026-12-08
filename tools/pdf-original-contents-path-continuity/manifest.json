@@ -1,0 +1,25 @@
+{
+  "id": "ISO-CONTENTS-PATH-CONTINUITY-01",
+  "license": "MIT",
+  "status": "reference-qualified;focused-product-passed",
+  "cases": [
+    {
+      "id": "contents-path-continuity",
+      "file": "original.pdf",
+      "sha256": "e80e969fb7c1137e1b938a7db083332730cc0754b52db9a13cbd8ba53bd487a7",
+      "dpis": [
+        72,
+        144
+      ],
+      "user_unit": 1,
+      "pages": [
+        0
+      ]
+    }
+  ],
+  "oracle": "oracle.json",
+  "oracle_sha256": "cd1969e474f899f74d1988423aed20f913145667776f7f0f28108c8ebec5d7d6",
+  "source": "ContentsArrayPathContinuityTests.cs",
+  "source_sha256": "60f43a9f27c16a10571a0d3b700c9204f50e4a72d0b2281929595cd3ec2b2a74",
+  "credit": "One narrow original assertion; controls and executions are not extra cases"
+}

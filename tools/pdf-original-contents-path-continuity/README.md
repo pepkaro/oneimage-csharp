@@ -1,0 +1,13 @@
+# Pending path continuity across page Contents streams
+
+Original MIT PDF1.7, under ISO32000-1:2008 §7.7.3.3/Table30 and §8.5.2.1/Table59. The first subject stream constructs a horizontal segment; the second continues from that current point vertically; the third applies S. The nonempty Contents array is one ordered page description. Every split follows a complete operator and LF. No q/Q, state mutation inside a path, lexical-token split, font, filter, image, annotation, external asset or special compatibility route is involved.
+
+An unsplit identical16pt butt/miter L and independently filled rectangles are controls.38literal black/white regions and guards,6336/25344pixel visits at72/144DPI, all passed. Minimum finite-outline clearance2.25points. Captured blank, horizontal-only, vertical-only and independently capped models fail720/400/336/16subject pixels at72DPI and four times those counts at144DPI. The models are explicit geometric alternatives, not implementation attribution.
+
+Exact stock array assertions split rectangle operands but construct/paint the path in the second stream. Draft150 tests installed clip/q/Q state with paths completed within streams;165 tests text matrices;166 tests per-stream filters. Those contracts and basic line/join/cap geometry receive no new credit. Only pending current-path/current-point continuity is newly asserted.
+
+Six fresh reference captures passed every declared region and dimension: PDFium153.0.7999.0/pypdfium2 5.13.0; PDF.js6.5.438 build0a4153349/Canvas1.1.1; native MuPDF1.26.11 through PyMuPDF1.26.6. Two expected PNGs are selected PDFium captures after agreement. Unscored pixels are not a parity claim.
+
+ContentsArrayPathContinuityTests has two unique rows, two actual executions and two passes at72/144DPI. One focused compilation used SDK10.0.403/runtime10.0.14 and five pinned analyzers with zero diagnostics. Loaded product: OneImage1.11.1 atmain eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12, OnePDF/Fonts1.18. Inspected OnePDF1.22 source is separate. Normal project build and full CI remain pending.
+
+Replay author.py beside author-template.cs.txt to reproduce original.pdf, oracle.json and the C# test with asserted hashes. model-check.py checks independent geometry. references.py and render-pdfjs.mjs consume manifest.json and PDFJS_ROOT. verify-captures.py grades frozen exact interiors; grade-product.py consumes focused logs/captures and locally verified runtime-pins.json. runtime-public-pins.json records binary/version hashes; no product or reference binaries are redistributed. Clean source replay reproduced all three outputs without additional captures, compilation or product execution.

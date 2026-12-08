@@ -1,0 +1,28 @@
+{
+  "status": "Analytic only; no PDF or product render",
+  "minimum_finite_outline_clearance_points": 2.25,
+  "checks": [
+    {
+      "dpi": 72,
+      "visits": 6336,
+      "oracle_model_mismatches": 0,
+      "wrong_models": {
+        "lose-pending-path": 720,
+        "horizontal-only": 400,
+        "vertical-only": 336,
+        "independently-capped-halves": 16
+      }
+    },
+    {
+      "dpi": 144,
+      "visits": 25344,
+      "oracle_model_mismatches": 0,
+      "wrong_models": {
+        "lose-pending-path": 2880,
+        "horizontal-only": 1600,
+        "vertical-only": 1344,
+        "independently-capped-halves": 64
+      }
+    }
+  ]
+}

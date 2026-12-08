@@ -1,0 +1,122 @@
+{
+  "id": "ISO-CONTENTS-PATH-CONTINUITY-01",
+  "pins": {
+    "oneimage": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+    "inspected_onepdf": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+    "canonical_catalog": "e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd",
+    "latest_verified_review_draft": 174,
+    "latest_verified_review_head": "8402832b68d38435c9b792215aba1bd1c650de08"
+  },
+  "sources": [
+    {
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12/tests/OneImage.Pdf.Tests/SpecTruth/StructureTests.cs",
+      "git_blob": "4358860e445cf8243fb6ea73543526075f7bf70d",
+      "sha256": "1005d99e4199c7727f6b0164a3959cc61535e4082d0b62bc07076d7a9f113a91",
+      "bytes": 10200
+    },
+    {
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/bdcc7929c3840be18b791c23bb44dba3ab3efd9b/tools/pdf-original-contents-array-clip-continuity/author.py",
+      "git_blob": "74a83cb0b40c5fcd1629ca8cc0e6f73f4135b9d4",
+      "sha256": "5be9b460910851b0e0e4fdcfec95cd4a75c57eb9bf5679282ca4df480edb384a",
+      "bytes": 3854
+    },
+    {
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/776ba84fdb71ef95552de1affd0a4aaeeab1959c/tools/pdf-original-contents-text-continuity/author.py",
+      "git_blob": "218516c529f25bc68d8b106c49b6547787a01153",
+      "sha256": "b09f437a863cf4625e77f955eebf7975403579de433613489d5a87d9132621d5",
+      "bytes": 4021
+    },
+    {
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/fe2e64ce204c8a543fbf47d7af09056b696c1428/tools/pdf-original-content-stream-filter-scope/author.py",
+      "git_blob": "7f897bb89bbb7ea4ef75cd10215962c4a213db10",
+      "sha256": "11c4ebf3b74882cbebb7a67cb5c8ede1ee7230332035ddc75b5038dcc7d14b16",
+      "bytes": 4370
+    },
+    {
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12/tests/OneImage.Pdf.Tests/SpecTruth/StrokeTests.cs",
+      "git_blob": "1e847f6bd7c18eabf10a73ae886e765e893d2718",
+      "sha256": "58cb3cb1983c70596076c5377509fc03169acda6bb97ea7b01d8d0727820b964",
+      "bytes": 12843
+    },
+    {
+      "url": "https://github.com/pepkaro/onepdf-csharp/blob/d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8/src/OnePdf/Content/ContentInterpreter.cs",
+      "git_blob": "faf1a60298437ae9508babe2a2e7552f9f000093",
+      "sha256": "9c5e884bc98ff01472f9efa0b20a8055deeb75f572f48b71b46dc80d7ece33fd",
+      "bytes": 35167
+    },
+    {
+      "url": "https://github.com/pepkaro/onepdf-csharp/blob/d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8/tests/OnePdf.Tests/Content/InterpreterTests.cs",
+      "git_blob": "41a57b97a16c51637fa7cd34e8052bedd9fcc99a",
+      "sha256": "10d7f9071b81049992dca1411b3059c871c225eb2e5f7b52fc356a3a76c5069e",
+      "bytes": 16032
+    },
+    {
+      "url": "https://github.com/pepkaro/onepdf-csharp/blob/d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8/tests/OnePdf.Tests/Content/DisplayListTests.cs",
+      "git_blob": "c6a19b7ff355635f9ee64c028f42dc7876cc143c",
+      "sha256": "e5090dd421e56c81f93eacb909aa7c5e03fa50a989c950ebb114568c1673446b",
+      "bytes": 13550
+    },
+    {
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd/tools/pdf-original-corpus-v2/cases.json",
+      "git_blob": "a9a09eee2bb2ce8d9184cc6e5e3f9003d6f85811",
+      "sha256": "829a5a678990516c22d48fe2374fcdf93395b6c3f2819183eb73538ffa0f4074",
+      "bytes": 345339
+    }
+  ],
+  "assertion_audit": [
+    {
+      "source_url": "https://github.com/pepkaro/oneimage-csharp/blob/eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12/tests/OneImage.Pdf.Tests/SpecTruth/StructureTests.cs",
+      "assertion": "Stock array test splits rectangle operands; the path is wholly constructed and painted in the second stream."
+    },
+    {
+      "source_url": "https://github.com/pepkaro/oneimage-csharp/blob/bdcc7929c3840be18b791c23bb44dba3ab3efd9b/tools/pdf-original-contents-array-clip-continuity/author.py",
+      "assertion": "Draft150 completes every constructed path within a stream and asserts installed clip/saved-state continuity."
+    },
+    {
+      "source_url": "https://github.com/pepkaro/oneimage-csharp/blob/776ba84fdb71ef95552de1affd0a4aaeeab1959c/tools/pdf-original-contents-text-continuity/author.py",
+      "assertion": "Draft165 asserts text/line-matrix progression inside one BT/ET spanning streams."
+    },
+    {
+      "source_url": "https://github.com/pepkaro/oneimage-csharp/blob/fe2e64ce204c8a543fbf47d7af09056b696c1428/tools/pdf-original-content-stream-filter-scope/author.py",
+      "assertion": "Draft166 asserts per-stream filter isolation with completed paths."
+    },
+    {
+      "source_url": "https://github.com/pepkaro/oneimage-csharp/blob/eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12/tests/OneImage.Pdf.Tests/SpecTruth/StrokeTests.cs",
+      "assertion": "Single-stream join/cap geometry already covered and used only as controls."
+    }
+  ],
+  "new_narrow_assertion": "A pending current path and its current point survive legal page content-stream boundaries, including the boundary before S. Retained segments are painted together as one connected L.",
+  "legality": {
+    "primary_url": "https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf",
+    "primary_sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+    "verified": true,
+    "pdf_pages": [
+      86,
+      140
+    ],
+    "clauses": [
+      "7.7.3.3/Table30",
+      "8.5.2.1/Table59"
+    ],
+    "rule": "Ordered Contents concatenation preserves a pending path/current point until a path-painting operator. Boundaries here are after complete operators and LF.",
+    "construction": "Nonempty five-stream array, eight ordinary indirect objects; m/l in4, continuing l in5, S in6, unsplit/flat controls in7/8. No state change inside a path or split lexical token."
+  },
+  "implementation_support": {
+    "source_url": "https://github.com/pepkaro/onepdf-csharp/blob/d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8/src/OnePdf/Content/ContentInterpreter.cs",
+    "lines": "142-195,564-586,835-880",
+    "route": "Inspected OnePDF1.22 joins ordinary decoded page pieces and executes their operators with one current-path builder. Loaded OnePDF1.18 runtime is measured separately."
+  },
+  "results": {
+    "reference_captures": 6,
+    "agreement": true,
+    "unique_product_rows": 2,
+    "actual_executions": 2,
+    "passed": 2,
+    "focused_compiles": 1,
+    "analyzers": 5,
+    "compiler_diagnostics": 0,
+    "normal_project_build": "Not run",
+    "full_ci": "pending"
+  },
+  "scope_limit": "Original narrow assertion only; no upstream equivalence, new join/cap credit or full-image parity claim."
+}
