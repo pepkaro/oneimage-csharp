@@ -1,0 +1,158 @@
+{
+  "id": "ISO-RECTANGLE-APPEND-SUBPATH-01",
+  "kind": "Case-specific exact prior-source comparison, separate from execution receipt",
+  "primary_clause": "ISO32000-1:2008 8.5.2.1 Table59 re",
+  "normative_evidence": {
+    "url": "https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf",
+    "bytes": 22491828,
+    "sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+    "clause": "8.5.2.1 Table59",
+    "pdf_page_one_based": 141,
+    "inspected_this_run": true,
+    "paraphrase": "re appends a complete rectangle subpath equivalent to m, three line segments and h; the prior open contour is preserved, without a connecting segment or implicit closure. The fixture selects all graphics state before its paths and uses only path construction/painting within them."
+  },
+  "contract": "An open L and a subsequent re are stroked together. re must preserve the L and begin its separate complete rectangle subpath.",
+  "novel_scope": "One re append integration proposal. General m/h semantics, rectangle geometry, line cap/join rendering, path lifetime and fill rules are controls or existing behavior, not new credit.",
+  "operator_legality": "All stroke parameters and q/Q occur outside path construction. Each subject is m/l/l/re/S, or equivalent m/l/l/m/l/l/l/h/S. No state change inside a path, no zero/degenerate geometry, no clipping, transparency or font.",
+  "prior_assertions": [
+    {
+      "source": "Main GeometryTests.cs",
+      "exact": "AlignedRectangle156-160; NegativeRectangleExtent165-169; PolygonRectangleEqualsRe209-212",
+      "limit": "Single filled rectangles or explicitly expanded closed polygon; no prior open stroked contour before re."
+    },
+    {
+      "source": "Main StrokeTests.cs",
+      "exact": "StrokedRectangleRing137-140; OpenSubpathHasNoJoinAtTheStart146-150; ClosedSubpathJoinsTheStart155-158",
+      "limit": "One contour only; no open L followed by re."
+    },
+    {
+      "source": "OnePDF InterpreterTests.cs",
+      "exact": "FilledRectangleIsReportedInUserSpaceWithTheFullMatrix21-27; AllPaintingOperatorsMapToFillAndStroke39-51",
+      "limit": "Independent ended paths, not append after a still-open contour."
+    },
+    {
+      "source": "draft127 author.py",
+      "exact": "subject16 48m64 48l64 48m64 96lS; connected control omits the second m",
+      "limit": "Explicit m subpath separation is already covered; not the re append branch."
+    },
+    {
+      "source": "draft133 author.py",
+      "exact": "Two open contours followed by b* versus h B*",
+      "limit": "Close current subpath, not rectangle append. No new fill-rule claim."
+    },
+    {
+      "source": "draft95 ReconstructedPathLifetimeTests",
+      "exact": "Recovered public original PDF519 bytes, sha2561e054ea79fd06b4ee0055116148218fd011a13913b9591562fd41a3a48e819fc; filled rectangles across q/Q",
+      "limit": "No stroked preceding L or absent-connector probe; existing result untouched."
+    }
+  ],
+  "implementation_route": {
+    "source": "Pinned OnePDF1.22 ContentInterpreter.cs643-652",
+    "observation": "Rect dispatch explicitly calls MoveTo, three LineTo calls and Close. This is source-route evidence only; shipping OnePDF1.18 runtime still needs black-box testing."
+  },
+  "reference_support": "The existing pinned adapters already handle ordinary m/l/h/re/S and opaque flat paths. No actual capture of this new fixture exists; all3 fresh reference engines at72/144DPI remain mandatory.",
+  "oracle": {
+    "width": 800,
+    "height": 112,
+    "regions": 65,
+    "all_probe_model": [
+      {
+        "dpi": 72,
+        "visits": 11040,
+        "wrong": 0
+      },
+      {
+        "dpi": 144,
+        "visits": 44160,
+        "wrong": 0
+      }
+    ],
+    "negative_models": [
+      {
+        "dpi": 72,
+        "mismatches": {
+          "literal-correct": 0,
+          "spurious-connector": 48,
+          "drop-prior-subpath": 192,
+          "spurious-prior-closure-edge": 16
+        }
+      },
+      {
+        "dpi": 144,
+        "mismatches": {
+          "literal-correct": 0,
+          "spurious-connector": 192,
+          "drop-prior-subpath": 768,
+          "spurious-prior-closure-edge": 64
+        }
+      }
+    ],
+    "controls": [
+      "Expanded rectangle with explicit m/l/l/l/h",
+      "Independent filled L and ring rectangles",
+      "Valid separately drawn connector negative",
+      "Valid separately drawn closure-edge negative"
+    ],
+    "minimum_scored_cell_boundary_margin_points": 1.17,
+    "antialias_edges_scored": false,
+    "closure_model_limit": "The negative control/model adds a separate butt-capped closure edge. It proves the forbidden interior edge is observable; it does not claim a complete hypothetical h-path endpoint-join silhouette."
+  },
+  "inputs": {
+    "pdf_bytes": 1019,
+    "pdf_sha256": "24b3e83e5420b52afdf535845cc70473bd315b662e8f1efb21ebc8f67dbca09d",
+    "oracle_sha256": "2bd9e4bd7f020d53b38917d7e6e56862c3389539e3eab9208c0db27909329698",
+    "source_sha256": "43dff020ceaf86454c56e6705ecba8f0da541038c477b731562d8a619fd62bc5",
+    "objects": 4,
+    "ascii_only": true,
+    "xref_offsets": [
+      66,
+      115,
+      172,
+      299
+    ],
+    "startxref": 856
+  },
+  "mapping": "Standard-derived, no exact upstream descriptor association promoted. Prior metadata inventories remain screened only.",
+  "sources": [
+    {
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12/tests/OneImage.Pdf.Tests/SpecTruth/GeometryTests.cs",
+      "blob_sha1": "73db589cb4cbc4031e3fe81fc30a223e97ebe435",
+      "sha256": "80786ff5d3300aaf52fb2c9c68911f61cfe05754216e4fca18bb426eb57c7b0c"
+    },
+    {
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12/tests/OneImage.Pdf.Tests/SpecTruth/StrokeTests.cs",
+      "blob_sha1": "1e847f6bd7c18eabf10a73ae886e765e893d2718",
+      "sha256": "58cb3cb1983c70596076c5377509fc03169acda6bb97ea7b01d8d0727820b964"
+    },
+    {
+      "url": "https://github.com/pepkaro/onepdf-csharp/blob/d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8/tests/OnePdf.Tests/Content/InterpreterTests.cs",
+      "blob_sha1": "41a57b97a16c51637fa7cd34e8052bedd9fcc99a",
+      "sha256": "10d7f9071b81049992dca1411b3059c871c225eb2e5f7b52fc356a3a76c5069e"
+    },
+    {
+      "url": "https://github.com/pepkaro/onepdf-csharp/blob/d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8/src/OnePdf/Content/ContentInterpreter.cs",
+      "blob_sha1": "faf1a60298437ae9508babe2a2e7552f9f000093",
+      "sha256": "9c5e884bc98ff01472f9efa0b20a8055deeb75f572f48b71b46dc80d7ece33fd"
+    },
+    {
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/5debd75b2b98145f0ef634790089e4e81dab69d4/tools/pdf-original-meeting-open-subpaths/author.py",
+      "blob_sha1": "ae987207c3460b66a204088f141e704516b4431c",
+      "sha256": "d09d4a2633db1e0f64d8c9ba3140223e839c97a5c4bbd954cb0cb4d9b2a1b4b9"
+    },
+    {
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/5123a4c541f65e692e15a941285e289e2a5de5fc/tools/pdf-original-current-subpath-close/author.py",
+      "blob_sha1": "63438caf6d438f66e4ecd9ab6c7bc17dc03df8c9",
+      "sha256": "1680f736c7ba4ef0072a6feae561b75db4f951cfc5264df4ae5b8e9595b599de"
+    },
+    {
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/6882e774ac702b3937c9749340c6bc9866c2dd8f/tests/OneImage.Pdf.Tests/ReconstructedPathLifetimeTests.cs",
+      "blob_sha1": "2cdeb44103656833b21d0b69d09adbf11b18f46f",
+      "sha256": "dd902b97118dd98f2112083097922f7e52a50427f0d0baa54837ab413d38ab3b"
+    },
+    {
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/fc96ef968267bbdbcffc4d2ab638c4d20264ebdc/tools/mit-pdf-corpus/generate.py",
+      "blob_sha1": "2bec22ea083ea4eb6a54f64335e581bf1f3b813f",
+      "sha256": "08d35a4dcfb8de6904a28b27acf39161236f4d29eaf72b489ea003c226919551"
+    }
+  ]
+}
