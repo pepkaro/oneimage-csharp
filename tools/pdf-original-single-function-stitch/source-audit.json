@@ -1,0 +1,18 @@
+{
+  "id": "ISO-SINGLE-FUNCTION-STITCH-01",
+  "clauses": "7.10.4; supporting7.10.3 and8.6.6.4",
+  "normative_source": {
+    "url": "https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf",
+    "sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff"
+  },
+  "normative_basis": "PDF page105/Table41 explicitly permits k=1, an empty Bounds array, and the single function applying across the entire closed Domain. Encode maps that full parent interval to the child domain. The legal Type2 child has finite small coefficients and Range[0 1]; all final components are exact endpoints.",
+  "exact_prior_sources": "audited-source-hashes.json",
+  "novelty": "Exact stock StitchingFunction uses two children; ordinary OnePDF StitchingPicksTheSubFunctionAndMapsWithEncode uses two, and StitchingThreeIntervalsAndNesting uses three with a two-child nested function. New credit is only the one-child/empty-Bounds branch across endpoint and interior inputs, with a direct-function control and flat endpoints. Existing Type2 input semantics and arithmetic are not re-credited.",
+  "duplicate_disposition": "The initial non-unit Type2 proposal is duplicate: stock ShadingDomainRescalesT explicitly checks Domain[0 10], C1=.1, N1 and direct unnormalized x. It was dropped before any rendering or count; the selected replacement is k=1 stitching.",
+  "provenance": "New original MIT page content and independent literal flat geometry. No external font, copied/upstream/private PDF, malformed data or recovery-dependent input.",
+  "ownership": "Black-box shipping OneImage/OneImage.Pdf1.11.1 raster path with bundled OnePDF1.18. No standalone current OnePDF semantic claim or internal root-cause attribution.",
+  "prior_holds": "Packed12 sampled-shading and inline RGB holds remain frozen and ungraded: issue6 comments7506457734 and7506640510. No old reference rerender or product check.",
+  "active_claims": "Current draft descriptions through134, exact relevant source assertions and canonical102-case index checked. No equivalent active assertion identified; no exhaustive unseen-history claim.",
+  "oracle": "Frozen exact opaque endpoint interiors, independent flat controls and wrong-result models; no edge antialiasing or gradient rounding acceptance.",
+  "limits": "Two DPI rows for one narrow assertion. Normal project/full CI pending; no full-image or upstream-suite parity claim."
+}
