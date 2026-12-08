@@ -1,0 +1,71 @@
+{
+  "id": "ISO-SINGLE-FUNCTION-STITCH-01",
+  "title": "Single-child stitching with empty Bounds",
+  "license": "MIT",
+  "authorship": "New original MIT page content, function or pattern data and independent flat geometry; no external font, copied/upstream/private PDF or third-party test asset.",
+  "primary_clause": "ISO 32000-1:2008 7.10.4",
+  "source_audit": "source-audit.json",
+  "input": {
+    "file": "original.pdf",
+    "bytes": 1764,
+    "sha256": "d28f314a817dc5f74a716480f7fc30afade5a704c619e4f04fad13e39b0dcf0b"
+  },
+  "oracle": {
+    "file": "oracle.json",
+    "sha256": "9953641ca29d293f355f227f1d3cbb6e985c735b7048c72d2fb670479dea5d64",
+    "regions": 113,
+    "visits72": 39744
+  },
+  "settings": {
+    "page": 0,
+    "dpis": [
+      72,
+      144
+    ],
+    "background": "opaque white",
+    "box": "CropBox",
+    "annotations": "view; fixture has none",
+    "intent": "display"
+  },
+  "reference_pins": {
+    "pdfium": "153.0.7999.0",
+    "pypdfium2": "5.13.0",
+    "mupdf": "1.26.11",
+    "pymupdf": "1.26.6",
+    "pdfjs": "6.5.438",
+    "build": "0a4153349",
+    "canvas": "1.1.1",
+    "node": "24.22.3"
+  },
+  "reference_result": {
+    "captures": 6,
+    "all_declared_interiors_pass": true,
+    "full_image_equivalence_claim": false
+  },
+  "product_result": {
+    "unique_rows": 2,
+    "actual_executions": 2,
+    "passed": 2,
+    "analyzers": 5,
+    "diagnostics": 0,
+    "runtime": "OneImage/OneImage.Pdf1.11.1 at eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12; bundled OnePDF1.18"
+  },
+  "scope": "A legal one-child Type3 function uses an empty Bounds array and Encode across its full closed parent domain. Endpoint and interior tints are compared with a direct function and flat endpoint patches. Stock ShadingDomainRescalesT already covers non-unit Type2 input semantics; that proposal was dropped with zero new credit.",
+  "limits": "One narrow raster assertion. No standalone current OnePDF semantic, full-image, normal project/full CI or upstream parity claim. All prior holds remain frozen and ungraded.",
+  "expected_images": [
+    {
+      "file": "expected-72.png",
+      "dpi": 72,
+      "selected_engine": "PDFium",
+      "bytes": 907,
+      "sha256": "6eec6b06bed0834a7826a4bd1df9566128c41c9ad88e9d072da5e2729112859c"
+    },
+    {
+      "file": "expected-144.png",
+      "dpi": 144,
+      "selected_engine": "PDFium",
+      "bytes": 2249,
+      "sha256": "ee887b87228fe4b32ba9c61a994e338b79194f8776071a0fa3fdeab816ddd017"
+    }
+  ]
+}
