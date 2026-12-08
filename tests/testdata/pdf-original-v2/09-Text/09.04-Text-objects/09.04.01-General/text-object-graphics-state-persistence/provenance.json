@@ -1,0 +1,70 @@
+{
+  "id": "ISO-TEXT-OBJECT-GRAPHICS-STATE-01",
+  "title": "Text object retains general graphics state changes",
+  "license": "MIT",
+  "authorship": "All page/font/function dictionaries, glyph/image sample data and independent flat geometry newly authored MIT. No external font or borrowed/copied/private/upstream PDF or image asset.",
+  "primary_clause": "ISO 32000-1:2008 9.4.1",
+  "input": {
+    "file": "original.pdf",
+    "bytes": 1717,
+    "sha256": "953ee2bd8df55cad6ca2df1c918a3f7a35d91e0376d32c0fdfad6001c7c09900"
+  },
+  "oracle": {
+    "file": "oracle.json",
+    "sha256": "7c9863654d5f5ad7f58ac888f3521ee1fc0823a29dabb6afe57246f326780d35",
+    "regions": 75,
+    "visits72": 10896
+  },
+  "settings": {
+    "page": 0,
+    "dpis": [
+      72,
+      144
+    ],
+    "background": "opaque white",
+    "box": "CropBox",
+    "annotations": "view; fixture has none",
+    "intent": "display"
+  },
+  "reference_pins": {
+    "pdfium": "153.0.7999.0",
+    "pypdfium2": "5.13.0",
+    "mupdf": "1.26.11",
+    "pymupdf": "1.26.6",
+    "pdfjs": "6.5.438",
+    "build": "0a4153349",
+    "canvas": "1.1.1",
+    "node": "24.22.3"
+  },
+  "reference_result": {
+    "captures": 6,
+    "all_declared_interiors_pass": true,
+    "full_image_equivalence_claim": false
+  },
+  "product_result": {
+    "unique_rows": 2,
+    "actual_executions": 2,
+    "passed": 2,
+    "analyzers": 5,
+    "diagnostics": 0,
+    "runtime": "OneImage/OneImage.Pdf1.11.1 at eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12; bundled OnePDF1.18"
+  },
+  "expected_images": [
+    {
+      "file": "expected-72.png",
+      "dpi": 72,
+      "selected_engine": "PDFium",
+      "bytes": 784,
+      "sha256": "52f5f88ac37d4bee0456c3a14f00e882b08791e0f60120610c8d2bec65e5c5eb"
+    },
+    {
+      "file": "expected-144.png",
+      "dpi": 144,
+      "selected_engine": "PDFium",
+      "bytes": 1926,
+      "sha256": "e617477839b661c8665e0569c32e4c490c301a8e3d6d3959a536738c36a913c2"
+    }
+  ],
+  "scope": "Legal color and line-width changes inside visible and empty BT/ET objects persist into following page fill/stroke painting. Explicit outside-text state-setting controls and independently filled flat rectangles distinguish restoring color, width or both at ET. The original d1 font has consistent metrics, an accurate BBox and an explicit empty Resources dictionary.",
+  "limits": "One narrow raster assertion; independent case receipts, not a combined gate. Normal project/full CI pending. No standalone current-OnePDF semantic, whole-image or upstream parity claim. Existing reference holds unchanged and ungraded."
+}
