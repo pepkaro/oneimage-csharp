@@ -1,0 +1,70 @@
+{
+  "id": "ISO-NEGATIVE-LEADING-ROTATED-01",
+  "title": "Negative leading reverses next-line movement in text space",
+  "license": "MIT",
+  "authorship": "All PDF dictionaries and independent flat controls newly authored MIT. Owned original asymmetric Type3 glyph reused from draft144; no external/copied font or private/upstream PDF/image asset.",
+  "primary_clause": "ISO 32000-1:2008 9.3.5",
+  "input": {
+    "file": "original.pdf",
+    "bytes": 1441,
+    "sha256": "f4f55427b37ca2c0867b702479dcd06dddff82ae85a169f05d66f9fe8d3a86a0"
+  },
+  "oracle": {
+    "file": "oracle.json",
+    "sha256": "3ce8c46453d82d77f46f5eb49ef786d2d10646831c594bec44e20e8667c30cd1",
+    "regions": 45,
+    "visits72": 17168
+  },
+  "settings": {
+    "page": 0,
+    "dpis": [
+      72,
+      144
+    ],
+    "background": "opaque white",
+    "box": "CropBox falling back to MediaBox",
+    "annotations": "view; fixture has none",
+    "intent": "display"
+  },
+  "reference_pins": {
+    "pdfium": "153.0.7999.0",
+    "pypdfium2": "5.13.0",
+    "mupdf": "1.26.11",
+    "pymupdf": "1.26.6",
+    "pdfjs": "6.5.438",
+    "build": "0a4153349",
+    "canvas": "1.1.1",
+    "node": "24.22.3"
+  },
+  "reference_result": {
+    "captures": 6,
+    "all_declared_interiors_pass": true,
+    "full_image_equivalence_claim": false
+  },
+  "product_result": {
+    "unique_rows": 2,
+    "actual_executions": 2,
+    "passed": 2,
+    "analyzers": 5,
+    "diagnostics": 0,
+    "runtime": "OneImage/OneImage.Pdf 1.11.1 at eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12; bundled OnePDF 1.18"
+  },
+  "expected_images": [
+    {
+      "file": "expected-72.png",
+      "dpi": 72,
+      "selected_engine": "PDFium",
+      "bytes": 808,
+      "sha256": "250b82af923fe35e96f67e714de618550ec213f327f260f77890737446006899"
+    },
+    {
+      "file": "expected-144.png",
+      "dpi": 144,
+      "selected_engine": "PDFium",
+      "bytes": 2292,
+      "sha256": "dc366310fb484970b12fc716b100ad2b8d92e67aa52013f218972ad9527089c7"
+    }
+  ],
+  "scope": "Exact main TextPositionTests.TStarUsesTheLeading uses5TL; TdCapitalSetsTheLeading uses0 -6TD giving positive6. OnePDF TextFormsAndLayersTests.TextMatrixOperatorsAndLeading uses14TL and TD ty-3 giving positive3. Canonical textleading generator uses positive40/20/45TL, TD ty-45 gives positive45, and positive leading persists across BT/ET. These assert ordinary line-origin mechanics but not a negative leading value. Current ledger through147 has no exact signed-negative-TL/rotated-frame assertion. No absent-unavailable-history claim; generic rotation and line-origin basics receive no added credit.",
+  "limits": "One narrow raster assertion. Independent receipts, not a combined gate. Normal project/full CI pending; no current-OnePDF semantic, whole-image or upstream suite parity claim. Existing reference holds unchanged and ungraded."
+}
