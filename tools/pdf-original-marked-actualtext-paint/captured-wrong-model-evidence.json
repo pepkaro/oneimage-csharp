@@ -1,0 +1,59 @@
+{
+  "scope": "Actual subject interiors reject visible replacement-character expansion, changed advance and suppressed marked glyphs",
+  "records": [
+    {
+      "engine": "pdfium",
+      "dpi": 72,
+      "wrong_model_mismatches": {
+        "paint-replacement-characters-as-four-visible-glyphs": 20,
+        "multiply-advance-by-replacement-length": 60,
+        "suppress-marked-glyph-paint": 120
+      }
+    },
+    {
+      "engine": "mupdf",
+      "dpi": 72,
+      "wrong_model_mismatches": {
+        "paint-replacement-characters-as-four-visible-glyphs": 20,
+        "multiply-advance-by-replacement-length": 60,
+        "suppress-marked-glyph-paint": 120
+      }
+    },
+    {
+      "engine": "pdfjs",
+      "dpi": 72,
+      "wrong_model_mismatches": {
+        "paint-replacement-characters-as-four-visible-glyphs": 20,
+        "multiply-advance-by-replacement-length": 60,
+        "suppress-marked-glyph-paint": 120
+      }
+    },
+    {
+      "engine": "pdfium",
+      "dpi": 144,
+      "wrong_model_mismatches": {
+        "paint-replacement-characters-as-four-visible-glyphs": 80,
+        "multiply-advance-by-replacement-length": 240,
+        "suppress-marked-glyph-paint": 480
+      }
+    },
+    {
+      "engine": "mupdf",
+      "dpi": 144,
+      "wrong_model_mismatches": {
+        "paint-replacement-characters-as-four-visible-glyphs": 80,
+        "multiply-advance-by-replacement-length": 240,
+        "suppress-marked-glyph-paint": 480
+      }
+    },
+    {
+      "engine": "pdfjs",
+      "dpi": 144,
+      "wrong_model_mismatches": {
+        "paint-replacement-characters-as-four-visible-glyphs": 80,
+        "multiply-advance-by-replacement-length": 240,
+        "suppress-marked-glyph-paint": 480
+      }
+    }
+  ]
+}
