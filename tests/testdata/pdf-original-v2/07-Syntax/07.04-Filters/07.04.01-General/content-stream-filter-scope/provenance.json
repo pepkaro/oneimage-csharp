@@ -1,0 +1,120 @@
+{
+  "id": "ISO-CONTENTS-FILTER-SCOPE-01",
+  "title": "Each page content stream decodes with its own filter",
+  "license": "MIT",
+  "authorship": "Independently authored MIT PDF commands, encoded streams and literal final geometry; no image/font/upstream/private assets.",
+  "clauses": [
+    "ISO32000-1:2008 7.4.1",
+    "7.3.8 stream dictionaries",
+    "7.7.3.3/Table30 Contents"
+  ],
+  "new_integration_assertions": 1,
+  "new_decoder_rule_credit": 0,
+  "new_general_concatenation_credit": 0,
+  "upstream_equivalence_credit": 0,
+  "input": {
+    "file": "original.pdf",
+    "bytes": 1316,
+    "sha256": "242717370bf7ec06edaf4318651ef7309f76949d409e6578c3a9c496ca2c4135"
+  },
+  "oracle": {
+    "file": "oracle.json",
+    "sha256": "8d3d74e2ef5660dfeadea88a5ebbf19ebb049aa808024247c2a905c5f6c48cc3",
+    "regions": 48,
+    "visits72": 10384
+  },
+  "test": {
+    "path": "tests/OneImage.Pdf.Tests/ContentStreamFilterScopeTests.cs",
+    "sha256": "9cc8fd0978a4b6d6d73a085a6dde73df733582b31b551027b436a57f728be46a"
+  },
+  "reference_pins": {
+    "pdfium": "153.0.7999.0",
+    "pypdfium2": "5.13.0",
+    "pymupdf": [
+      "1.26.6",
+      "1.26.11"
+    ],
+    "pdfjs": "6.5.438",
+    "build": "0a4153349",
+    "canvas": "1.1.1",
+    "node": "24.22.3"
+  },
+  "settings": {
+    "background": "white",
+    "annotations": "view",
+    "intent": "display",
+    "page_box": "CropBox falling back to MediaBox",
+    "physical_scale": "dpi/72 with declared page transform"
+  },
+  "reference_result": {
+    "captures": 6,
+    "all_declared_interiors_pass": true,
+    "full_image_equivalence_claim": false
+  },
+  "product_result": {
+    "unique_rows": 2,
+    "actual_executions": 2,
+    "passed": 2,
+    "analyzers": 5,
+    "compiler_diagnostics": 0,
+    "shipping_pins": [
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OneImage",
+        "path": "/tmp/oneimage-content-stream-filter-scope-sle6fimz/product/OneImage.dll",
+        "sha256": "27da9db1ace8d5bdfd7467e4117d8b7e29755178f7e66c85e144a2218a1115a5",
+        "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+        "framework": ".NET 10.0.14"
+      },
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OneImage.Pdf",
+        "path": "/tmp/oneimage-content-stream-filter-scope-sle6fimz/product/OneImage.Pdf.dll",
+        "sha256": "861cffeeee8bdf0e41840a54127db63fd644d563adbfda1a7efcb8ac06204d63",
+        "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+        "framework": ".NET 10.0.14"
+      },
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OnePdf",
+        "path": "/tmp/oneimage-content-stream-filter-scope-sle6fimz/product/OnePdf.dll",
+        "sha256": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce",
+        "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+        "framework": ".NET 10.0.14"
+      },
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OnePdf.Fonts",
+        "path": "/tmp/oneimage-content-stream-filter-scope-sle6fimz/product/OnePdf.Fonts.dll",
+        "sha256": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17",
+        "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+        "framework": ".NET 10.0.14"
+      }
+    ]
+  },
+  "normal_project_and_full_ci": "Pending; focused compile only. No separate current OnePDF1.22 semantic qualification.",
+  "coverage_limit": "One page-Contents per-stream filter-isolation integration assertion; zero new decoder/filter-chain/parameter/general-concatenation rule credit.",
+  "existing_holds": "All unchanged. Independent recognized-Stamp Invisible disagreement remains ungraded outside this packet.",
+  "selected_expected_images": [
+    {
+      "file": "expected-72.png",
+      "source_engine": "pdfium",
+      "source_file": "references/content-stream-filter-scope-72-pdfium.png",
+      "sha256": "bcb3ec9ec1a9f072289e9eaa49fb36e89f1c223ddb5c098a115e8fc5e3995039"
+    },
+    {
+      "file": "expected-144.png",
+      "source_engine": "pdfium",
+      "source_file": "references/content-stream-filter-scope-144-pdfium.png",
+      "sha256": "5d97a73627a7d36351cf7bcd87f21d1c9308b99899e1bebcacc31b892de36a27"
+    }
+  ],
+  "public_encoded_control": {
+    "file": "encoded-assets.json",
+    "restore": "restore-encoded-assets.py",
+    "original_file": "control-flate.bin",
+    "bytes": 56,
+    "sha256": "67e9af4a2b8ecae5715d617f25b3e7546e54472b8c26d75af397a49fbde30907",
+    "representation_only": true
+  }
+}

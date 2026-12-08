@@ -1,0 +1,64 @@
+[
+  {
+    "source": "stock SpecHarness.Page",
+    "url": "https://github.com/pepkaro/oneimage-csharp/blob/eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12/tests/OneImage.Pdf.Tests/SpecTruth/SpecHarness.cs",
+    "blob": "4ddd14df6f527ad54bc0a9a9fe08c7fc27fa8e6b",
+    "scope": "One Contents4R with a single ordinary Stream"
+  },
+  {
+    "source": "OnePDF byte filter tests",
+    "url": "https://github.com/pepkaro/onepdf-csharp/blob/d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8/tests/OnePdf.Tests/Filters/FilterTests.cs",
+    "blob": "7a9a8adb5b3188add86d582171b3fc50d1e90512",
+    "methods": [
+      "RoundTripsRandomAndTextData",
+      "HexBasics",
+      "ChainWithPerFilterParameters"
+    ],
+    "scope": "Existing decoder/filter-chain rules; zero new rule credit"
+  },
+  {
+    "source": "OnePDF DocumentModelGeneratedTests",
+    "url": "https://github.com/pepkaro/onepdf-csharp/blob/d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8/tests/OnePdf.Tests/DocumentModelGeneratedTests.cs",
+    "blob": "bfe5316cc398f69a25998bbb59b1c74749cfa6a5",
+    "scope": "ContentStreams[0] from existing generated originals; no mixed per-stream filtering assertion"
+  },
+  {
+    "source": "OnePDF SharedStreamTests",
+    "url": "https://github.com/pepkaro/onepdf-csharp/blob/d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8/tests/OnePdf.Tests/Writing/SharedStreamTests.cs",
+    "blob": "7606f974654e3e58c06d80045e63f565dcd13be2",
+    "scope": "Individual page Contents references6/7/8 plus shared resource serialization, not differing filter dictionaries in one Contents array"
+  },
+  {
+    "source": "OnePDF ContentCreationTests",
+    "url": "https://github.com/pepkaro/onepdf-csharp/blob/d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8/tests/OnePdf.Tests/Creation/ContentCreationTests.cs",
+    "blob": "18aa4a24bb99651a0d7318d48f35320dc7eb10f6"
+  },
+  {
+    "source": "OnePDF ContentDepthTests",
+    "url": "https://github.com/pepkaro/onepdf-csharp/blob/d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8/tests/OnePdf.Tests/Creation/ContentDepthTests.cs",
+    "blob": "0f61d210e7e0d943bb37da77475e51a0d156f744"
+  },
+  {
+    "source": "OnePDF DisplayListTests",
+    "url": "https://github.com/pepkaro/onepdf-csharp/blob/d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8/tests/OnePdf.Tests/Content/DisplayListTests.cs",
+    "blob": "c6a19b7ff355635f9ee64c028f42dc7876cc143c"
+  },
+  {
+    "source": "OnePDF ContentInterpreter.RunPage",
+    "url": "https://github.com/pepkaro/onepdf-csharp/blob/d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8/src/OnePdf/Content/ContentInterpreter.cs",
+    "blob": "faf1a60298437ae9508babe2a2e7552f9f000093",
+    "scope": "GetDecodedBytes on each stream, followed by concatenation; source route support, not shipping1.18 test result"
+  },
+  {
+    "source": "Prior clip-continuity author150",
+    "url": "https://github.com/pepkaro/oneimage-csharp/blob/bdcc7929c3840be18b791c23bb44dba3ab3efd9b/tools/pdf-original-contents-array-clip-continuity/author.py",
+    "blob": "74a83cb0b40c5fcd1629ca8cc0e6f73f4135b9d4",
+    "scope": "Six unfiltered stream dictionaries"
+  },
+  {
+    "source": "Prior text-continuity author165",
+    "url": "https://github.com/pepkaro/oneimage-csharp/blob/776ba84fdb71ef95552de1affd0a4aaeeab1959c/tools/pdf-original-contents-text-continuity/author.py",
+    "blob": "218516c529f25bc68d8b106c49b6547787a01153",
+    "scope": "Four unfiltered stream dictionaries"
+  }
+]

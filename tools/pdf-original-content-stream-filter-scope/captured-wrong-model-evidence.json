@@ -1,0 +1,59 @@
+{
+  "scope": "Actual subject interiors reject omission of each independently decoded content piece; output models only, no wrongly encoded input PDF",
+  "records": [
+    {
+      "engine": "pdfium",
+      "dpi": 72,
+      "wrong_model_mismatches": {
+        "omit-first-Flate-piece": 736,
+        "omit-ASCIIHex-white-piece": 144,
+        "omit-following-unfiltered-piece": 16
+      }
+    },
+    {
+      "engine": "mupdf",
+      "dpi": 72,
+      "wrong_model_mismatches": {
+        "omit-first-Flate-piece": 736,
+        "omit-ASCIIHex-white-piece": 144,
+        "omit-following-unfiltered-piece": 16
+      }
+    },
+    {
+      "engine": "pdfjs",
+      "dpi": 72,
+      "wrong_model_mismatches": {
+        "omit-first-Flate-piece": 736,
+        "omit-ASCIIHex-white-piece": 144,
+        "omit-following-unfiltered-piece": 16
+      }
+    },
+    {
+      "engine": "pdfium",
+      "dpi": 144,
+      "wrong_model_mismatches": {
+        "omit-first-Flate-piece": 2944,
+        "omit-ASCIIHex-white-piece": 576,
+        "omit-following-unfiltered-piece": 64
+      }
+    },
+    {
+      "engine": "mupdf",
+      "dpi": 144,
+      "wrong_model_mismatches": {
+        "omit-first-Flate-piece": 2944,
+        "omit-ASCIIHex-white-piece": 576,
+        "omit-following-unfiltered-piece": 64
+      }
+    },
+    {
+      "engine": "pdfjs",
+      "dpi": 144,
+      "wrong_model_mismatches": {
+        "omit-first-Flate-piece": 2944,
+        "omit-ASCIIHex-white-piece": 576,
+        "omit-following-unfiltered-piece": 64
+      }
+    }
+  ]
+}
