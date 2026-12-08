@@ -1,0 +1,148 @@
+{
+  "id": "ISO-IMAGE-SMASK-NULL-FALLBACK-01",
+  "clauses": [
+    "ISO32000-1:2008 7.3.7",
+    "8.9.5",
+    "8.9.6.3",
+    "11.6.5.3"
+  ],
+  "kind": "Case-specific prior-source comparison; not a runtime receipt",
+  "contract": "An optional image-dictionary SMask entry with null value acts as absent; a valid explicit Mask stream remains active. No graphics-state SMask/None or unknown/invalid object is used.",
+  "normative_evidence": [
+    {
+      "url": "https://github.com/pdf-association/arlington-pdf-model/blob/master/MODEL_NOTES.md",
+      "detail": "PDF Association model notes reproduce ISO dictionary-null absence rule. This is secondary corroboration, not a new official standard binary read."
+    },
+    {
+      "url": "https://pdf-issues.pdfa.org/32000-2-2020/clause07.html",
+      "detail": "Official errata context reviewed for dictionary objects; no assertion that every optional dictionary entry has an explicit null type."
+    }
+  ],
+  "source_comparison": [
+    {
+      "scope": "main ImageTests.cs",
+      "detail": "Ordinary explicit masks, soft masks, Decode and alpha. No SMask-null combination in inspected exact source."
+    },
+    {
+      "scope": "OnePDF ImageSemanticsTests.cs",
+      "detail": "ExplicitMaskStreamKeepsItsOwnSize (126-134), SoftMaskGivesAlphaAndMatteIsRemoved (137-145), SoftMaskWinsOverMaskAndHonoursItsOwnDecode (156-161); all soft masks are streams."
+    },
+    {
+      "scope": "draft103 and prior26 original generator",
+      "detail": "Exact identical generator blob1b629bee79ced6fc38731c317eb6fb19adda04a8 uses valid image SMask streams and distinct graphics-state SMask/None, not null imageSMask."
+    },
+    {
+      "scope": "draft105 original exact bytes",
+      "detail": "2448-byte original image mask precedence fixture has a real4x2 SMask and Mask stream; no SMask-null entry."
+    },
+    {
+      "scope": "draft25",
+      "detail": "Independent grids already covered; not re-credited."
+    },
+    {
+      "scope": "draft118/119",
+      "detail": "Real2x1 mask streams with Matte; no imageSMask-null entry."
+    }
+  ],
+  "reference_support": {
+    "pdfjs_pin": "0a4153349dc473ba950fc17941c5ca7eda43c1de",
+    "exact_route": "src/core/image.js414-425 reads SMask with dict.get; null skips the truthy SMask branch and admits Mask BaseStream. This is source support only; no captured result for this fixture.",
+    "pdfium_mupdf": "Previously qualified ordinary explicit-mask route, but this new null-entry fixture has not been rendered. All3 new pinned captures at both DPIs are mandatory."
+  },
+  "product_source_limit": "OnePDF1.22 ImageLoader BuildMaskPlane530 tests for an actual PdfStream before falling through to explicit mask556; this is not execution evidence for shipping OnePDF1.18 loaded by OneImage1.11.1.",
+  "novelty_limit": "One scoped rendering integration proposal. General dictionary-null parsing, mask polarity and precedence, image decoding and direct stencil painting are established controls, not new credit. No exact upstream ID or parity mapping promoted.",
+  "inputs": {
+    "pdf_sha256": "690a9accc7cda3820903c2e76f5d87cbee4b7cd0f4fe505d2548c13da3582ee2",
+    "oracle_sha256": "24b35418d904f7202bd7528ee5070d1af659bcec74cc41b15e4665724dbb5552",
+    "source_sha256": "120e4dbe75df8dac908f9b0f37b93506fdc0dc8582c83a721b3a25b344697ba9",
+    "width": 512,
+    "height": 112,
+    "regions": 48,
+    "objects": 7
+  },
+  "static_checks": {
+    "xref_offsets": 7,
+    "startxref_verified": true,
+    "stream_lengths_verified": true,
+    "all_ascii": true,
+    "all_probe_models": [
+      {
+        "dpi": 72,
+        "visits": 17408,
+        "wrong": 0
+      },
+      {
+        "dpi": 144,
+        "visits": 69632,
+        "wrong": 0
+      }
+    ],
+    "negative_models": [
+      {
+        "dpi": 72,
+        "mismatches": {
+          "literal-correct": 0,
+          "ignore-mask-all-opaque": 1536,
+          "null-suppresses-all-paint": 1536,
+          "inverted-mask": 3072
+        }
+      },
+      {
+        "dpi": 144,
+        "mismatches": {
+          "literal-correct": 0,
+          "ignore-mask-all-opaque": 6144,
+          "null-suppresses-all-paint": 6144,
+          "inverted-mask": 12288
+        }
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12/tests/OneImage.Pdf.Tests/SpecTruth/ImageTests.cs",
+      "blob_sha1": "376ebb255fbeb59940587774adf36e9031b7791b",
+      "sha256": "611eb266f1ca5b95c764e1840970a28b9337c489cd1e84b265a2eeefe7231cff"
+    },
+    {
+      "url": "https://github.com/pepkaro/onepdf-csharp/blob/d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8/tests/OnePdf.Tests/Images/ImageSemanticsTests.cs",
+      "blob_sha1": "761807bc6ca218d04cdd2c73837d57ae6890572b",
+      "sha256": "c066d11b8f110f8d78153d4055aac3c22242684ea9d39c17a0ce7f4250df7e17"
+    },
+    {
+      "url": "https://github.com/pepkaro/onepdf-csharp/blob/d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8/src/OnePdf/Images/ImageLoader.cs",
+      "blob_sha1": "def4b904766b3b8d52c5863a0641408c0d175cfd",
+      "sha256": "9a3e1786d6e3024a259d12ceab3e17af64ac95d25816fa050902139d52b3e99e"
+    },
+    {
+      "url": "https://github.com/pepkaro/onepdf-csharp/blob/d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8/tests/OnePdf.Tests/Images/ImageDecoderTests.cs",
+      "blob_sha1": "84e605cf73a833c783ee0fa1a416c00719b4379b",
+      "sha256": "b475f96be9f6ebc68b004e0e9051c825e304efff7fb8a634c5d862f057aaaadc"
+    },
+    {
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/c51a11b53bfa687e43e3ac35c83946059fee78a8/tools/image-mask-precedence/generate.py",
+      "blob_sha1": "1b629bee79ced6fc38731c317eb6fb19adda04a8",
+      "sha256": "da9b402d62bd462d471de827dde212215e0894c85e86d99eb4f5744b8dd32bee"
+    },
+    {
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/5f098008e7fa60adf8035b474912a7c1e61a0050/tests/OneImage.Pdf.Tests/ImageMaskSamplingTests.cs",
+      "blob_sha1": "6f3dc6eda4afbb14bb56cabb91cefa8e7c9018bc",
+      "sha256": "658ba221f040854a2411a646b177d20647b897e4b4c28bbf5874a25b521bec74"
+    },
+    {
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/736273e10af7f9c68878d7050ad66c598dda5066/tools/pdf-original-smask-matte-decode/author.py",
+      "blob_sha1": "ade69f19966a75152ef5c7b5a557f5e04ebd30dc",
+      "sha256": "ea68667ef890ef51da23721ba1adfa67837ddad3913fa9bb475c58b46d3f5a8a"
+    },
+    {
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/6ba6bc145b16ef7ba500ad6027173ba222b92633/tools/pdf-original-component-decode-calibrated/author.py",
+      "blob_sha1": "2b5827daf2761731830fafd7b1fda93b7e6e3bcd",
+      "sha256": "c53c776dc3c80c8c4b2dbc96a47c3e40b7a470fa5b56c620e7491c375273dde4"
+    },
+    {
+      "url": "https://github.com/mozilla/pdf.js/blob/0a4153349dc473ba950fc17941c5ca7eda43c1de/src/core/image.js",
+      "blob_sha1": "632cd177391ff879449fc5a10f2809b2501d429e",
+      "sha256": "2b58ee797cb787306cf02cb0686587ca2007f21e124b35edf7128aea5cfc1c8e"
+    }
+  ]
+}

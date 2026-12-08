@@ -1,0 +1,157 @@
+{
+  "id": "ISO-IMAGE-SMASK-NULL-FALLBACK-01",
+  "source_sha256": "120e4dbe75df8dac908f9b0f37b93506fdc0dc8582c83a721b3a25b344697ba9",
+  "pdf_sha256": "690a9accc7cda3820903c2e76f5d87cbee4b7cd0f4fe505d2548c13da3582ee2",
+  "oracle_sha256": "24b35418d904f7202bd7528ee5070d1af659bcec74cc41b15e4665724dbb5552",
+  "original_pdfs": 1,
+  "selected_expected_images": 2,
+  "reference_captures": 6,
+  "reference_agreement": "Exact48 frozen interiors and dimensions at72/144DPI; not whole-image equality",
+  "unique_product_rows": 2,
+  "actual_product_executions": 2,
+  "passed": 2,
+  "failed": 0,
+  "compile_invocations": 1,
+  "analyzers": 5,
+  "compiler_diagnostics": 0,
+  "discovery_rows": 2,
+  "test_case_ids": [
+    "33b3f69792d307a5cc329641731a777fec6dc81b9a371c208f2401c37f6dd2f0",
+    "8fb8c4db29658bd22dd395f9604c6d985bc33e8b0780e69e1c97d573f5d43b13"
+  ],
+  "rows": [
+    {
+      "dpi": 72,
+      "width": 512,
+      "height": 112,
+      "visits": 17408,
+      "wrong": 0,
+      "rgba_sha256": "b47a698634d67960e259432e623c0475e1d5de85cee2021606af9995bc2ca06e",
+      "png_sha256": "9f0d4a72bc176d6e475419e8bc6ec034d6a60318178a99a1349d07f0cd29e0cd"
+    },
+    {
+      "dpi": 144,
+      "width": 1024,
+      "height": 224,
+      "visits": 69632,
+      "wrong": 0,
+      "rgba_sha256": "280513c93a6e2fb6fa8c95034a98056756e4d71bd294ce814fdf035ba61d3360",
+      "png_sha256": "6b155c77c661f86d65d89574e32e971967b513d6bbc6db0a92372bf0ae9c8ace"
+    }
+  ],
+  "loaded_product_pins": [
+    {
+      "name": "OneImage",
+      "sha256": "27da9db1ace8d5bdfd7467e4117d8b7e29755178f7e66c85e144a2218a1115a5",
+      "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "name": "OneImage.Pdf",
+      "sha256": "861cffeeee8bdf0e41840a54127db63fd644d563adbfda1a7efcb8ac06204d63",
+      "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "name": "OnePdf",
+      "sha256": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce",
+      "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "name": "OnePdf.Fonts",
+      "sha256": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17",
+      "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "framework": ".NET 10.0.14"
+    }
+  ],
+  "runtime": {
+    "pdfium": "153.0.7999.0",
+    "pypdfium2": "5.13.0",
+    "mupdf": "1.26.11",
+    "pymupdf": "1.26.6",
+    "pdfjs": "6.5.438",
+    "pdfjs_build": "0a4153349",
+    "canvas": "1.1.1",
+    "node": "24.22.3",
+    "dotnet_sdk": "10.0.403",
+    "dotnet_runtime": "10.0.14",
+    "reference_binaries": [
+      {
+        "name": "libpdfium.so",
+        "bytes": 7669256,
+        "sha256": "224f8ece41f7e35891f11c10073b7b7062d7a18e9ef870586162a85c46130f7d"
+      },
+      {
+        "name": "libmupdf.so.26.11",
+        "bytes": 34263192,
+        "sha256": "2802c2bfedc5b2f4381d93dc2367c9987fa307fabc45c7a041d819c950cc5791"
+      },
+      {
+        "name": "pdf.mjs",
+        "bytes": 1098939,
+        "sha256": "2792b7c390ad6d5f4245d326b70deebbc990fa4bcac691412f6df886abb9e867"
+      },
+      {
+        "name": "pdf.worker.mjs",
+        "bytes": 2436164,
+        "sha256": "8336aabf764cb08c818555a2fd2545e4fed10837146de927564875c93b3c4f83"
+      },
+      {
+        "name": "skia.linux-x64-gnu.node",
+        "bytes": 35666112,
+        "sha256": "ef8a8b0c32ad747561d52d1a5961601ed8587b62eff30f4790afe749fc47d625"
+      }
+    ],
+    "loaded_product": [
+      {
+        "name": "OneImage",
+        "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+        "sha256": "27da9db1ace8d5bdfd7467e4117d8b7e29755178f7e66c85e144a2218a1115a5"
+      },
+      {
+        "name": "OneImage.Pdf",
+        "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+        "sha256": "861cffeeee8bdf0e41840a54127db63fd644d563adbfda1a7efcb8ac06204d63"
+      },
+      {
+        "name": "OnePdf",
+        "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+        "sha256": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce"
+      },
+      {
+        "name": "OnePdf.Fonts",
+        "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+        "sha256": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17"
+      }
+    ],
+    "analyzers": [
+      {
+        "file": "Microsoft.CodeAnalysis.CSharp.NetAnalyzers.dll",
+        "sha256": "8237bee387127c2666b4eee7841f0501f3f7543855fb2eab36ce65952316c774"
+      },
+      {
+        "file": "Microsoft.CodeAnalysis.NetAnalyzers.dll",
+        "sha256": "584d6dd702c0cd6cb224a534a35d1b75514d25297e22e54f077c12cd692a7611"
+      },
+      {
+        "file": "System.Text.Json.SourceGeneration.dll",
+        "sha256": "b43a11e2c5c5a8f09d53430387089c84a37442431ebbec5a63e381ce05ee7c27"
+      },
+      {
+        "file": "System.Text.RegularExpressions.Generator.dll",
+        "sha256": "fd3e72f57400296a842685b28f40b700a86b5fd98dde56b4a6cb2e351b3f3858"
+      },
+      {
+        "file": "xunit.analyzers.dll",
+        "sha256": "866342de0fb9304d29a168912a5eba2682e572276b5248b694fdf04a4388c0b1"
+      }
+    ],
+    "analyzer_config_sha256": "e12982fbdfe40ca25d782f67e9d9b094d9fa1b89ab83e0ad1b4b116a0783643a"
+  },
+  "source_replay": "author.py reproduced the exact original PDF, oracle and embedded C# hashes; three byte-identical outputs",
+  "source_scope": "OnePDF1.22 source audit is distinct from loaded shipping OnePDF1.18 dependency",
+  "scope": "One optional-null imageSMask rendering integration assertion; no new general dictionary-null, ordinary mask, decoder or suite-parity credit",
+  "full_ci": "Not run; existing project build/CI hold unchanged",
+  "prior_holds": "unchanged"
+}
