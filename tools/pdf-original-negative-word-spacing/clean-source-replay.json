@@ -1,0 +1,42 @@
+{
+  "clean_directory": "/tmp/oneimage-negative-word-replay-ircu3xuk",
+  "output_files": [
+    {
+      "file": "original.pdf",
+      "sha256": "fe200931cf61d18f287f2a047f264dbbf6e048b883457042382a159b2ca24657",
+      "bytes": 1633
+    },
+    {
+      "file": "oracle.json",
+      "sha256": "2a66de312ff9348d0e018a578e19ce99ee55cc9128e1ee6c4dee54c57d2a7330",
+      "bytes": 10039
+    },
+    {
+      "file": "manifest.json",
+      "sha256": "21e205810a207d7fa02624c21163d3c99b331969ab66c8ac7271803c1f68cde3",
+      "bytes": 311
+    },
+    {
+      "file": "NegativeWordSpacingTests.cs",
+      "sha256": "9b6d941ca0513576d3ba67ff472f67f350eb530e7984b0e2b8ba5fd24e8d156c",
+      "bytes": 19625
+    },
+    {
+      "file": "wrong-model-proof.json",
+      "sha256": "10b0f45234e237177d8cfbc9758627ce2b32909fbaaccb9da9a3c0db8e12e54c",
+      "bytes": 4123
+    },
+    {
+      "file": "all-probe-model-proof.json",
+      "sha256": "5b9e54731ab1897aff9499728cbfe22d2dd05e7db2d8a171ea11660affa5ec84",
+      "bytes": 2706
+    },
+    {
+      "file": "word-spacing-proof.json",
+      "sha256": "1f3f4d24ef8cc915976a92f19f71842ba8113478aefd7db4aab2542c7725b836",
+      "bytes": 1700
+    }
+  ],
+  "exact": true,
+  "stdout": "{\"id\": \"negative-word-spacing\", \"pdf_bytes\": 1633, \"pdf_sha256\": \"fe200931cf61d18f287f2a047f264dbbf6e048b883457042382a159b2ca24657\", \"oracle_sha256\": \"2a66de312ff9348d0e018a578e19ce99ee55cc9128e1ee6c4dee54c57d2a7330\", \"source_sha256\": \"9b6d941ca0513576d3ba67ff472f67f350eb530e7984b0e2b8ba5fd24e8d156c\", \"regions\": 53, \"visits72\": 17040, \"wrong_models\": [{\"dpi\": 72, \"models\": {\"literal-correct\": 0, \"clamp-negative-Tw-to-zero\": 88, \"take-absolute-Tw\": 68, \"apply-Tw-after-every-glyph\": 64, \"discard-character-spacing-when-Tw-negative\": 64}}, {\"dpi\": 144, \"models\": {\"literal-correct\": 0, \"clamp-negative-Tw-to-zero\": 352, \"take-absolute-Tw\": 272, \"apply-Tw-after-every-glyph\": 256, \"discard-character-spacing-when-Tw-negative\": 256}}]}\n"
+}

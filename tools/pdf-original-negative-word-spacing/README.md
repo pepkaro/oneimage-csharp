@@ -1,0 +1,13 @@
+# Negative word spacing tightens spaces while preserving character spacing
+
+Original MIT rendering witness for ISO 32000-1:2008 §9.3.3, supported by §9.4.4. Font size32, Tc4, Tw-8 and Tz100 give letter advance20 and space advance4. A-space-A origins are64,32 and88,32. Tw0 instead places the second visible glyph at96,32. The negative value remains small and the glyphs do not overlap.
+
+The owned original asymmetricL design from draft144 is reused; the explicit simple Type3 dictionary, width table and blank250-unit space metrics are authored here. No external/system/copied font assets or font-design credit. Positive Tw, code32 eligibility, generic glyph geometry and ordinary text positioning receive no additional credit. Exact inspected baseline and canonical sources use positive Tw and are identified in `source-audit.json` and `audited-source-hashes.json`; no unseen-history absence or upstream equivalence claim.
+
+Four panels compare the negativeTw subject, identical Tw0 string, explicit Tm origins without a space and independent flat L rectangles. All53 regions are opaque black/white interiors. Frozen counterfactuals for clamp-to-zero, absoluteTw, Tw-after-every-glyph and droppedTc fail the probes. The literal origins and every control are validated before reference capture.
+
+Six fresh pinned reference captures pass all declared interiors at72/144 DPI: PDFium153.0.7999.0/pypdfium2 5.13.0; PDF.js6.5.438 build0a4153349/Canvas1.1.1; MuPDF1.26.11/PyMuPDF1.26.6. Dimensions1024×128/2048×256, white background, visible CropBox, display intent, annotation view (none present). Two selected expected PNGs are actual PDFium captures. No cross-engine whole-image equality claim.
+
+Two unique focused product DPI rows pass in two executions on exact recorded OneImage/OneImage.Pdf1.11.1 and bundled OnePDF1.18 hashes. Five analyzers run under SDK10.0.403/.NET10.0.14 with zero compiler/analyzer diagnostics. Normal project/full CI remains pending, and no separate current OnePDF semantic qualification is inferred.
+
+`author.py` reproduces the exact original, oracle, standalone test and models. Run `references.py` with pinned PDFJS_ROOT followed by `verify-captures.py`; focused compile/harness/log files document product execution. Absolute scratch paths must be relocated for a new runner. Dependency binaries are not in the public packet. `tests/testdata/pdf-original-v2/09-Text/09.03-Text-state-parameters-and-operators/09.03.03-Word-spacing/negative-word-spacing` contains the canonical input and selected images; `tests/OneImage.Pdf.Tests/NegativeWordSpacingTests.cs` is the executable assertion. All earlier reference/source holds remain unchanged. No production change, merge or upstream-suite parity claim.

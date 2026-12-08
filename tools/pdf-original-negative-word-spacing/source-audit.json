@@ -1,0 +1,62 @@
+{
+  "main": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+  "canonical": "e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd",
+  "onepdf_source": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+  "standard": {
+    "url": "https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf",
+    "sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+    "clauses": [
+      "9.3.3 adds Tw to the displacement of each eligible single-byte space",
+      "9.3.2 permits signed spacing and defines character-spacing addition;9.3.3 works the same way but only for space",
+      "9.4.4 horizontal displacement formula"
+    ]
+  },
+  "exact_assertions": [
+    {
+      "source": "after144text",
+      "method": "WordSpacingAppliesOnlyToTheSpaceCode",
+      "value": "3Tw",
+      "distinction": "Positive word spacing; no signed-negativeTw."
+    },
+    {
+      "source": "after144textforms",
+      "method": "WordSpacingAppliesToSingleByteSpaceOnly",
+      "value": "5Tw",
+      "distinction": "Positive parser displacement; no negativeTw."
+    },
+    {
+      "source": "after153_text",
+      "id": "text-tc-tw-spacing",
+      "value": "Tc3 Tw7",
+      "distinction": "Positive Tw, basic eligibility and spacing already covered."
+    },
+    {
+      "source": "after144textscale",
+      "id": "textscale-tz-spacing",
+      "value": "Tc3 Tw7 Tz100/150",
+      "distinction": "Positive Tw; scaling interaction already covered and not re-credited."
+    },
+    {
+      "source": "after153_textquote",
+      "ids": [
+        "textquote-double-equivalent",
+        "textquote-spacing-persists",
+        "textquote-shift-and-object-state"
+      ],
+      "values": [
+        "Tw7/Tc3",
+        "Tw5/Tc2"
+      ],
+      "distinction": "Quote spacing/persistence uses positiveTw."
+    },
+    {
+      "source": "after153_invisibletext",
+      "id": "text-invisible-spacing-tj",
+      "value": "Tc3 Tw7",
+      "distinction": "Invisible-text advance and numericTJ signs do not assert negativeTw."
+    }
+  ],
+  "novel_scope": "One writer-conforming rendering witness for negative horizontal word spacing while preserving nonzero character spacing. The inspected exact baseline and canonical sources use positiveTw. No absence claim about unavailable history or upstream suite; no added font, code-eligibility, positive-spacing, Tz or generic positioning credit.",
+  "legality": "Only legal text-state and text positioning/showing operations inside BT/ET. Explicit simple Type3 Encoding maps code32 to a valid space with matching Widths/CharProc metric; there are34 entries for FirstChar32 throughLastChar65. Negative Tw remains small, producing positive4-unit space advance with no glyph overlap.",
+  "holds": "All earlier holds and skipped proposals unchanged; no upstream/private font/PDF assets; no current OnePDF semantic result inferred from pixels."
+}

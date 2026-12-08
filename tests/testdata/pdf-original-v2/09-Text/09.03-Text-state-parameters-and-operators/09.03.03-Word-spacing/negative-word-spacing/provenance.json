@@ -1,0 +1,106 @@
+{
+  "id": "ISO-NEGATIVE-WORD-SPACING-01",
+  "title": "Negative word spacing tightens spaces while preserving character spacing",
+  "license": "MIT",
+  "authorship": "All PDF dictionaries, explicit space metrics and flat controls newly authored MIT. The owned asymmetricL glyph design is reused from draft144 without new font-design credit; no external/copied fonts, images or upstream/private PDF assets.",
+  "clauses": [
+    "ISO 32000-1:2008 9.3.3",
+    "9.4.4"
+  ],
+  "input": {
+    "file": "original.pdf",
+    "bytes": 1633,
+    "sha256": "fe200931cf61d18f287f2a047f264dbbf6e048b883457042382a159b2ca24657"
+  },
+  "oracle": {
+    "file": "oracle.json",
+    "sha256": "2a66de312ff9348d0e018a578e19ce99ee55cc9128e1ee6c4dee54c57d2a7330",
+    "regions": 53,
+    "visits72": 17040
+  },
+  "test": {
+    "path": "tests/OneImage.Pdf.Tests/NegativeWordSpacingTests.cs",
+    "sha256": "9b6d941ca0513576d3ba67ff472f67f350eb530e7984b0e2b8ba5fd24e8d156c"
+  },
+  "reference_pins": {
+    "pdfium": "153.0.7999.0",
+    "pypdfium2": "5.13.0",
+    "pymupdf": [
+      "1.26.6",
+      "1.26.11"
+    ],
+    "pdfjs": "6.5.438",
+    "build": "0a4153349",
+    "canvas": "1.1.1",
+    "node": "24.22.3"
+  },
+  "settings": {
+    "background": "white",
+    "annotations": "view",
+    "intent": "display",
+    "page_box": "CropBox falling back to MediaBox",
+    "physical_scale": "dpi/72 with declared page transform"
+  },
+  "reference_result": {
+    "captures": 6,
+    "all_declared_interiors_pass": true,
+    "full_image_equivalence_claim": false
+  },
+  "product_result": {
+    "unique_rows": 2,
+    "actual_executions": 2,
+    "passed": 2,
+    "analyzers": 5,
+    "compiler_diagnostics": 0,
+    "shipping_pins": [
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OneImage",
+        "path": "/tmp/oneimage-negative-word-spacing-mnau3978/product/OneImage.dll",
+        "sha256": "27da9db1ace8d5bdfd7467e4117d8b7e29755178f7e66c85e144a2218a1115a5",
+        "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+        "framework": ".NET 10.0.14"
+      },
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OneImage.Pdf",
+        "path": "/tmp/oneimage-negative-word-spacing-mnau3978/product/OneImage.Pdf.dll",
+        "sha256": "861cffeeee8bdf0e41840a54127db63fd644d563adbfda1a7efcb8ac06204d63",
+        "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+        "framework": ".NET 10.0.14"
+      },
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OnePdf",
+        "path": "/tmp/oneimage-negative-word-spacing-mnau3978/product/OnePdf.dll",
+        "sha256": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce",
+        "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+        "framework": ".NET 10.0.14"
+      },
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OnePdf.Fonts",
+        "path": "/tmp/oneimage-negative-word-spacing-mnau3978/product/OnePdf.Fonts.dll",
+        "sha256": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17",
+        "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+        "framework": ".NET 10.0.14"
+      }
+    ]
+  },
+  "normal_project_and_full_ci": "Pending; not run in this focused pass. No separate current OnePDF semantic qualification.",
+  "existing_holds": "Unchanged, including missing stencil-pattern source evidence.",
+  "selected_expected_images": [
+    {
+      "file": "expected-72.png",
+      "source_engine": "pdfium",
+      "source_file": "references/negative-word-spacing-72-pdfium.png",
+      "sha256": "bb22600dc4a4a1ee99ec837cb32a5fb1ca61e5c0d94cffce992481b68ccd5f43"
+    },
+    {
+      "file": "expected-144.png",
+      "source_engine": "pdfium",
+      "source_file": "references/negative-word-spacing-144-pdfium.png",
+      "sha256": "f1bed144222061f46d2efb86d5174a9a4bee8fb0799dcba3de6b6878d8cd3015"
+    }
+  ]
+}
