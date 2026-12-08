@@ -1,0 +1,66 @@
+{
+  "license": "MIT",
+  "iso": "ISO-SAMPLED-COMPONENT-RANGE-01",
+  "samples_rgb": [
+    [
+      255,
+      0,
+      0
+    ],
+    [
+      255,
+      255,
+      0
+    ]
+  ],
+  "decode": [
+    0,
+    1,
+    0,
+    1,
+    0,
+    1
+  ],
+  "subject_range": [
+    0,
+    0,
+    0,
+    1,
+    1,
+    1
+  ],
+  "subject_outputs": [
+    [
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      1,
+      1
+    ]
+  ],
+  "unclipped_range": [
+    0,
+    1,
+    0,
+    1,
+    0,
+    1
+  ],
+  "unclipped_outputs": [
+    [
+      1,
+      0,
+      0
+    ],
+    [
+      1,
+      1,
+      0
+    ]
+  ],
+  "basis": "Table38 expressly permits Range lower=upper. Each decoded output is then clipped to its own interval: red becomes0 and blue becomes1; green varies normally. Complete ordinary two-sample table, no singleton dimension.",
+  "controls": "Direct constant functions, independent flat RGB endpoints, and a matching broad-Range raw-function control. No rounding or color-management expectation."
+}
