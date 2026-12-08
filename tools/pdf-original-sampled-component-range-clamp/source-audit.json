@@ -1,0 +1,18 @@
+{
+  "id": "ISO-SAMPLED-COMPONENT-RANGE-01",
+  "clauses": "7.10.2",
+  "normative_source": {
+    "url": "https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf",
+    "sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff"
+  },
+  "exact_prior_sources": "audited-source-hashes.json",
+  "provenance": "All fixture dictionaries, streams, font/glyph or function data and flat geometry newly authored MIT. No external asset, upstream/private/copied PDF, malformed, security or stress input.",
+  "ownership": "Black-box shipping OneImage/OneImage.Pdf1.11.1 raster path with bundled OnePDF1.18. OnePDF d813 source inspection is route context, not an executed current-OnePDF semantic assertion.",
+  "active_claims": "Canonical102-case index at e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd blob a9a09eee2bb2ce8d9184cc6e5e3f9003d6f85811, exact relevant stock/semantic sources and draft descriptions through138 checked. No equivalent active assertion identified; no unseen-history or whole-suite novelty claim.",
+  "prior_holds": "All prior holds frozen and ungraded, including singleton sampled dimension issue6 comment7507998970, different-space reset7507654067, packed12 and inline RGB. No old input rerendered or regraded.",
+  "oracle": "Exact opaque endpoint/flat interiors, independent control geometry and pre-capture wrong-result models. No antialiased-edge, channel-rounding or cache-route claim.",
+  "limits": "One narrow rendering assertion, two DPI rows. Only all-reference-agreed fixtures proceed to focused shipping-product compilation/execution. No full CI, normal project, standalone current-OnePDF, whole-image or upstream parity claim.",
+  "normative_basis": "ISO32000-1:2008 PDF page101/Table38 allows Range lower<=upper, including equal endpoints, and requires each output to clip to its own interval. PDF pages102-103/Table39 specifies decoding sampled values before final Range clipping. Ordinary Size[2], complete six-byte RGB sample table, Decode[0 1 0 1 0 1] and Range[0 0 0 1 1 1] give blue/cyan endpoints from red/yellow samples. The equal red and blue bounds are expressly valid; no singleton input dimension is used.",
+  "novelty": "OnePDF SampledMultipleOutputsEncodeAndDecode tests reversed Encode/Decode within Range[0 1] intervals; Exponential and calculator output clipping are different function routes and do not test multi-output sampled clipping with constant per-component ranges. Stock ShadingTests.SampledFunction has broad Range[0 1]. Draft124/125 exact sampled generators also use broad component ranges and Size[2 2]. Draft138 held singleton function uses Size[1 2] and broad Range[0 1]. New credit is only per-component sampled output Range clipping after Decode, including allowed equal bounds. General arithmetic, DeviceN corner order, bit packing and old holds receive no new credit.",
+  "discriminating_control": "An otherwise matching broad-Range function paints red/yellow. Ignoring the subject Range therefore cannot be hidden by the DeviceRGB color-component clamp. Independent constant-function and flat blue/cyan controls do not use the sampled clipping route."
+}

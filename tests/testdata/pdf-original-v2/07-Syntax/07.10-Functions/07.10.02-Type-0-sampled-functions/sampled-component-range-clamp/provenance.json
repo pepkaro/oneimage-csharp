@@ -1,0 +1,70 @@
+{
+  "id": "ISO-SAMPLED-COMPONENT-RANGE-01",
+  "title": "Sampled per-component output Range clipping",
+  "license": "MIT",
+  "authorship": "All page/font/function dictionaries, glyph/image sample data and independent flat geometry newly authored MIT. No external font or borrowed/copied/private/upstream PDF or image asset.",
+  "primary_clause": "ISO 32000-1:2008 7.10.2",
+  "input": {
+    "file": "original.pdf",
+    "bytes": 2088,
+    "sha256": "0230153a6d3625d9ff9295d1a662a3f60f922713602e2702556a124f940aad4a"
+  },
+  "oracle": {
+    "file": "oracle.json",
+    "sha256": "01fbe5bdb8d75dc357b2de793b6e9695939411708a6154cd38f9044a42b463aa",
+    "regions": 111,
+    "visits72": 34288
+  },
+  "settings": {
+    "page": 0,
+    "dpis": [
+      72,
+      144
+    ],
+    "background": "opaque white",
+    "box": "CropBox",
+    "annotations": "view; fixture has none",
+    "intent": "display"
+  },
+  "reference_pins": {
+    "pdfium": "153.0.7999.0",
+    "pypdfium2": "5.13.0",
+    "mupdf": "1.26.11",
+    "pymupdf": "1.26.6",
+    "pdfjs": "6.5.438",
+    "build": "0a4153349",
+    "canvas": "1.1.1",
+    "node": "24.22.3"
+  },
+  "reference_result": {
+    "captures": 6,
+    "all_declared_interiors_pass": true,
+    "full_image_equivalence_claim": false
+  },
+  "product_result": {
+    "unique_rows": 2,
+    "actual_executions": 2,
+    "passed": 2,
+    "analyzers": 5,
+    "diagnostics": 0,
+    "runtime": "OneImage/OneImage.Pdf1.11.1 at eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12; bundled OnePDF1.18"
+  },
+  "expected_images": [
+    {
+      "file": "expected-72.png",
+      "dpi": 72,
+      "selected_engine": "PDFium",
+      "bytes": 1012,
+      "sha256": "f458aa950db266cae3bca93b46e758a632a0e446e2266e208954f11671025f4d"
+    },
+    {
+      "file": "expected-144.png",
+      "dpi": 144,
+      "selected_engine": "PDFium",
+      "bytes": 2428,
+      "sha256": "51f8a190848fe6fb65731544e3b35ad1d87587a55f96d2570b357585947dd378"
+    }
+  ],
+  "scope": "A complete ordinary two-sample RGB table is decoded to red/yellow, then each output is clipped to its declared Range. Equal red/blue bounds legally force blue/cyan, while an otherwise matching broad-Range control stays red/yellow. Direct constant functions and independent flat controls distinguish ignoring Range, sharing the first component interval and clipping before Decode.",
+  "limits": "One narrow raster assertion; independent case receipts, not a combined gate. Normal project/full CI pending. No standalone current-OnePDF semantic, whole-image or upstream parity claim. Existing reference holds unchanged and ungraded."
+}

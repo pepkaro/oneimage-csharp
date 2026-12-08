@@ -1,0 +1,20 @@
+[
+  {
+    "command": [
+      "python",
+      "/tmp/oneimage-sampled-component-range-clamp-4rs9bwp9/references.py"
+    ],
+    "exit_code": 0,
+    "stdout": "reference-capture.stdout",
+    "stderr": "reference-capture.stderr"
+  },
+  {
+    "command": [
+      "python",
+      "/tmp/oneimage-sampled-component-range-clamp-4rs9bwp9/verify-captures.py"
+    ],
+    "exit_code": 0,
+    "stdout": "reference-verification.stdout",
+    "stderr": "reference-verification.stderr"
+  }
+]
