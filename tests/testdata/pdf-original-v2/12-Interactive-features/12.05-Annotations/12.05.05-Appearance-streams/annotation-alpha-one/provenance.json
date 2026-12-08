@@ -1,0 +1,110 @@
+{
+  "id": "ISO-ANNOTATION-AP-ALPHA-ONE-01",
+  "title": "Normal annotation appearance composites at alpha one after terminal page alpha zero",
+  "license": "MIT",
+  "authorship": "Independently authored MIT PDF syntax, L-shaped path artwork, explicit normal Stamp AP and literal geometry; no external font, image, upstream or private assets.",
+  "clauses": [
+    "ISO 32000-1:2008 12.5.5 printed p388; appearance group composites with alpha1.0"
+  ],
+  "new_integration_assertions": 1,
+  "new_decoder_rule_credit": 0,
+  "upstream_equivalence_credit": 0,
+  "input": {
+    "file": "original.pdf",
+    "bytes": 1164,
+    "sha256": "ad5f74804beaa68d249ca7159ca347bedf4d4809860b8437a186f97c6cf4fdb4"
+  },
+  "oracle": {
+    "file": "oracle.json",
+    "sha256": "04f12344c861b80ad0ee668ad85e2a4bdb007487cb67c0b3fe0bbdccdaf03891",
+    "regions": 32,
+    "visits72": 10208
+  },
+  "test": {
+    "path": "tests/OneImage.Pdf.Tests/AnnotationAppearanceAlphaOneTests.cs",
+    "sha256": "3f2450892481421a3ffb0c09dcd316e0e7694f3c7b0a8eb1c12c10691afb2468"
+  },
+  "reference_pins": {
+    "pdfium": "153.0.7999.0",
+    "pypdfium2": "5.13.0",
+    "pymupdf": [
+      "1.26.6",
+      "1.26.11"
+    ],
+    "pdfjs": "6.5.438",
+    "build": "0a4153349",
+    "canvas": "1.1.1",
+    "node": "24.22.3"
+  },
+  "settings": {
+    "background": "white",
+    "annotations": "view",
+    "intent": "display",
+    "page_box": "CropBox falling back to MediaBox",
+    "physical_scale": "dpi/72 with declared page transform"
+  },
+  "reference_result": {
+    "captures": 6,
+    "all_declared_interiors_pass": true,
+    "full_image_equivalence_claim": false,
+    "execution_accounting": "See tools execution-accounting.json for initial failed PDF.js process and retained native views."
+  },
+  "product_result": {
+    "unique_rows": 2,
+    "actual_executions": 2,
+    "passed": 2,
+    "analyzers": 5,
+    "compiler_diagnostics": 0,
+    "shipping_pins": [
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OneImage",
+        "path": "/tmp/oneimage-annotation-alpha-one-owi_yk_c/product/OneImage.dll",
+        "sha256": "27da9db1ace8d5bdfd7467e4117d8b7e29755178f7e66c85e144a2218a1115a5",
+        "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+        "framework": ".NET 10.0.14"
+      },
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OneImage.Pdf",
+        "path": "/tmp/oneimage-annotation-alpha-one-owi_yk_c/product/OneImage.Pdf.dll",
+        "sha256": "861cffeeee8bdf0e41840a54127db63fd644d563adbfda1a7efcb8ac06204d63",
+        "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+        "framework": ".NET 10.0.14"
+      },
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OnePdf",
+        "path": "/tmp/oneimage-annotation-alpha-one-owi_yk_c/product/OnePdf.dll",
+        "sha256": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce",
+        "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+        "framework": ".NET 10.0.14"
+      },
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OnePdf.Fonts",
+        "path": "/tmp/oneimage-annotation-alpha-one-owi_yk_c/product/OnePdf.Fonts.dll",
+        "sha256": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17",
+        "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+        "framework": ".NET 10.0.14"
+      }
+    ]
+  },
+  "normal_project_and_full_ci": "Pending; focused compile only. No separate current OnePDF semantic qualification.",
+  "coverage_limit": "One explicit annotation AP alpha boundary; no extra basic Form opacity, AP fitting/order/selection/flags, decoder or upstream parity credit.",
+  "existing_holds": "All unchanged.",
+  "selected_expected_images": [
+    {
+      "file": "expected-72.png",
+      "source_engine": "pdfium",
+      "source_file": "references/annotation-alpha-one-72-pdfium.png",
+      "sha256": "fac39244988b35ff42c6692df139f0828346ecf816b47d1a293e0cd793ee4a41"
+    },
+    {
+      "file": "expected-144.png",
+      "source_engine": "pdfium",
+      "source_file": "references/annotation-alpha-one-144-pdfium.png",
+      "sha256": "08111a69b7b5ea565e39d2f4d9b523cc0d0acc867c436cdad84332e44e7b3b83"
+    }
+  ]
+}

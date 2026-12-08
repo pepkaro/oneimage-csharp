@@ -1,0 +1,53 @@
+{
+  "scope": "Actual subject pixels reject inherited page ca0 and filled whole AP BBox models; no extra malformed PDF created",
+  "records": [
+    {
+      "engine": "pdfium",
+      "dpi": 72,
+      "wrong_model_mismatches": {
+        "inherit-terminal-page-ca-zero": 256,
+        "paint-whole-appearance-bbox": 640
+      }
+    },
+    {
+      "engine": "mupdf",
+      "dpi": 72,
+      "wrong_model_mismatches": {
+        "inherit-terminal-page-ca-zero": 256,
+        "paint-whole-appearance-bbox": 640
+      }
+    },
+    {
+      "engine": "pdfjs",
+      "dpi": 72,
+      "wrong_model_mismatches": {
+        "inherit-terminal-page-ca-zero": 256,
+        "paint-whole-appearance-bbox": 640
+      }
+    },
+    {
+      "engine": "pdfium",
+      "dpi": 144,
+      "wrong_model_mismatches": {
+        "inherit-terminal-page-ca-zero": 1024,
+        "paint-whole-appearance-bbox": 2560
+      }
+    },
+    {
+      "engine": "mupdf",
+      "dpi": 144,
+      "wrong_model_mismatches": {
+        "inherit-terminal-page-ca-zero": 1024,
+        "paint-whole-appearance-bbox": 2560
+      }
+    },
+    {
+      "engine": "pdfjs",
+      "dpi": 144,
+      "wrong_model_mismatches": {
+        "inherit-terminal-page-ca-zero": 1024,
+        "paint-whole-appearance-bbox": 2560
+      }
+    }
+  ]
+}
