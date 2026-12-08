@@ -1,0 +1,13 @@
+# Negative font size preserves unscaled character spacing
+
+Original MIT rendering assertion for ISO 32000-1:2008 §9.3.1. Exact main TextPositionTests font-size, scaling and character-spacing controls use positive Tf. OnePDF TextFormsAndLayersTests also has no negative Tf. Canonical original textscale uses positive40Tf. Draft144 uses positive32Tf and negative Tz, affecting only the horizontal glyph axis and scaling Tc with Th; it does not assert the distinct negative-Tfs effect on both axes while Tc stays unscaled. Current ledger/holds through144 shows no equivalent negative-Tfs/spacing assertion; unavailable history is not claimed absent.
+
+The exact standard basis and inspected prior sources are in source-audit.json and audited-source-hashes.json. This is a conforming writer fixture; required resource dictionaries are explicit. Existing reference and writer-conformance holds are unchanged and ungraded.
+
+Executable test: ../../tests/OneImage.Pdf.Tests/NegativeFontSizeSpacingTests.cs. It embeds and verifies the exact PDF and oracle. Canonical original, oracle, license and selected expected images: ../../tests/testdata/pdf-original-v2/09-Text/09.03-Text-state-parameters-and-operators/09.03.01-General/negative-font-size-character-spacing.
+
+Generation: copy author.py, author_support.py, author-template.cs.txt and config.json to an empty directory and run python author.py. clean-source-replay.json verifies seven byte-identical generated outputs. all-probe-model-proof.json validates every subject/control/guard before capture. font-size-proof.json explains the independent geometry; wrong-model-proof.json freezes the counterfactuals and captured-wrong-model-evidence.json rejects them with actual captures.
+
+Reference replay requires all frozen inputs named by frozen-before-capture.json plus that file, using the exact separately verified runtime pins: PDFJS_ROOT=/path/to/pdfjs-dist python references.py, then python verify-captures.py. All six captures pass the declared opaque interiors at 72/144 DPI. The two selected expected PNGs use PDFium. No antialiased edge or full-image equality is asserted.
+
+focused-compile.rsp and product-commands.json record one actual focused CSC compilation with five analyzers, two discovered rows and two passing executions. SDK/product/analyzer binaries are separately pinned and not committed; remap absolute dependency paths for replay. Normal project/full CI remains pending. One shipping OneImage raster path with bundled OnePDF was executed; current OnePDF was not independently graded. Aggregate counts across cases are not another combined test run.

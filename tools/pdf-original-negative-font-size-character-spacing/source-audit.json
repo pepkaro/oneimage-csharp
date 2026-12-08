@@ -1,0 +1,16 @@
+{
+  "id": "ISO-NEGATIVE-FONT-SIZE-SPACING-01",
+  "clauses": "9.3.1 Table105;9.3.2;9.4.4; Type3 construction9.6.5",
+  "normative_source": {
+    "url": "https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf",
+    "sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff"
+  },
+  "normative_basis": "Table105: size shall be a number representing a scale factor, without positive-only restriction. 9.4.4 multiplies both glyph axes by Tfs, but horizontal tx=(w0*Tfs+Tc+Tw)*Th adds unscaled spacing outside the width*Tfs term. Here(-16-4)*1=-20. Replacing negative font size by whole-text reflection while leaving Tc-4 would give-12 and is not equivalent.",
+  "novelty": "Exact main TextPositionTests font-size, scaling and character-spacing controls use positive Tf. OnePDF TextFormsAndLayersTests also has no negative Tf. Canonical original textscale uses positive40Tf. Draft144 uses positive32Tf and negative Tz, affecting only the horizontal glyph axis and scaling Tc with Th; it does not assert the distinct negative-Tfs effect on both axes while Tc stays unscaled. Current ledger/holds through144 shows no equivalent negative-Tfs/spacing assertion; unavailable history is not claimed absent.",
+  "exact_prior_sources": "audited-source-hashes.json",
+  "writer_requirements": "Ordinary non-Tagged PDF1.7, explicit page/font resources, valid original d1 glyph with exact width500 and BBox0,0,500,750. Legal numeric negative font size and character spacing; no external/copied fonts or PDF assets.",
+  "oracle": "Asymmetric owned MIT glyph reused from draft144. Independent flat rectangles, positive-font control and reflected-Tm control with deliberately opposite Tc isolate sign scope. Every44 core/guard region modeled before capture; wrong absolute size, whole-text reflection, missing Tc and single-axis reflection fail interiors.",
+  "ownership": "One shipping OneImage/OneImage.Pdf1.11.1 with bundled OnePDF1.18; current OnePDF source audited only.",
+  "prior_holds": "SeparationAll calibration, sampled-Encode Gray/shading calibration, vertical Tz and earlier holds remain frozen/ungraded. No held input revised or rerendered.",
+  "limits": "Only signed font-size versus unscaled character spacing is new. No extra negative-Tz/generic-reflection/basic-Tc/font-design credit. Product only after three-engine agreement; no full-image/upstream/current-OnePDF-semantic parity or full-CI claim."
+}
