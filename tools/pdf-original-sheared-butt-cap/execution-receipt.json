@@ -1,0 +1,79 @@
+{
+  "id": "ISO-SHEARED-BUTT-CAP-01",
+  "unique_rows": 2,
+  "total_executions": 2,
+  "passed": 2,
+  "failed": 0,
+  "analyzers": 5,
+  "compiler_diagnostics": 0,
+  "source_sha256": "3ecd1ff1431021285ee09b7c2d4a12f3a0d6973b302e0003ccc32438d5bc05d6",
+  "source_embedded_bytes_verified": true,
+  "rows": [
+    {
+      "dpi": 72,
+      "width": 576,
+      "height": 96,
+      "visits": 5760,
+      "wrong": 0,
+      "rgba_sha256": "5e0f03a6aa359f988649b753cfa3db8818734239025bbc2d5f9c7e79bb6172a8",
+      "png_sha256": "e0d7c0827bd2152db6e497e675e0029fd3155b09f47160b1dac9d1551ee72276"
+    },
+    {
+      "dpi": 144,
+      "width": 1152,
+      "height": 192,
+      "visits": 23040,
+      "wrong": 0,
+      "rgba_sha256": "5f6df0b13aec16a13c125600563e0b72432df1dcff4980711660db7ca031441d",
+      "png_sha256": "a9a4faf253e58d15b7ac5af5e6a3243dfa1c0c33f5a50b6b5e4da1e38a98bd7d"
+    }
+  ],
+  "test_case_ids": [
+    "2cfb7d875d492c58485d75587d235cd46f620e6a6c88e5b6597b38de718653de",
+    "4ee83ee083db124d0e9aa6008dc7ceb8d7e2a765cd15e73541fc6a4931bcb277"
+  ],
+  "normal_project_build": "Not run; focused compilation only; existing full CI hold unchanged.",
+  "scope": "Finite sheared butt-plane integration assertion only; no current OnePDF1.22 or suite-parity credit.",
+  "loaded_product": [
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OneImage",
+      "sha256": "27da9db1ace8d5bdfd7467e4117d8b7e29755178f7e66c85e144a2218a1115a5",
+      "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OneImage.Pdf",
+      "sha256": "861cffeeee8bdf0e41840a54127db63fd644d563adbfda1a7efcb8ac06204d63",
+      "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OnePdf",
+      "sha256": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce",
+      "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OnePdf.Fonts",
+      "sha256": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17",
+      "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "framework": ".NET 10.0.14"
+    }
+  ],
+  "reference_captures": 6,
+  "reference_passed": 6,
+  "reference_failed": 0,
+  "regions_per_capture": 36,
+  "compile_count": 1,
+  "fixture_count": 1,
+  "expected_images": 2,
+  "clean_source_replay_outputs": 3,
+  "oracle_sha256": "918a1b53f31059e9d236f052fed8a82526bae7e3759a1ac2daabd139712f8cd9",
+  "pdf_sha256": "aef738f0acd1379a330ac5c985ab5653b2b7a0507d629105ec82bedb334254af",
+  "full_ci": "Not run; pending.",
+  "fresh_results": true
+}
