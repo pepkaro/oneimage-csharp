@@ -1,0 +1,80 @@
+{
+  "id": "ISO-IMAGE-DECODE-MATTE-02",
+  "scope": "Bounded exact accessible-source audit; no all-history absence or upstream parity claim.",
+  "sources": [
+    {
+      "path": "tools/pdf-original-smask-matte-decode/author.py",
+      "pin": "736273e10af7f9c68878d7050ad66c598dda5066",
+      "blob": "ade69f19966a75152ef5c7b5a557f5e04ebd30dc",
+      "finding": "#118 applies nondefault Decode only to the soft mask. Both parent RGB image dictionaries have default component Decode. It does not test parent component-Decode before Matte inversion."
+    },
+    {
+      "path": "tests/OneImage.Pdf.Tests/SpecTruth/ImageTests.cs",
+      "pin": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "blob": "376ebb255fbeb59940587774adf36e9031b7791b",
+      "finding": "DecodeSwapsRgbChannelsIndependently tests RGB Decode without an SMask or Matte. The file contains no Matte entry."
+    },
+    {
+      "repo": "pepkaro/onepdf-csharp",
+      "path": "tests/OnePdf.Tests/Images/ImageSemanticsTests.cs",
+      "pin": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+      "blob": "761807bc6ca218d04cdd2c73837d57ae6890572b",
+      "finding": "RgbAndCmykInterleave includes component Decode without Matte. SoftMaskGivesAlphaAndMatteIsRemoved has RGB Matte with no parent Decode. Neither proves the combination."
+    },
+    {
+      "repo": "pepkaro/onepdf-csharp",
+      "path": "tests/OnePdf.Tests/Images/ImageSweep.cs",
+      "pin": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+      "blob": "86a750a3c6b9637c49f3d249c8894b83d27482e2",
+      "finding": "No Matte or premultiplication assertion in this exact sweep."
+    },
+    {
+      "path": "tools/pdf-original-corpus-v2/cases.json",
+      "pin": "e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd",
+      "blob": "a9a09eee2bb2ce8d9184cc6e5e3f9003d6f85811",
+      "finding": "No Matte/preblend assertion in the exact 102-case catalog. This is not proof about inaccessible later history."
+    }
+  ],
+  "standard": {
+    "url": "https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf",
+    "sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+    "clauses": [
+      "8.9.5.2",
+      "11.6.5.3 Tables145/146"
+    ],
+    "pdf_pages": [
+      356,
+      357
+    ],
+    "basis": "Primary wording and full-document hash verified in the retained #118 audit; reused here without claiming a fresh download.",
+    "contract": "Preblending/inversion uses actual color components after Filter/Decode. Matte is an actual component array in the parent RGB space. Correct compositing matches the unblended source."
+  },
+  "candidate": "Parent RGB samples16/48 with Decode[1 0 1 0 1 0] produce preblended components239/207. White Matte with alpha32/96 yields unblended half-gray. Compare a predecoded RGB parent using the same mask and exact flat RGB controls on white/black.",
+  "wrong_model": "Using encoded parent components for inversion against actual white Matte, clamping, then applying Decode yields white source instead of half-gray. Scored interiors distinguish it; any mathematically equivalent correct implementation is permitted.",
+  "limits": "Only parent component-Decode plus Matte interaction. No duplicate basic Decode, basic Matte, mask-Decode (#118), caller-mask fix, generic alpha precision, parser-internal or upstream-equivalence credit. Existing holds unchanged.",
+  "calibration_revision": {
+    "revision": "ISO-IMAGE-DECODE-MATTE-02",
+    "prior": "ISO-IMAGE-DECODE-MATTE-01",
+    "prior_archive_sha256": "94a189697849cbafd1816078100a50e157722bc25293b0935c0df469ffd1e43e",
+    "prior_pdf_sha256": "4ffc7af07629989091b3fb8539daeec40b16ad1b2ead250c0329beadad48674e",
+    "new_pdf_sha256": "17665a3ef602d2ce5d708ddb56d5d2c4d0dba257af2eded5391e2fc1a18e117c",
+    "pdf_bytes": 1722,
+    "exact_pdf_difference": "One rg operand triple only, at flat lower cell0; all other PDF bytes identical, including image objects and xref offsets",
+    "before": "0.062745098039 0.062745098039 0.062745098039 rg 208 40 32 32 re f",
+    "after": "0.063725490196 0.063725490196 0.063725490196 rg 208 40 32 32 re f",
+    "regions_identical": true,
+    "models_identical": true,
+    "normalized_test_assertions_identical": true,
+    "normalized_test_sha256": "5a01df85a4f401a47704887467fd5776e65215c4528b0aa73904265469d33503",
+    "expected_rgb8_still": [
+      16,
+      16,
+      16
+    ],
+    "tolerance_still": 0,
+    "calibration_math": "13/204 * 255 = 65/4 = 16.25; floor and nearest both16. The finite PDF decimal is strictly inside [16,16.5).",
+    "stage": "Verified before any revision02 reference capture",
+    "prior_hold": "Preserved unchanged, with its measured15/16 difference; no retroactive pass",
+    "counts": "Separate original revision, not a second underlying behavior or a regrade of revision01"
+  }
+}
