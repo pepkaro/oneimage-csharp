@@ -1,0 +1,112 @@
+{
+  "id": "ISO-IMAGE-TIFF16-CARRY-01",
+  "title": "TIFF2 reconstructs sixteen-bit image samples with cross-byte carry",
+  "license": "MIT",
+  "authorship": "Independently authored MIT literal Gray16 sample words, valid encoded bytes, PDF and flat controls; no external, upstream, private, font or image assets.",
+  "clauses": [
+    "ISO 32000-1:2008 7.4.4.3 Table8 BitsPerComponent16",
+    "7.4.4.4 TIFF full-component versus PNG byte prediction",
+    "8.9.3"
+  ],
+  "new_integration_assertions": 1,
+  "new_decoder_rule_credit": 0,
+  "new_raw16_layout_credit": 0,
+  "upstream_equivalence_credit": 0,
+  "input": {
+    "file": "original.pdf",
+    "bytes": 1990,
+    "sha256": "8ab6361c6708f0619dfe4e7a1b61cc4070358973e9411dc59009ccd796d8351d"
+  },
+  "oracle": {
+    "file": "oracle.json",
+    "sha256": "7ccb2fa79107546aeedf1fdab341db7901e45ae27d539dbcf5eefc6397d2b11e",
+    "regions": 116,
+    "visits72": 10096
+  },
+  "test": {
+    "path": "tests/OneImage.Pdf.Tests/Tiff16SampleCarryTests.cs",
+    "sha256": "e4baaf75301b150221ca465e37d35739bfad28d43ef0b6e9f9c26b16852f73e0"
+  },
+  "reference_pins": {
+    "pdfium": "153.0.7999.0",
+    "pypdfium2": "5.13.0",
+    "pymupdf": [
+      "1.26.6",
+      "1.26.11"
+    ],
+    "pdfjs": "6.5.438",
+    "build": "0a4153349",
+    "canvas": "1.1.1",
+    "node": "24.22.3"
+  },
+  "settings": {
+    "background": "white",
+    "annotations": "view",
+    "intent": "display",
+    "page_box": "CropBox falling back to MediaBox",
+    "physical_scale": "dpi/72 with declared page transform"
+  },
+  "reference_result": {
+    "captures": 6,
+    "all_declared_interiors_pass": true,
+    "full_image_equivalence_claim": false
+  },
+  "product_result": {
+    "unique_rows": 2,
+    "actual_executions": 2,
+    "passed": 2,
+    "analyzers": 5,
+    "compiler_diagnostics": 0,
+    "shipping_pins": [
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OneImage",
+        "path": "/tmp/oneimage-tiff16-carry-259ngxc9/product/OneImage.dll",
+        "sha256": "27da9db1ace8d5bdfd7467e4117d8b7e29755178f7e66c85e144a2218a1115a5",
+        "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+        "framework": ".NET 10.0.14"
+      },
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OneImage.Pdf",
+        "path": "/tmp/oneimage-tiff16-carry-259ngxc9/product/OneImage.Pdf.dll",
+        "sha256": "861cffeeee8bdf0e41840a54127db63fd644d563adbfda1a7efcb8ac06204d63",
+        "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+        "framework": ".NET 10.0.14"
+      },
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OnePdf",
+        "path": "/tmp/oneimage-tiff16-carry-259ngxc9/product/OnePdf.dll",
+        "sha256": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce",
+        "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+        "framework": ".NET 10.0.14"
+      },
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OnePdf.Fonts",
+        "path": "/tmp/oneimage-tiff16-carry-259ngxc9/product/OnePdf.Fonts.dll",
+        "sha256": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17",
+        "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+        "framework": ".NET 10.0.14"
+      }
+    ]
+  },
+  "normal_project_and_full_ci": "Pending; not run in this focused pass. No separate current OnePDF semantic qualification.",
+  "coverage_limit": "One serialized Gray16 TIFF2 image-to-raster integration assertion. Existing byte-level TIFF16, raw16 layout, PNG grouping, row-reset and filter-array alignment rules receive no extra credit.",
+  "existing_holds": "All unchanged; no historical Gray1 source hold or reference disagreement is revisited.",
+  "selected_expected_images": [
+    {
+      "file": "expected-72.png",
+      "source_engine": "pdfium",
+      "source_file": "references/tiff16-carry-72-pdfium.png",
+      "sha256": "fc5935555d68f96880799af513bc71cf1614aa130e7377875c6d112c63addf95"
+    },
+    {
+      "file": "expected-144.png",
+      "source_engine": "pdfium",
+      "source_file": "references/tiff16-carry-144-pdfium.png",
+      "sha256": "7b59c3a7d76ed994e9c492afbc6e18824a42d51479eb6aba93e008654a03d032"
+    }
+  ]
+}

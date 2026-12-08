@@ -1,0 +1,58 @@
+[
+  {
+    "label": "OnePDF-TIFF-bytes",
+    "url": "https://github.com/pepkaro/onepdf-csharp/blob/d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8/tests/OnePdf.Tests/Filters/FilterTests.cs",
+    "git_blob_sha": "7a9a8adb5b3188add86d582171b3fc50d1e90512",
+    "assertion": "TiffPredictorRoundTrips includes Colors1/BPC16 and Colors3/BPC16 random byte roundtrips. No new TIFF2 decoder or carry-rule credit. New assertion, if qualified, is only serialized image-to-raster integration with literal endpoint geometry.",
+    "bytes": 24163,
+    "sha256": "877683bc1c8284c77b7e714353ac4661468820f51153f0adfc59bceeedfe792b"
+  },
+  {
+    "label": "stock-PDF-images",
+    "url": "https://github.com/pepkaro/oneimage-csharp/blob/eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12/tests/OneImage.Pdf.Tests/SpecTruth/ImageTests.cs",
+    "git_blob_sha": "376ebb255fbeb59940587774adf36e9031b7791b",
+    "assertion": "GrayDepths and RgbDepths use packed raw sample data without TIFF2 prediction. Existing 16-bit sample layout receives no extra credit.",
+    "bytes": 19880,
+    "sha256": "611eb266f1ca5b95c764e1840970a28b9337c489cd1e84b265a2eeefe7231cff"
+  },
+  {
+    "label": "canonical-predictors",
+    "url": "https://github.com/pepkaro/oneimage-csharp/blob/e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd/tools/pdf-original-corpus-v2/predictors/generate.py",
+    "git_blob_sha": "80ced4a678e65a9d5affc7145fd12a5714ab2658",
+    "assertion": "Canonical Predictor1/2/11/12 images all use RGB8 and predictor BitsPerComponent8; no cross-byte 16-bit TIFF sample carry.",
+    "bytes": 4396,
+    "sha256": "3b9373636aadce859542900d35dac1a4649e21b3d0b71c9f275a3c24ff915494"
+  },
+  {
+    "label": "PNG-bpc100",
+    "url": "https://github.com/pepkaro/oneimage-csharp/blob/a3c501fa2b5a22c86f1238ba35ee0b58cb237b09/tests/testdata/pdf-original-v2/decoder-supplements-evidence-20261207/generators/bpc-grouping/generate.py",
+    "git_blob_sha": "4822d2add3e4a3bc2743e3b247a38a5abe26dc0b",
+    "assertion": "PNG Sub with predictor grouping16 and image8 is bytewise, unlike a genuine16-bit TIFF component. That existing integration assertion is not repeated.",
+    "bytes": 4889,
+    "sha256": "f440b0e78ed1c549e558a600e4b19532a9bb80269e31f54f1d34dc0475d85e26"
+  },
+  {
+    "label": "RGB16-106",
+    "url": "https://github.com/pepkaro/oneimage-csharp/blob/e9474578be7e5d6b4cf1fba5989024d509e3f90d/tools/pdf-original-image-sample-layout/author.py",
+    "git_blob_sha": "ee20ecea1aef458b45e18774a2a4e666c8303082",
+    "assertion": "RGB16 unequal-byte layout and packedRGB1 use ASCIIHex with no predictor. No new raw word-order, RGB interleaving or Decode-clamping credit.",
+    "bytes": 3252,
+    "sha256": "e14c6970ea415d1c14ea73a2638f8773c1b8c69e47ec2ef1a525ca40b1203401"
+  },
+  {
+    "label": "filter-array162",
+    "url": "https://github.com/pepkaro/oneimage-csharp/blob/bf1a455a853ea40c0e4406d16501b698fcdb550c/tools/pdf-original-filter-array-params/author.py",
+    "git_blob_sha": "9ffef875cb4b4f709cc36d7ab02d06feb4b86c05",
+    "assertion": "Latest filter-array alignment fixture has Gray8 TIFF2 with32 byte samples, tests parallel DecodeParms slots, not 16-bit sample arithmetic. This proposal has one Flate filter and a direct dictionary; alignment is not recredited.",
+    "bytes": 4772,
+    "sha256": "ef7d0d3bee9fcf220a3fb548ab32dd7f4f84da38a1ea37b3f3b88a2fb5405890"
+  },
+  {
+    "label": "core-TIFF-bytes",
+    "url": "https://github.com/pepkaro/oneimage-csharp/blob/eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12/tests/OneImage.Tests/Tiff/TiffPredictorKernelTests.cs",
+    "git_blob_sha": "1cbb303c7721ff2173f1eac5e1389fe9397ee6aa",
+    "assertion": "RunningSumMatchesTheDefinition is a direct byte-kernel test over channel counts and lengths, not a serialized PDF Gray16 raster test. No generic predictor-kernel credit.",
+    "bytes": 985,
+    "sha256": "973bb88ae0299524891f91b542abb8eafecf448d96a54ee994f036400ae3cd32"
+  }
+]
