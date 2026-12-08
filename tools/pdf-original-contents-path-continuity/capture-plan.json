@@ -1,0 +1,57 @@
+{
+  "id": "ISO-CONTENTS-PATH-CONTINUITY-01",
+  "status": "Reference-qualified;focused-product-passed",
+  "primary_directory": "07-Syntax/07.07-Document-structure/07.07.03-Page-tree/07.07.03.03-Page-objects",
+  "secondary_clauses": [
+    "7.8.2",
+    "8.5.2.1/Table59",
+    "8.5.3.2",
+    "8.4.3.3/4 controls"
+  ],
+  "settings": {
+    "page": 0,
+    "dpis": [
+      72,
+      144
+    ],
+    "background": "opaque white",
+    "box": "CropBox",
+    "annotations": "off",
+    "intent": "display",
+    "rotation": 0,
+    "user_unit": 1
+  },
+  "dimensions": [
+    {
+      "dpi": 72,
+      "width": 384,
+      "height": 136
+    },
+    {
+      "dpi": 144,
+      "width": 768,
+      "height": 272
+    }
+  ],
+  "expected_reference_pins": {
+    "pdfium": "153.0.7999.0",
+    "pypdfium2": "5.13.0",
+    "mupdf": "1.26.11",
+    "pymupdf": "1.26.6",
+    "pdfjs": "6.5.438",
+    "build": "0a4153349",
+    "canvas": "1.1.1",
+    "node": "24.22.3"
+  },
+  "gates": [
+    "Verify exact PDF/oracle/C# hashes and primary Contents/path rules",
+    "Replay author.py and model-check.py in isolated storage",
+    "Verify all renderer/product/SDK/analyzer pins and freeze test inputs/helpers",
+    "Capture exactly six72/144DPI page0views and require all38literal regions and dimensions before product grading",
+    "Measure blank/one-leg/separately-capped wrong models on captured subject interiors",
+    "Only on reference agreement select expected images and execute two distinct product rows; keep normal CI separate",
+    "Preserve clean-source replay without additional captures/compilation/product executions and retain verified evidence"
+  ],
+  "known_route": "Normal page Contents arrays and direct miter/butt geometry are previously reference-qualified. This exact constructed-path continuation remains unrendered.",
+  "qualification": "Six reference captures and two focused product rows passed; full project build/CI pending."
+}

@@ -1,0 +1,71 @@
+{
+  "status": "Hosted JavaScript analytic model only; no PDF rendering, compilation or product execution",
+  "subject_streams": [
+    {
+      "object": 4,
+      "content": "1 g 0 0 384 136 re f\n0 G 16 w 0 J 0 j 10 M [] 0 d\n24 32 m 88 32 l\n",
+      "effect": "Paint white page, set ordinary stroke state, construct first horizontal segment without painting it"
+    },
+    {
+      "object": 5,
+      "content": "88 104 l\n",
+      "effect": "Continue from preceding current point with vertical segment"
+    },
+    {
+      "object": 6,
+      "content": "S\n",
+      "effect": "Paint the whole current path"
+    }
+  ],
+  "control_streams": [
+    7,
+    8
+  ],
+  "splits": "After complete l operators and LF; no split lexical token/operand, no state change inside a path, no q/Q, no font/filter/external resource",
+  "expected_flat_rectangles": [
+    [
+      24,
+      24,
+      72,
+      16
+    ],
+    [
+      80,
+      40,
+      16,
+      64
+    ]
+  ],
+  "minimum_finite_outline_clearance_points": 2.25,
+  "checks": [
+    {
+      "dpi": 72,
+      "visits": 6336,
+      "oracle_model_mismatches": 0,
+      "wrong_models": {
+        "lose-pending-path": 720,
+        "horizontal-only": 400,
+        "vertical-only": 336,
+        "independently-capped-halves": 16
+      }
+    },
+    {
+      "dpi": 144,
+      "visits": 25344,
+      "oracle_model_mismatches": 0,
+      "wrong_models": {
+        "lose-pending-path": 2880,
+        "horizontal-only": 1600,
+        "vertical-only": 1344,
+        "independently-capped-halves": 64
+      }
+    }
+  ],
+  "counts": {
+    "new_qualified": 0,
+    "compiles": 0,
+    "reference_executions": 0,
+    "product_executions": 0,
+    "published": 0
+  }
+}

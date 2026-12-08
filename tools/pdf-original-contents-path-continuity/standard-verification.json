@@ -1,0 +1,17 @@
+{
+  "standard": "ISO 32000-1:2008",
+  "url": "https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf",
+  "sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+  "bytes": 22491828,
+  "pdf_pages": [
+    86,
+    140
+  ],
+  "clauses": [
+    "7.7.3.3/Table30 Contents",
+    "8.5.2.1/Table59"
+  ],
+  "rule_paraphrase": "A nonempty Contents array has the ordered concatenation effect, with splits at lexical-token boundaries unrelated to logical content. The current path is built from its current point and remains pending until a path-painting operator; a stream boundary is not such an operator.",
+  "construction": "Subject m/l in stream4, continuing l in stream5, S in stream6. All splits after complete operators plus LF. Unsplit and independent flat controls in7/8. No state mutation inside a path or unsupported input.",
+  "verified": true
+}
