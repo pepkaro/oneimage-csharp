@@ -1,0 +1,15 @@
+{
+  "source_url": "https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf",
+  "sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+  "pdf_pages": [
+    133,
+    134,
+    136
+  ],
+  "clauses": [
+    "8.4.5/Table58 LJ and cumulative gs",
+    "8.4.3.4/Table55 miter/bevel joins"
+  ],
+  "primary_verified": true,
+  "paraphrase": "A graphics-state dictionary entry specifies its individual state value, and gs preserves other values cumulatively. LJ selects the join style. Explicit LJ0 therefore replaces a prior bevel setting with miter; an entry omitting LJ retains bevel. The fixed right-angle M10 stroke and flat controls distinguish these states away from edges."
+}

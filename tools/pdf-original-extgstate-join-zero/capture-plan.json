@@ -1,0 +1,56 @@
+{
+  "id": "ISO-EXTGSTATE-LJ-ZERO-01",
+  "status": "Unrendered/uncompiled provisional original",
+  "primary_directory": "08-Graphics/08.04-Graphics-state/08.04.05-Graphics-state-parameter-dictionaries",
+  "secondary_clauses": [
+    "8.4.3.4 Table55",
+    "8.4.3.3 Table54"
+  ],
+  "settings": {
+    "page": 0,
+    "dpis": [
+      72,
+      144
+    ],
+    "background": "opaque white",
+    "box": "CropBox",
+    "annotations": "off",
+    "intent": "display",
+    "rotation": 0,
+    "user_unit": 1
+  },
+  "dimensions": [
+    {
+      "dpi": 72,
+      "width": 640,
+      "height": 128
+    },
+    {
+      "dpi": 144,
+      "width": 1280,
+      "height": 256
+    }
+  ],
+  "expected_reference_pins": {
+    "pdfium": "153.0.7999.0",
+    "pypdfium2": "5.13.0",
+    "mupdf": "1.26.11",
+    "pymupdf": "1.26.6",
+    "pdfjs": "6.5.438",
+    "build": "0a4153349",
+    "canvas": "1.1.1",
+    "node": "24.22.3"
+  },
+  "gates": [
+    "Recover exact12members and verify all hashes; reconcile latest source claims before execution",
+    "Recheck8.4.5/Table58 cumulative gs and LJ, plus8.4.3.4/Table55 against recorded official PDF hash; do not repeat known unavailable web endpoint",
+    "Run author.py in isolated scratch and require exact PDF/oracle/C# replay; run model-check.py",
+    "Verify exact loaded references/products/analyzers using the already vetted focused path from draft172; keep inspected OnePDF1.22 source separate from loaded1.18 runtime",
+    "Freeze unchanged source/oracle/helpers before six fresh pinned reference captures; every one of50literal regions and dimensions must pass before product grading",
+    "Compare captured subject/omission panels against independent flat-bevel/miter controls to confirm16/64pixel wrong-model failures; no edge scoring",
+    "On full agreement select2expectedPNGimages, compile with5vetted analyzers, discover and execute exactly2unique focused DPI rows; count actual xUnit events only",
+    "Durably retain complete measured evidence and independently read it back before a sanitized independent review draft; no merge or private recovery links"
+  ],
+  "known_support": "Direct right-angle miter/bevel and endpoint black stroke routes are already calibrated by the original canonical join cases; PDF.js and inspected OnePDF explicitly route LJ0. This combined serialized-zero case remains unrendered.",
+  "ordinary_adapters": "https://github.com/pepkaro/oneimage-csharp/tree/3eb222907a3ee6c9100700a1c2743e7b2cf236c8/tools/pdf-original-form-shading-name-scope"
+}
