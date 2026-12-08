@@ -1,0 +1,25 @@
+{
+  "id": "ISO-TYPE3-FONTMATRIX-CHAR-SPACING-01",
+  "license": "MIT",
+  "status": "Reference-qualified and focused-product verified; full CI pending",
+  "cases": [
+    {
+      "id": "type3-fontmatrix-character-spacing",
+      "file": "original.pdf",
+      "sha256": "91c7ec4010406c50f7fe3016015c70ddf8012c9246f45f90e0619eb5c909384a",
+      "dpis": [
+        72,
+        144
+      ],
+      "user_unit": 1,
+      "pages": [
+        0
+      ]
+    }
+  ],
+  "oracle": "oracle.json",
+  "oracle_sha256": "5354612d39f10a2b3cdd274063228b8a6cc547eb06d981d04d9d1ac949226a16",
+  "source": "Type3FontMatrixCharacterSpacingTests.cs",
+  "source_sha256": "5d720ef65063db95e2b1ddb1671026563ad7c5bbeefba75748aca8d0dd8126e3",
+  "upstream_mapping": null
+}
