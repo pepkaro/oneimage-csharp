@@ -1,0 +1,728 @@
+{
+  "id": "ISO-SMASK-MATTE-DECODE-01",
+  "license": "MIT",
+  "clause": "ISO 32000-1:2008 8.9.5.2; 11.6.5.3 Tables145/146",
+  "width": 304,
+  "height": 176,
+  "coordinates": "PDF points bottom-left",
+  "encoded_mask": [
+    64,
+    192
+  ],
+  "mask_decode": [
+    0,
+    0.5
+  ],
+  "decoded_alpha": [
+    32,
+    96
+  ],
+  "preblended_rgb": [
+    223,
+    159
+  ],
+  "matte": [
+    1,
+    1,
+    1
+  ],
+  "unblended_rgb": [
+    0,
+    0,
+    0
+  ],
+  "regions": [
+    {
+      "id": "decoded/background-255-cell-0",
+      "rect": [
+        20,
+        116,
+        24,
+        24
+      ],
+      "rgb": [
+        223,
+        223,
+        223
+      ],
+      "panel": "decoded",
+      "cell": 0,
+      "background": 255
+    },
+    {
+      "id": "decoded/background-0-cell-0",
+      "rect": [
+        20,
+        44,
+        24,
+        24
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "panel": "decoded",
+      "cell": 0,
+      "background": 0
+    },
+    {
+      "id": "decoded/background-255-cell-1",
+      "rect": [
+        52,
+        116,
+        24,
+        24
+      ],
+      "rgb": [
+        159,
+        159,
+        159
+      ],
+      "panel": "decoded",
+      "cell": 1,
+      "background": 255
+    },
+    {
+      "id": "decoded/background-0-cell-1",
+      "rect": [
+        52,
+        44,
+        24,
+        24
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "panel": "decoded",
+      "cell": 1,
+      "background": 0
+    },
+    {
+      "id": "decoded/black-frame-left",
+      "rect": [
+        13,
+        44,
+        2,
+        24
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "panel": "guard"
+    },
+    {
+      "id": "decoded/black-frame-right",
+      "rect": [
+        81,
+        44,
+        2,
+        24
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "panel": "guard"
+    },
+    {
+      "id": "decoded/paper-left",
+      "rect": [
+        8,
+        120,
+        4,
+        16
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "guard"
+    },
+    {
+      "id": "decoded/paper-right",
+      "rect": [
+        84,
+        120,
+        4,
+        16
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "guard"
+    },
+    {
+      "id": "decoded/paper-above",
+      "rect": [
+        24,
+        148,
+        48,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "guard"
+    },
+    {
+      "id": "decoded/paper-between",
+      "rect": [
+        24,
+        88,
+        48,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "guard"
+    },
+    {
+      "id": "decoded/paper-below",
+      "rect": [
+        24,
+        28,
+        48,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "guard"
+    },
+    {
+      "id": "decoded/black-frame-above",
+      "rect": [
+        24,
+        73,
+        48,
+        2
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "panel": "guard"
+    },
+    {
+      "id": "decoded/black-frame-below",
+      "rect": [
+        24,
+        37,
+        48,
+        2
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "panel": "guard"
+    },
+    {
+      "id": "predecoded/background-255-cell-0",
+      "rect": [
+        116,
+        116,
+        24,
+        24
+      ],
+      "rgb": [
+        223,
+        223,
+        223
+      ],
+      "panel": "predecoded",
+      "cell": 0,
+      "background": 255
+    },
+    {
+      "id": "predecoded/background-0-cell-0",
+      "rect": [
+        116,
+        44,
+        24,
+        24
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "panel": "predecoded",
+      "cell": 0,
+      "background": 0
+    },
+    {
+      "id": "predecoded/background-255-cell-1",
+      "rect": [
+        148,
+        116,
+        24,
+        24
+      ],
+      "rgb": [
+        159,
+        159,
+        159
+      ],
+      "panel": "predecoded",
+      "cell": 1,
+      "background": 255
+    },
+    {
+      "id": "predecoded/background-0-cell-1",
+      "rect": [
+        148,
+        44,
+        24,
+        24
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "panel": "predecoded",
+      "cell": 1,
+      "background": 0
+    },
+    {
+      "id": "predecoded/black-frame-left",
+      "rect": [
+        109,
+        44,
+        2,
+        24
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "panel": "guard"
+    },
+    {
+      "id": "predecoded/black-frame-right",
+      "rect": [
+        177,
+        44,
+        2,
+        24
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "panel": "guard"
+    },
+    {
+      "id": "predecoded/paper-left",
+      "rect": [
+        104,
+        120,
+        4,
+        16
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "guard"
+    },
+    {
+      "id": "predecoded/paper-right",
+      "rect": [
+        180,
+        120,
+        4,
+        16
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "guard"
+    },
+    {
+      "id": "predecoded/paper-above",
+      "rect": [
+        120,
+        148,
+        48,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "guard"
+    },
+    {
+      "id": "predecoded/paper-between",
+      "rect": [
+        120,
+        88,
+        48,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "guard"
+    },
+    {
+      "id": "predecoded/paper-below",
+      "rect": [
+        120,
+        28,
+        48,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "guard"
+    },
+    {
+      "id": "predecoded/black-frame-above",
+      "rect": [
+        120,
+        73,
+        48,
+        2
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "panel": "guard"
+    },
+    {
+      "id": "predecoded/black-frame-below",
+      "rect": [
+        120,
+        37,
+        48,
+        2
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "panel": "guard"
+    },
+    {
+      "id": "flat/background-255-cell-0",
+      "rect": [
+        212,
+        116,
+        24,
+        24
+      ],
+      "rgb": [
+        223,
+        223,
+        223
+      ],
+      "panel": "flat",
+      "cell": 0,
+      "background": 255
+    },
+    {
+      "id": "flat/background-0-cell-0",
+      "rect": [
+        212,
+        44,
+        24,
+        24
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "panel": "flat",
+      "cell": 0,
+      "background": 0
+    },
+    {
+      "id": "flat/background-255-cell-1",
+      "rect": [
+        244,
+        116,
+        24,
+        24
+      ],
+      "rgb": [
+        159,
+        159,
+        159
+      ],
+      "panel": "flat",
+      "cell": 1,
+      "background": 255
+    },
+    {
+      "id": "flat/background-0-cell-1",
+      "rect": [
+        244,
+        44,
+        24,
+        24
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "panel": "flat",
+      "cell": 1,
+      "background": 0
+    },
+    {
+      "id": "flat/black-frame-left",
+      "rect": [
+        205,
+        44,
+        2,
+        24
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "panel": "guard"
+    },
+    {
+      "id": "flat/black-frame-right",
+      "rect": [
+        273,
+        44,
+        2,
+        24
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "panel": "guard"
+    },
+    {
+      "id": "flat/paper-left",
+      "rect": [
+        200,
+        120,
+        4,
+        16
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "guard"
+    },
+    {
+      "id": "flat/paper-right",
+      "rect": [
+        276,
+        120,
+        4,
+        16
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "guard"
+    },
+    {
+      "id": "flat/paper-above",
+      "rect": [
+        216,
+        148,
+        48,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "guard"
+    },
+    {
+      "id": "flat/paper-between",
+      "rect": [
+        216,
+        88,
+        48,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "guard"
+    },
+    {
+      "id": "flat/paper-below",
+      "rect": [
+        216,
+        28,
+        48,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "guard"
+    },
+    {
+      "id": "flat/black-frame-above",
+      "rect": [
+        216,
+        73,
+        48,
+        2
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "panel": "guard"
+    },
+    {
+      "id": "flat/black-frame-below",
+      "rect": [
+        216,
+        37,
+        48,
+        2
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "panel": "guard"
+    },
+    {
+      "id": "orientation-marker",
+      "rect": [
+        293,
+        165,
+        4,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "panel": "guard"
+    },
+    {
+      "id": "paper-corner",
+      "rect": [
+        4,
+        4,
+        8,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "guard"
+    }
+  ],
+  "model_checks": {
+    "72": {
+      "visits": 9968,
+      "models": {
+        "literal": {
+          "wrong": 0,
+          "white_wrong": 0,
+          "black_wrong": 0
+        },
+        "unmatte-before-Decode": {
+          "wrong": 2304,
+          "white_wrong": 1152,
+          "black_wrong": 1152
+        },
+        "ignore-Decode-everywhere": {
+          "wrong": 1152,
+          "white_wrong": 0,
+          "black_wrong": 1152
+        },
+        "ignore-Matte": {
+          "wrong": 2304,
+          "white_wrong": 1152,
+          "black_wrong": 1152
+        }
+      }
+    },
+    "144": {
+      "visits": 39872,
+      "models": {
+        "literal": {
+          "wrong": 0,
+          "white_wrong": 0,
+          "black_wrong": 0
+        },
+        "unmatte-before-Decode": {
+          "wrong": 9216,
+          "white_wrong": 4608,
+          "black_wrong": 4608
+        },
+        "ignore-Decode-everywhere": {
+          "wrong": 4608,
+          "white_wrong": 0,
+          "black_wrong": 4608
+        },
+        "ignore-Matte": {
+          "wrong": 9216,
+          "white_wrong": 4608,
+          "black_wrong": 4608
+        }
+      }
+    }
+  },
+  "scope": "Nonconstant soft-mask Decode precedes Matte preblend inversion. Predecoded image control and flat RGB controls on white and black backgrounds; black background is essential to distinguish ignoring Decode. No broad alpha precision, caller-mask fix or upstream parity claim."
+}

@@ -1,0 +1,67 @@
+{
+  "id": "ISO-SMASK-MATTE-DECODE-01",
+  "scope": "Bounded exact accessible-source audit; no full historical-absence or upstream parity claim.",
+  "sources": [
+    {
+      "repo": "pepkaro/onepdf-csharp",
+      "path": "tests/OnePdf.Tests/Images/ImageSemanticsTests.cs",
+      "pin": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+      "blob": "761807bc6ca218d04cdd2c73837d57ae6890572b",
+      "finding": "SoftMaskGivesAlphaAndMatteIsRemoved uses alpha128 and white Matte without Decode. SoftMaskWinsOverMaskAndHonoursItsOwnDecode uses Decode without Matte. Neither proves decoded alpha drives preblend inversion."
+    },
+    {
+      "repo": "pepkaro/onepdf-csharp",
+      "path": "tests/OnePdf.Tests/Images/ImageSweep.cs",
+      "pin": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+      "blob": "86a750a3c6b9637c49f3d249c8894b83d27482e2",
+      "finding": "No Matte or premultiplication assertion in this exact sweep source."
+    },
+    {
+      "path": "tests/OneImage.Pdf.Tests/SpecTruth/ImageTests.cs",
+      "pin": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "blob": "376ebb255fbeb59940587774adf36e9031b7791b",
+      "finding": "Soft-mask/Decode tests contain no Matte. They do not measure combined Decode-before-unmatte."
+    },
+    {
+      "path": "tests/OneImage.Pdf.Tests/ReconstructedConstantSoftMaskDecodeTests.cs",
+      "pin": "6882e774ac702b3937c9749340c6bc9866c2dd8f",
+      "blob": "9a2fb90f93f974755aa706287d93c787a7f6d33a",
+      "finding": "Explicitly states No Matte and scores constant [0 0]/[1 1] Decode. Does not cover nonconstant Decode plus preblend inversion."
+    },
+    {
+      "path": "tests/OneImage.Pdf.Tests/ImageMaskPrecedenceTests.cs",
+      "pin": "c51a11b53bfa687e43e3ac35c83946059fee78a8",
+      "blob": "00d95f9b1580add7348205b4842046bc50b42ee4",
+      "finding": "Own-image-mask/caller-state precedence assertion, no Matte."
+    },
+    {
+      "path": "tests/OneImage.Pdf.Tests/ImageCallerSoftMaskTests.cs",
+      "pin": "c51a11b53bfa687e43e3ac35c83946059fee78a8",
+      "blob": "0d077389b1b1ef4fbe95ec1b76c8a215f01bf495",
+      "finding": "Caller soft-mask retention assertions, no Matte. This case has no caller soft mask and does not depend on the held fix."
+    },
+    {
+      "path": "tools/pdf-original-corpus-v2/cases.json",
+      "pin": "e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd",
+      "blob": "a9a09eee2bb2ce8d9184cc6e5e3f9003d6f85811",
+      "finding": "No Matte or preblend assertion is declared in this exact 102-case catalog; no claim about later inaccessible cases."
+    }
+  ],
+  "standard": {
+    "url": "https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf",
+    "sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+    "clauses": [
+      "8.9.5.2",
+      "11.6.5.3 Tables145/146"
+    ],
+    "pdf_pages": [
+      355,
+      356,
+      357
+    ],
+    "contract": "Preblending cPrime=m+alpha*(c-m) uses actual component values after Filter and Decode. Compositing must reproduce the unblended source colors. Matte image dimensions match parent; mask ColorSpace DeviceGray, no Mask/SMask; Decode may be nondefault."
+  },
+  "candidate": "Two-pixel RGB preblended black against white Matte. Base samples223/159, mask encoded64/192 and Decode[0 .5] => alpha32/96. Compare predecoded mask32/96 and independent flat RGB controls, each on white and black backdrops.",
+  "discriminator": "White alone conceals ignoring Decode entirely because Matte equals backdrop. Black row must expose that wrong model while white row confirms image paint exists.",
+  "limits": "No basic Matte or constant Decode credit, caller-mask precedence, general alpha precision or upstream equivalence. Existing holds untouched."
+}
