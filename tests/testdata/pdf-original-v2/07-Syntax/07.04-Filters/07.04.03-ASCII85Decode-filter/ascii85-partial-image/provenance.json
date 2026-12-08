@@ -1,0 +1,243 @@
+{
+  "id": "ISO-ASCII85-PARTIAL-IMAGE-01",
+  "license": "MIT",
+  "provenance": "Independently authored seven-byte sample grid, ordinary valid ASCII85 streams, PDF and literal endpoint/blue controls. No external/upstream/private assets.",
+  "clauses": [
+    "ISO32000-1:2008 7.4.3",
+    "8.9.3",
+    "8.9.5.1"
+  ],
+  "contract": "A valid ASCII85 zero-group plus final four-character partial group delivers all seven image samples in order. Expanded-zero ASCII85, raw bytes and flat geometry agree. Parser-level byte rules are existing baseline coverage and receive no new credit.",
+  "dimensions_points": [
+    816,
+    144
+  ],
+  "page": 0,
+  "dpis": [
+    72,
+    144
+  ],
+  "regions": 49,
+  "visits_72_144": [
+    19152,
+    76608
+  ],
+  "tolerance": 0,
+  "settings": {
+    "box": "CropBox",
+    "background": "opaque white with original blue strips behind images",
+    "annotations": "view; none present",
+    "intent": "display",
+    "image_Interpolate": false
+  },
+  "decoded_samples": [
+    0,
+    0,
+    0,
+    0,
+    255,
+    0,
+    255
+  ],
+  "encoded_ASCII85": [
+    "zrrE'~>",
+    "!!!!!rrE'~>"
+  ],
+  "wrong_models": [
+    {
+      "model": "replace-partial-tail-with-zero",
+      "scope": "Predicted subject sample interiors; independent controls/guards unchanged; no invalid encoded streams generated",
+      "wrong_samples": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "wrong_pixel_visits_72_144": [
+        256,
+        1024
+      ]
+    },
+    {
+      "model": "ignore-zero-group-and-left-align-tail",
+      "scope": "Predicted subject sample interiors; independent controls/guards unchanged; no invalid encoded streams generated",
+      "wrong_samples": [
+        255,
+        0,
+        255,
+        0,
+        0,
+        0,
+        0
+      ],
+      "wrong_pixel_visits_72_144": [
+        512,
+        2048
+      ]
+    },
+    {
+      "model": "zero-shortcut-emits-one-byte",
+      "scope": "Predicted subject sample interiors; independent controls/guards unchanged; no invalid encoded streams generated",
+      "wrong_samples": [
+        0,
+        255,
+        0,
+        255,
+        0,
+        0,
+        0
+      ],
+      "wrong_pixel_visits_72_144": [
+        512,
+        2048
+      ]
+    }
+  ],
+  "new_reference_captures": 6,
+  "selected_reference": "PDFium153.0.7999.0 after all three pinned references pass every frozen interior; not whole-image byte equality",
+  "product": {
+    "unique_rows": 2,
+    "total_executions": 2,
+    "passed": 2,
+    "failed": 0,
+    "analyzers": 5,
+    "compiler_diagnostics": 0,
+    "source_sha256": "648aece593c94f3353f2f44dd6895f52129caf09889d4796fa58039ebea8d1b3",
+    "source_embedded_bytes_verified": true,
+    "loaded": [
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OneImage",
+        "path": "/tmp/oneimage-ascii85-partial-47flogn8/product/OneImage.dll",
+        "sha256": "27da9db1ace8d5bdfd7467e4117d8b7e29755178f7e66c85e144a2218a1115a5",
+        "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+        "framework": ".NET 10.0.14"
+      },
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OneImage.Pdf",
+        "path": "/tmp/oneimage-ascii85-partial-47flogn8/product/OneImage.Pdf.dll",
+        "sha256": "861cffeeee8bdf0e41840a54127db63fd644d563adbfda1a7efcb8ac06204d63",
+        "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+        "framework": ".NET 10.0.14"
+      },
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OnePdf",
+        "path": "/tmp/oneimage-ascii85-partial-47flogn8/product/OnePdf.dll",
+        "sha256": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce",
+        "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+        "framework": ".NET 10.0.14"
+      },
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OnePdf.Fonts",
+        "path": "/tmp/oneimage-ascii85-partial-47flogn8/product/OnePdf.Fonts.dll",
+        "sha256": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17",
+        "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+        "framework": ".NET 10.0.14"
+      }
+    ],
+    "rows": [
+      {
+        "dpi": 72,
+        "width": 816,
+        "height": 144,
+        "visits": 19152,
+        "wrong": 0,
+        "rgba_sha256": "bd2e6634c8a2c3bb971f977280458fa89b0cfbdec3e4131f0e64685167fbc3f0",
+        "png_sha256": "ad54b6a138149a71bd06374629e08747634b23333c15f5dbea778b01c3079c9e"
+      },
+      {
+        "dpi": 144,
+        "width": 1632,
+        "height": 288,
+        "visits": 76608,
+        "wrong": 0,
+        "rgba_sha256": "9255f50744102901239e157378bb31f3894003314359b95647fcbb22edf2cd6d",
+        "png_sha256": "150260220d5fecbe3e58b5866a11a21e4f058ec3530cf25b70c67a6ccc71e9ca"
+      }
+    ],
+    "normal_project_build": "Not run; existing full-project CI hold unchanged. Focused compilation only.",
+    "coverage": "One ASCII85 image-integration route; existing OnePDF parser byte rules receive zero new credit; two DPI rows. No upstream or current OnePDF semantic qualification."
+  },
+  "source_audit": {
+    "id": "ISO-ASCII85-PARTIAL-IMAGE-01",
+    "scope": "One original page-image route using ASCII85 zero/partial groups. No new OnePDF filter semantics, odd-hex claim, new broad image-sample decoding or upstream credit. Novelty scoped to inspected visual sources; no exhaustive unavailable-history claim.",
+    "standard": {
+      "url": "https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf",
+      "sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+      "clauses": [
+        "7.4.3",
+        "8.9.3",
+        "8.9.5.1"
+      ],
+      "support": "Four binary bytes encode to five characters; the complete zero-group shortcut z is legal. Three final bytes produce four characters, no z shortcut, immediately followed by ~>. Source is seven valid bytes, no unusual encodings or malformed sequences."
+    },
+    "exact_sources": [
+      {
+        "id": "parser-baseline",
+        "pin": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+        "path": "tests/OnePdf.Tests/Filters/FilterTests.cs",
+        "blob": "7a9a8adb5b3188add86d582171b3fc50d1e90512",
+        "sha256": "877683bc1c8284c77b7e714353ac4661468820f51153f0adfc59bceeedfe792b",
+        "bytes": 24163
+      },
+      {
+        "id": "stock-inline",
+        "pin": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+        "path": "tests/OneImage.Pdf.Tests/SpecTruth/StructureTests.cs",
+        "blob": "4358860e445cf8243fb6ea73543526075f7bf70d",
+        "sha256": "1005d99e4199c7727f6b0164a3959cc61535e4082d0b62bc07076d7a9f113a91",
+        "bytes": 10200
+      },
+      {
+        "id": "canonical-filters",
+        "pin": "e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd",
+        "path": "tools/pdf-original-corpus-v2/filters/generate.py",
+        "blob": "4d6123548d735165868b11674d97f8a8c7c3e643",
+        "sha256": "22f9e36c30cdba435c2d575171cf76794ceabe660259398687da6db7132dbd8d",
+        "bytes": 4451
+      }
+    ],
+    "existing_parser_assertions": [
+      "Ascii85RoundTripsAllTailLengths",
+      "Ascii85ZeroGroupsAndWhitespace",
+      "Ascii85KnownVector"
+    ],
+    "parser_credit": 0,
+    "visual_assertions": {
+      "stock": "StructureTests.InlineImageWithAsciiHexFilter uses AHx8040>, no ASCII85 image route. ImageTests has no ASCII85/ASCIIHex entries.",
+      "canonical": "Exact filter generator at e50bf0bd creates only raw, FlateDecode and RunLengthDecode images, not ASCII85.",
+      "draft100": "Exact original PDF blobs119846ff205d7d327ca4657a635a3b71c1fb34fe and3c52ff0a5581abd0a9b28e39af92c77dc9467941 use FlateDecode only.",
+      "draft95": "Exact ImageRowPaddingInvarianceTests blob818a0325b1c16f60d69cbf4ca431e4fd80ae278f embeds1186-byte PDF with raw1-bit image streams, no ASCII85."
+    },
+    "ledger": {
+      "canonical_pin": "e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd",
+      "canonical_entries": 102,
+      "current_rendering_draft": 127,
+      "tracker": "https://github.com/pepkaro/oneimage-csharp/issues/6",
+      "holds_unchanged": true
+    },
+    "reconciliation": "hold-reconciliation.json"
+  },
+  "reconciliation": {
+    "earlier_hold": "Earlier odd-length PDF hex-string proposal / row1061 remains held; no exact historical input/source recovered or regraded. No old hold is resolved or counted here.",
+    "history_scope": "Parent-provided history describes lexical <4> versus <40> glyph selection, separate from stream-filter processing. One supported conversation search for1061 returned no visible record. The known blocked catalog/source path was not retried.",
+    "new_source_evidence": {
+      "pin": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+      "path": "tests/OnePdf.Tests/Filters/FilterTests.cs",
+      "blob": "7a9a8adb5b3188add86d582171b3fc50d1e90512",
+      "method": "HexOddDigitPadsWithZero",
+      "literal": "Run(AHx,7A3>) returns7A30"
+    },
+    "decision": "Do not author or run the proposed ASCIIHex image case; padding itself is already parser-covered and historical overlap is not resolved. Switch to an independent ordinary ASCII85 image-integration route.",
+    "new_hex_pdfs": 0,
+    "new_hex_runs": 0,
+    "old_hold_credit": 0
+  },
+  "limits": "One visual image-integration route. Existing parser tests already cover ASCII85 tails/zero groups and hex padding and receive zero new credit. Prior hex hold is neither regraded nor resolved; no current OnePDF semantic, full CI or upstream parity claim."
+}

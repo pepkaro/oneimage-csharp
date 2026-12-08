@@ -1,0 +1,119 @@
+{
+  "scope": "Frozen models compared only with captured subject sample cores; no rerender or oracle revision",
+  "records": [
+    {
+      "engine": "pdfium",
+      "dpi": 72,
+      "capture_sha256": "f00d58ab17ae239aab25d5180a7694010be8b4a0c1655cd01006669f50098b31",
+      "models": [
+        {
+          "model": "replace-partial-tail-with-zero",
+          "differing_interior_pixels": 256
+        },
+        {
+          "model": "ignore-zero-group-and-left-align-tail",
+          "differing_interior_pixels": 512
+        },
+        {
+          "model": "zero-shortcut-emits-one-byte",
+          "differing_interior_pixels": 512
+        }
+      ]
+    },
+    {
+      "engine": "mupdf",
+      "dpi": 72,
+      "capture_sha256": "bcccfba21696d230870e9ff0f02bea5db56c5b546d1b878fe0f2269d9f14d1c7",
+      "models": [
+        {
+          "model": "replace-partial-tail-with-zero",
+          "differing_interior_pixels": 256
+        },
+        {
+          "model": "ignore-zero-group-and-left-align-tail",
+          "differing_interior_pixels": 512
+        },
+        {
+          "model": "zero-shortcut-emits-one-byte",
+          "differing_interior_pixels": 512
+        }
+      ]
+    },
+    {
+      "engine": "pdfjs",
+      "dpi": 72,
+      "capture_sha256": "6ce9b65e7ddf4c8813593e8aab8b75ff7deace6dd52c1efe308b490beaf4f977",
+      "models": [
+        {
+          "model": "replace-partial-tail-with-zero",
+          "differing_interior_pixels": 256
+        },
+        {
+          "model": "ignore-zero-group-and-left-align-tail",
+          "differing_interior_pixels": 512
+        },
+        {
+          "model": "zero-shortcut-emits-one-byte",
+          "differing_interior_pixels": 512
+        }
+      ]
+    },
+    {
+      "engine": "pdfium",
+      "dpi": 144,
+      "capture_sha256": "0930b988b61e48bddbea6cfb796b7b82d6d721e6d90d78259b257dbec89f5f70",
+      "models": [
+        {
+          "model": "replace-partial-tail-with-zero",
+          "differing_interior_pixels": 1024
+        },
+        {
+          "model": "ignore-zero-group-and-left-align-tail",
+          "differing_interior_pixels": 2048
+        },
+        {
+          "model": "zero-shortcut-emits-one-byte",
+          "differing_interior_pixels": 2048
+        }
+      ]
+    },
+    {
+      "engine": "mupdf",
+      "dpi": 144,
+      "capture_sha256": "f537a310fc5e57bc07b1cd1d8a0257cc7ac872a4564ae155eddd8770219851e8",
+      "models": [
+        {
+          "model": "replace-partial-tail-with-zero",
+          "differing_interior_pixels": 1024
+        },
+        {
+          "model": "ignore-zero-group-and-left-align-tail",
+          "differing_interior_pixels": 2048
+        },
+        {
+          "model": "zero-shortcut-emits-one-byte",
+          "differing_interior_pixels": 2048
+        }
+      ]
+    },
+    {
+      "engine": "pdfjs",
+      "dpi": 144,
+      "capture_sha256": "bff11e12432ffb923a1e817f6637b9245cff1224a9ce1820ddde6cc55013c3a0",
+      "models": [
+        {
+          "model": "replace-partial-tail-with-zero",
+          "differing_interior_pixels": 1024
+        },
+        {
+          "model": "ignore-zero-group-and-left-align-tail",
+          "differing_interior_pixels": 2048
+        },
+        {
+          "model": "zero-shortcut-emits-one-byte",
+          "differing_interior_pixels": 2048
+        }
+      ]
+    }
+  ]
+}

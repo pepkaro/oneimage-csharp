@@ -1,0 +1,66 @@
+{
+  "unique_rows": 2,
+  "total_executions": 2,
+  "passed": 2,
+  "failed": 0,
+  "analyzers": 5,
+  "compiler_diagnostics": 0,
+  "source_sha256": "648aece593c94f3353f2f44dd6895f52129caf09889d4796fa58039ebea8d1b3",
+  "source_embedded_bytes_verified": true,
+  "loaded": [
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OneImage",
+      "path": "/tmp/oneimage-ascii85-partial-47flogn8/product/OneImage.dll",
+      "sha256": "27da9db1ace8d5bdfd7467e4117d8b7e29755178f7e66c85e144a2218a1115a5",
+      "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OneImage.Pdf",
+      "path": "/tmp/oneimage-ascii85-partial-47flogn8/product/OneImage.Pdf.dll",
+      "sha256": "861cffeeee8bdf0e41840a54127db63fd644d563adbfda1a7efcb8ac06204d63",
+      "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OnePdf",
+      "path": "/tmp/oneimage-ascii85-partial-47flogn8/product/OnePdf.dll",
+      "sha256": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce",
+      "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OnePdf.Fonts",
+      "path": "/tmp/oneimage-ascii85-partial-47flogn8/product/OnePdf.Fonts.dll",
+      "sha256": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17",
+      "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "framework": ".NET 10.0.14"
+    }
+  ],
+  "rows": [
+    {
+      "dpi": 72,
+      "width": 816,
+      "height": 144,
+      "visits": 19152,
+      "wrong": 0,
+      "rgba_sha256": "bd2e6634c8a2c3bb971f977280458fa89b0cfbdec3e4131f0e64685167fbc3f0",
+      "png_sha256": "ad54b6a138149a71bd06374629e08747634b23333c15f5dbea778b01c3079c9e"
+    },
+    {
+      "dpi": 144,
+      "width": 1632,
+      "height": 288,
+      "visits": 76608,
+      "wrong": 0,
+      "rgba_sha256": "9255f50744102901239e157378bb31f3894003314359b95647fcbb22edf2cd6d",
+      "png_sha256": "150260220d5fecbe3e58b5866a11a21e4f058ec3530cf25b70c67a6ccc71e9ca"
+    }
+  ],
+  "normal_project_build": "Not run; existing full-project CI hold unchanged. Focused compilation only.",
+  "coverage": "One ASCII85 image-integration route; existing OnePDF parser byte rules receive zero new credit; two DPI rows. No upstream or current OnePDF semantic qualification."
+}

@@ -1,0 +1,60 @@
+{
+  "id": "ISO-ASCII85-PARTIAL-IMAGE-01",
+  "scope": "One original page-image route using ASCII85 zero/partial groups. No new OnePDF filter semantics, odd-hex claim, new broad image-sample decoding or upstream credit. Novelty scoped to inspected visual sources; no exhaustive unavailable-history claim.",
+  "standard": {
+    "url": "https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf",
+    "sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+    "clauses": [
+      "7.4.3",
+      "8.9.3",
+      "8.9.5.1"
+    ],
+    "support": "Four binary bytes encode to five characters; the complete zero-group shortcut z is legal. Three final bytes produce four characters, no z shortcut, immediately followed by ~>. Source is seven valid bytes, no unusual encodings or malformed sequences."
+  },
+  "exact_sources": [
+    {
+      "id": "parser-baseline",
+      "pin": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+      "path": "tests/OnePdf.Tests/Filters/FilterTests.cs",
+      "blob": "7a9a8adb5b3188add86d582171b3fc50d1e90512",
+      "sha256": "877683bc1c8284c77b7e714353ac4661468820f51153f0adfc59bceeedfe792b",
+      "bytes": 24163
+    },
+    {
+      "id": "stock-inline",
+      "pin": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "path": "tests/OneImage.Pdf.Tests/SpecTruth/StructureTests.cs",
+      "blob": "4358860e445cf8243fb6ea73543526075f7bf70d",
+      "sha256": "1005d99e4199c7727f6b0164a3959cc61535e4082d0b62bc07076d7a9f113a91",
+      "bytes": 10200
+    },
+    {
+      "id": "canonical-filters",
+      "pin": "e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd",
+      "path": "tools/pdf-original-corpus-v2/filters/generate.py",
+      "blob": "4d6123548d735165868b11674d97f8a8c7c3e643",
+      "sha256": "22f9e36c30cdba435c2d575171cf76794ceabe660259398687da6db7132dbd8d",
+      "bytes": 4451
+    }
+  ],
+  "existing_parser_assertions": [
+    "Ascii85RoundTripsAllTailLengths",
+    "Ascii85ZeroGroupsAndWhitespace",
+    "Ascii85KnownVector"
+  ],
+  "parser_credit": 0,
+  "visual_assertions": {
+    "stock": "StructureTests.InlineImageWithAsciiHexFilter uses AHx8040>, no ASCII85 image route. ImageTests has no ASCII85/ASCIIHex entries.",
+    "canonical": "Exact filter generator at e50bf0bd creates only raw, FlateDecode and RunLengthDecode images, not ASCII85.",
+    "draft100": "Exact original PDF blobs119846ff205d7d327ca4657a635a3b71c1fb34fe and3c52ff0a5581abd0a9b28e39af92c77dc9467941 use FlateDecode only.",
+    "draft95": "Exact ImageRowPaddingInvarianceTests blob818a0325b1c16f60d69cbf4ca431e4fd80ae278f embeds1186-byte PDF with raw1-bit image streams, no ASCII85."
+  },
+  "ledger": {
+    "canonical_pin": "e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd",
+    "canonical_entries": 102,
+    "current_rendering_draft": 127,
+    "tracker": "https://github.com/pepkaro/oneimage-csharp/issues/6",
+    "holds_unchanged": true
+  },
+  "reconciliation": "hold-reconciliation.json"
+}
