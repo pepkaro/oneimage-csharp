@@ -1,0 +1,161 @@
+{
+  "kind": "Static independent JavaScript geometry proof, not PDF rendering",
+  "all_probe_models": [
+    {
+      "dpi": 72,
+      "visits": 17408,
+      "wrong": 0
+    },
+    {
+      "dpi": 144,
+      "visits": 69632,
+      "wrong": 0
+    }
+  ],
+  "subject_negative_models": [
+    {
+      "dpi": 72,
+      "mismatches": {
+        "literal-correct": 0,
+        "ignore-mask-all-opaque": 1536,
+        "null-suppresses-all-paint": 1536,
+        "inverted-mask": 3072
+      }
+    },
+    {
+      "dpi": 144,
+      "mismatches": {
+        "literal-correct": 0,
+        "ignore-mask-all-opaque": 6144,
+        "null-suppresses-all-paint": 6144,
+        "inverted-mask": 12288
+      }
+    }
+  ],
+  "models": {
+    "literal-correct": [
+      {
+        "rect": [
+          16,
+          56,
+          24,
+          32
+        ],
+        "rgb": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "rect": [
+          64,
+          56,
+          24,
+          32
+        ],
+        "rgb": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "rect": [
+          40,
+          24,
+          24,
+          32
+        ],
+        "rgb": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "rect": [
+          88,
+          24,
+          24,
+          32
+        ],
+        "rgb": [
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "ignore-mask-all-opaque": [
+      {
+        "rect": [
+          16,
+          24,
+          96,
+          64
+        ],
+        "rgb": [
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "null-suppresses-all-paint": [],
+    "inverted-mask": [
+      {
+        "rect": [
+          40,
+          56,
+          24,
+          32
+        ],
+        "rgb": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "rect": [
+          88,
+          56,
+          24,
+          32
+        ],
+        "rgb": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "rect": [
+          16,
+          24,
+          24,
+          32
+        ],
+        "rgb": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "rect": [
+          64,
+          24,
+          24,
+          32
+        ],
+        "rgb": [
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  }
+}

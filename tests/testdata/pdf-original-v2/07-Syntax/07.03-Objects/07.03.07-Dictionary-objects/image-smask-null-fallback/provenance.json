@@ -1,0 +1,41 @@
+{
+  "license": "MIT",
+  "authors": "Original PDF corpus contributors",
+  "original": "Independently authored ordinary7-object ASCII PDF, image samples, masks and flat controls; no upstream/private PDF or external font assets",
+  "id": "ISO-IMAGE-SMASK-NULL-FALLBACK-01",
+  "primary_iso_directory": "07-Syntax/07.03-Objects/07.03.07-Dictionary-objects",
+  "secondary_clauses": [
+    "8.9.5",
+    "8.9.6.3",
+    "11.6.5.3"
+  ],
+  "input_sha256": "690a9accc7cda3820903c2e76f5d87cbee4b7cd0f4fe505d2548c13da3582ee2",
+  "oracle_sha256": "24b35418d904f7202bd7528ee5070d1af659bcec74cc41b15e4665724dbb5552",
+  "source_sha256": "120e4dbe75df8dac908f9b0f37b93506fdc0dc8582c83a721b3a25b344697ba9",
+  "original_draft_replayed_exactly": true,
+  "selected_expected_engine": "PDFium only after all3 references agree with independent literal interiors",
+  "images": [
+    {
+      "file": "expected-72.png",
+      "sha256": "9a6d68897d748f4f5387fe2e6ccc9a3537883992cfae92d4e3b38d931e85ad0c"
+    },
+    {
+      "file": "expected-144.png",
+      "sha256": "ee00b36c0f54b6835b0e8cb6ba1b9e24b923f621ef92b18aa4ac0d681ccdbb23"
+    }
+  ],
+  "views": {
+    "page": 0,
+    "dpis": [
+      72,
+      144
+    ],
+    "CropBox": true,
+    "annotations": "off",
+    "opaque_background": "white",
+    "Rotate": 0,
+    "UserUnit": 1,
+    "Interpolate": false
+  },
+  "full_ci": "pending"
+}

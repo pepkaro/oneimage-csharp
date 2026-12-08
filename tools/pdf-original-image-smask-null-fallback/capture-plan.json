@@ -1,0 +1,49 @@
+{
+  "id": "ISO-IMAGE-SMASK-NULL-FALLBACK-01",
+  "status": "unrendered authoring draft",
+  "settings": {
+    "page": 0,
+    "dpis": [
+      72,
+      144
+    ],
+    "box": "CropBox",
+    "background": "opaque white",
+    "annotations": "off",
+    "intent": "display",
+    "rotation": 0,
+    "user_unit": 1,
+    "interpolate": false
+  },
+  "dimensions": [
+    {
+      "dpi": 72,
+      "width": 512,
+      "height": 112
+    },
+    {
+      "dpi": 144,
+      "width": 1024,
+      "height": 224
+    }
+  ],
+  "reference_pins": {
+    "pdfium": "153.0.7999.0",
+    "pypdfium2": "5.13.0",
+    "mupdf": "1.26.11",
+    "pymupdf": "1.26.6",
+    "pdfjs": "6.5.438",
+    "build": "0a4153349",
+    "canvas": "1.1.1",
+    "node": "24.22.3"
+  },
+  "gates": [
+    "Reproduce exact PDF/oracle/C# bytes with author.py before any render",
+    "Verify reference binaries and settings against existing public runtime pins",
+    "Six fresh captures must match all48 literal interior probes and dimensions before product grading",
+    "On agreement select2PNG expectations, compile with5vetted analyzers and execute2DPI rows, logging actual loaded products",
+    "Durable independent byte readback before sanitized separate review draft; no merge"
+  ],
+  "ordinary_helper_source": "https://github.com/pepkaro/oneimage-csharp/tree/e9ddeb809ccf80a28807fbfcb1f5bf6cc775f466/tools/pdf-original-text-clip-mode-onset",
+  "helper_limit": "Use the generic reference adapters only; author new case-specific manifest and exact probe checker without borrowing old outcomes."
+}
