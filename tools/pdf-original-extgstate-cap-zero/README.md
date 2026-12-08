@@ -1,0 +1,19 @@
+# Explicit ExtGState LC zero resets the active line cap
+
+Original MIT rendering-integration witness for ISO 32000-1:2008 §8.4.5, Table58 LC and the cumulative gs paragraph, using §8.4.3.3 Table54 cap geometry. An explicitly present integer LC0 must replace the active cap with butt; a dictionary omitting LC must preserve the active cap. This is a narrow serialized-dictionary route assertion, not new basic cap geometry or generic sparse-state coverage.
+
+The subject starts at direct J0 and width2, selects /Square with LC2, then /Width with LW12 and no LC. It strokes row0 with square caps. /Butt with explicit LC0 changes row1 to butt. /Square is applied again before row2, returning to square. All paths are ordinary nondegenerate solid horizontal segments from x32 to96, at y100,64,28. With width12, butt caps stop at32/96 and square caps extend6 points to26/102.
+
+Four panels compare the subject, direct J2/0/2 with matched width, independently filled rectangles, and a valid always-square negative. The86 frozen probe regions check both endpoint extensions, body width, outside stroke bounds, row gaps and orientation. Every probe is at least2 points from the relevant painted boundary. Visits12112/48448 at72/144 DPI. Wrong models for ignoring all LC, ignoring explicit zero, and resetting on omitted LC fail32/128,16/64 and16/64 subject pixel visits. Actual captures independently reject each model. No antialiased edges are scored.
+
+The exact stock raster cap tests use J. Stock OnePDF GeneralGraphicsStateAndExtGState sets direct J1 then applies a dictionary omitting LC; it asserts preservation alongside LW7, not LC2 or LC0 dictionary application. Draft97's Form-local Pen cases select LW, and draft157 replaces D/phase. Those do not supply the new cap-dictionary oracle. Production source has an ordinary LC route; source inspection is not a runtime result or defect claim. No extra Form lookup, line-width, parser-only, basic cap or generic gs rule credit. Unseen historical work is not claimed absent, and no upstream test association is asserted.
+
+The combined text-opacity proposal was skipped because draft20 already has explicit alpha/zero-stroke assertions and reference holds. Old mapped-unclaimed backlog labels were reconciled against later published coverage instead of treated as gaps. Existing holds, including space-only clipping, remain unchanged and ungraded.
+
+Six fresh reference captures pass all86 regions at72/144 DPI: PDFium153.0.7999.0/pypdfium2 5.13.0, PDF.js6.5.438 build0a4153349/Canvas1.1.1 and MuPDF1.26.11/PyMuPDF1.26.6. Sizes512×128/1024×256; opaque white display background, visible CropBox fallback to MediaBox and annotation view with no annotations present. Selected expected PNGs are actual PDFium captures after three-reference qualification. No full-image equivalence claim.
+
+Two unique focused product rows pass in two actual executions. Exact loaded hashes identify OneImage/OneImage.Pdf1.11.1 and bundled OnePDF1.18. One SDK10.0.403/.NET10.0.14 focused compile ran five analyzers with warnings as errors and zero diagnostics. Capture was enabled on both rows. Normal project build and full CI remain pending; no separate current OnePDF semantic qualification or production change.
+
+Clean author replay reproduces all7 generated outputs byte-identically. All19 source/scoring inputs were frozen before capture. Generator, oracle, negative models, reference scripts/settings, dependency locks, focused harness/response and actual logs are retained. Scratch paths need relocation on another runner; dependency binaries are not public. Original and selected images: `tests/testdata/pdf-original-v2/08-Graphics/08.04-Graphics-state/08.04.05-Graphics-state-parameter-dictionaries/extgstate-cap-zero`. Executable assertion: `tests/OneImage.Pdf.Tests/ExtGStateCapZeroTests.cs`.
+
+Keep as a tests-only review draft; no merge or release. No upstream parity or private recovery links.

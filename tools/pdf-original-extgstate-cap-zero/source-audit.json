@@ -1,0 +1,81 @@
+{
+  "id": "ISO-EXTGSTATE-CAP-ZERO-01",
+  "claim": "Serialized dictionary LC=0 resets a previously selected LC=2 to butt, while a subsequent LW-only dictionary preserves LC=2. Repeat LC=2 after LC=0 verifies both directions. Narrow ordinary dictionary-to-renderer integration.",
+  "standard": {
+    "url": "https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf",
+    "sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+    "clauses": [
+      "ISO 32000-1:2008 8.4.5 Table58 LC and cumulative gs paragraph",
+      "8.4.3.3 Table54"
+    ],
+    "rule": "LC integer sets line cap. Supplied gs entries explicitly override earlier values; omitted parameters persist. Style0 is butt,2 projects by half the current line width.",
+    "legality": "PDF1.7 with ordinary positive12-point solid horizontal strokes, cap0/2 integer dictionaries, complete ExtGState resources and balanced q/Q. No zero-length stroke, dash, miter threshold, font, image, alpha or malformed input."
+  },
+  "exact_source_audit": [
+    {
+      "label": "stock-stroke",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12/tests/OneImage.Pdf.Tests/SpecTruth/StrokeTests.cs",
+      "git_blob_sha": "1e847f6bd7c18eabf10a73ae886e765e893d2718",
+      "assertion": "ProjectingSquareCapExtendsHalfAWidth, ButtCapIsFlush, DashesGetCaps and LineParametersRestoredByQ set cap using J, not dictionary LC. Basic cap geometry and generic restore get no new credit.",
+      "bytes": 12843,
+      "sha256": "58cb3cb1983c70596076c5377509fc03169acda6bb97ea7b01d8d0727820b964"
+    },
+    {
+      "label": "parser-gs",
+      "url": "https://github.com/pepkaro/onepdf-csharp/blob/d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8/tests/OnePdf.Tests/Content/InterpreterTests.cs",
+      "git_blob_sha": "41a57b97a16c51637fa7cd34e8052bedd9fcc99a",
+      "assertion": "GeneralGraphicsStateAndExtGState sets 1 J then applies a dictionary omitting LC and asserts cap=1 alongside LW=7. It does not apply LC=2 or explicitly reset LC=0.",
+      "bytes": 16032,
+      "sha256": "10d7f9071b81049992dca1411b3059c871c225eb2e5f7b52fc356a3a76c5069e"
+    },
+    {
+      "label": "form-width53",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/2dc1c77fc039fd099ba25b538faaaef4b3761d64/tests/OneImage.Pdf.Tests/FormExtGStatePenScopeTests.cs",
+      "git_blob_sha": "cd2173c09e7f8acddba4f8016f40c6e9aa7a4ec3",
+      "assertion": "Form-local Pen name collisions select LW values. No dictionary LC zero-versus-omitted transition; no extra Form/resource/line-width credit.",
+      "bytes": 6999,
+      "sha256": "2341fa29925fb86f1581487954948fc58bb51b0571e1b7a1bac974722c9dd1c9"
+    },
+    {
+      "label": "dictionary-dash157",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/9d2eacce91d12ddc259072d68a7d9f821ef57574/tools/pdf-original-extgstate-dash-replacement/author.py",
+      "git_blob_sha": "eb88ef335b0eb3e1009aaed3ba82202b2670329e",
+      "assertion": "D dictionary replaces array/phase and empty array. Width-only dictionary omits D; cap is fixed direct 0 J. No LC dictionary assertion; generic sparse-gs accumulation earns no new rule credit.",
+      "bytes": 3759,
+      "sha256": "6d9cc1441972e76bbc9ae5ab20a602d92691589ae5775e0ab8ac3a287c0079d9"
+    },
+    {
+      "label": "production-route",
+      "url": "https://github.com/pepkaro/onepdf-csharp/blob/d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8/src/OnePdf/Content/ContentInterpreter.Forms.cs",
+      "git_blob_sha": "b3d32ceac595440403fb47a00f4e3fd19f0f46e6",
+      "assertion": "ApplyGraphicsStateDictionary has explicit LC case and assigns LineCap from dictionary. This supports the ordinary route but is not execution, proof of a defect or separate current OnePDF semantic qualification.",
+      "bytes": 26190,
+      "sha256": "c4bdf170d9853724f97bf16ba31385b7352f352f76f0b6190fb6c7a3fd925bf3"
+    },
+    {
+      "label": "text-proposal-skipped",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/60d66358f6e09deaf3259e897721ac5fcc249dc1/tests/OneImage.Pdf.Tests/SpecTruth/OutlineTextCompositingTests.cs",
+      "git_blob_sha": "6cbc1055989bf63ec9a88185566464ddf41c93bd",
+      "assertion": "Combined text fill/stroke opacity proposal overlaps existing explicit alpha and ZeroAlphaStrokePreservesLegacyPixels assertions; not authored. Existing draft20 reference disagreement/known limits remain untouched.",
+      "bytes": 13488,
+      "sha256": "1ce4ae8bb95e87309e3469bc440aa647fa1ed7188750d71bac62acaca95e8703"
+    }
+  ],
+  "novelty": "Accessible stock raster tests use direct J; stock parser test preserves direct cap under unrelated LW. Existing original Form Pen and D dictionary tests select different entries. This is one new LC-zero versus omission integration assertion, with zero new basic cap geometry or generic sparse-state rule credit. Unseen historical work is not claimed absent.",
+  "controls": [
+    "direct J 2/0/2 with matched width",
+    "independently filled rectangle widths",
+    "valid always-square negative"
+  ],
+  "claims_checked": {
+    "main": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+    "branches": 112,
+    "prs_through": 160
+  },
+  "mapped_backlog": "The old mapped unclaimed labels are all covered by later exact work; no new credit from stale labels. Standards-derived candidate, no upstream test ID.",
+  "earlier_holds": "All unchanged, including space-only clipping and combined text-opacity draft20 disagreement. No held fixture or oracle edited or rerendered.",
+  "new_integration_assertions_if_qualified": 1,
+  "new_basic_cap_rule_credit": 0,
+  "new_generic_sparse_state_rule_credit": 0,
+  "upstream_equivalence_credit": 0
+}
