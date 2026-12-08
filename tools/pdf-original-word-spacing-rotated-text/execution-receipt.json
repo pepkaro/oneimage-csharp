@@ -1,0 +1,81 @@
+{
+  "id": "ISO-WORD-SPACING-ROTATED-TEXT-01",
+  "unique_rows": 2,
+  "total_executions": 2,
+  "passed": 2,
+  "failed": 0,
+  "analyzers": 5,
+  "compiler_diagnostics": 0,
+  "source_sha256": "7c932419627ffd713024f1d7e3791b71dfe81be36c2677b15e7d7eb6e3154a78",
+  "source_embedded_bytes_verified": true,
+  "rows": [
+    {
+      "dpi": 72,
+      "width": 512,
+      "height": 112,
+      "visits": 9732,
+      "wrong": 0,
+      "rgba_sha256": "df79af84a079d377c5335c865e30b5714b45377db9a9214e22a41249eacc5514",
+      "png_sha256": "5f31d8300f26fd5771b444168153f8542fc8fee21c278f97c1019fe0a49c607a"
+    },
+    {
+      "dpi": 144,
+      "width": 1024,
+      "height": 224,
+      "visits": 38928,
+      "wrong": 0,
+      "rgba_sha256": "a3b5982786d2249b81c918cac68e6d9a4e51c7ea17c1d5dd8484b126d18d9429",
+      "png_sha256": "53cecb6ca3e1cb019a0be5e16794440e5da389b2550f9fd0e3e262d7db43306b"
+    }
+  ],
+  "test_case_ids": [
+    "2ae07ea6082f5e7819af05498135d0505015693b9a35ef5a8d79ef4ab1bc1f25",
+    "6b52e564e3a5e94520187aa2943f1958badc0eecfae15329c225ad90224e43f1"
+  ],
+  "normal_project_build": "Not run; focused compilation only; existing full CI hold unchanged.",
+  "scope": "Only word-spacing displacement mapped through rotated Tm is new; code32 eligibility, basic spacing and glyph geometry are controls; no currentOnePDF1.22 or upstream parity credit.",
+  "loaded": [
+    {
+      "name": "OneImage",
+      "sha256": "27da9db1ace8d5bdfd7467e4117d8b7e29755178f7e66c85e144a2218a1115a5",
+      "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "name": "OneImage.Pdf",
+      "sha256": "861cffeeee8bdf0e41840a54127db63fd644d563adbfda1a7efcb8ac06204d63",
+      "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "name": "OnePdf",
+      "sha256": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce",
+      "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "name": "OnePdf.Fonts",
+      "sha256": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17",
+      "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "framework": ".NET 10.0.14"
+    }
+  ],
+  "accounting": {
+    "new_original_pdfs": 1,
+    "successful_reference_captures": 6,
+    "failed_reference_invocations": 0,
+    "repeated_successful_captures": 0,
+    "unique_discovered": 2,
+    "unique_started": 2,
+    "unique_passed": 2,
+    "actual_executions": 2,
+    "focused_compilations": 1,
+    "analyzers": 5,
+    "compiler_diagnostics": 0,
+    "clean_replay_outputs": 3,
+    "clean_replay_executions": 0,
+    "normal_project_build": "Not run",
+    "full_ci": "Pending"
+  },
+  "reference_agreement": "181 literal opaque interiors and dimensions per view; no full-image equality"
+}
