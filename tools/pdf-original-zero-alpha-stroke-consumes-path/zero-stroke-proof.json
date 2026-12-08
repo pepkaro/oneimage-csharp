@@ -1,0 +1,48 @@
+{
+  "license": "MIT",
+  "iso": "ISO-ZERO-ALPHA-STROKE-PATH-01",
+  "subject_sequence": "/HiddenStroke gs A m/l S /Opaque gs B m/l S",
+  "path_A": [
+    [
+      24,
+      64
+    ],
+    [
+      80,
+      64
+    ]
+  ],
+  "path_B": [
+    [
+      128,
+      64
+    ],
+    [
+      184,
+      64
+    ]
+  ],
+  "stroke_width": 16,
+  "cap": "butt",
+  "old_stroke_rectangle": [
+    24,
+    56,
+    56,
+    16
+  ],
+  "new_stroke_rectangle": [
+    128,
+    56,
+    56,
+    16
+  ],
+  "controls": {
+    "n_control": "Replace first S with n: path ends without painting, followed by explicit CA1 and B stroke.",
+    "isolated_zero_control": "CA0 A S followed by CA1 but no second stroke: confirms that A is initially invisible independently of later path reuse.",
+    "flat": "Independent opaque filled rectangle[800,56,56,16] in fourth cell; all guards white."
+  },
+  "basis": "A path-painting operator concludes the path; after painting it is no longer defined (8.5.2.1/8.5.3.1). CA0 suppresses contribution to the image, not the S operator path-state transition. Explicit CA1 on the following stroke is separate state setup, performed only after the previous path ends.",
+  "novelty": "Fill-at-zero consumption is already covered and receives no new credit. Earlier CA0 S case inserts a fill before the next opaque S; that fill consumes a retained degenerate line without exposing it. This original has adjacent S operations with no intervening paint/path-ending operation, so retained A is visibly stroked by the second S.",
+  "legality": "All gs and line-state operators precede path construction or follow completed S/n. No state changes inside an unfinished path, q/Q tricks, undefined paths, fonts, external assets or malformed inputs.",
+  "scope": "Only zero-opacity stroking path consumption is new. Basic alpha0 visibility, CA restoration, ordinary S/n consumption, cap geometry and prior fill-at-zero assertions get no additional credit."
+}

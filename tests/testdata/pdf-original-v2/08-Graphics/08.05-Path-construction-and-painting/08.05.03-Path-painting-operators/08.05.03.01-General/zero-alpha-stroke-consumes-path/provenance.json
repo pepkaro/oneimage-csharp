@@ -1,0 +1,70 @@
+{
+  "id": "ISO-ZERO-ALPHA-STROKE-PATH-01",
+  "title": "Zero-opacity stroke consumes the current path",
+  "license": "MIT",
+  "authorship": "All PDF dictionaries and path/pattern geometry newly authored MIT. No font, copied/private/upstream PDF or external image asset.",
+  "primary_clause": "ISO 32000-1:2008 8.5.3.1",
+  "input": {
+    "file": "original.pdf",
+    "bytes": 1143,
+    "sha256": "cee9632035a89b634b746c4018760fbbd6ea58c32df29be4d4a070dc87c98fa8"
+  },
+  "oracle": {
+    "file": "oracle.json",
+    "sha256": "9d33dbf70534730e17720c0e2a683ffd5fc5d556b0466bbd4959ab7799f8d5f2",
+    "regions": 29,
+    "visits72": 14352
+  },
+  "settings": {
+    "page": 0,
+    "dpis": [
+      72,
+      144
+    ],
+    "background": "opaque white",
+    "box": "CropBox falling back to MediaBox",
+    "annotations": "view; fixture has none",
+    "intent": "display"
+  },
+  "reference_pins": {
+    "pdfium": "153.0.7999.0",
+    "pypdfium2": "5.13.0",
+    "mupdf": "1.26.11",
+    "pymupdf": "1.26.6",
+    "pdfjs": "6.5.438",
+    "build": "0a4153349",
+    "canvas": "1.1.1",
+    "node": "24.22.3"
+  },
+  "reference_result": {
+    "captures": 6,
+    "all_declared_interiors_pass": true,
+    "full_image_equivalence_claim": false
+  },
+  "product_result": {
+    "unique_rows": 2,
+    "actual_executions": 2,
+    "passed": 2,
+    "analyzers": 5,
+    "diagnostics": 0,
+    "runtime": "OneImage/OneImage.Pdf 1.11.1 at eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12; bundled OnePDF 1.18"
+  },
+  "expected_images": [
+    {
+      "file": "expected-72.png",
+      "dpi": 72,
+      "selected_engine": "PDFium",
+      "bytes": 741,
+      "sha256": "9744ea72b71d91c6b5c73d1e451ba69d10dcc8003588084c92b39a8df0911981"
+    },
+    {
+      "file": "expected-144.png",
+      "dpi": 144,
+      "selected_engine": "PDFium",
+      "bytes": 2056,
+      "sha256": "b0bb54b286e4c53fe8cc2c810d8876dd44fe1a98f888e7df4bbe8f6640ebed1d"
+    }
+  ],
+  "scope": "Canonical alpha-ca-state-restore already detects retained ca0 fill paths; it is explicitly excluded from new credit. Canonical alpha-stroke-endpoints has CA0 S followed by an ordinary fill before the opaque S: the intervening fill consumes a stale straight line without exposing retained stroke geometry. Main ZeroAlphaPaintsNothing checks only ca0 fill visibility. Main CA/ca independence tests use0.5 and no CA0 S-to-S retention. OnePDF AllPaintingOperatorsMapToFillAndStroke tests ordinary opacity/counts, not this conditional. Draft95 path-lifetime concerns q/Q and explicitly grants no new coverage; sparse-alpha original uses combined B, not adjacent S operations. Current ledger through146 has no exact zero-CA S followed directly by opaque S retained-path assertion; no absent-inaccessible-history claim.",
+  "limits": "One narrow raster assertion. Independent receipts, not a combined gate. Normal project/full CI pending; no current-OnePDF semantic, whole-image or upstream suite parity claim. Existing reference holds unchanged and ungraded."
+}

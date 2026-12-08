@@ -1,0 +1,16 @@
+{
+  "id": "ISO-ZERO-ALPHA-STROKE-PATH-01",
+  "clauses": "8.5.3.1 Path-painting operators;8.5.2.1 current-path lifetime;11.6.4.4 constant opacity",
+  "normative_source": {
+    "url": "https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf",
+    "sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff"
+  },
+  "normative_basis": "Path construction is concluded by a path-painting operator. After the path has been painted it is no longer defined; m/l begin new subpaths but do not re-use an ended path. CA0 changes stroking opacity, not the S operator path-state transition. All states are set before m or after completed S/n, respecting Figure9 operator contexts.",
+  "novelty": "Canonical alpha-ca-state-restore already detects retained ca0 fill paths; it is explicitly excluded from new credit. Canonical alpha-stroke-endpoints has CA0 S followed by an ordinary fill before the opaque S: the intervening fill consumes a stale straight line without exposing retained stroke geometry. Main ZeroAlphaPaintsNothing checks only ca0 fill visibility. Main CA/ca independence tests use0.5 and no CA0 S-to-S retention. OnePDF AllPaintingOperatorsMapToFillAndStroke tests ordinary opacity/counts, not this conditional. Draft95 path-lifetime concerns q/Q and explicitly grants no new coverage; sparse-alpha original uses combined B, not adjacent S operations. Current ledger through146 has no exact zero-CA S followed directly by opaque S retained-path assertion; no absent-inaccessible-history claim.",
+  "exact_prior_sources": "audited-source-hashes.json",
+  "writer_requirements": "Ordinary PDF1.7 with complete explicit ExtGState resources, standard CA0/1 and ca1, Normal blend/AISfalse, finite straight paths, width16 and butt caps. No state changes inside unfinished paths, no q/Q context ambiguity, fonts, codecs, copied/private/upstream assets.",
+  "oracle": "Independent exact opaque white/black rectangle interiors: old path A must remain white after subsequent opaque S; new path B black. Explicit n control, isolated CA0-only control and flat B rectangle distinguish consumption from basic alpha visibility/state restoration. All29 regions and two counterfactuals checked before capture.",
+  "ownership": "Behavior crosses OnePDF content-path/graphics-state interpretation, OneImage.Pdf bridge and OneImage stroking/opacity. No internal root-cause owner asserted. Actual execution is shipping OneImage/OneImage.Pdf1.11.1 with bundled OnePDF1.18; current OnePDF source is audit-only.",
+  "prior_holds": "SampledEncode, SeparationAll, vertical Tz and all earlier holds remain frozen/ungraded, no rerender or revised oracle.",
+  "limits": "New credit only for CA0 S path consumption before direct opaque S. No basic alpha0, fill-at-zero, generic S/n, cap, state-restoration, full-image, current-OnePDF-semantic or upstream parity credit. Product only after references agree; normal project/full CI pending."
+}
