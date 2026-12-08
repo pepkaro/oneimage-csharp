@@ -1,0 +1,66 @@
+{
+  "unique_rows": 2,
+  "total_executions": 2,
+  "passed": 2,
+  "failed": 0,
+  "analyzers": 5,
+  "compiler_diagnostics": 0,
+  "source_sha256": "192567965ace08072e3949f72f9d14ecdf0a46cc5b2f79bfaa83e4c4a4a726eb",
+  "source_embedded_bytes_verified": true,
+  "loaded": [
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OneImage",
+      "path": "/tmp/oneimage-vertical-rise-ovekzdoy/product/OneImage.dll",
+      "sha256": "27da9db1ace8d5bdfd7467e4117d8b7e29755178f7e66c85e144a2218a1115a5",
+      "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OneImage.Pdf",
+      "path": "/tmp/oneimage-vertical-rise-ovekzdoy/product/OneImage.Pdf.dll",
+      "sha256": "861cffeeee8bdf0e41840a54127db63fd644d563adbfda1a7efcb8ac06204d63",
+      "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OnePdf",
+      "path": "/tmp/oneimage-vertical-rise-ovekzdoy/product/OnePdf.dll",
+      "sha256": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce",
+      "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OnePdf.Fonts",
+      "path": "/tmp/oneimage-vertical-rise-ovekzdoy/product/OnePdf.Fonts.dll",
+      "sha256": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17",
+      "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "framework": ".NET 10.0.14"
+    }
+  ],
+  "rows": [
+    {
+      "dpi": 72,
+      "width": 576,
+      "height": 224,
+      "visits": 24816,
+      "wrong": 0,
+      "rgba_sha256": "5af4d7c1e0e9ec52c5c1f06d6b477b9bd8caaa5a7c3dc85ef8f1e11e51ad955d",
+      "png_sha256": "17d038f8c0a9faf2783a2da947c7ab5d59cf4c6812d22b05d4f45d03339bce04"
+    },
+    {
+      "dpi": 144,
+      "width": 1152,
+      "height": 448,
+      "visits": 99264,
+      "wrong": 0,
+      "rgba_sha256": "eb9a91bfc68663d69a97549d88c2c1b329f0fe32c30ebb0e90f5f28626958d0a",
+      "png_sha256": "dd3707c2913a50b49e9a0d09dba38f8362095790da54549662aa3985993da231"
+    }
+  ],
+  "normal_project_build": "Not run; existing full-project CI hold unchanged. Focused compilation only.",
+  "coverage": "Vertical rise changes painted y only at Tz100; text advance remains unchanged. Two DPI rows; no existing assertion, held case, current OnePDF semantic or upstream parity credit."
+}

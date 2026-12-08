@@ -1,0 +1,16 @@
+{
+  "id": "vertical-rise-advance",
+  "claim": "Vertical Ts +8,0,-8,0 changes paint in text-space y without changing -40 advance, at Tz100/Tc0/Tw0.",
+  "normative_basis": "ISO 32000-1:2008 9.3.7 (PDF pages 254-255): rise moves painted text vertically in text space in either writing mode; 9.4.4 separates rise in the text rendering matrix from text matrix displacement.",
+  "standard_source": {
+    "file": "PDF32000_2008.pdf",
+    "sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+    "url": "https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf"
+  },
+  "exact_prior_source_hashes": "audited-source-hashes.json",
+  "novelty": "Exact main TextPositionTests.TextRise and canonical textscale Ts controls are horizontal. Recent vertical metrics, TJ and Tc sources have zero rise. This tests vertical painting versus advance, not those existing assertions. No claim that inaccessible history was exhaustively searched.",
+  "ownership": "OneImage shipping raster path with its bundled OnePDF 1.18; no independent OnePDF semantic result.",
+  "prior_holds": "All earlier holds preserved; no vertical Tz/TJ, ASCIIHex, alpha-group or other held-case credit.",
+  "provenance": "Original MIT page content and oracle; exact retained MIT geometric TrueType font, 840 bytes. New Type3 bar/empty charprocs are original MIT geometry where used.",
+  "scope": "One original PDF, two DPI rows, three independent reference captures per DPI, literal interior samples. Not full-image or upstream suite equivalence."
+}
