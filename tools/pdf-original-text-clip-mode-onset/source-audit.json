@@ -1,0 +1,113 @@
+{
+  "id": "ISO-TEXT-CLIP-MODE-ONSET-01",
+  "standard": {
+    "url": "https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf",
+    "sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+    "verified_bytes": 22491828,
+    "clause": "9.3.6",
+    "printed_pages": [
+      246,
+      247
+    ],
+    "pdf_pages_one_based": [
+      254,
+      255
+    ],
+    "inspected_this_run": true
+  },
+  "contract": "Within a single BT/ET, show an ordinary outlined glyph with Tr3, then enter Tr7 and show a separately positioned outlined glyph. Only the later glyph enters the text clip accumulated for ET.",
+  "legality": "Tr3 -> Tr7 only; never return to a nonclipping mode before ET. All q/Q, path construction and painting outside the text object. Ordinary embedded authored TrueType A in both shows, no space/empty glyph or external font.",
+  "novel_scope": "One lawful clipping-mode-onset integration assertion. No new invisible-text, font-design, Tm, glyph union, successive-ET, extraction or upstream-suite-equivalence credit.",
+  "prior_assertions": [
+    {
+      "name": "RenderModeOnType3 / ClipModeDoesNotClipType3Text",
+      "detail": "Type3 mode rules; different from ordinary TrueType clip onset."
+    },
+    {
+      "name": "ClipModeClipsToTheGlyphOutline",
+      "detail": "One ordinary glyph, mode already7; no earlier nonclipping show."
+    },
+    {
+      "name": "ClippingTextModesPushATextClipAtET",
+      "detail": "One mode7 show after BT, no onset transition."
+    },
+    {
+      "name": "FillStrokeClipKeepsTheWholeGlyphOutline (draft20)",
+      "detail": "One clipping show in mode6; no earlier nonclipping show."
+    },
+    {
+      "name": "draft159 StrokeTextClipOutlineTests",
+      "detail": "One mode5 text object per panel; no onset transition."
+    },
+    {
+      "name": "draft167 SeparateTextObjectClipTests",
+      "detail": "Two separate mode7 BT/ET objects; intersection across ET, not onset within one object."
+    },
+    {
+      "name": "canonical text-invisible-advance/spacing-tj/object-state/no-clip",
+      "detail": "Authored Type3 Tr3/Tr0 or following page graphics; does not establish ordinary outlined Tr3 -> Tr7 onset. No historical replay credit."
+    }
+  ],
+  "font": {
+    "license": "MIT",
+    "source": "Exact previously original font generator from draft159, reused through draft167 retained author prefix",
+    "sha256": "f24cf6e412c758e3b3a3aba281c91b127d8fbcaf14b66601e7b4b1f9c8c32148",
+    "new_font_design_credit": 0
+  },
+  "oracle": {
+    "invisible_rect": [
+      16,
+      24,
+      48,
+      64
+    ],
+    "clipping_rect": [
+      64,
+      64,
+      48,
+      64
+    ],
+    "fill_after_ET": "opaque black panel",
+    "controls": [
+      "independent explicit W n path clip",
+      "independent flat rectangle",
+      "ordinary visible glyph in mode0",
+      "valid flat union negative control"
+    ],
+    "probe_regions": 50,
+    "visits72": 22080,
+    "visits144": 88320
+  },
+  "sources": [
+    {
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12/tests/OneImage.Pdf.Tests/SpecTruth/TextPositionTests.cs",
+      "blob_sha1": "7a8b3e5851d71005b137ad2571118b56c3d2abf3",
+      "sha256": "8c2b8e0217acb18e926683b9160074508a948194e7f598884e09cfa33f00efce"
+    },
+    {
+      "url": "https://github.com/pepkaro/onepdf-csharp/blob/d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8/tests/OnePdf.Tests/Content/TextFormsAndLayersTests.cs",
+      "blob_sha1": "1d67cb21287d450d2b1d9314c83bdfa1edb510b8",
+      "sha256": "4c4c8078ad7368111692267385370a036107931459b53b5832a2ce0471e7e38b"
+    },
+    {
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/60d66358f6e09deaf3259e897721ac5fcc249dc1/tests/OneImage.Pdf.Tests/SpecTruth/OutlineTextCompositingTests.cs",
+      "blob_sha1": "6cbc1055989bf63ec9a88185566464ddf41c93bd",
+      "sha256": "1ce4ae8bb95e87309e3469bc440aa647fa1ed7188750d71bac62acaca95e8703"
+    },
+    {
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/3166bfb709cffc99badfdc144acb1fcbd7fc9fd5/tools/pdf-original-stroke-text-clip-outline/author.py",
+      "blob_sha1": "0732cc8c21501974d08c795c0813245027562e8f",
+      "sha256": "0ef718cdeb77f40075a995f8b0e414c74ab40b7d00bd98c70c1452d70e55e8b9"
+    },
+    {
+      "url": "https://github.com/pepkaro/onepdf-csharp/blob/d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8/src/OnePdf/Content/ContentInterpreter.Text.cs",
+      "blob_sha1": "a15a45cb72b17bdb9f50e245e5756707c5d8b653",
+      "sha256": "fb2f2d48ab1172a1f94d26828464cb345c2652dba538ead9cd073b5345531920"
+    },
+    {
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12/src/OneImage.Pdf/Render/CanvasDevice.Text.cs",
+      "blob_sha1": "490b9eeabaaa05579beb10f24fa22dde1aeb4d52",
+      "sha256": "88bf5a0cd6c14d62f8ddbb89aefcd4670ce78d04dff2cb8fa169aa681b1f7429"
+    }
+  ]
+}

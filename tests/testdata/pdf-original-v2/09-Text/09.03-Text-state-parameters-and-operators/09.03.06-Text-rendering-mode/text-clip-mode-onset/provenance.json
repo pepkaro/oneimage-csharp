@@ -1,0 +1,38 @@
+{
+  "license": "MIT",
+  "authors": "Original PDF corpus contributors",
+  "original": "New independently authored PDF operators and geometry; no private/upstream PDF or system font assets",
+  "font": "Exact reused original MIT rectangular-glyph font from draft159; no new font-design credit",
+  "id": "ISO-TEXT-CLIP-MODE-ONSET-01",
+  "iso": "ISO32000-1:2008 9.3.6",
+  "oracle": "Literal clip-onset geometry specified before captures; 50 exact opaque black/white interiors",
+  "expected_selection": "PDFium selected only after all three pinned references matched frozen dimensions and interiors",
+  "pdf_sha256": "35b57f172f1b52efead0f11f85e4d58357f43d43926c1e18b5c5dd3c5c204972",
+  "oracle_sha256": "b0c161702c80898becff63bad804133c18d0265110d9f951210a3c9697e86bf7",
+  "source_sha256": "63b5192e7bf52122f33709c0a9eb9c8bc15f4cb0e00e9a76586dd3ff106b73e5",
+  "reference_captures": 6,
+  "focused_product_rows": 2,
+  "full_ci": "pending",
+  "reference_settings": {
+    "page": 0,
+    "dpis": [
+      72,
+      144
+    ],
+    "background": "opaque white",
+    "annotations": "off",
+    "box": "visible CropBox",
+    "rotation": 0,
+    "user_unit": 1
+  },
+  "expected_images": [
+    {
+      "file": "expected-72.png",
+      "sha256": "b22c516f1364bd8594e626f1a5a0da779f7889a4d69b33f6fcd63e334667b7f0"
+    },
+    {
+      "file": "expected-144.png",
+      "sha256": "4759e1d54425e765dc9cbe1d2dc04bbe20d6427b0cbcd567b403c32b5048e0f4"
+    }
+  ]
+}
