@@ -1,0 +1,121 @@
+{
+  "id": "ISO-EXTGSTATE-DASH-REPLACEMENT-01",
+  "claim": "One independently scored page-only ExtGState.D replacement assertion: array and integer phase both replace prior values; omitted D in LW-only dictionary preserves them; explicit empty D resets to solid.",
+  "standard": {
+    "url": "https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf",
+    "sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+    "clauses": [
+      "8.4.5 cumulative gs and Table58 D",
+      "8.4.3.6",
+      "8.4.3.3"
+    ],
+    "rule": "D is an array [dashArray dashPhase] with integer phase; gs dictionary changes are cumulative and unnamed parameters persist. Empty dash array with zero phase restores solid.",
+    "legality": "Positive finite dash arrays[18 6] and[10 6], integer phases0/3; valid empty-array solid reset; all general state operators precede valid m/l/S path construction; opaque black8-point butt strokes; no fonts/images/transparency or upstream input."
+  },
+  "exact_source_audit": [
+    {
+      "label": "stock-stroke",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12/tests/OneImage.Pdf.Tests/SpecTruth/StrokeTests.cs",
+      "git_blob_sha": "1e847f6bd7c18eabf10a73ae886e765e893d2718",
+      "bytes": 12843,
+      "sha256": "58cb3cb1983c70596076c5377509fc03169acda6bb97ea7b01d8d0727820b964",
+      "assertion": "DashPattern uses direct d; LineParametersRestoredByQ sets d within q/Q, no ExtGState.D replacement or empty-D reset."
+    },
+    {
+      "label": "stock-transparency",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12/tests/OneImage.Pdf.Tests/SpecTruth/TransparencyTests.cs",
+      "git_blob_sha": "80cbbdc404b382071e8365f090ea9fbc94283c47",
+      "bytes": 22933,
+      "sha256": "62ad72b5836c4fb2730f1fb0beaae688080f09cacbb07b48736d19f38788f1d2",
+      "assertion": "GsKeepsUnnamedParameters covers sparse alpha fields; SoftMaskTransferFunction is explicitly skipped as an existing known TR gap. It is not reauthored or regraded."
+    },
+    {
+      "label": "parser-interpreter",
+      "url": "https://github.com/pepkaro/onepdf-csharp/blob/d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8/tests/OnePdf.Tests/Content/InterpreterTests.cs",
+      "git_blob_sha": "41a57b97a16c51637fa7cd34e8052bedd9fcc99a",
+      "bytes": 16032,
+      "sha256": "10d7f9071b81049992dca1411b3059c871c225eb2e5f7b52fc356a3a76c5069e",
+      "assertion": "GeneralGraphicsStateAndExtGState uses direct d and a gs dictionary with LW/alpha/blend/overprint/AIS; no D field in that ordinary positive test."
+    },
+    {
+      "label": "parser-gs-route",
+      "url": "https://github.com/pepkaro/onepdf-csharp/blob/d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8/src/OnePdf/Content/ContentInterpreter.Forms.cs",
+      "git_blob_sha": "b3d32ceac595440403fb47a00f4e3fd19f0f46e6",
+      "bytes": 26190,
+      "sha256": "c4bdf170d9853724f97bf16ba31385b7352f352f76f0b6190fb6c7a3fd925bf3",
+      "assertion": "ApplyExtGState handles D by ApplyDash on both array and phase; ordinary empty array resets Dash and phase. Source supports normal construction, not shipping-assembly attribution."
+    },
+    {
+      "label": "canonical-dash",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd/tools/pdf-original-corpus-v2/dash/generate.py",
+      "git_blob_sha": "d50341891fbaed8f05cf7114946faf984680f7c2",
+      "bytes": 3661,
+      "sha256": "3b87396d1fc753c2c2885292f6ef17292e0a581c7cead9034d95ac3d6cfc1deb",
+      "assertion": "The three original canonical dash PDFs use direct d only."
+    },
+    {
+      "label": "old-seams",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/9b4ab0a9b3a895375936d408730ff442cb632f86/tests/OneImage.Pdf.Tests/SpecTruth/DashSeamTests.cs",
+      "git_blob_sha": "d12b6bd6685b21e1bedf91ae532a89ddc2fc13d4",
+      "bytes": 4715,
+      "sha256": "9df527b8a15851bc66f97e69c188979567ca0980b88a1a623f163ee61ba05d30",
+      "assertion": "Closed/open seam and later subpath comparisons set dash through d, not ExtGState.D."
+    },
+    {
+      "label": "form-pen",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/2dc1c77fc039fd099ba25b538faaaef4b3761d64/tests/OneImage.Pdf.Tests/FormExtGStatePenScopeTests.cs",
+      "git_blob_sha": "cd2173c09e7f8acddba4f8016f40c6e9aa7a4ec3",
+      "bytes": 6999,
+      "sha256": "2341fa29925fb86f1581487954948fc58bb51b0571e1b7a1bac974722c9dd1c9",
+      "assertion": "Exact Form resource /Pen source selects LW only; its assertion is resource-scope line width, not page D array/phase replacement."
+    },
+    {
+      "label": "softmask-parser",
+      "url": "https://github.com/pepkaro/onepdf-csharp/blob/d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8/tests/OnePdf.Tests/Content/SoftMaskTransferTests.cs",
+      "git_blob_sha": "40058576594497b290506eb48a97bb72afab7afb",
+      "bytes": 3509,
+      "sha256": "285f44221f39828395e470f36d8eed267120cbc7f5853dc9d344bb15c8414d26",
+      "assertion": "Positive OnePDF tests deliver a TR table; this is distinct from the stock known skipped OneImage TR pixel gap. No new softmask fixture is authored."
+    },
+    {
+      "label": "draft155",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/6adefe24c52156195c1ca195e3d821c5845e8cf1/tests/OneImage.Pdf.Tests/SubpathDashRestartTests.cs",
+      "git_blob_sha": "afba151310d848fa35bca24688b3d54257172cfd",
+      "bytes": 24779,
+      "sha256": "127f27f4fc7ffefbe1fed7bb1af9e941b804d409ecc6ba50706c2d0b6368e560",
+      "assertion": "Exact source for independently scored subpath restart uses direct d commands only. It does not select dash through gs/D."
+    }
+  ],
+  "novelty": "Accessible stock/direct-d and draft155 subpath tests do not assert gs/D array+phase replacement or empty-D reset. Draft97 exact source is Form-local LW selection. The new literal controls target D dictionary application, not extra credit for dash lengths, subpath reset, resource-scope Form lookup or generic sparse gs semantics. Unseen historical work is not claimed absent.",
+  "wrong_models": [
+    "ignore D and keep prior[18 6]0",
+    "replace array but ignore phase3",
+    "ignore empty D array rather than return to solid"
+  ],
+  "independent_controls": [
+    "separately stroked direct d equivalents",
+    "literal flat filled dash/solid rectangles",
+    "valid negative panel retaining the old pattern"
+  ],
+  "claims": {
+    "branches_checked": 108,
+    "main": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+    "dedicated_branch_absent": true,
+    "prior_prs_through": 156,
+    "tracker6_hold_comments_checked": 18
+  },
+  "backlog_scope": "Adjacent standard-derived graphics-state parameter obligation; no exact upstream association or parity credit.",
+  "skipped_proposal": {
+    "softmask_TR": "Exact stock SoftMaskTransferFunction is already skipped as a known renderer gap; OnePDF SoftMaskTransferTests delivers evaluated transfer tables. No new mask fixture, reference capture, product grade or defect attribution.",
+    "previous_preflight_holds": "Type4 nonlinear mesh-function and coincident initial cubic cap not revisited."
+  },
+  "scope": {
+    "new_pdfs": 1,
+    "new_focused_assertions": 1,
+    "new_generic_dash_or_sparse_state_credit": 0,
+    "upstream_equivalence_credit": 0,
+    "private_or_upstream_assets": 0,
+    "production_changes": 0,
+    "earlier_holds": "unchanged"
+  }
+}

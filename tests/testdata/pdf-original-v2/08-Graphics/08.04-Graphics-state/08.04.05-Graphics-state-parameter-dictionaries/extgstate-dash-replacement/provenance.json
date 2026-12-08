@@ -1,0 +1,110 @@
+{
+  "id": "ISO-EXTGSTATE-DASH-REPLACEMENT-01",
+  "title": "ExtGState D replaces the dash array and phase and clears to solid",
+  "license": "MIT",
+  "authorship": "All page commands, ExtGState dictionaries, dimensions, dash/solid intervals and independent flat controls newly authored MIT; no external/upstream/private asset.",
+  "clauses": [
+    "ISO 32000-1:2008 8.4.5 Table58 D",
+    "8.4.3.6",
+    "8.4.3.3"
+  ],
+  "new_independent_assertions": 1,
+  "upstream_equivalence_credit": 0,
+  "input": {
+    "file": "original.pdf",
+    "bytes": 1086,
+    "sha256": "cfe4ae0242b39298b31b17b79a5a90a2160f9021b4fb0a9493403a93618d4c55"
+  },
+  "oracle": {
+    "file": "oracle.json",
+    "sha256": "ab839db3ed66e23e2c94911223a8ea5d5f2735fb999a722641ff4123f55a49d7",
+    "regions": 90,
+    "visits72": 3792
+  },
+  "test": {
+    "path": "tests/OneImage.Pdf.Tests/ExtGStateDashReplacementTests.cs",
+    "sha256": "69ba32b5ba9b9dbf9bac44ba405f6371006c9feef91796e7d7e027774a0c48f1"
+  },
+  "reference_pins": {
+    "pdfium": "153.0.7999.0",
+    "pypdfium2": "5.13.0",
+    "pymupdf": [
+      "1.26.6",
+      "1.26.11"
+    ],
+    "pdfjs": "6.5.438",
+    "build": "0a4153349",
+    "canvas": "1.1.1",
+    "node": "24.22.3"
+  },
+  "settings": {
+    "background": "white",
+    "annotations": "view",
+    "intent": "display",
+    "page_box": "CropBox falling back to MediaBox",
+    "physical_scale": "dpi/72 with declared page transform"
+  },
+  "reference_result": {
+    "captures": 6,
+    "all_declared_interiors_pass": true,
+    "full_image_equivalence_claim": false
+  },
+  "product_result": {
+    "unique_rows": 2,
+    "actual_executions": 2,
+    "passed": 2,
+    "analyzers": 5,
+    "compiler_diagnostics": 0,
+    "shipping_pins": [
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OneImage",
+        "path": "/tmp/oneimage-extgstate-dash-replacement-60pglbgg/product/OneImage.dll",
+        "sha256": "27da9db1ace8d5bdfd7467e4117d8b7e29755178f7e66c85e144a2218a1115a5",
+        "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+        "framework": ".NET 10.0.14"
+      },
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OneImage.Pdf",
+        "path": "/tmp/oneimage-extgstate-dash-replacement-60pglbgg/product/OneImage.Pdf.dll",
+        "sha256": "861cffeeee8bdf0e41840a54127db63fd644d563adbfda1a7efcb8ac06204d63",
+        "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+        "framework": ".NET 10.0.14"
+      },
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OnePdf",
+        "path": "/tmp/oneimage-extgstate-dash-replacement-60pglbgg/product/OnePdf.dll",
+        "sha256": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce",
+        "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+        "framework": ".NET 10.0.14"
+      },
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OnePdf.Fonts",
+        "path": "/tmp/oneimage-extgstate-dash-replacement-60pglbgg/product/OnePdf.Fonts.dll",
+        "sha256": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17",
+        "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+        "framework": ".NET 10.0.14"
+      }
+    ]
+  },
+  "normal_project_and_full_ci": "Pending; not run in this focused pass. No separate current OnePDF semantic qualification.",
+  "coverage_limit": "One independent page-only ExtGState.D array/phase replacement and empty-array reset assertion. No duplicate basic dash, subpath restart, generic sparse gs, Form resource-scope or exact upstream-equivalence credit.",
+  "existing_holds": "Unchanged, including /AIS source-route and stencil-pattern source-evidence holds.",
+  "selected_expected_images": [
+    {
+      "file": "expected-72.png",
+      "source_engine": "pdfium",
+      "source_file": "references/extgstate-dash-replacement-72-pdfium.png",
+      "sha256": "e2a1b18995d4cee3a805e0e4d3a26bbc1f555528f25aecab91e02f9cf751642a"
+    },
+    {
+      "file": "expected-144.png",
+      "source_engine": "pdfium",
+      "source_file": "references/extgstate-dash-replacement-144-pdfium.png",
+      "sha256": "52be4620956ad5fa65fe0450d22e65d5c055d2580a8e809a730f2521b3c78025"
+    }
+  ]
+}
