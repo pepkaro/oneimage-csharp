@@ -1,0 +1,58 @@
+[
+  {
+    "label": "stock-text",
+    "url": "https://github.com/pepkaro/oneimage-csharp/blob/eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12/tests/OneImage.Pdf.Tests/SpecTruth/TextPositionTests.cs",
+    "git_blob_sha": "7a8b3e5851d71005b137ad2571118b56c3d2abf3",
+    "bytes": 11089,
+    "sha256": "8c2b8e0217acb18e926683b9160074508a948194e7f598884e09cfa33f00efce",
+    "assertion": "Exact stock ClipModeClipsToTheGlyphOutline uses Tr7 with visible Helvetica I and area/bounds; no Tr5 stroke followed by white repaint distinguishing glyph interior from stroked silhouette. Type3 mode assertions follow a different font rule."
+  },
+  {
+    "label": "parser-text-clip",
+    "url": "https://github.com/pepkaro/onepdf-csharp/blob/d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8/tests/OnePdf.Tests/Content/TextFormsAndLayersTests.cs",
+    "git_blob_sha": "1d67cb21287d450d2b1d9314c83bdfa1edb510b8",
+    "bytes": 21710,
+    "sha256": "4c4c8078ad7368111692267385370a036107931459b53b5832a2ce0471e7e38b",
+    "assertion": "ClippingTextModesPushATextClipAtET shows visible A and checks emitted clip/device brackets; no empty string or space-only no-outline assertion."
+  },
+  {
+    "label": "outline-option",
+    "url": "https://github.com/pepkaro/onepdf-csharp/blob/d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8/tests/OnePdf.Tests/Content/FontJoinTests.cs",
+    "git_blob_sha": "e300de206563408f93e1b6ce727de1cafc9115ad",
+    "bytes": 10171,
+    "sha256": "84dd10dbc408a67c3288be0a7069f2b31b3642e08727db5c2c39238bbb5d2ac2",
+    "assertion": "OutlinesComeFromTheFontAndCanBeSwitchedOff tests an explicit interpreter option on visible default-mode text, not actual empty space outlines under Tr7. Other glyph clip/advance/extraction assertions are separate."
+  },
+  {
+    "label": "text-route",
+    "url": "https://github.com/pepkaro/onepdf-csharp/blob/d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8/src/OnePdf/Content/ContentInterpreter.Text.cs",
+    "git_blob_sha": "a15a45cb72b17bdb9f50e245e5756707c5d8b653",
+    "bytes": 14207,
+    "sha256": "fb2f2d48ab1172a1f94d26828464cb345c2652dba538ead9cd073b5345531920",
+    "assertion": "Ordinary text route starts/resets matrices, records non-Type3 clipping-mode runs and emits pending clip at ET. This source audit does not attribute a product result or infer a defect from implementation."
+  },
+  {
+    "label": "stroke95",
+    "url": "https://github.com/pepkaro/oneimage-csharp/blob/6882e774ac702b3937c9749340c6bc9866c2dd8f/tests/OneImage.Pdf.Tests/ReconstructedTextStrokeStateTests.cs",
+    "git_blob_sha": "534cb525079492255e4f4f9b2ad731476a4b143f",
+    "bytes": 4853,
+    "sha256": "47bc312ec3bdc1c9731f973845d427c10c8a9bdf9ce371c78c78c8dd29b9937c",
+    "assertion": "Exact TextStrokeRestoresColourAndUserSpaceWidth assertions concern colored text stroke/state, not Tr5 glyph-interior clipping with exterior-stroke preservation after white repaint."
+  },
+  {
+    "label": "canonical-invisible",
+    "url": "https://github.com/pepkaro/oneimage-csharp/blob/e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd/tools/pdf-original-corpus-v2/invisibletext/generate.py",
+    "git_blob_sha": "55ceb6da421a07deee6a875e9cf0b0b06dce1f64",
+    "bytes": 7977,
+    "sha256": "f5cc229c30b8841dae948c35455ac80ffedf8f082cc7785925e2a48c6cc4464d",
+    "assertion": "Canonical invisible-text originals exercise Tr3 painting/advance, not clipping-mode empty/no-outline behavior."
+  },
+  {
+    "label": "latest158",
+    "url": "https://github.com/pepkaro/oneimage-csharp/blob/58d2305fcb36ce9264fac76dd8cec6786bd7d0ac/tests/OneImage.Pdf.Tests/MarkedActualTextPaintTests.cs",
+    "git_blob_sha": "e70e788fe335405f3f3f1a97e5135a18def0d82e",
+    "bytes": 36131,
+    "sha256": "ffeb556c9d4ab1a6902ece5d715d44dba2febf6d45805bf24b0374a651c91062",
+    "assertion": "Latest verified fixture uses normal-mode Type3 glyph paint under ActualText; no clipping mode or original TrueType empty-glyph contract."
+  }
+]
