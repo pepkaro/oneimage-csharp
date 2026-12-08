@@ -1,0 +1,36 @@
+{
+  "id": "ISO-RECTANGLE-APPEND-SUBPATH-01",
+  "license": "MIT",
+  "authors": "Original PDF corpus contributors",
+  "original": "Independently authored4-object ASCII PDF, paths, rectangles and literal controls; no external assets or fonts",
+  "primary_directory": "08-Graphics/08.05-Path-construction-and-painting/08.05.02-Path-construction-operators/08.05.02.01-General",
+  "governing_clause": "ISO32000-1:2008 8.5.2.1 Table59",
+  "pdf_sha256": "24b3e83e5420b52afdf535845cc70473bd315b662e8f1efb21ebc8f67dbca09d",
+  "oracle_sha256": "2bd9e4bd7f020d53b38917d7e6e56862c3389539e3eab9208c0db27909329698",
+  "source_sha256": "43dff020ceaf86454c56e6705ecba8f0da541038c477b731562d8a619fd62bc5",
+  "selected_expected_engine": "PDFium, only after three pinned engines agree on frozen interiors and dimensions",
+  "images": [
+    {
+      "file": "expected-72.png",
+      "sha256": "3564be1913189982feae4ba2b3db3b91ea0ea218708e373a90e0cd1be958dcfa"
+    },
+    {
+      "file": "expected-144.png",
+      "sha256": "9b8ce26c165c402ae1019d0e73df1873283f3c605556294a12283436ec2cf2f9"
+    }
+  ],
+  "views": {
+    "page": 0,
+    "dpis": [
+      72,
+      144
+    ],
+    "CropBox": true,
+    "background": "opaque white",
+    "annotations": "off",
+    "Rotate": 0,
+    "UserUnit": 1
+  },
+  "full_ci": "pending",
+  "suite_mapping": "No exact upstream association or parity credit promoted"
+}
