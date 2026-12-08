@@ -1,0 +1,111 @@
+{
+  "id": "ISO-LZW-IMAGE-EARLYCHANGE-01",
+  "title": "LZW images select their own EarlyChange at code-width growth",
+  "license": "MIT",
+  "authorship": "All image samples, ordinary greedy LZW encoder/independent decoder, PDF commands and endpoint flat controls newly authored MIT; no external/upstream/private asset.",
+  "clauses": [
+    "ISO 32000-1:2008 7.4.4.2",
+    "7.4.4.3 Table8 EarlyChange",
+    "8.9.5.1"
+  ],
+  "new_visual_integration_assertions": 1,
+  "new_raw_decoder_rule_credit": 0,
+  "upstream_equivalence_credit": 0,
+  "input": {
+    "file": "original.pdf",
+    "bytes": 3098,
+    "sha256": "ac636b2622eec352690044b7a05929b226e1e776a8839f04a67fe1f79e754965"
+  },
+  "oracle": {
+    "file": "oracle.json",
+    "sha256": "f1186390e69680e769de20740c19f794a3e64c708d8fe441588c59670bbd6dc6",
+    "regions": 120,
+    "visits72": 9048
+  },
+  "test": {
+    "path": "tests/OneImage.Pdf.Tests/LzwImageEarlyChangeTests.cs",
+    "sha256": "991dfbd80c8ca88387400186dd0a0861c51c227ed7820557ec9ca622ff0dea4c"
+  },
+  "reference_pins": {
+    "pdfium": "153.0.7999.0",
+    "pypdfium2": "5.13.0",
+    "pymupdf": [
+      "1.26.6",
+      "1.26.11"
+    ],
+    "pdfjs": "6.5.438",
+    "build": "0a4153349",
+    "canvas": "1.1.1",
+    "node": "24.22.3"
+  },
+  "settings": {
+    "background": "white",
+    "annotations": "view",
+    "intent": "display",
+    "page_box": "CropBox falling back to MediaBox",
+    "physical_scale": "dpi/72 with declared page transform"
+  },
+  "reference_result": {
+    "captures": 6,
+    "all_declared_interiors_pass": true,
+    "full_image_equivalence_claim": false
+  },
+  "product_result": {
+    "unique_rows": 2,
+    "actual_executions": 2,
+    "passed": 2,
+    "analyzers": 5,
+    "compiler_diagnostics": 0,
+    "shipping_pins": [
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OneImage",
+        "path": "/tmp/oneimage-lzw-image-earlychange-_kj70z1u/product/OneImage.dll",
+        "sha256": "27da9db1ace8d5bdfd7467e4117d8b7e29755178f7e66c85e144a2218a1115a5",
+        "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+        "framework": ".NET 10.0.14"
+      },
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OneImage.Pdf",
+        "path": "/tmp/oneimage-lzw-image-earlychange-_kj70z1u/product/OneImage.Pdf.dll",
+        "sha256": "861cffeeee8bdf0e41840a54127db63fd644d563adbfda1a7efcb8ac06204d63",
+        "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+        "framework": ".NET 10.0.14"
+      },
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OnePdf",
+        "path": "/tmp/oneimage-lzw-image-earlychange-_kj70z1u/product/OnePdf.dll",
+        "sha256": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce",
+        "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+        "framework": ".NET 10.0.14"
+      },
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OnePdf.Fonts",
+        "path": "/tmp/oneimage-lzw-image-earlychange-_kj70z1u/product/OnePdf.Fonts.dll",
+        "sha256": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17",
+        "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+        "framework": ".NET 10.0.14"
+      }
+    ]
+  },
+  "normal_project_and_full_ci": "Pending; not run in this focused pass. No separate current OnePDF semantic qualification.",
+  "coverage_limit": "One supplemental LZW image-rendering integration assertion. Existing OnePDF raw decoder width-transition assertions remain covered with zero new decoder-rule credit. No exact upstream mapping, suite parity, internal cache or current OnePDF semantic claim.",
+  "existing_holds": "Unchanged, including /AIS source-route and stencil-pattern source-evidence holds.",
+  "selected_expected_images": [
+    {
+      "file": "expected-72.png",
+      "source_engine": "pdfium",
+      "source_file": "references/lzw-image-earlychange-72-pdfium.png",
+      "sha256": "52b33ab81cb076bdec18732b164fa794bf56c8f7d8c1988a0531b787877ceae0"
+    },
+    {
+      "file": "expected-144.png",
+      "source_engine": "pdfium",
+      "source_file": "references/lzw-image-earlychange-144-pdfium.png",
+      "sha256": "5506249bb4f4f42b4f485be1eefd02ce046216e4d47edcdcb4d1427ff8c06671"
+    }
+  ]
+}

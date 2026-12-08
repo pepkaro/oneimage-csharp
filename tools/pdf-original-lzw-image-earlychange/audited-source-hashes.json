@@ -1,0 +1,74 @@
+[
+  {
+    "label": "stock-images",
+    "path": "tests/OneImage.Pdf.Tests/SpecTruth/ImageTests.cs",
+    "pin": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+    "git_blob_sha": "376ebb255fbeb59940587774adf36e9031b7791b",
+    "bytes": 19880,
+    "sha256": "611eb266f1ca5b95c764e1840970a28b9337c489cd1e84b265a2eeefe7231cff",
+    "assertion": "Pixel tests cover image sample/Decode/placement/masks and inline images; no LZW/EarlyChange image assertion."
+  },
+  {
+    "label": "canonical-filter",
+    "path": "tools/pdf-original-corpus-v2/filters/generate.py",
+    "pin": "e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd",
+    "git_blob_sha": "4d6123548d735165868b11674d97f8a8c7c3e643",
+    "bytes": 4451,
+    "sha256": "22f9e36c30cdba435c2d575171cf76794ceabe660259398687da6db7132dbd8d",
+    "assertion": "Original 54-byte RGB grid has raw, Flate and RunLength image routes, not LZW."
+  },
+  {
+    "label": "original40",
+    "path": "tools/mit-pdf-corpus/generate.py",
+    "pin": "fc96ef968267bbdbcffc4d2ab638c4d20264ebdc",
+    "git_blob_sha": "2bec22ea083ea4eb6a54f64335e581bf1f3b813f",
+    "bytes": 11631,
+    "sha256": "08d35a4dcfb8de6904a28b27acf39161236f4d29eaf72b489ea003c226919551",
+    "assertion": "Accessible original40 generator has no LZW/EarlyChange image route."
+  },
+  {
+    "label": "parser-width",
+    "path": "tests/OnePdf.Tests/Filters/FilterTests.cs",
+    "pin": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+    "git_blob_sha": "7a9a8adb5b3188add86d582171b3fc50d1e90512",
+    "bytes": 24163,
+    "sha256": "877683bc1c8284c77b7e714353ac4661468820f51153f0adfc59bceeedfe792b",
+    "assertion": "Ordinary LzwTests.RoundTripsAcrossWidthChangesAndTableResets already proves EarlyChange0/1 raw decoder behavior. Existing decoder coverage is not a new gap. Only ordinary positive assertions inspected for this decision; excluded damaged/limits tests not investigated."
+  },
+  {
+    "label": "parameters",
+    "path": "tests/OnePdf.Tests/Filters/FilterParametersAndSizeHintTests.cs",
+    "pin": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+    "git_blob_sha": "363323148b63f8941783467a8620c33ebc9fe0b5",
+    "bytes": 10338,
+    "sha256": "461286830ceea5dfd74b988531f10e5f608c88aa29e14340450bec75fd4e84e8",
+    "assertion": "Parameter arrays and ordinary image size-hint assertions are separate; no per-image EarlyChange0/1/default visual acceptance."
+  },
+  {
+    "label": "flate-up",
+    "path": "tests/OneImage.Pdf.Tests/IndirectFlateUpDecodeParmsSupplementTests.cs",
+    "pin": "a3c501fa2b5a22c86f1238ba35ee0b58cb237b09",
+    "git_blob_sha": "764101cb88e14bb4f8ba1af3d8ce57072945e4e1",
+    "bytes": 7424,
+    "sha256": "5b825813b5c2ad79017dfffb53b36bb0df8c8d27241a92f24d4583ca862f2760",
+    "assertion": "Exact executable tests Flate PNG-Up direct/indirect parameters against raw/flat controls, not LZW code-width selection."
+  },
+  {
+    "label": "png-sub",
+    "path": "tests/OneImage.Pdf.Tests/PngSubPredictorBpcGroupingSupplementTests.cs",
+    "pin": "a3c501fa2b5a22c86f1238ba35ee0b58cb237b09",
+    "git_blob_sha": "d60e57ffeec95125d7d5e531107870c3eb9f57b1",
+    "bytes": 7768,
+    "sha256": "5612865b6a5636e7342461d8d631d974a19f2634d563bcfd47dd8f5fbd677409",
+    "assertion": "Exact executable tests PNG-Sub BPC predictor grouping; no LZW stream code width."
+  },
+  {
+    "label": "text-ctm-duplicate",
+    "path": "tests/OneImage.Pdf.Tests/SpecTruth/TextPositionTests.cs",
+    "pin": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+    "git_blob_sha": "7a8b3e5851d71005b137ad2571118b56c3d2abf3",
+    "bytes": 11089,
+    "sha256": "8c2b8e0217acb18e926683b9160074508a948194e7f598884e09cfa33f00efce",
+    "assertion": "CtmAppliesToText already gives literal glyph rectangles for outer cm and translated text. Generic text-CTM backlog label is insufficient to justify another matrix example; no fixture authored for it."
+  }
+]

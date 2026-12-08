@@ -1,0 +1,26 @@
+{
+  "scope": "Supplemental image rendering integration; existing parser decoder rules are already covered and receive no new credit",
+  "clauses": [
+    "7.4.4.2",
+    "7.4.4.3 Table8 EarlyChange",
+    "8.9.5.1"
+  ],
+  "source_sample_description": "256 authored ramp values followed by128 endpoint samples; 32x12 Gray8, no predictor or interpolation",
+  "raw_sha256": "e485a2d36540bb7a7d3c9480fe5fb216041e89f09b967efc32d2bf255097f3e3",
+  "early0_sha256": "9d48229d4818b2d782c6b5aed98f30744faee2741b1d701b62b7e0271d037780",
+  "early1_sha256": "c9f3c383ec8a88738c0057034a841570dbbab9381f2d9859cc86413df518f5e4",
+  "resource_order": [
+    "L0",
+    "L1",
+    "L0",
+    "LD-default",
+    "Raw",
+    "flat-endpoints"
+  ],
+  "independent_expected_tail": "Four alternating rows of four 8-sample black/white blocks; each source sample4x4 points",
+  "scored_scope": "Endpoint tail and exterior placement guards only; ramp colors unscored",
+  "wrong_model": "Dropping image output after the initial 9-bit width is insufficient leaves missing black endpoint samples",
+  "negative_pdf_with_wrong_early_change": false,
+  "minimum_asserted_raw_offset": 256,
+  "upstream_equivalence": false
+}
