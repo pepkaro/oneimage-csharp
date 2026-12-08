@@ -1,0 +1,17 @@
+{
+  "id": "ISO-ZERO-EXPONENT-TINT-01",
+  "clause": "7.10.3; supporting 8.6.6.4",
+  "normative_source": {
+    "url": "https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf",
+    "sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff"
+  },
+  "normative_basis": "PDF page104 / printed96, Table40 defines C0+x^N(C1-C0); N is a required number. With N0 and strictly positive x, the result is C1. Only t=.25,.5,.75 are used, avoiding any zero-to-zero convention. The named Separation alternates through DeviceGray.",
+  "exact_prior_sources": "audited-source-hashes.json",
+  "novelty": "Stock GeometryTests.SeparationTintTransform uses N1. Stock ExponentialFunction shades with a nonzero exponent. The OnePDF Exponential arithmetic test already contains N0 and retains its separate semantic credit. This new assertion is narrow shipping-raster integration of a zero exponent through a Separation tint, with constant-function and independent flat controls. No standalone OnePDF semantic credit.",
+  "provenance": "Wholly new original MIT page content, data and independent geometric oracle. No external font, upstream fixture, private PDF, malformed data or decoder recovery.",
+  "ownership": "Shipping OneImage/OneImage.Pdf1.11.1 raster path with bundled OnePDF1.18. No current standalone OnePDF semantic result or internal-owner attribution.",
+  "prior_holds": "All earlier holds unchanged. Sampled12 shading hold recorded separately at https://github.com/pepkaro/oneimage-csharp/issues/6#issuecomment-7506457734; no source/oracle change or product grade for that trial.",
+  "active_claims": "Draft descriptions through133 and accessible102-case canonical ledger checked, plus exact relevant assertions. No other active agent claim found. No exhaustive claim about inaccessible history.",
+  "oracle": "Literal RGB endpoints and geometry guards, frozen before capture; no antialiasing or gradient-ramp rounding acceptance.",
+  "scope": "One original PDF and one narrow raster assertion at two DPIs. No whole-image/full-CI/upstream parity claim."
+}

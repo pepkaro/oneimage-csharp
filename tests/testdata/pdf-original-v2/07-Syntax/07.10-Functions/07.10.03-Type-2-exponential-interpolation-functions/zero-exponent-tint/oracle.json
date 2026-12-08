@@ -1,0 +1,779 @@
+{
+  "id": "ISO-ZERO-EXPONENT-TINT-01",
+  "width": 432,
+  "height": 160,
+  "coordinate_system": "PDF bottom-left; exact opaque black/white interiors at least 2pt from patch edges",
+  "contract": "For positive tint inputs and a Type2 function with N0, x^0=1 so C0+x^N(C1-C0)=C1. A Separation alternate DeviceGray path must paint the black C1 for every tested positive input.",
+  "math": {
+    "inputs": [
+      0.25,
+      0.5,
+      0.75
+    ],
+    "C0": [
+      1
+    ],
+    "C1": [
+      0
+    ],
+    "N": 0,
+    "domain": [
+      0,
+      1
+    ],
+    "expected_alternate_components": [
+      0,
+      0,
+      0
+    ],
+    "avoids_zero_to_zero": true,
+    "patches": [
+      [
+        24,
+        24,
+        96,
+        16
+      ],
+      [
+        24,
+        64,
+        96,
+        16
+      ],
+      [
+        24,
+        104,
+        96,
+        16
+      ]
+    ],
+    "constant_control": {
+      "C0": [
+        0
+      ],
+      "C1": [
+        0
+      ],
+      "N": 1
+    }
+  },
+  "cells": [
+    {
+      "name": "subject",
+      "x": 0,
+      "space": "Zero"
+    },
+    {
+      "name": "constant-control",
+      "x": 144,
+      "space": "Constant"
+    },
+    {
+      "name": "flat",
+      "x": 288,
+      "space": null
+    }
+  ],
+  "regions": [
+    {
+      "id": "subject/tint-0/core",
+      "rect": [
+        28,
+        28,
+        88,
+        8
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "subject/tint-0/above",
+      "rect": [
+        28,
+        44,
+        88,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "subject/tint-0/below",
+      "rect": [
+        28,
+        16,
+        88,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "subject/tint-0/left",
+      "rect": [
+        12,
+        26,
+        8,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "subject/tint-0/right",
+      "rect": [
+        124,
+        26,
+        8,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "subject/tint-1/core",
+      "rect": [
+        28,
+        68,
+        88,
+        8
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "subject/tint-1/above",
+      "rect": [
+        28,
+        84,
+        88,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "subject/tint-1/below",
+      "rect": [
+        28,
+        56,
+        88,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "subject/tint-1/left",
+      "rect": [
+        12,
+        66,
+        8,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "subject/tint-1/right",
+      "rect": [
+        124,
+        66,
+        8,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "subject/tint-2/core",
+      "rect": [
+        28,
+        108,
+        88,
+        8
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "subject/tint-2/above",
+      "rect": [
+        28,
+        124,
+        88,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "subject/tint-2/below",
+      "rect": [
+        28,
+        96,
+        88,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "subject/tint-2/left",
+      "rect": [
+        12,
+        106,
+        8,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "subject/tint-2/right",
+      "rect": [
+        124,
+        106,
+        8,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "constant-control/tint-0/core",
+      "rect": [
+        172,
+        28,
+        88,
+        8
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "constant-control/tint-0/above",
+      "rect": [
+        172,
+        44,
+        88,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "constant-control/tint-0/below",
+      "rect": [
+        172,
+        16,
+        88,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "constant-control/tint-0/left",
+      "rect": [
+        156,
+        26,
+        8,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "constant-control/tint-0/right",
+      "rect": [
+        268,
+        26,
+        8,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "constant-control/tint-1/core",
+      "rect": [
+        172,
+        68,
+        88,
+        8
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "constant-control/tint-1/above",
+      "rect": [
+        172,
+        84,
+        88,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "constant-control/tint-1/below",
+      "rect": [
+        172,
+        56,
+        88,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "constant-control/tint-1/left",
+      "rect": [
+        156,
+        66,
+        8,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "constant-control/tint-1/right",
+      "rect": [
+        268,
+        66,
+        8,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "constant-control/tint-2/core",
+      "rect": [
+        172,
+        108,
+        88,
+        8
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "constant-control/tint-2/above",
+      "rect": [
+        172,
+        124,
+        88,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "constant-control/tint-2/below",
+      "rect": [
+        172,
+        96,
+        88,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "constant-control/tint-2/left",
+      "rect": [
+        156,
+        106,
+        8,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "constant-control/tint-2/right",
+      "rect": [
+        268,
+        106,
+        8,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "flat/tint-0/core",
+      "rect": [
+        316,
+        28,
+        88,
+        8
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "flat/tint-0/above",
+      "rect": [
+        316,
+        44,
+        88,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "flat/tint-0/below",
+      "rect": [
+        316,
+        16,
+        88,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "flat/tint-0/left",
+      "rect": [
+        300,
+        26,
+        8,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "flat/tint-0/right",
+      "rect": [
+        412,
+        26,
+        8,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "flat/tint-1/core",
+      "rect": [
+        316,
+        68,
+        88,
+        8
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "flat/tint-1/above",
+      "rect": [
+        316,
+        84,
+        88,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "flat/tint-1/below",
+      "rect": [
+        316,
+        56,
+        88,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "flat/tint-1/left",
+      "rect": [
+        300,
+        66,
+        8,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "flat/tint-1/right",
+      "rect": [
+        412,
+        66,
+        8,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "flat/tint-2/core",
+      "rect": [
+        316,
+        108,
+        88,
+        8
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "flat/tint-2/above",
+      "rect": [
+        316,
+        124,
+        88,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "flat/tint-2/below",
+      "rect": [
+        316,
+        96,
+        88,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "flat/tint-2/left",
+      "rect": [
+        300,
+        106,
+        8,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "flat/tint-2/right",
+      "rect": [
+        412,
+        106,
+        8,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "page/top",
+      "rect": [
+        8,
+        144,
+        400,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "page/bottom",
+      "rect": [
+        8,
+        154,
+        400,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "page/left",
+      "rect": [
+        4,
+        18,
+        4,
+        116
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "page/right",
+      "rect": [
+        426,
+        18,
+        4,
+        116
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "page/marker",
+      "rect": [
+        417,
+        145,
+        4,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}
