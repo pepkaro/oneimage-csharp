@@ -1,0 +1,50 @@
+[
+  {
+    "label": "stock-transparency",
+    "url": "https://github.com/pepkaro/oneimage-csharp/blob/eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12/tests/OneImage.Pdf.Tests/SpecTruth/TransparencyTests.cs",
+    "git_blob_sha": "80cbbdc404b382071e8365f090ea9fbc94283c47",
+    "assertion": "GroupIsCompositedWithTheCurrentBlendMode uses one child, which cannot distinguish inherited Screen from Normal on an isolated transparent backdrop. GroupOpacityAppliesToTheWholeGroup changes caller alpha, not a non-Normal caller BM; explicit inner Multiply tests are different.",
+    "bytes": 22933,
+    "sha256": "62ad72b5836c4fb2730f1fb0beaae688080f09cacbb07b48736d19f38788f1d2"
+  },
+  {
+    "label": "parser-groups",
+    "url": "https://github.com/pepkaro/onepdf-csharp/blob/d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8/tests/OnePdf.Tests/Content/TextFormsAndLayersTests.cs",
+    "git_blob_sha": "1d67cb21287d450d2b1d9314c83bdfa1edb510b8",
+    "assertion": "TransparencyGroupIsBracketedWhenOpacityApplies verifies group events and inner fa=1, not inner blend reset under Screen with overlapping opaque children.",
+    "bytes": 21710,
+    "sha256": "4c4c8078ad7368111692267385370a036107931459b53b5832a2ce0471e7e38b"
+  },
+  {
+    "label": "original-corpus13",
+    "url": "https://github.com/pepkaro/oneimage-csharp/blob/fc96ef968267bbdbcffc4d2ab638c4d20264ebdc/tools/mit-pdf-corpus/generate.py",
+    "git_blob_sha": "2bec22ea083ea4eb6a54f64335e581bf1f3b813f",
+    "assertion": "Original isolated/knockout group scenes set child alpha and invoke the group under Normal page blending; no inherited non-Normal BM reset discriminator.",
+    "bytes": 11631,
+    "sha256": "08d35a4dcfb8de6904a28b27acf39161236f4d29eaf72b489ea003c226919551"
+  },
+  {
+    "label": "group-alpha15",
+    "url": "https://github.com/pepkaro/oneimage-csharp/blob/80c1fc3fef8bf151307b907631842879a7a5208b/tests/OneImage.Pdf.Tests/GroupAlphaTests.cs",
+    "git_blob_sha": "c4575e93edb73793cafc49cd8d33e29f91550f97",
+    "assertion": "GroupAlphaAndBlendModesMatchPremultipliedEquations sets inside BM explicitly for every inside/outside combination. Nested/soft-mask/low-alpha rows do not paint overlapping white then black under an omitted inner BM and non-Normal caller. No new group-alpha credit.",
+    "bytes": 9502,
+    "sha256": "1c292a7c7e4e7bf12087ae17ce772eedcf35ea8a5a9cf7babf4f0ffd2aa6fa76"
+  },
+  {
+    "label": "image-mask-duplicate",
+    "url": "https://github.com/pepkaro/onepdf-csharp/blob/d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8/tests/OnePdf.Tests/Images/ImageSemanticsTests.cs",
+    "git_blob_sha": "761807bc6ca218d04cdd2c73837d57ae6890572b",
+    "assertion": "ImageMaskDecodeOneZeroPaintsOneSamples omits BitsPerComponent and asserts exact four alpha values. Optional BPC proposal skipped; no fixture or credit.",
+    "bytes": 17427,
+    "sha256": "c066d11b8f110f8d78153d4055aac3c22242684ea9d39c17a0ce7f4250df7e17"
+  },
+  {
+    "label": "stroke-duplicate",
+    "url": "https://github.com/pepkaro/oneimage-csharp/blob/eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12/tests/OneImage.Tests/Drawing/StrokeTests.cs",
+    "git_blob_sha": "6943bc3dcabd4d6380ee6e10d84fc5f70b30551e",
+    "assertion": "DashesAndOffsets proves odd-pattern repetition; JoinsAtARightAngle and ADashedClosedFigureJoinsAcrossItsStart already assert join behavior. Dash corner proposal not authored or credited.",
+    "bytes": 19885,
+    "sha256": "3ca38ae8a8ae0f64753f6d8ec700393442d1690775c7595e178a95ae620bf067"
+  }
+]

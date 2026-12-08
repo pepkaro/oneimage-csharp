@@ -1,0 +1,115 @@
+{
+  "id": "ISO-GROUP-BLEND-RESET-01",
+  "title": "Transparency-group children start with Normal blend mode",
+  "license": "MIT",
+  "authorship": "Independently authored MIT geometric PDF and controls; no external, upstream, private, font or image asset.",
+  "clauses": [
+    "ISO 32000-1:2008 11.6.6 pre-execution initialization bullet, printed page351",
+    "11.3.5 separable Screen formula",
+    "8.10.2 ordinary Form control"
+  ],
+  "new_independent_assertions": 1,
+  "new_extraction_rule_credit": 0,
+  "upstream_equivalence_credit": 0,
+  "input": {
+    "file": "original.pdf",
+    "bytes": 2640,
+    "sha256": "61c6dd9b2322f45f92dbb1ccf1264c9b04e4b040f9bb0a2c2a5f39a287a25ab6"
+  },
+  "oracle": {
+    "file": "oracle.json",
+    "sha256": "de40d7c08ef835f657ee6cc58aa8d60f3b451ea5845e995e00ec4f0f641eb1d4",
+    "regions": 62,
+    "visits72": 28048
+  },
+  "test": {
+    "path": "tests/OneImage.Pdf.Tests/GroupBlendResetTests.cs",
+    "sha256": "e2d604cc82f67a20ba0f073e69e5b1923e068e1470d00231c7365582b539f78a"
+  },
+  "reference_pins": {
+    "pdfium": "153.0.7999.0",
+    "pypdfium2": "5.13.0",
+    "pymupdf": [
+      "1.26.6",
+      "1.26.11"
+    ],
+    "pdfjs": "6.5.438",
+    "build": "0a4153349",
+    "canvas": "1.1.1",
+    "node": "24.22.3"
+  },
+  "settings": {
+    "background": "white",
+    "annotations": "view",
+    "intent": "display",
+    "page_box": "CropBox falling back to MediaBox",
+    "physical_scale": "dpi/72 with declared page transform"
+  },
+  "reference_result": {
+    "captures": 6,
+    "all_declared_interiors_pass": true,
+    "full_image_equivalence_claim": false
+  },
+  "product_result": {
+    "unique_rows": 2,
+    "actual_executions": 4,
+    "passed_unique_rows": 2,
+    "total_pass_events": 4,
+    "initial_uncaptured_run": 2,
+    "final_captured_run": 2,
+    "analyzers": 5,
+    "compiler_diagnostics": 0,
+    "shipping_pins": [
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OneImage",
+        "path": "/tmp/oneimage-group-blend-reset-rae7mfl9/product/OneImage.dll",
+        "sha256": "27da9db1ace8d5bdfd7467e4117d8b7e29755178f7e66c85e144a2218a1115a5",
+        "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+        "framework": ".NET 10.0.14"
+      },
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OneImage.Pdf",
+        "path": "/tmp/oneimage-group-blend-reset-rae7mfl9/product/OneImage.Pdf.dll",
+        "sha256": "861cffeeee8bdf0e41840a54127db63fd644d563adbfda1a7efcb8ac06204d63",
+        "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+        "framework": ".NET 10.0.14"
+      },
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OnePdf",
+        "path": "/tmp/oneimage-group-blend-reset-rae7mfl9/product/OnePdf.dll",
+        "sha256": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce",
+        "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+        "framework": ".NET 10.0.14"
+      },
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OnePdf.Fonts",
+        "path": "/tmp/oneimage-group-blend-reset-rae7mfl9/product/OnePdf.Fonts.dll",
+        "sha256": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17",
+        "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+        "framework": ".NET 10.0.14"
+      }
+    ],
+    "repeat_reason": "First xUnit run passed but capture environment was omitted; pixel grader could not find files. Exact unchanged test was repeated with capture enabled; first logs and failure retained."
+  },
+  "normal_project_and_full_ci": "Pending; not run in this focused pass. No separate current OnePDF semantic qualification.",
+  "coverage_limit": "One omitted-inner-blend-mode reset assertion. No extra generic alpha/group compositing, Form restore, Screen arithmetic or upstream credit.",
+  "existing_holds": "Unchanged. Separate space-only text clipping remains reference-held, with zero product grade and unchanged frozen oracle.",
+  "selected_expected_images": [
+    {
+      "file": "expected-72.png",
+      "source_engine": "pdfium",
+      "source_file": "references/group-blend-reset-72-pdfium.png",
+      "sha256": "7a71f17ac7e0c8a675c6efd0c91bbf92704048cc148d0ebc10ec03f4ac4d1a3a"
+    },
+    {
+      "file": "expected-144.png",
+      "source_engine": "pdfium",
+      "source_file": "references/group-blend-reset-144-pdfium.png",
+      "sha256": "b16cdf01bc990c4c58f2e780691ba0440d9b40450cb3ab679d24be72808b213e"
+    }
+  ]
+}
