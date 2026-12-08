@@ -1,0 +1,273 @@
+{
+  "id": "ISO-PATH-MEETING-SUBPATHS-01",
+  "license": "MIT",
+  "provenance": "Independently authored original PDF, legal path-only operators and literal black/white geometry. No copied/upstream/external/private assets.",
+  "clauses": [
+    "ISO32000-1:2008 8.5.1",
+    "8.5.2.1/Table59 m",
+    "8.5.3.2",
+    "8.4.3.3/Table54",
+    "8.4.3.4/Table55"
+  ],
+  "contract": "Separate open subpaths meeting at an identical coordinate retain butt caps and do not form a miter join. A connected path forms that join. Final S paints both subpaths.",
+  "dimensions_points": [
+    464,
+    144
+  ],
+  "page": 0,
+  "dpis": [
+    72,
+    144
+  ],
+  "regions": 41,
+  "visits_72_144": [
+    10384,
+    41536
+  ],
+  "tolerance": 0,
+  "settings": {
+    "box": "CropBox",
+    "background": "opaque white",
+    "annotations": "view; none present",
+    "intent": "display",
+    "line_width": 16,
+    "cap": "butt",
+    "join": "miter",
+    "miter_limit": 10
+  },
+  "wrong_models": [
+    {
+      "model": "merge-coincident-subpaths",
+      "scope": "Enumerated interior predictions; unchanged controls and guards otherwise",
+      "changed_region_values": {
+        "subject/separate/shared-corner": 0
+      },
+      "wrong_pixel_visits_72_144": [
+        16,
+        64
+      ]
+    },
+    {
+      "model": "lose-first-subpath",
+      "scope": "Enumerated interior predictions; unchanged controls and guards otherwise",
+      "changed_region_values": {
+        "subject/separate/horizontal-body": 255
+      },
+      "wrong_pixel_visits_72_144": [
+        192,
+        768
+      ]
+    },
+    {
+      "model": "lose-last-subpath",
+      "scope": "Enumerated interior predictions; unchanged controls and guards otherwise",
+      "changed_region_values": {
+        "subject/separate/vertical-body": 255
+      },
+      "wrong_pixel_visits_72_144": [
+        192,
+        768
+      ]
+    },
+    {
+      "model": "ignore-connected-join",
+      "scope": "Enumerated interior predictions; unchanged controls and guards otherwise",
+      "changed_region_values": {
+        "control/connected/shared-corner": 255
+      },
+      "wrong_pixel_visits_72_144": [
+        16,
+        64
+      ]
+    }
+  ],
+  "analytic_geometry": {
+    "line_width": 16,
+    "line_cap": 0,
+    "line_join": 0,
+    "miter_limit": 10,
+    "separate_rectangles": [
+      [
+        16,
+        40,
+        48,
+        16
+      ],
+      [
+        56,
+        48,
+        16,
+        48
+      ]
+    ],
+    "connected_rectangles": [
+      [
+        16,
+        40,
+        56,
+        16
+      ],
+      [
+        56,
+        48,
+        16,
+        48
+      ]
+    ],
+    "discriminating_southeast_square": [
+      64,
+      40,
+      8,
+      8
+    ],
+    "target_corner_probe": [
+      66,
+      42,
+      4,
+      4
+    ],
+    "cell_translations": [
+      0,
+      112,
+      224,
+      336
+    ],
+    "all_state_operators_before_path": true
+  },
+  "new_reference_captures": 6,
+  "selected_reference": "PDFium153.0.7999.0 after all three pinned engines pass every frozen interior; not full-image equality",
+  "product": {
+    "unique_rows": 2,
+    "total_executions": 2,
+    "passed": 2,
+    "failed": 0,
+    "analyzers": 5,
+    "compiler_diagnostics": 0,
+    "source_sha256": "68ff81007e804056c174cbeee1ae5508516da1b4a99dad78733ba9858c4c51b4",
+    "source_embedded_bytes_verified": true,
+    "loaded": [
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OneImage",
+        "path": "/tmp/oneimage-subpath-meeting-75lfa41u/product/OneImage.dll",
+        "sha256": "27da9db1ace8d5bdfd7467e4117d8b7e29755178f7e66c85e144a2218a1115a5",
+        "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+        "framework": ".NET 10.0.14"
+      },
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OneImage.Pdf",
+        "path": "/tmp/oneimage-subpath-meeting-75lfa41u/product/OneImage.Pdf.dll",
+        "sha256": "861cffeeee8bdf0e41840a54127db63fd644d563adbfda1a7efcb8ac06204d63",
+        "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+        "framework": ".NET 10.0.14"
+      },
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OnePdf",
+        "path": "/tmp/oneimage-subpath-meeting-75lfa41u/product/OnePdf.dll",
+        "sha256": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce",
+        "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+        "framework": ".NET 10.0.14"
+      },
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OnePdf.Fonts",
+        "path": "/tmp/oneimage-subpath-meeting-75lfa41u/product/OnePdf.Fonts.dll",
+        "sha256": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17",
+        "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+        "framework": ".NET 10.0.14"
+      }
+    ],
+    "rows": [
+      {
+        "dpi": 72,
+        "width": 464,
+        "height": 144,
+        "visits": 10384,
+        "wrong": 0,
+        "rgba_sha256": "e34e9183c9312cfdf9095a628ebd9a8c45fd47dfe980371ea30192f393cf7d0e",
+        "png_sha256": "e38ceec6ea99f7a83bb4e18ba73fdfe07dc121d8b3d5f8328b8f91d7608de614"
+      },
+      {
+        "dpi": 144,
+        "width": 928,
+        "height": 288,
+        "visits": 41536,
+        "wrong": 0,
+        "rgba_sha256": "6b7bde414e5c3ffd484b0e0145cfb42f619b821db6983596c1f0acf276a96b9d",
+        "png_sha256": "4f6af567ebb83f2cef99a8a0da4bded0c6132cf2255d76a9bc0efe0796a41f35"
+      }
+    ],
+    "normal_project_build": "Not run; existing full-project CI hold unchanged. Focused compilation only.",
+    "coverage": "One separate-subpath versus coincident connected-join behavior, two DPI rows; no upstream equivalence or separate current OnePDF semantic credit."
+  },
+  "source_audit": {
+    "id": "ISO-PATH-MEETING-SUBPATHS-01",
+    "scope": "One explicit subpath-break topology assertion; no new cap/miter formulas, closepath, dash, fill/clip, resource, alpha or upstream credit. Scoped to inspected exact sources, not an exhaustive missing-history claim.",
+    "standard": {
+      "url": "https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf",
+      "sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+      "clauses": [
+        "8.5.1",
+        "8.5.2.1 Table59 m",
+        "8.5.3.2",
+        "8.4.3.3/Table54",
+        "8.4.3.4/Table55"
+      ],
+      "support": "Each subpath is stroked separately; open ends use current caps. A move-to starts a new subpath and omits a connecting segment. Only connected consecutive segments get a join. All general/special state changes precede m, conforming to 8.2/Figure9."
+    },
+    "exact_sources": [
+      {
+        "id": "stock",
+        "pin": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+        "path": "tests/OneImage.Pdf.Tests/SpecTruth/StrokeTests.cs",
+        "blob": "1e847f6bd7c18eabf10a73ae886e765e893d2718",
+        "sha256": "58cb3cb1983c70596076c5377509fc03169acda6bb97ea7b01d8d0727820b964",
+        "bytes": 12843
+      },
+      {
+        "id": "caps",
+        "pin": "e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd",
+        "path": "tools/pdf-original-corpus-v2/stroke/generate.py",
+        "blob": "60a030321f8298fc75c28fad8119c031049afc13",
+        "sha256": "2d8fa4ee755731bd3dfed2725416f2e73ddf37198a65c2a025214e20c8851eba",
+        "bytes": 3307
+      },
+      {
+        "id": "joins",
+        "pin": "e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd",
+        "path": "tools/pdf-original-corpus-v2/joins/generate.py",
+        "blob": "a75106e4485d0583ab067cfc9b14c7766547c3b9",
+        "sha256": "ff9ffcce6eb16a5ca7276150d068a6ae70de7193124c92ea1cbfa2828d54eb52",
+        "bytes": 3410
+      },
+      {
+        "id": "cubic",
+        "pin": "65467b67212619d94fe9d95a348decec7f3f4449",
+        "path": "tools/pdf-original-cubic-endpoint-join/author.py",
+        "blob": "f01903fd48c75d0e103a71ae7fca5be3e389784d",
+        "sha256": "4892d307f606a949905a8191f9de940c003147afee217e2d50078d33fb8de296",
+        "bytes": 5207
+      }
+    ],
+    "source_assertions": {
+      "stock": "OpenSubpathHasNoJoinAtTheStart tests a single open four-segment loop returning to its own start; ClosedSubpathJoinsTheStart/CloseAndStrokeJoinsTheStart use h/s. SelfOverlappingStrokeIsPaintedOnce uses one connected backtracking subpath and excludes its joint region. None has m at a shared endpoint separating the two arms.",
+      "caps": "Canonical three cap originals contain a single horizontal segment each.",
+      "joins": "Canonical three join originals contain one connected horizontal-then-vertical subpath; retained as the connected control mechanism only.",
+      "cubic": "Draft110 tests a cubic tangent followed by a connected line within one subpath, with connected straight controls.",
+      "open_fill_116": "Hash-verified exact author111789ff9ef9de0896fd62758eb6afe643a506e774f67fcf981d38d2e694f2ce uses one open rectangle B/b; no shared two-subpath cap witness.",
+      "open_clip_120": "Hash-verified exact author4fbb8a89626158e2afdd80fc0339cd5ea9258bc2d0c3781cf40e49b25edcec54 uses one open/closed three-segment rectangle W S; no shared two-subpath cap witness."
+    },
+    "ledger": {
+      "canonical_pin": "e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd",
+      "canonical_entries": 102,
+      "tracker": "https://github.com/pepkaro/oneimage-csharp/issues/6",
+      "review_heads_94_through_126_screened": true,
+      "known_font_selection_hold": "https://github.com/pepkaro/oneimage-csharp/issues/6#issuecomment-7496968630",
+      "holds_unchanged": true
+    },
+    "rejected_proposal": "Changing J during path construction is outside the allowed path-object operator sequence. No such fixture generated."
+  },
+  "limits": "One explicit subpath-break topology assertion. Connected miter, caps, closepath, fill/clip, dash, state isolation, current OnePDF semantic, upstream parity and full-CI assertions receive no additional credit. Existing holds unchanged."
+}
