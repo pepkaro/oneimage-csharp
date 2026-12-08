@@ -1,0 +1,66 @@
+{
+  "unique_rows": 2,
+  "total_executions": 2,
+  "passed": 2,
+  "failed": 0,
+  "analyzers": 5,
+  "compiler_diagnostics": 0,
+  "source_sha256": "fa044836e18249f4928b5da758fde45a299ee8d8ffd6cd1085888cdab7cc9d52",
+  "source_embedded_bytes_verified": true,
+  "loaded": [
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OneImage",
+      "path": "/tmp/oneimage-blend-default-lwkirz4a/product/OneImage.dll",
+      "sha256": "27da9db1ace8d5bdfd7467e4117d8b7e29755178f7e66c85e144a2218a1115a5",
+      "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OneImage.Pdf",
+      "path": "/tmp/oneimage-blend-default-lwkirz4a/product/OneImage.Pdf.dll",
+      "sha256": "861cffeeee8bdf0e41840a54127db63fd644d563adbfda1a7efcb8ac06204d63",
+      "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OnePdf",
+      "path": "/tmp/oneimage-blend-default-lwkirz4a/product/OnePdf.dll",
+      "sha256": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce",
+      "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OnePdf.Fonts",
+      "path": "/tmp/oneimage-blend-default-lwkirz4a/product/OnePdf.Fonts.dll",
+      "sha256": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17",
+      "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "framework": ".NET 10.0.14"
+    }
+  ],
+  "rows": [
+    {
+      "dpi": 72,
+      "width": 416,
+      "height": 112,
+      "visits": 11488,
+      "wrong": 0,
+      "rgba_sha256": "7e2f4fb3f356e40ac1bd322c7edbb4bc1ec96bafe124c65119827f5e78d686d9",
+      "png_sha256": "f27d9b6d471a8e4554e090be52b42671030da6d9657d02d6392866a7971d8c3d"
+    },
+    {
+      "dpi": 144,
+      "width": 832,
+      "height": 224,
+      "visits": 45952,
+      "wrong": 0,
+      "rgba_sha256": "33101535ab99088d2a66bd1160096e232ebfcd4d66c8d8484c3eeaa748f934d2",
+      "png_sha256": "4c26cf45e96f7f49cd6c5602aeba5605efa72394d8f6db780ffffd11a679f2c6"
+    }
+  ],
+  "normal_project_build": "Not run; existing full-project CI hold unchanged. Focused compilation only.",
+  "coverage": "One omitted-versus-explicit-default blend update behavior, two DPI rows; no upstream equivalence or separate current OnePDF semantic credit."
+}

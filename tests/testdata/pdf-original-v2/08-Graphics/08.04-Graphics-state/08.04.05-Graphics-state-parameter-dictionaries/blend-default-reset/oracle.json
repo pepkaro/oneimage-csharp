@@ -1,0 +1,564 @@
+{
+  "id": "ISO-GSTATE-BM-DEFAULT-VS-ABSENT-01",
+  "width": 416,
+  "height": 112,
+  "coordinate_system": "PDF bottom-left x,y,width,height; opaque exact black/white interiors and guards away from boundaries",
+  "cells": [
+    {
+      "id": "subject/missing-BM",
+      "gs_sequence": "/Screen gs /Opaque gs",
+      "expected_gray": 255
+    },
+    {
+      "id": "subject/explicit-Normal",
+      "gs_sequence": "/Screen gs /Reset gs",
+      "expected_gray": 0
+    },
+    {
+      "id": "control/Screen",
+      "gs_sequence": "/Screen gs",
+      "expected_gray": 255
+    },
+    {
+      "id": "control/Normal",
+      "gs_sequence": "/Reset gs",
+      "expected_gray": 0
+    },
+    {
+      "id": "flat/white",
+      "gs_sequence": "",
+      "expected_gray": 255
+    },
+    {
+      "id": "flat/black",
+      "gs_sequence": "",
+      "expected_gray": 0
+    }
+  ],
+  "math": {
+    "Screen_black_on_white": 255,
+    "Normal_black_on_white": 0,
+    "constant_alpha": 1
+  },
+  "regions": [
+    {
+      "id": "subject/missing-BM/interior",
+      "rect": [
+        24,
+        40,
+        24,
+        32
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "subject/missing-BM/left-guard",
+      "rect": [
+        10,
+        44,
+        3,
+        24
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "subject/missing-BM/right-guard",
+      "rect": [
+        59,
+        44,
+        3,
+        24
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "subject/missing-BM/bottom-guard",
+      "rect": [
+        26,
+        26,
+        20,
+        3
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "subject/missing-BM/top-guard",
+      "rect": [
+        26,
+        83,
+        20,
+        3
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "subject/explicit-Normal/interior",
+      "rect": [
+        88,
+        40,
+        24,
+        32
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "subject/explicit-Normal/left-guard",
+      "rect": [
+        74,
+        44,
+        3,
+        24
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "subject/explicit-Normal/right-guard",
+      "rect": [
+        123,
+        44,
+        3,
+        24
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "subject/explicit-Normal/bottom-guard",
+      "rect": [
+        90,
+        26,
+        20,
+        3
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "subject/explicit-Normal/top-guard",
+      "rect": [
+        90,
+        83,
+        20,
+        3
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "control/Screen/interior",
+      "rect": [
+        152,
+        40,
+        24,
+        32
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "control/Screen/left-guard",
+      "rect": [
+        138,
+        44,
+        3,
+        24
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "control/Screen/right-guard",
+      "rect": [
+        187,
+        44,
+        3,
+        24
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "control/Screen/bottom-guard",
+      "rect": [
+        154,
+        26,
+        20,
+        3
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "control/Screen/top-guard",
+      "rect": [
+        154,
+        83,
+        20,
+        3
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "control/Normal/interior",
+      "rect": [
+        216,
+        40,
+        24,
+        32
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "control/Normal/left-guard",
+      "rect": [
+        202,
+        44,
+        3,
+        24
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "control/Normal/right-guard",
+      "rect": [
+        251,
+        44,
+        3,
+        24
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "control/Normal/bottom-guard",
+      "rect": [
+        218,
+        26,
+        20,
+        3
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "control/Normal/top-guard",
+      "rect": [
+        218,
+        83,
+        20,
+        3
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "flat/white/interior",
+      "rect": [
+        280,
+        40,
+        24,
+        32
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "flat/white/left-guard",
+      "rect": [
+        266,
+        44,
+        3,
+        24
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "flat/white/right-guard",
+      "rect": [
+        315,
+        44,
+        3,
+        24
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "flat/white/bottom-guard",
+      "rect": [
+        282,
+        26,
+        20,
+        3
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "flat/white/top-guard",
+      "rect": [
+        282,
+        83,
+        20,
+        3
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "flat/black/interior",
+      "rect": [
+        344,
+        40,
+        24,
+        32
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "flat/black/left-guard",
+      "rect": [
+        330,
+        44,
+        3,
+        24
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "flat/black/right-guard",
+      "rect": [
+        379,
+        44,
+        3,
+        24
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "flat/black/bottom-guard",
+      "rect": [
+        346,
+        26,
+        20,
+        3
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "flat/black/top-guard",
+      "rect": [
+        346,
+        83,
+        20,
+        3
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "above",
+      "rect": [
+        8,
+        90,
+        392,
+        6
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "below",
+      "rect": [
+        8,
+        10,
+        392,
+        6
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "left-page",
+      "rect": [
+        1,
+        20,
+        4,
+        72
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "right-page",
+      "rect": [
+        411,
+        20,
+        4,
+        72
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "id": "orientation",
+      "rect": [
+        405,
+        101,
+        4,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "tolerance": 0,
+  "visits_72": 11488,
+  "models": [
+    {
+      "model": "missing-BM-resets-Normal",
+      "scope": "mode-dependent cell interiors; all flat/guard controls unchanged",
+      "wrong_pixel_visits_72_144": [
+        768,
+        3072
+      ]
+    },
+    {
+      "model": "explicit-Normal-treated-absent",
+      "scope": "mode-dependent cell interiors; all flat/guard controls unchanged",
+      "wrong_pixel_visits_72_144": [
+        768,
+        3072
+      ]
+    },
+    {
+      "model": "all-BM-updates-ignored",
+      "scope": "mode-dependent cell interiors; all flat/guard controls unchanged",
+      "wrong_pixel_visits_72_144": [
+        1536,
+        6144
+      ]
+    }
+  ],
+  "contract": "BM absent in a gs update preserves active Screen; BM Normal explicitly resets it. Page-only cumulative parameter update, not fresh-state mode formula or sparse-alpha credit."
+}
