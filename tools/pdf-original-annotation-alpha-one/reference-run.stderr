@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/tmp/oneimage-annotation-alpha-one-owi_yk_c/references.py", line 36, in <module>
+    if __name__=="__main__":main()
+                            ^^^^^^
+  File "/tmp/oneimage-annotation-alpha-one-owi_yk_c/references.py", line 31, in main
+    result=subprocess.run(["node",str(ROOT/"render-pdfjs.mjs"),str(PDFJS_ROOT),str(src),str(target),str(dpi)],text=True,capture_output=True,check=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['node', '/tmp/oneimage-annotation-alpha-one-owi_yk_c/render-pdfjs.mjs', '/tmp/oneimage-runtime-restored-168-gdlz0f85/js', '/tmp/oneimage-annotation-alpha-one-owi_yk_c/original.pdf', '/tmp/oneimage-annotation-alpha-one-owi_yk_c/references/annotation-alpha-one-72-pdfjs.png', '72']' returned non-zero exit status 1.

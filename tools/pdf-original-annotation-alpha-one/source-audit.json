@@ -1,0 +1,96 @@
+{
+  "standard": {
+    "edition": "ISO 32000-1:2008",
+    "clause": "12.5.5",
+    "printed_page": 388,
+    "pdf_page": 396,
+    "url": "https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf",
+    "pdf_sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+    "rule": "The annotation appearance transparency group composites over page content and earlier annotations with Normal blend, alpha1.0 and SMaskNone."
+  },
+  "novel_assertion": "Explicit normal Stamp AP remains opaque after page content ends in /ca0. Same AP invoked as an ordinary page Form under /ca0 is invisible; independent flat and default-alpha Form controls remain opaque.",
+  "exact_sources": [
+    {
+      "key": "batch168freeText",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/e43ea392966d5117aff924fd3208f9e06feafc13/tests/OneImage.Pdf.Tests/FreeTextAppearancePrecedenceTests.cs",
+      "blob": "7a89f43c70029391927e81b9401f931b04b020f4",
+      "sha256": "4e8fe025667eebdd65c85ae8a1849024ca26c21368dd6c40265e82ebefc2ac44",
+      "bytes": 11002
+    },
+    {
+      "key": "batch168read0",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/3e2072e392a597437d6fff4a0774aa68273e95e7/tools/pdf-original-static-annotations/author.py",
+      "blob": "42c0da3c8a957e880ccf20a6d708b78923f30227",
+      "sha256": "d19d59ba8893e6686bb2f81d06ccedb6a5bde486394219386b83d38473e10b34",
+      "bytes": 2624
+    },
+    {
+      "key": "batch168read1",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/3e2072e392a597437d6fff4a0774aa68273e95e7/tools/pdf-original-static-annotations/appearance-modes/author.py",
+      "blob": "61ddd087f28f2bbeb050d117e0ed1e6d15929a17",
+      "sha256": "288a7d40c17b0ec60ce756fb34d2096ec12dabea2b044394a18823769c6485df",
+      "bytes": 2563
+    },
+    {
+      "key": "batch168line",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/43d744983271ced27f0ee50e3236d5fb98741d3a/tools/pdf-original-line-and-palette/line/author.py",
+      "blob": "fccdddc96e15967fa0d9f542bdf578640242b775",
+      "sha256": "e28cad84b7c96ca7716505d3d4e07116f8e96c173ba480c32e555ce0abdbf2be",
+      "bytes": 14445
+    },
+    {
+      "key": "after147transparency",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12/tests/OneImage.Pdf.Tests/SpecTruth/TransparencyTests.cs",
+      "blob": "80cbbdc404b382071e8365f090ea9fbc94283c47",
+      "sha256": "62ad72b5836c4fb2730f1fb0beaae688080f09cacbb07b48736d19f38788f1d2",
+      "bytes": 22933
+    },
+    {
+      "key": "after144textforms",
+      "url": "https://github.com/pepkaro/onepdf-csharp/blob/d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8/tests/OnePdf.Tests/Content/TextFormsAndLayersTests.cs",
+      "blob": "1d67cb21287d450d2b1d9314c83bdfa1edb510b8",
+      "sha256": "4c4c8078ad7368111692267385370a036107931459b53b5832a2ce0471e7e38b",
+      "bytes": 21710
+    },
+    {
+      "key": "batch160forms",
+      "url": "https://github.com/pepkaro/onepdf-csharp/blob/d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8/src/OnePdf/Content/ContentInterpreter.Forms.cs",
+      "blob": "b3d32ceac595440403fb47a00f4e3fd19f0f46e6",
+      "sha256": "c4bdf170d9853724f97bf16ba31385b7352f352f76f0b6190fb6c7a3fd925bf3",
+      "bytes": 26190
+    }
+  ],
+  "existing_assertions": {
+    "stock": [
+      "AppearanceFillsRect",
+      "AppearanceMatrixIsAppliedBeforeFitting",
+      "HiddenAnnotationsAreNotDrawn",
+      "AnnotationsCanBeSwitchedOff",
+      "AnnotationsPaintAfterPageContent"
+    ],
+    "OnePDF": [
+      "AnnotationAppearanceIsFittedToTheRect",
+      "AnnotationMatrixIsAppliedBeforeFitting",
+      "AnnotationStatesAndFlags"
+    ],
+    "draft107": "Explicit AP visibility flag combinations and normal/rollover/down selection; authored page content has no ExtGState alpha.",
+    "draft108": "Line AP overrides geometry/style; page has no ExtGState alpha.",
+    "draft98": "FreeText AP versus DA and annotation on/off; exact1690-byte PDF hash623f6cdb... has neither ExtGState nor ca.",
+    "draft160": "Isolated group child blend reset under caller Screen; ordinary page Form comparison, no annotation."
+  },
+  "canonical102": {
+    "source_commit": "e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd",
+    "no_claim_from_filename": true,
+    "annotation_rows": [
+      {
+        "id": "geometry-clip-intersection",
+        "expected": "Successive clipping paths intersect and cannot expand the current clip"
+      }
+    ]
+  },
+  "claims": "Checked all115 branch names and current PR metadata through163; no claimed matching AP terminal-alpha assertion.",
+  "legality": "All page operators occur outside text/path objects. One ca0 ExtGState; complete AP resources; valid normal AP, identity matrix, nonzero BBox/Rect, Stamp F4 viewing route. No generated appearance required.",
+  "credit": "One AP alpha-boundary integration assertion only; no additional basic Form alpha, AP fitting/order/flags/selection, decoder, upstream equivalence or current OnePDF semantic credit.",
+  "not_selected": "Initial page-clip independence proposal was not authored; inspected paragraph explicitly establishes compositing alpha but not the proposed clip reset.",
+  "holds": "All existing holds remain unchanged."
+}
