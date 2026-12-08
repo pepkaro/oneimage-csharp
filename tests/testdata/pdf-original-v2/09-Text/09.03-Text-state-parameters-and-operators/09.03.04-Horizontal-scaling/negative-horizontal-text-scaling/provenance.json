@@ -1,0 +1,70 @@
+{
+  "id": "ISO-NEGATIVE-HORIZONTAL-TEXT-SCALING-01",
+  "title": "Negative horizontal text scaling reflects glyphs and advance",
+  "license": "MIT",
+  "authorship": "All PDF dictionaries, asymmetric Type3 glyph geometry and flat controls newly authored MIT. No external/copied font, copied/private/upstream PDF or image asset.",
+  "primary_clause": "ISO 32000-1:2008 9.3.4",
+  "input": {
+    "file": "original.pdf",
+    "bytes": 1379,
+    "sha256": "5a788463c8b84d29316c6f598c378bc8b88335b3cc30b008024ab68cbbbdc818"
+  },
+  "oracle": {
+    "file": "oracle.json",
+    "sha256": "b0c39bb1f5285c3c49b76774d2b46bb60260dd5d01be10d22ff1b91e0c52a42f",
+    "regions": 45,
+    "visits72": 10702
+  },
+  "settings": {
+    "page": 0,
+    "dpis": [
+      72,
+      144
+    ],
+    "background": "opaque white",
+    "box": "CropBox falling back to MediaBox",
+    "annotations": "view; fixture has none",
+    "intent": "display"
+  },
+  "reference_pins": {
+    "pdfium": "153.0.7999.0",
+    "pypdfium2": "5.13.0",
+    "mupdf": "1.26.11",
+    "pymupdf": "1.26.6",
+    "pdfjs": "6.5.438",
+    "build": "0a4153349",
+    "canvas": "1.1.1",
+    "node": "24.22.3"
+  },
+  "reference_result": {
+    "captures": 6,
+    "all_declared_interiors_pass": true,
+    "full_image_equivalence_claim": false
+  },
+  "product_result": {
+    "unique_rows": 2,
+    "actual_executions": 2,
+    "passed": 2,
+    "analyzers": 5,
+    "diagnostics": 0,
+    "runtime": "OneImage/OneImage.Pdf 1.11.1 at eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12; bundled OnePDF 1.18"
+  },
+  "expected_images": [
+    {
+      "file": "expected-72.png",
+      "dpi": 72,
+      "selected_engine": "PDFium",
+      "bytes": 649,
+      "sha256": "13779629e22fad4ad38e3793d75fe684ebd9727e26bee8c72f6dfff6429c3750"
+    },
+    {
+      "file": "expected-144.png",
+      "dpi": 144,
+      "selected_engine": "PDFium",
+      "bytes": 1691,
+      "sha256": "babbf86e3f23eb4139bbc1fd24253e83332b8362c1876a23b6d7f618ca775a6c"
+    }
+  ],
+  "scope": "Exact main TextPositionTests.HorizontalScaling and HorizontalScalingAppliesToCharacterSpacing use50Tz; OnePDF TextFormsAndLayersTests.ShowTextAdvancesByWidthsAndSpacing uses50Tz. Canonical original textscale generator at e50bf uses100/150Tz and signed Ts/TJ, not negativeTz. Existing generic text-matrix rotation/reflection and rotated FontMatrix tests exercise separate parameters; this asserts the Tz sign on both shape and following glyph displacement. Current review ledger through143 has no equivalent signed horizontal Tz assertion. No claim that unavailable history was proved absent.",
+  "limits": "One narrow raster assertion. Independent receipts, not a combined gate. Normal project/full CI pending; no current-OnePDF semantic, whole-image or upstream suite parity claim. Existing reference holds unchanged and ungraded."
+}
