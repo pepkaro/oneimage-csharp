@@ -1,0 +1,38 @@
+{
+  "id": "ISO-FORM-BBOX-INDIRECT-COORDINATES-01",
+  "license": "MIT",
+  "original": "Independently authored opaque vector Form XObjects; no borrowed PDF, fonts, images or external assets.",
+  "primary_clauses": [
+    "ISO 32000-1:2008 7.3.10",
+    "8.10.1",
+    "8.10.2 Table 95 BBox"
+  ],
+  "fixture_sha256": "e027736c9ad17955bf9ebd6aa677b2818876c02b3a9dcea3e5cca8983cf29ea5",
+  "oracle_sha256": "23267e25e7ebde0f6fec67099fc3c219ff615acff24b5ba75d805c9cb6db4366",
+  "test_sha256": "e4fd07b1297e875960a070da0e159b621d3c4b33cd68f91177f95d58d14b1d66",
+  "reference_evidence": "tools/pdf-original-form-bbox-indirect-coordinates/reference-grading.json",
+  "product_evidence": "tools/pdf-original-form-bbox-indirect-coordinates/product-grading.json",
+  "selected_expected": {
+    "engine": "PDFium 153.0.7999.0",
+    "settings": {
+      "background": "white",
+      "annotations": "off",
+      "intent": "display",
+      "page_box": "CropBox falling back to MediaBox",
+      "physical_scale": "dpi/72 with declared page transform"
+    },
+    "images": [
+      {
+        "file": "expected-72.png",
+        "dpi": 72,
+        "sha256": "19e5550b75181d70eed74bcf1484fd18c47f6a402ccd513bc3e529b32c282cd4"
+      },
+      {
+        "file": "expected-144.png",
+        "dpi": 144,
+        "sha256": "e7c645d2e1efe919b8644b979acd4874448a788e35d9a8df47edd8de1867b7da"
+      }
+    ]
+  },
+  "claim": "Form BBox numeric-coordinate resolution only. No whole-image equality, scene equivalence, full upstream row, suite parity or full project CI claim."
+}
