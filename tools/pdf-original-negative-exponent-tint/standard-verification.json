@@ -1,0 +1,51 @@
+{
+  "standard": "ISO 32000-1:2008",
+  "url": "https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf",
+  "sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+  "bytes": 22491828,
+  "pdf_pages": [
+    104,
+    166
+  ],
+  "clauses": [
+    "7.10.3 Table40",
+    "8.6.6.4"
+  ],
+  "rule_paraphrase": "A negative Type2 exponent is allowed when Domain excludes zero; C0/C1 are numeric arrays, with the exponential formula and Range clipping. An additive Separation route uses its alternate color space and tint transform.",
+  "construction": {
+    "domain": [
+      0.25,
+      1
+    ],
+    "C0": [
+      -1
+    ],
+    "C1": [
+      0
+    ],
+    "N": -1,
+    "range": [
+      0,
+      1
+    ],
+    "tints": [
+      0.25,
+      0.5,
+      1
+    ],
+    "unclipped": [
+      3,
+      1,
+      0
+    ],
+    "clipped": [
+      1,
+      1,
+      0
+    ],
+    "all_inputs_positive": true,
+    "all_inputs_in_domain": true,
+    "no_special_colorant": true
+  },
+  "verified": true
+}

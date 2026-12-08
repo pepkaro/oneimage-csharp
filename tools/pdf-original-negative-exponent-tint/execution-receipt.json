@@ -1,0 +1,93 @@
+{
+  "commands": [
+    {
+      "step": "focused-compile",
+      "exit_code": 0,
+      "stdout_sha256": "d7365aa1f02f51ec2cb9e170412c763151f4309e83c830e5f6d4ad34f2cf29c5",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "step": "discovery",
+      "exit_code": 0,
+      "stdout_sha256": "f9e87edca434faf9973ae9cab73563f3f38f283d799a848143727e7d1ab87283",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "step": "focused-execution",
+      "exit_code": 0,
+      "stdout_sha256": "c51c7c734795556b9439bc0a800042f40f847ecc1b6a3ce5c22b2ecf37476d2b",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "compile_count": 1,
+  "normal_project_build": "Not run; focused standalone compilation only; full CI pending.",
+  "accounting": {
+    "discovered_rows": 2,
+    "unique_rows": 2,
+    "actual_test_starting_events": 2,
+    "actual_test_passed_events": 2,
+    "compile_count": 1,
+    "additional_replay_executions": 0
+  },
+  "focused_result": {
+    "unique_rows": 2,
+    "total_executions": 2,
+    "passed": 2,
+    "failed": 0,
+    "analyzers": 5,
+    "compiler_diagnostics": 0,
+    "source_sha256": "8f1903d24e0864f51e68b7d89e6774fda4ff6446710f2b5fdabdd24842304348",
+    "source_embedded_bytes_verified": true,
+    "rows": [
+      {
+        "dpi": 72,
+        "width": 360,
+        "height": 168,
+        "visits": 13520,
+        "wrong": 0,
+        "rgba_sha256": "96cd1a8060d08f6cd703909e1f8732cdbb463ea18b0ebd29c31fbf91e32a7787",
+        "png_sha256": "8d5414784cf2249028619b757788b668585c1edeb942370e42f4b9537d4b252a"
+      },
+      {
+        "dpi": 144,
+        "width": 720,
+        "height": 336,
+        "visits": 54080,
+        "wrong": 0,
+        "rgba_sha256": "976b104b959906fa457d621a6d8a20b78b49b4814431411f1d406e0511b96f57",
+        "png_sha256": "97ec685b38a8e1e3084820afd478b14eafbbc4ec38333b05ac90c43b3a87ee3a"
+      }
+    ],
+    "test_case_ids": [
+      "4883300f1283beb28f91c5a8fc6c51fcc20529320d411078147710ac9f70ce34",
+      "8340c4bf1aa6fb0c7b8d0fa01cac538bcd92cf27f350d93c5449afbff7580c25"
+    ],
+    "scope": "Negative N=-1 tint integration on strictly positive Domain only; other function rules and geometry are controls; no current OnePDF1.22 or suite-parity credit."
+  },
+  "loaded_product": [
+    {
+      "name": "OneImage",
+      "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "sha256": "27da9db1ace8d5bdfd7467e4117d8b7e29755178f7e66c85e144a2218a1115a5",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "name": "OneImage.Pdf",
+      "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "sha256": "861cffeeee8bdf0e41840a54127db63fd644d563adbfda1a7efcb8ac06204d63",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "name": "OnePdf",
+      "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "sha256": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "name": "OnePdf.Fonts",
+      "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "sha256": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17",
+      "framework": ".NET 10.0.14"
+    }
+  ]
+}
