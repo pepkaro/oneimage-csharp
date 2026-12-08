@@ -1,0 +1,66 @@
+{
+  "unique_rows": 2,
+  "total_executions": 2,
+  "passed": 2,
+  "failed": 0,
+  "analyzers": 5,
+  "compiler_diagnostics": 0,
+  "source_sha256": "1fab4afb4b58dc462f65655eee7251040c1cfd0cb0441628f26fa93de4a2c540",
+  "source_embedded_bytes_verified": true,
+  "loaded": [
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OneImage",
+      "path": "/tmp/oneimage-filter-array-params-azl4vq8v/product/OneImage.dll",
+      "sha256": "27da9db1ace8d5bdfd7467e4117d8b7e29755178f7e66c85e144a2218a1115a5",
+      "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OneImage.Pdf",
+      "path": "/tmp/oneimage-filter-array-params-azl4vq8v/product/OneImage.Pdf.dll",
+      "sha256": "861cffeeee8bdf0e41840a54127db63fd644d563adbfda1a7efcb8ac06204d63",
+      "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OnePdf",
+      "path": "/tmp/oneimage-filter-array-params-azl4vq8v/product/OnePdf.dll",
+      "sha256": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce",
+      "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OnePdf.Fonts",
+      "path": "/tmp/oneimage-filter-array-params-azl4vq8v/product/OnePdf.Fonts.dll",
+      "sha256": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17",
+      "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "framework": ".NET 10.0.14"
+    }
+  ],
+  "rows": [
+    {
+      "dpi": 72,
+      "width": 640,
+      "height": 112,
+      "visits": 15952,
+      "wrong": 0,
+      "rgba_sha256": "d24fa5413bad33258aed013bcc0429f77bb9ecc6e6c51e8547cc92584b0611c8",
+      "png_sha256": "849980bf999773ff2e6cad53748352f23128010ca7684fd5008abdbbf0f68e40"
+    },
+    {
+      "dpi": 144,
+      "width": 1280,
+      "height": 224,
+      "visits": 63808,
+      "wrong": 0,
+      "rgba_sha256": "bfad7b3df1b8889b7559b6b6e17b53e6a18d0ff093bdd7cb8463bf6d30eae75f",
+      "png_sha256": "db7e98031b2c5c3262946899232e409b03faef7513cd8863525edf3d2dfc021c"
+    }
+  ],
+  "normal_project_build": "Not run; existing full-project CI hold unchanged. Focused compilation only.",
+  "coverage": "One independently authored ISO-STREAM-FILTER-PARAM-ARRAY-01 rendering assertion. Two DPI rows; no current OnePDF semantic or upstream parity claim; existing holds unchanged."
+}
