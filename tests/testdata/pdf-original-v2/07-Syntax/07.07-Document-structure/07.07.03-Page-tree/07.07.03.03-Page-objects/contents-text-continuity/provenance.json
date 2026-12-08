@@ -1,0 +1,112 @@
+{
+  "id": "ISO-CONTENTS-TEXT-CONTINUITY-01",
+  "title": "Text and line matrices continue across page content streams",
+  "license": "MIT",
+  "authorship": "Independently authored MIT PDF syntax, Type3 rectangle glyph, literal geometry and text controls; no external or copied font/image/upstream/private bytes.",
+  "clauses": [
+    "ISO32000-1:2008 7.7.3.3/Table30 Contents",
+    "9.4.1-9.4.4",
+    "9.6.5 Type3 font construction"
+  ],
+  "new_integration_assertions": 1,
+  "new_basic_text_operator_credit": 0,
+  "new_decoder_rule_credit": 0,
+  "upstream_equivalence_credit": 0,
+  "input": {
+    "file": "original.pdf",
+    "bytes": 1660,
+    "sha256": "8dc8d3eff354a4ccd1594b7b0bc5885fb1f7c8849fca9439a9e888d1620228fd"
+  },
+  "oracle": {
+    "file": "oracle.json",
+    "sha256": "dbaaf685fe712a3acf937eba6906555a75eed9db76640cdc728b2a627042f589",
+    "regions": 88,
+    "visits72": 20240
+  },
+  "test": {
+    "path": "tests/OneImage.Pdf.Tests/ContentsArrayTextContinuityTests.cs",
+    "sha256": "d98bbf41af9e179ab24df77d9907266182a60df4c6fc7cd6cfce65c0960e75e1"
+  },
+  "reference_pins": {
+    "pdfium": "153.0.7999.0",
+    "pypdfium2": "5.13.0",
+    "pymupdf": [
+      "1.26.6",
+      "1.26.11"
+    ],
+    "pdfjs": "6.5.438",
+    "build": "0a4153349",
+    "canvas": "1.1.1",
+    "node": "24.22.3"
+  },
+  "settings": {
+    "background": "white",
+    "annotations": "view",
+    "intent": "display",
+    "page_box": "CropBox falling back to MediaBox",
+    "physical_scale": "dpi/72 with declared page transform"
+  },
+  "reference_result": {
+    "captures": 6,
+    "all_declared_interiors_pass": true,
+    "full_image_equivalence_claim": false
+  },
+  "product_result": {
+    "unique_rows": 2,
+    "actual_executions": 2,
+    "passed": 2,
+    "analyzers": 5,
+    "compiler_diagnostics": 0,
+    "shipping_pins": [
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OneImage",
+        "path": "/tmp/oneimage-contents-text-continuity-6ynyxwwn/product/OneImage.dll",
+        "sha256": "27da9db1ace8d5bdfd7467e4117d8b7e29755178f7e66c85e144a2218a1115a5",
+        "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+        "framework": ".NET 10.0.14"
+      },
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OneImage.Pdf",
+        "path": "/tmp/oneimage-contents-text-continuity-6ynyxwwn/product/OneImage.Pdf.dll",
+        "sha256": "861cffeeee8bdf0e41840a54127db63fd644d563adbfda1a7efcb8ac06204d63",
+        "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+        "framework": ".NET 10.0.14"
+      },
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OnePdf",
+        "path": "/tmp/oneimage-contents-text-continuity-6ynyxwwn/product/OnePdf.dll",
+        "sha256": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce",
+        "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+        "framework": ".NET 10.0.14"
+      },
+      {
+        "kind": "loaded-runtime-pin",
+        "name": "OnePdf.Fonts",
+        "path": "/tmp/oneimage-contents-text-continuity-6ynyxwwn/product/OnePdf.Fonts.dll",
+        "sha256": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17",
+        "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+        "framework": ".NET 10.0.14"
+      }
+    ]
+  },
+  "normal_project_and_full_ci": "Pending; focused compile only. No separate current OnePDF1.22 semantic qualification.",
+  "coverage_limit": "One text/line-matrix continuity integration assertion across page stream boundaries. General concatenation, ordinary text positioning, Type3 shape and decoder rules receive no added credit.",
+  "existing_holds": "All unchanged.",
+  "selected_expected_images": [
+    {
+      "file": "expected-72.png",
+      "source_engine": "pdfium",
+      "source_file": "references/contents-text-continuity-72-pdfium.png",
+      "sha256": "e636706fc44c85539a214be68635bbb81468cb3f8aaf1d7818be73fb5929c821"
+    },
+    {
+      "file": "expected-144.png",
+      "source_engine": "pdfium",
+      "source_file": "references/contents-text-continuity-144-pdfium.png",
+      "sha256": "a0f44cfa02a2c7c3ba6aa2c000138008f2555fb941674ab0fcc359062f3c65bc"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "scope": "Actual subject pixels reject current/line-matrix reset, discarded text object and advanced-matrix Td models; no malformed PDF generated",
+  "records": [
+    {
+      "engine": "pdfium",
+      "dpi": 72,
+      "wrong_model_mismatches": {
+        "reset-current-matrix-at-stream-boundary": 224,
+        "reset-line-matrix-at-stream-boundary": 224,
+        "discard-open-text-object-at-boundary": 336,
+        "Td-from-advanced-text-matrix": 656
+      }
+    },
+    {
+      "engine": "mupdf",
+      "dpi": 72,
+      "wrong_model_mismatches": {
+        "reset-current-matrix-at-stream-boundary": 224,
+        "reset-line-matrix-at-stream-boundary": 224,
+        "discard-open-text-object-at-boundary": 336,
+        "Td-from-advanced-text-matrix": 656
+      }
+    },
+    {
+      "engine": "pdfjs",
+      "dpi": 72,
+      "wrong_model_mismatches": {
+        "reset-current-matrix-at-stream-boundary": 224,
+        "reset-line-matrix-at-stream-boundary": 224,
+        "discard-open-text-object-at-boundary": 336,
+        "Td-from-advanced-text-matrix": 656
+      }
+    },
+    {
+      "engine": "pdfium",
+      "dpi": 144,
+      "wrong_model_mismatches": {
+        "reset-current-matrix-at-stream-boundary": 896,
+        "reset-line-matrix-at-stream-boundary": 896,
+        "discard-open-text-object-at-boundary": 1344,
+        "Td-from-advanced-text-matrix": 2624
+      }
+    },
+    {
+      "engine": "mupdf",
+      "dpi": 144,
+      "wrong_model_mismatches": {
+        "reset-current-matrix-at-stream-boundary": 896,
+        "reset-line-matrix-at-stream-boundary": 896,
+        "discard-open-text-object-at-boundary": 1344,
+        "Td-from-advanced-text-matrix": 2624
+      }
+    },
+    {
+      "engine": "pdfjs",
+      "dpi": 144,
+      "wrong_model_mismatches": {
+        "reset-current-matrix-at-stream-boundary": 896,
+        "reset-line-matrix-at-stream-boundary": 896,
+        "discard-open-text-object-at-boundary": 1344,
+        "Td-from-advanced-text-matrix": 2624
+      }
+    }
+  ]
+}
