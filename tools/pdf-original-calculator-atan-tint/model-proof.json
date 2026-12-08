@@ -1,0 +1,101 @@
+{
+  "status": "Pure authoring and analytic checks only; no PDF decoder, reference render, compile or product execution",
+  "structure": {
+    "objects": 7,
+    "offsets": [
+      57,
+      106,
+      163,
+      481,
+      1053,
+      1230,
+      1409
+    ],
+    "startxref": 1481,
+    "all_stream_lengths_verified": true,
+    "ascii": true,
+    "maximum_line_bytes": 86
+  },
+  "literal_angles": [
+    {
+      "name": "upper-den-negative",
+      "space": "Upper",
+      "t": 0,
+      "numerator": 1,
+      "denominator": -1,
+      "angle": 135,
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "upper-den-positive",
+      "space": "Upper",
+      "t": 1,
+      "numerator": 1,
+      "denominator": 1,
+      "angle": 45,
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "lower-den-negative",
+      "space": "Lower",
+      "t": 0,
+      "numerator": -1,
+      "denominator": -1,
+      "angle": 225,
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "lower-den-positive",
+      "space": "Lower",
+      "t": 1,
+      "numerator": -1,
+      "denominator": 1,
+      "angle": 315,
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "domain_proof": "For every t in[0,1], denominator2t-1 is finite and numerator is fixed+1 or-1. No argument pair is(0,0). At t0.5 atan is90 or270 and remains defined. Only t0/1 are painted, away from branch boundaries.",
+  "upper_program": "{ 2 mul 1 sub 1 exch atan dup 90 lt { pop 0 } { 180 lt { 1 } { 0 } ifelse } ifelse }",
+  "lower_program": "{ 2 mul 1 sub -1 exch atan dup 180 lt { pop 0 } { 270 lt { 1 } { 0 } ifelse } ifelse }",
+  "checks": [
+    {
+      "dpi": 72,
+      "visits": 26240,
+      "oracle_model_mismatches": 0,
+      "wrong_models": {
+        "radians-output": 2048,
+        "signed-degrees-no-wrap": 1024,
+        "reverse-operands": 1024,
+        "atan-of-quotient": 2048
+      }
+    },
+    {
+      "dpi": 144,
+      "visits": 104960,
+      "oracle_model_mismatches": 0,
+      "wrong_models": {
+        "radians-output": 8192,
+        "signed-degrees-no-wrap": 4096,
+        "reverse-operands": 4096,
+        "atan-of-quotient": 8192
+      }
+    }
+  ],
+  "minimum_boundary_clearance_points": 2.25
+}

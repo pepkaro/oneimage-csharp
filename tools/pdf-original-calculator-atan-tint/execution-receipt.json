@@ -1,0 +1,82 @@
+{
+  "id": "ISO-CALCULATOR-ATAN-TINT-01",
+  "unique_rows": 2,
+  "total_executions": 2,
+  "passed": 2,
+  "failed": 0,
+  "analyzers": 5,
+  "compiler_diagnostics": 0,
+  "source_sha256": "7d3e170516addc3d12645cddb408ebdddd93b188c44a1e0cefcc8faff5cd81a0",
+  "source_embedded_bytes_verified": true,
+  "loaded": [
+    {
+      "name": "OneImage",
+      "sha256": "27da9db1ace8d5bdfd7467e4117d8b7e29755178f7e66c85e144a2218a1115a5",
+      "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "name": "OneImage.Pdf",
+      "sha256": "861cffeeee8bdf0e41840a54127db63fd644d563adbfda1a7efcb8ac06204d63",
+      "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "name": "OnePdf",
+      "sha256": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce",
+      "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "name": "OnePdf.Fonts",
+      "sha256": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17",
+      "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "framework": ".NET 10.0.14"
+    }
+  ],
+  "rows": [
+    {
+      "dpi": 72,
+      "width": 384,
+      "height": 256,
+      "visits": 26240,
+      "wrong": 0,
+      "rgba_sha256": "93da322c46768adbaf4dffb9d46e6f4a044fefd1197a60b28f9c956b5128113a",
+      "png_sha256": "0644612b2d9c67ed07816d2b2910fde6ce689b6f97cff22fffb8c26e26ecde62"
+    },
+    {
+      "dpi": 144,
+      "width": 768,
+      "height": 512,
+      "visits": 104960,
+      "wrong": 0,
+      "rgba_sha256": "35eee00348b1ba51096071ab265e7e38f76847fdf59ff8ec0f3c037c73e7394e",
+      "png_sha256": "9dc7e62c25ac96fd703b6b58e28f6156a3213bb2fa74503a95a5f10e2df135b6"
+    }
+  ],
+  "test_case_ids": [
+    "447886d1d616ed5d703ca7af36287a13c4dbe7e81db2dd9c002edcd6312ba530",
+    "8bf11b1ac772a6f13535e33b34a965c1d7bc9e65f15f0742fa98a3f65cf3b15c"
+  ],
+  "normal_project_build": "Not run; focused compilation only; existing full CI hold unchanged.",
+  "scope": "Only Type4 atan Separation tint paint integration is new; numeric atan, basic tint mapping and all controls receive no duplicate credit.",
+  "accounting": {
+    "new_original_pdfs": 1,
+    "successful_reference_captures": 6,
+    "failed_reference_invocations": 0,
+    "repeated_successful_captures": 0,
+    "unique_discovered": 2,
+    "unique_started": 2,
+    "unique_passed": 2,
+    "actual_executions": 2,
+    "focused_compilations": 1,
+    "analyzers": 5,
+    "compiler_diagnostics": 0,
+    "clean_replay_outputs": 4,
+    "clean_replay_executions": 0,
+    "normal_project_build": "Not run",
+    "full_ci": "Pending",
+    "upstream_credit": "Narrow documented atan correspondence only; no full-row or parity credit"
+  },
+  "reference_agreement": "80 literal opaque interiors and dimensions per view; no full-image equality"
+}
