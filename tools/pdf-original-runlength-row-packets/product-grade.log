@@ -1,0 +1,68 @@
+{
+  "unique_rows": 2,
+  "total_executions": 2,
+  "passed": 2,
+  "failed": 0,
+  "analyzers": 5,
+  "compiler_diagnostics": 0,
+  "source_sha256": "c801a2a98dbd44836b29c9b2c85172d67e6133b60feff25acaab17ad4bebf4f5",
+  "source_embedded_bytes_verified": true,
+  "loaded": [
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OneImage",
+      "path": "/tmp/oneimage-runlength-row-packets-wfaeqqcw/product/OneImage.dll",
+      "sha256": "27da9db1ace8d5bdfd7467e4117d8b7e29755178f7e66c85e144a2218a1115a5",
+      "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OneImage.Pdf",
+      "path": "/tmp/oneimage-runlength-row-packets-wfaeqqcw/product/OneImage.Pdf.dll",
+      "sha256": "861cffeeee8bdf0e41840a54127db63fd644d563adbfda1a7efcb8ac06204d63",
+      "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OnePdf",
+      "path": "/tmp/oneimage-runlength-row-packets-wfaeqqcw/product/OnePdf.dll",
+      "sha256": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce",
+      "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OnePdf.Fonts",
+      "path": "/tmp/oneimage-runlength-row-packets-wfaeqqcw/product/OnePdf.Fonts.dll",
+      "sha256": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17",
+      "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "framework": ".NET 10.0.14"
+    }
+  ],
+  "rows": [
+    {
+      "dpi": 72,
+      "width": 480,
+      "height": 144,
+      "visits": 24240,
+      "wrong": 0,
+      "rgba_sha256": "e7be3149bccd6b4295752511d48d27229e7a3701e4b161ef950b667f37e5810e",
+      "png_sha256": "c8a42ae9a55d6dc3225301ac1c5b70a75ed9f983a71d604d7f9014a67cbc9563"
+    },
+    {
+      "dpi": 144,
+      "width": 960,
+      "height": 288,
+      "visits": 96960,
+      "wrong": 0,
+      "rgba_sha256": "3c1599999c88cf11afad7c9f5fd51887356ef0630df89f7b300463d0671dda38",
+      "png_sha256": "842fd9608803911cbd1be28fba99fa7910c3d558ca0581371bf4fab6c15159ae"
+    }
+  ],
+  "normal_project_build": "Not run; existing full-project CI hold unchanged. Focused compilation only.",
+  "coverage": "One RunLength image packet-repartition rendering assertion. Two DPI rows; generic RunLength parsing already has baseline coverage. No current OnePDF semantic or upstream parity claim."
+}
+/tmp/oneimage-runlength-row-packets-wfaeqqcw/grade-product.py:29: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  wrong+=sum(v!=tuple(r['rgb']+[255]) for v in pixels.getdata());visits+=rw*rh*s*s

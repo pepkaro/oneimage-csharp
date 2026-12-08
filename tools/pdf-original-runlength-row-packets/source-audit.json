@@ -1,0 +1,20 @@
+{
+  "id": "ISO-RUNLENGTH-ROW-PACKETS-01",
+  "clause": "ISO 32000-1:2008 7.4.5; supporting image samples 8.9.3",
+  "normative_source": {
+    "url": "https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf",
+    "pdf_page": 37,
+    "printed_page": 29,
+    "sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff"
+  },
+  "rule": "RunLengthDecode operates on bytes, not scanlines. Values 129..255 repeat the following byte 257-length times; 128 terminates the encoded stream. Changing repeat-packet partition cannot change the decoded sample sequence.",
+  "scope": "Narrow raster-integration assertion: two valid repeat runs cross the 9-byte RGB scanline boundaries at decoded offsets 9 and 18. The row-split, raw-sample and independent flat controls have identical authored cells.",
+  "exact_prior_source_hashes": "audited-source-hashes.json",
+  "novelty": "Canonical filter generator has repeat packets only within RGB cells, with zero repeat packets crossing rows as verified in prior-packet-audit.json. Exact ImageTests/StructureTests have no equivalent raster assertion. OnePDF RunLengthBasics already tests generic literal/repeat decoding; this is not new parser-semantic credit. All review draft descriptions through #131 and recorded holds were checked; no equivalent active claim identified. No exhaustive claim about inaccessible history.",
+  "ownership": "Shipping OneImage/OneImage.Pdf 1.11.1 raster path; bundled OnePDF 1.18 identified. No standalone OnePDF semantic validation or internal defect attribution.",
+  "provenance": "Wholly original MIT PDF image bytes and geometry; no font or external/upstream asset.",
+  "input_legality": "Two complete legal RunLength streams contain repeat packets of 3,6,12 bytes and exact terminal EOD. Each decodes to exactly 27 sample bytes. No trailing, missing, corrupt or recovery-dependent bytes.",
+  "other_candidate_disposition": "Stitching reversed Encode was dropped as duplicate: exact main SpecTruth/ShadingTests.StitchingFunction uses Bounds[0.25], Encode[0 1 1 0]; OnePDF FunctionTests additionally asserts Encode reversal. No new fixture or test count for that candidate.",
+  "holds": "All existing holds unchanged; no overlap or resolution credit.",
+  "counts": "One original PDF; six reference captures if all run; two unique DPI product rows only after reference agreement. Full CI pending."
+}
