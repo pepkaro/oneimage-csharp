@@ -1,0 +1,42 @@
+{
+  "clean_directory": "/tmp/oneimage-contents-clip-replay-ik1oy0ee",
+  "output_files": [
+    {
+      "file": "original.pdf",
+      "sha256": "ab5bb450a5f7218d1f3e8df25a946765b7bb8dc80e18ee4e5b68a9ebcc76013f",
+      "bytes": 1196
+    },
+    {
+      "file": "oracle.json",
+      "sha256": "4b8bf9e7af53976a2f2b3d46e02a615c3ce1788c709609fa6af921a1a1280508",
+      "bytes": 6260
+    },
+    {
+      "file": "manifest.json",
+      "sha256": "61a0d6fa40fc4f7ebbf87a1c9d37d775387529837b179adc76f6d71c82fe7f84",
+      "bytes": 319
+    },
+    {
+      "file": "ContentsArrayClipContinuityTests.cs",
+      "sha256": "19a50e3f4a05505e1443b1e5bca579d4382000d0270759459d2c3d91fcfcfcff",
+      "bytes": 14041
+    },
+    {
+      "file": "wrong-model-proof.json",
+      "sha256": "979d9da7e92651917d779871b6075c920ac2e9ee0f6b36cd63c73b16169005e8",
+      "bytes": 1749
+    },
+    {
+      "file": "all-probe-model-proof.json",
+      "sha256": "6c05d7b6e88636fdc8865971b2e7b3e1d7411988be598fc00356d6d31ea45057",
+      "bytes": 1601
+    },
+    {
+      "file": "stream-boundary-proof.json",
+      "sha256": "bd8d5c8c5bd034b93ff8358b558d896b4c34028390da75f2abe06d61086f1346",
+      "bytes": 1959
+    }
+  ],
+  "exact": true,
+  "stdout": "{\"id\": \"contents-array-clip-continuity\", \"pdf_bytes\": 1196, \"pdf_sha256\": \"ab5bb450a5f7218d1f3e8df25a946765b7bb8dc80e18ee4e5b68a9ebcc76013f\", \"oracle_sha256\": \"4b8bf9e7af53976a2f2b3d46e02a615c3ce1788c709609fa6af921a1a1280508\", \"source_sha256\": \"19a50e3f4a05505e1443b1e5bca579d4382000d0270759459d2c3d91fcfcfcff\", \"regions\": 33, \"visits72\": 28176, \"wrong_models\": [{\"dpi\": 72, \"models\": {\"literal-correct\": 0, \"reset-state-between-content-streams\": 1856, \"discard-cross-stream-Q-restore\": 128, \"lose-clip-and-cross-stream-restore\": 1920}}, {\"dpi\": 144, \"models\": {\"literal-correct\": 0, \"reset-state-between-content-streams\": 7424, \"discard-cross-stream-Q-restore\": 512, \"lose-clip-and-cross-stream-restore\": 7680}}]}\n"
+}

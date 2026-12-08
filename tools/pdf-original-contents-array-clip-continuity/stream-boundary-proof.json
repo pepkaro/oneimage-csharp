@@ -1,0 +1,62 @@
+{
+  "license": "MIT",
+  "iso": "ISO-CONTENTS-ARRAY-CLIP-CONTINUITY-01",
+  "content_array_object_references": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "subject_streams": [
+    {
+      "object": 4,
+      "operations": "q 24 24 112 80 re W n",
+      "effect": "Save state and install completed clip"
+    },
+    {
+      "object": 5,
+      "operations": "0 g 8 8 160 112 re f",
+      "effect": "Paint larger fill under previous-stream clip"
+    },
+    {
+      "object": 6,
+      "operations": "Q 0 g 160 40 16 24 re f",
+      "effect": "Restore previous-stream save and paint outside the clip"
+    }
+  ],
+  "controls": {
+    "single_stream_object": 7,
+    "omitted_clip_object": 8,
+    "flat_object": 9
+  },
+  "clip_rectangle": [
+    24,
+    24,
+    112,
+    80
+  ],
+  "larger_fill_rectangle": [
+    8,
+    8,
+    160,
+    112
+  ],
+  "intersection": [
+    24,
+    24,
+    112,
+    80
+  ],
+  "following_marker": [
+    160,
+    40,
+    16,
+    24
+  ],
+  "legality": "Nonempty6element Contents array of valid stream references. Every split occurs after a complete operator and newline, a stricter boundary than Table30 requires. Only the concatenated page description carries q/Q across streams; no invalid mid-path state change or token split. Each constructed path is completed within one stream.",
+  "basis": "7.7.3.3/Table30 says array streams have the effect of concatenation in order into one stream, unrelated to logical content. 8.4.2 defines q/Q state save/restore;8.5.4 defines the installed clip.",
+  "novel_scope": "Only clip plus saved-state continuity across valid page content-stream boundaries is new. Basic rectangular clipping and q/Q behavior in a single stream receive no added credit. No parser-internal implementation attribution or upstream equivalence claim.",
+  "oracle": "Literal independent rectangular intersections and following marker, black/white endpoint interiors. All declaration cells are away from path and clip edges."
+}

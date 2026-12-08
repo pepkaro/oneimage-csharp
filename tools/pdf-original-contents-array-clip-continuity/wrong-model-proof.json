@@ -1,0 +1,111 @@
+{
+  "frozen_before_capture": true,
+  "models": {
+    "literal-correct": [
+      {
+        "rect": [
+          24,
+          24,
+          112,
+          80
+        ],
+        "rgb": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "rect": [
+          160,
+          40,
+          16,
+          24
+        ],
+        "rgb": [
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "reset-state-between-content-streams": [
+      {
+        "rect": [
+          8,
+          8,
+          160,
+          112
+        ],
+        "rgb": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "rect": [
+          160,
+          40,
+          16,
+          24
+        ],
+        "rgb": [
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "discard-cross-stream-Q-restore": [
+      {
+        "rect": [
+          24,
+          24,
+          112,
+          80
+        ],
+        "rgb": [
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "lose-clip-and-cross-stream-restore": [
+      {
+        "rect": [
+          8,
+          8,
+          160,
+          112
+        ],
+        "rgb": [
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "subject_probe_pixel_mismatches": [
+    {
+      "dpi": 72,
+      "models": {
+        "literal-correct": 0,
+        "reset-state-between-content-streams": 1856,
+        "discard-cross-stream-Q-restore": 128,
+        "lose-clip-and-cross-stream-restore": 1920
+      }
+    },
+    {
+      "dpi": 144,
+      "models": {
+        "literal-correct": 0,
+        "reset-state-between-content-streams": 7424,
+        "discard-cross-stream-Q-restore": 512,
+        "lose-clip-and-cross-stream-restore": 7680
+      }
+    }
+  ]
+}

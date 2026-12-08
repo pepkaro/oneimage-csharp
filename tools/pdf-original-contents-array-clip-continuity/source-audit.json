@@ -1,0 +1,65 @@
+{
+  "standard": {
+    "title": "ISO 32000-1:2008",
+    "url": "https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf",
+    "sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+    "primary": "7.7.3.3 Page objects,Table30 Contents",
+    "supporting": [
+      "8.4.2 graphics-state stack",
+      "8.5.4 clipping paths"
+    ]
+  },
+  "main": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+  "onepdf_inspected_source": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+  "canonical": "e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd",
+  "coverage_checked": [
+    {
+      "source": "after143geom",
+      "methods": [
+        "RectangularClip",
+        "ClipRestoredByQ",
+        "NestedQRestoresOnlyInnerClip"
+      ],
+      "distinction": "Page helper uses one content stream; clipping and stack semantics separately covered, not stream-boundary continuity."
+    },
+    {
+      "source": "after143coloraudit0",
+      "methods": [
+        "ClipNestingPushesAndPopsInOrder",
+        "InheritedPageAttributesAreFound"
+      ],
+      "distinction": "Source-authored interpretation assertions use a single stream; no Contents array clip/state split."
+    },
+    {
+      "source": "after144textforms",
+      "distinction": "No Contents array construction or cross-stream clip assertion in inspected exact source."
+    },
+    {
+      "source": "after152_gen",
+      "distinction": "Reads ContentStreams[0] for ordinary model validation; no multi-stream clip continuity assertion."
+    },
+    {
+      "source": "after152_struct",
+      "distinction": "Page label/inheritance and appearance model assertions; no multi-stream clip continuity assertion."
+    },
+    {
+      "source": "after152_render",
+      "method": "RendersAFilledRectangle",
+      "distinction": "Single-stream fill smoke check; no state boundary."
+    },
+    {
+      "source": "after152_page",
+      "member": "ContentStreams",
+      "distinction": "Production API exposes ordered single stream or stream-array entries. Implementation support, not test credit."
+    },
+    {
+      "source": "after152_core",
+      "member": "RunPage",
+      "distinction": "Resets once for page, collects Contents stream pieces and executes concatenation. Confirms intended supported route at inspected1.22source, without attributing shipping1.18 internals."
+    }
+  ],
+  "ledger": "The exact102-case canonical index has no expected-behavior entry for Contents-array/state continuity; review draft list through149 has no such case. Opaque dataset inputs/snapshots were not opened and do not establish comparable coverage or absence.",
+  "novel_scope": "One narrow rendering witness for clip and saved state spanning complete-operator boundaries in a legal nonempty page Contents array. Existing single-stream path, clipping and state restoration behavior receives no additional credit.",
+  "legal_sequence": "All state changes occur outside completed paths; each re is terminated in the same stream. q and Q cross only the stream container boundary in the concatenated page description. No malformed tokens, image/font assets, optional content or annotation policy.",
+  "holds": "All existing holds, including Gray16 color-key reference disagreement, stencil-pattern missing source and skipped fill-rule proposal, unchanged and ungraded. No upstream parity claim."
+}

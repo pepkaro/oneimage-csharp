@@ -1,0 +1,59 @@
+{
+  "scope": "Captured subject interiors reject the frozen omitted-clip and state-reset/restore models",
+  "records": [
+    {
+      "engine": "pdfium",
+      "dpi": 72,
+      "wrong_model_mismatches": {
+        "reset-state-between-content-streams": 1856,
+        "discard-cross-stream-Q-restore": 128,
+        "lose-clip-and-cross-stream-restore": 1920
+      }
+    },
+    {
+      "engine": "mupdf",
+      "dpi": 72,
+      "wrong_model_mismatches": {
+        "reset-state-between-content-streams": 1856,
+        "discard-cross-stream-Q-restore": 128,
+        "lose-clip-and-cross-stream-restore": 1920
+      }
+    },
+    {
+      "engine": "pdfjs",
+      "dpi": 72,
+      "wrong_model_mismatches": {
+        "reset-state-between-content-streams": 1856,
+        "discard-cross-stream-Q-restore": 128,
+        "lose-clip-and-cross-stream-restore": 1920
+      }
+    },
+    {
+      "engine": "pdfium",
+      "dpi": 144,
+      "wrong_model_mismatches": {
+        "reset-state-between-content-streams": 7424,
+        "discard-cross-stream-Q-restore": 512,
+        "lose-clip-and-cross-stream-restore": 7680
+      }
+    },
+    {
+      "engine": "mupdf",
+      "dpi": 144,
+      "wrong_model_mismatches": {
+        "reset-state-between-content-streams": 7424,
+        "discard-cross-stream-Q-restore": 512,
+        "lose-clip-and-cross-stream-restore": 7680
+      }
+    },
+    {
+      "engine": "pdfjs",
+      "dpi": 144,
+      "wrong_model_mismatches": {
+        "reset-state-between-content-streams": 7424,
+        "discard-cross-stream-Q-restore": 512,
+        "lose-clip-and-cross-stream-restore": 7680
+      }
+    }
+  ]
+}
