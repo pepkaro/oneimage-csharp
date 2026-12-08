@@ -1,0 +1,63 @@
+{
+  "license": "MIT",
+  "clause": "11.6.6 pre-execution initialization bullet, printed page351",
+  "caller_blend": "Screen",
+  "group": {
+    "isolated": true,
+    "knockout": false,
+    "color_space": "DeviceRGB",
+    "bbox": [
+      0,
+      0,
+      80,
+      64
+    ],
+    "matrix": [
+      1,
+      0,
+      0,
+      1,
+      24,
+      24
+    ],
+    "implicit_inner_blend": "Normal"
+  },
+  "children": [
+    {
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "rect": [
+        0,
+        0,
+        80,
+        64
+      ]
+    },
+    {
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "rect": [
+        24,
+        16,
+        32,
+        32
+      ]
+    }
+  ],
+  "literal_math": "Normal: opaque black over white gives black. Screen: 1-(1-1)*(1-0)=1, hence white. Outer Screen over opaque black is the identity for both endpoint colors. No fractional alpha or channel rounding.",
+  "following_marker": "After Do and before caller Q, black over a prepainted white marker remains white under restored caller Screen. A leaked inner Normal would blacken it.",
+  "controls": [
+    "explicit inner Normal group",
+    "independent page flat rectangles",
+    "ordinary Form with identical children inherits Screen",
+    "explicit inner Screen group gives the valid negative"
+  ],
+  "minimum_probe_margin_points": 2,
+  "scope": "One omitted-inner-BM reset assertion; no new generic group compositing, alpha reset, Form restore, basic blend formula or upstream equivalence credit."
+}

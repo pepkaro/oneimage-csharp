@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/tmp/oneimage-group-blend-reset-rae7mfl9/grade-product.py", line 23, in <module>
+    s=dpi//72;f=p/'product-captures'/f'group-blend-reset-{dpi}.rgba';b=f.read_bytes();meta=json.loads(f.with_suffix('.json').read_text());assert h(b)==meta['sha256']
+                                                                       ^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1019, in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/tmp/oneimage-group-blend-reset-rae7mfl9/product-captures/group-blend-reset-72.rgba'

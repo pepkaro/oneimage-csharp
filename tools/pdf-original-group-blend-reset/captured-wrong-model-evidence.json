@@ -1,0 +1,59 @@
+{
+  "scope": "Actual subject interiors reject inherited caller Screen, leaked inner Normal and omitted group painting",
+  "records": [
+    {
+      "engine": "pdfium",
+      "dpi": 72,
+      "wrong_model_mismatches": {
+        "inherit-caller-Screen": 576,
+        "leak-inner-Normal-to-caller": 128,
+        "omit-group-paint": 1920
+      }
+    },
+    {
+      "engine": "mupdf",
+      "dpi": 72,
+      "wrong_model_mismatches": {
+        "inherit-caller-Screen": 576,
+        "leak-inner-Normal-to-caller": 128,
+        "omit-group-paint": 1920
+      }
+    },
+    {
+      "engine": "pdfjs",
+      "dpi": 72,
+      "wrong_model_mismatches": {
+        "inherit-caller-Screen": 576,
+        "leak-inner-Normal-to-caller": 128,
+        "omit-group-paint": 1920
+      }
+    },
+    {
+      "engine": "pdfium",
+      "dpi": 144,
+      "wrong_model_mismatches": {
+        "inherit-caller-Screen": 2304,
+        "leak-inner-Normal-to-caller": 512,
+        "omit-group-paint": 7680
+      }
+    },
+    {
+      "engine": "mupdf",
+      "dpi": 144,
+      "wrong_model_mismatches": {
+        "inherit-caller-Screen": 2304,
+        "leak-inner-Normal-to-caller": 512,
+        "omit-group-paint": 7680
+      }
+    },
+    {
+      "engine": "pdfjs",
+      "dpi": 144,
+      "wrong_model_mismatches": {
+        "inherit-caller-Screen": 2304,
+        "leak-inner-Normal-to-caller": 512,
+        "omit-group-paint": 7680
+      }
+    }
+  ]
+}

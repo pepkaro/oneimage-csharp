@@ -1,0 +1,22 @@
+[
+  {
+    "command": [
+      "/tmp/oneimage-runtime-restored-157-7lla39ov/dotnet/dotnet",
+      "/tmp/oneimage-group-blend-reset-rae7mfl9/product/OneImage.Pdf.Tests.dll",
+      "-preEnumerateTheories",
+      "-automated"
+    ],
+    "log": "focused-execution.log",
+    "exit": 0,
+    "capture_directory": "/tmp/oneimage-group-blend-reset-rae7mfl9/product-captures"
+  },
+  {
+    "command": [
+      "python",
+      "/tmp/oneimage-group-blend-reset-rae7mfl9/grade-product.py"
+    ],
+    "log": "product-grade.log",
+    "exit": 0,
+    "capture_directory": "/tmp/oneimage-group-blend-reset-rae7mfl9/product-captures"
+  }
+]
