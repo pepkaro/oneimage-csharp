@@ -1,0 +1,234 @@
+{
+  "clauses": [
+    "8.4.5 Table58 D and cumulative gs",
+    "8.4.3.6",
+    "8.4.3.3 butt caps"
+  ],
+  "initial_d": {
+    "array": [
+      18,
+      6
+    ],
+    "phase": 0
+  },
+  "dash_dictionary": {
+    "D": [
+      [
+        10,
+        6
+      ],
+      3
+    ]
+  },
+  "width_only_dictionary": {
+    "LW": 8
+  },
+  "solid_dictionary": {
+    "D": [
+      [],
+      0
+    ]
+  },
+  "operations": [
+    "initial d",
+    "Dash gs",
+    "Width gs omits D",
+    "stroke",
+    "Solid gs replaces D with empty array/zero",
+    "stroke",
+    "Dash gs reapplies both D elements",
+    "stroke"
+  ],
+  "literal_correct_intervals": [
+    [
+      [
+        0,
+        7
+      ],
+      [
+        13,
+        23
+      ],
+      [
+        29,
+        39
+      ],
+      [
+        45,
+        55
+      ]
+    ],
+    [
+      [
+        0,
+        61
+      ]
+    ],
+    [
+      [
+        0,
+        7
+      ],
+      [
+        13,
+        23
+      ],
+      [
+        29,
+        39
+      ],
+      [
+        45,
+        55
+      ]
+    ]
+  ],
+  "valid_old_pattern_negative": [
+    [
+      [
+        0,
+        18
+      ],
+      [
+        24,
+        42
+      ],
+      [
+        48,
+        61
+      ]
+    ],
+    [
+      [
+        0,
+        18
+      ],
+      [
+        24,
+        42
+      ],
+      [
+        48,
+        61
+      ]
+    ],
+    [
+      [
+        0,
+        18
+      ],
+      [
+        24,
+        42
+      ],
+      [
+        48,
+        61
+      ]
+    ]
+  ],
+  "wrong_phase_only_intervals": [
+    [
+      [
+        0,
+        10
+      ],
+      [
+        16,
+        26
+      ],
+      [
+        32,
+        42
+      ],
+      [
+        48,
+        58
+      ]
+    ],
+    [
+      [
+        0,
+        61
+      ]
+    ],
+    [
+      [
+        0,
+        10
+      ],
+      [
+        16,
+        26
+      ],
+      [
+        32,
+        42
+      ],
+      [
+        48,
+        58
+      ]
+    ]
+  ],
+  "wrong_empty_array_ignored_intervals": [
+    [
+      [
+        0,
+        7
+      ],
+      [
+        13,
+        23
+      ],
+      [
+        29,
+        39
+      ],
+      [
+        45,
+        55
+      ]
+    ],
+    [
+      [
+        0,
+        7
+      ],
+      [
+        13,
+        23
+      ],
+      [
+        29,
+        39
+      ],
+      [
+        45,
+        55
+      ]
+    ],
+    [
+      [
+        0,
+        7
+      ],
+      [
+        13,
+        23
+      ],
+      [
+        29,
+        39
+      ],
+      [
+        45,
+        55
+      ]
+    ]
+  ],
+  "minimum_interval_probe_distance_points": 2,
+  "flat_controls": "Independently filled8-point-high rectangles; separate direct d controls",
+  "scope": "Page-only ExtGState.D replacement, empty-array reset and preservation under unrelated LW. Basic dash, subpath reset, Form-resource lookup and generic sparse-state rules receive no duplicate credit.",
+  "upstream_equivalence": false
+}
