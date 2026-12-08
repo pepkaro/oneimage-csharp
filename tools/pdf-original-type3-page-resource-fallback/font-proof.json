@@ -1,0 +1,55 @@
+{
+  "license": "MIT",
+  "iso": "ISO-TYPE3-PAGE-RESOURCES-01",
+  "subject_font_resources": "omitted, as expressly allowed by Table112",
+  "page_binding": {
+    "category": "XObject",
+    "name": "Tile",
+    "object": 8
+  },
+  "charproc": {
+    "first_operator": "800 0 d0",
+    "image_call": "/Tile Do",
+    "bbox": [
+      0,
+      0,
+      600,
+      400
+    ]
+  },
+  "widths": [
+    800
+  ],
+  "font_matrix": [
+    0.001,
+    0,
+    0,
+    0.001,
+    0,
+    0
+  ],
+  "font_size": 40,
+  "expected_image_rect": [
+    24,
+    48,
+    24,
+    16
+  ],
+  "image": {
+    "width": 3,
+    "height": 2,
+    "bpc": 8,
+    "samples_top_first": [
+      0,
+      255,
+      0,
+      255,
+      0,
+      255
+    ],
+    "opaque": true
+  },
+  "basis": "The Resources entry is optional; absent font resources require named resources in a glyph description to be looked up on the page. A colored d0 glyph may paint this ordinary image; no d1 image restriction is used.",
+  "controls": "Font-owned complete resource dictionary, direct page-image invocation, independently painted flat grid and exterior guards. Only the absent-font-resource fallback is new credit.",
+  "provenance": "All glyph metrics, font dictionary, encoding, raster samples and geometry newly authored MIT; no external font/image asset or cache/reading-order claim."
+}

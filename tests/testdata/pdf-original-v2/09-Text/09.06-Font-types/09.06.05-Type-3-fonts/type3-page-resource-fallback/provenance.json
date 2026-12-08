@@ -1,0 +1,70 @@
+{
+  "id": "ISO-TYPE3-PAGE-RESOURCES-01",
+  "title": "Type3 absent Resources uses page image binding",
+  "license": "MIT",
+  "authorship": "All page/font/function dictionaries, glyph/image sample data and independent flat geometry newly authored MIT. No external font or borrowed/copied/private/upstream PDF or image asset.",
+  "primary_clause": "ISO 32000-1:2008 9.6.5",
+  "input": {
+    "file": "original.pdf",
+    "bytes": 1757,
+    "sha256": "734792fd4c1df5c00e5e57032c66f8dee6a68950e76027eeb5866ab37f4fe8ce"
+  },
+  "oracle": {
+    "file": "oracle.json",
+    "sha256": "1802fb917da6bbc85736b35964649c88145bcca483bd58f28b41a24c06fafbd4",
+    "regions": 43,
+    "visits72": 1456
+  },
+  "settings": {
+    "page": 0,
+    "dpis": [
+      72,
+      144
+    ],
+    "background": "opaque white",
+    "box": "CropBox",
+    "annotations": "view; fixture has none",
+    "intent": "display"
+  },
+  "reference_pins": {
+    "pdfium": "153.0.7999.0",
+    "pypdfium2": "5.13.0",
+    "mupdf": "1.26.11",
+    "pymupdf": "1.26.6",
+    "pdfjs": "6.5.438",
+    "build": "0a4153349",
+    "canvas": "1.1.1",
+    "node": "24.22.3"
+  },
+  "reference_result": {
+    "captures": 6,
+    "all_declared_interiors_pass": true,
+    "full_image_equivalence_claim": false
+  },
+  "product_result": {
+    "unique_rows": 2,
+    "actual_executions": 2,
+    "passed": 2,
+    "analyzers": 5,
+    "diagnostics": 0,
+    "runtime": "OneImage/OneImage.Pdf1.11.1 at eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12; bundled OnePDF1.18"
+  },
+  "expected_images": [
+    {
+      "file": "expected-72.png",
+      "dpi": 72,
+      "selected_engine": "PDFium",
+      "bytes": 492,
+      "sha256": "69024616f6eb109aee034ced88f628b6872bd817c8a38a742889052a919d2141"
+    },
+    {
+      "file": "expected-144.png",
+      "dpi": 144,
+      "selected_engine": "PDFium",
+      "bytes": 1132,
+      "sha256": "319a3420605b1e51e38624a063019d4862cbf417c92df48b53b6e160204e6636"
+    }
+  ],
+  "scope": "A colored original Type3 glyph omits the optional font Resources dictionary and invokes its ordinary image by the page XObject name Tile. A font with an explicit complete dictionary, direct page-image invocation and independent flat cells verify the same layout. Only the absent-font-resource fallback receives new credit; no cache or extraction claim.",
+  "limits": "One narrow raster assertion; independent case receipts, not a combined gate. Normal project/full CI pending. No standalone current-OnePDF semantic, whole-image or upstream parity claim. Existing reference holds unchanged and ungraded."
+}
