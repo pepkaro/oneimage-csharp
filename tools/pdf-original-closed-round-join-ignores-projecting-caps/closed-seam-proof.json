@@ -1,0 +1,119 @@
+{
+  "license": "MIT",
+  "iso": "ISO-CLOSED-ROUND-JOIN-CAPS-01",
+  "path": [
+    [
+      80,
+      80
+    ],
+    [
+      176,
+      80
+    ],
+    [
+      176,
+      176
+    ],
+    [
+      80,
+      176
+    ]
+  ],
+  "width": 64,
+  "radius": 32,
+  "join": "round",
+  "subject_cap": "projecting square",
+  "closed_with": "h",
+  "controls": [
+    "same closed contour with butt cap",
+    "same coordinates with explicit open return and projecting caps",
+    "independently filled flat body/corner neighborhoods"
+  ],
+  "geometry": {
+    "body_rectangles": [
+      [
+        80,
+        48,
+        96,
+        64
+      ],
+      [
+        144,
+        80,
+        64,
+        96
+      ],
+      [
+        80,
+        144,
+        96,
+        64
+      ],
+      [
+        48,
+        80,
+        64,
+        96
+      ]
+    ],
+    "round_join_disks": [
+      [
+        80,
+        80
+      ],
+      [
+        176,
+        80
+      ],
+      [
+        176,
+        176
+      ],
+      [
+        80,
+        176
+      ]
+    ],
+    "disk_radius": 32,
+    "open_cap_extra": [
+      48,
+      48,
+      32,
+      32
+    ],
+    "flat_corner_patches": [
+      [
+        54,
+        64,
+        4,
+        4
+      ],
+      [
+        62,
+        62,
+        8,
+        8
+      ],
+      [
+        198,
+        188,
+        4,
+        4
+      ],
+      [
+        186,
+        186,
+        8,
+        8
+      ]
+    ]
+  },
+  "probes": {
+    "cap_only_corner": "[51,51,4,4] has dx,dy25..29 from80,80. Its closest point distance sqrt(25^2+25^2)>32, outside the round sector, but lies strictly inside the projecting-cap square[48,48,32,32].",
+    "round_not_bevel": "[55,65,2,2] has dx23..25,dy13..15, farthest distance sqrt(25^2+15^2)<32, while every point lies outside the bevel line x+y>=128. Its circle margin exceeds2.8pt.",
+    "far_corner": "Matching radius/interior/cap-square probes at176,176 verify round joining away from the seam; an accidental miter mode differs there too.",
+    "flat": "Only declared neighborhoods are reproduced by flat rectangles; no full rounded-silhouette or antialiased-edge equivalence is asserted."
+  },
+  "basis": "8.5.3.2 applies line caps to open unconnected ends and line joins to connected segments. h connects last to first. Table55 round join uses a circular arc of diameter line width. A nondegenerate closed contour has no endpoints to cap.",
+  "scope": "Only independence of a solid closed round seam from projecting endpoint caps. No dashed/degenerate/tiny path, general cap-size, generic round-join, full-image or earlier closed-path credit."
+}
