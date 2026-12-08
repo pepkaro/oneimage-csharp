@@ -1,0 +1,66 @@
+{
+  "unique_rows": 2,
+  "total_executions": 2,
+  "passed": 2,
+  "failed": 0,
+  "analyzers": 5,
+  "compiler_diagnostics": 0,
+  "source_sha256": "365a24816b2f34f5e39963524e26d4fd0b9a55a73b1da399def791685e09de7c",
+  "source_embedded_bytes_verified": true,
+  "loaded": [
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OneImage",
+      "path": "/tmp/oneimage-calculator-shading-tv0qv5gm/product/OneImage.dll",
+      "sha256": "27da9db1ace8d5bdfd7467e4117d8b7e29755178f7e66c85e144a2218a1115a5",
+      "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OneImage.Pdf",
+      "path": "/tmp/oneimage-calculator-shading-tv0qv5gm/product/OneImage.Pdf.dll",
+      "sha256": "861cffeeee8bdf0e41840a54127db63fd644d563adbfda1a7efcb8ac06204d63",
+      "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OnePdf",
+      "path": "/tmp/oneimage-calculator-shading-tv0qv5gm/product/OnePdf.dll",
+      "sha256": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce",
+      "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OnePdf.Fonts",
+      "path": "/tmp/oneimage-calculator-shading-tv0qv5gm/product/OnePdf.Fonts.dll",
+      "sha256": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17",
+      "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "framework": ".NET 10.0.14"
+    }
+  ],
+  "rows": [
+    {
+      "dpi": 72,
+      "width": 672,
+      "height": 128,
+      "visits": 29184,
+      "wrong": 0,
+      "rgba_sha256": "7ddd64b0eb02303b81978af69dcbed0cda490ba7475e447a94f45162d56e1fd4",
+      "png_sha256": "2eaf451165f71e0bd338ff7ae25c35b69bdd1fcacd2f9324f09121be37cf447a"
+    },
+    {
+      "dpi": 144,
+      "width": 1344,
+      "height": 256,
+      "visits": 116736,
+      "wrong": 0,
+      "rgba_sha256": "3cdc9f8ccf485adb9fa290f1ebdb08e9ea5136b615dca091d6d0552626815d41",
+      "png_sha256": "02a781eb63b97aeab9d9fe945a28e4d2b75c9076c8c7d7b125b949b85ec0949a"
+    }
+  ],
+  "normal_project_build": "Not run; existing full-project CI hold unchanged. Focused compilation only.",
+  "coverage": "One Type4 calculator conditional-to-shading rendering behavior, two DPI rows; no upstream equivalence or separate current OnePDF semantic credit."
+}
