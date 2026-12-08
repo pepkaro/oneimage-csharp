@@ -1,0 +1,68 @@
+{
+  "unique_rows": 2,
+  "total_executions": 2,
+  "passed": 2,
+  "failed": 0,
+  "analyzers": 5,
+  "compiler_diagnostics": 0,
+  "source_sha256": "37548a70bcb62514c49daf20f761799d337f119c9075cf9c8d3805b55fdb4192",
+  "source_embedded_bytes_verified": true,
+  "loaded": [
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OneImage",
+      "path": "/tmp/oneimage-cubic-terminal-projecting-cap-iivdhp3v/product/OneImage.dll",
+      "sha256": "27da9db1ace8d5bdfd7467e4117d8b7e29755178f7e66c85e144a2218a1115a5",
+      "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OneImage.Pdf",
+      "path": "/tmp/oneimage-cubic-terminal-projecting-cap-iivdhp3v/product/OneImage.Pdf.dll",
+      "sha256": "861cffeeee8bdf0e41840a54127db63fd644d563adbfda1a7efcb8ac06204d63",
+      "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OnePdf",
+      "path": "/tmp/oneimage-cubic-terminal-projecting-cap-iivdhp3v/product/OnePdf.dll",
+      "sha256": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce",
+      "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OnePdf.Fonts",
+      "path": "/tmp/oneimage-cubic-terminal-projecting-cap-iivdhp3v/product/OnePdf.Fonts.dll",
+      "sha256": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17",
+      "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "framework": ".NET 10.0.14"
+    }
+  ],
+  "rows": [
+    {
+      "dpi": 72,
+      "width": 896,
+      "height": 208,
+      "visits": 2632,
+      "wrong": 0,
+      "rgba_sha256": "eac52552e5b2d3304d953b076d67457d73392f693bfeac4d544cb1b450caae36",
+      "png_sha256": "9cca3a7d91570b66d01bff51b872b51052e0411e0b8f89d1220ac98a7a963387"
+    },
+    {
+      "dpi": 144,
+      "width": 1792,
+      "height": 416,
+      "visits": 10528,
+      "wrong": 0,
+      "rgba_sha256": "9901d2c16f5c14d2509516d24dac83a316103f16e94f57a1b2a27b84acec76a0",
+      "png_sha256": "0b02d603b6abacb3f0909f55e5bc4134e8568919baa7cd39568d68e1242329df"
+    }
+  ],
+  "normal_project_build": "Not run; existing full-project CI hold unchanged. Focused compilation only.",
+  "coverage": "One independently authored ISO-CUBIC-TERMINAL-PROJECTING-CAP-01 rendering assertion. Two DPI rows; no current OnePDF semantic or upstream parity claim; existing holds unchanged."
+}
+/tmp/oneimage-cubic-terminal-projecting-cap-iivdhp3v/grade-product.py:29: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  wrong+=sum(v!=tuple(r['rgb']+[255]) for v in pixels.getdata());visits+=rw*rh*s*s
