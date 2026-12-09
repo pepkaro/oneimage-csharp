@@ -1,0 +1,35 @@
+{
+  "primary": "ISO32000-1:2008 9.6.5/Table113 d1 with 8.9.6.2 stencil masking",
+  "source_url": "https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf",
+  "source_sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+  "physical_pages": [
+    {
+      "zero_based_page": 211,
+      "text_sha256": "f00f84f66518783f1bab1eceab171c2c22a905e3dc2d1ce6dcb8802829e31d4b"
+    },
+    {
+      "zero_based_page": 220,
+      "text_sha256": "685c0a29a837b9b0a672680d6b1b0aa6d1af026a6ab167258739067e1119963f"
+    },
+    {
+      "zero_based_page": 221,
+      "text_sha256": "694035432a6416855284e0f7cd73c8f70204356242e8f00c2750fa46bb53cb2f"
+    },
+    {
+      "zero_based_page": 267,
+      "text_sha256": "4fa4dcceee48df81d3a73e36505717bfcf5a06517869426e4e3ba96286c74224"
+    },
+    {
+      "zero_based_page": 268,
+      "text_sha256": "d9e02d771b0b6109f4dd8d9267d09bc919545dcfa7827903deeb50dcabaa0b2f"
+    }
+  ],
+  "rules": [
+    "A d1 glyph specifies shape only, and its color comes from graphics state at each text-showing invocation.",
+    "Images carrying their own colors are not allowed in d1 glyphs, but image masks are expressly acceptable. This glyph uses only a legal ImageMask.",
+    "Stencil BPC1 has no ColorSpace; Decode0,1 means bit0 paints current nonstroking color and bit1 leaves backdrop untouched.",
+    "The original two source rows40/80 paint top-left and bottom-right. Text font32 with1000-unit advance and Tc8 gives glyph origins16,56,96. Every glyph bound encloses all marks."
+  ],
+  "conformance": "Finite bounded opaque inputs, complete font and page resources, no glyph color operators, no font repair, security case, external or copied asset.",
+  "oracle": "Endpoint RGB red-blue-red on the same glyph, direct-mask and independently filled flat quadrant controls."
+}
