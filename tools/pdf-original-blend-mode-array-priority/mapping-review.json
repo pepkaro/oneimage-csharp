@@ -1,0 +1,31 @@
+{
+  "canonical_id": "mozilla:issue11279",
+  "canonical_pin": "45a902c03843b5300dc799d535ad8f4fcdac0b30",
+  "later_inventory_pin": "d4da7f6542bfdf7f256db30f28fa7057c9006ca3",
+  "manifest_blob": "f78b1186f3da8dcd5bcfba2d00ce341e41084006",
+  "pins_full_manifest_byte_identical": true,
+  "source_index_zero_based": 437,
+  "source_ordinal_one_based": 438,
+  "tracker": "https://github.com/pepkaro/oneimage-csharp/issues/42",
+  "entry": {
+    "id": "issue11279",
+    "file": "pdfs/issue11279.pdf",
+    "md5": "03361d24f3ed63b93f77abf731f8fc73",
+    "rounds": 1,
+    "link": false,
+    "type": "eq"
+  },
+  "maintainer_commit": "5c266f0e8c3f39b8d8dce146c5414dec82f2a8c7",
+  "commit_proof": "Textual evaluator patch says the first supported BM value fixes issue11279.pdf and adds this exact eq descriptor in the same commit. No upstream PDF bytes, templates or images fetched.",
+  "pinned_source": {
+    "path": "src/core/evaluator.js",
+    "blob": "a02cf78da6ba522326477f89d6cec3348e5ddaee",
+    "lines": "135-147",
+    "assertion": "Array order is walked and first supported mode returned; exact source comment identifies visual issue11279."
+  },
+  "narrow_correspondence": "First-supported blend-mode array selection in the page raster path. New original uses only two supported standard names, with no unknown-mode fallback.",
+  "limits": "No upstream input executed; source scene, exact array contents, page, artwork and pixel routes not inspected. No full-row, exact scene or suite parity claim; no new generic fallback/formula unit credit.",
+  "actual_upstream_runs": 0,
+  "verified_full_row_equivalence": false,
+  "qualification": "Original qualified for the narrow mapped selection behavior: six agreeing pinned views and two focused product rows; no upstream input or full-row equivalence"
+}

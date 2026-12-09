@@ -1,0 +1,1110 @@
+{
+  "schema": 1,
+  "id": "ISO-BLEND-MODE-ARRAY-PRIORITY-01",
+  "width": 384,
+  "height": 208,
+  "coordinate_system": "integer half-open PDF bottom-left rectangles; captures top-row-first",
+  "color": "opaque exact endpoint RGB; no antialiased-edge scoring",
+  "annotations": false,
+  "backdrop": [
+    255,
+    0,
+    0
+  ],
+  "source": [
+    0,
+    0,
+    255
+  ],
+  "formula": {
+    "Multiply": "Cb*Cs",
+    "Screen": "Cb+Cs-Cb*Cs",
+    "Normal": "Cs"
+  },
+  "rows": [
+    {
+      "id": "multiply-first",
+      "array": [
+        "Multiply",
+        "Screen"
+      ],
+      "mode": "Multiply",
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "screen-first",
+      "array": [
+        "Screen",
+        "Multiply"
+      ],
+      "mode": "Screen",
+      "rgb": [
+        255,
+        0,
+        255
+      ]
+    },
+    {
+      "id": "multiply-first-repeat",
+      "array": [
+        "Multiply",
+        "Screen"
+      ],
+      "mode": "Multiply",
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "models": {
+    "last_supported": {
+      "wrong72": 2688,
+      "wrong144": 10752,
+      "overrides": {
+        "multiply-first/array/paint-interior": [
+          255,
+          0,
+          255
+        ],
+        "screen-first/array/paint-interior": [
+          0,
+          0,
+          0
+        ],
+        "multiply-first-repeat/array/paint-interior": [
+          255,
+          0,
+          255
+        ]
+      }
+    },
+    "ignore_arrays": {
+      "wrong72": 2688,
+      "wrong144": 10752,
+      "overrides": {
+        "multiply-first/array/paint-interior": [
+          0,
+          0,
+          255
+        ],
+        "screen-first/array/paint-interior": [
+          0,
+          0,
+          255
+        ],
+        "multiply-first-repeat/array/paint-interior": [
+          0,
+          0,
+          255
+        ]
+      }
+    },
+    "force_multiply": {
+      "wrong72": 896,
+      "wrong144": 3584,
+      "overrides": {
+        "screen-first/array/paint-interior": [
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "visits72": 13904,
+  "visits144": 55616,
+  "regions": [
+    {
+      "name": "multiply-first/array/paint-interior",
+      "rect": [
+        36,
+        156,
+        56,
+        16
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "panel": "array",
+      "row": 0,
+      "role": "paint"
+    },
+    {
+      "name": "multiply-first/array/red-left",
+      "rect": [
+        20,
+        156,
+        8,
+        16
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ],
+      "panel": "array",
+      "row": 0,
+      "role": "backdrop"
+    },
+    {
+      "name": "multiply-first/array/red-top",
+      "rect": [
+        36,
+        178,
+        56,
+        4
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ],
+      "panel": "array",
+      "row": 0,
+      "role": "backdrop"
+    },
+    {
+      "name": "multiply-first/array/left-frame",
+      "rect": [
+        13,
+        152,
+        2,
+        24
+      ],
+      "rgb": [
+        0,
+        255,
+        0
+      ],
+      "panel": "array",
+      "row": 0,
+      "role": "frame"
+    },
+    {
+      "name": "multiply-first/array/top-frame",
+      "rect": [
+        20,
+        185,
+        88,
+        2
+      ],
+      "rgb": [
+        0,
+        255,
+        0
+      ],
+      "panel": "array",
+      "row": 0,
+      "role": "frame"
+    },
+    {
+      "name": "multiply-first/array/gap",
+      "rect": [
+        118,
+        156,
+        4,
+        16
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "array",
+      "row": 0,
+      "role": "gap"
+    },
+    {
+      "name": "multiply-first/name/paint-interior",
+      "rect": [
+        164,
+        156,
+        56,
+        16
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "panel": "name",
+      "row": 0,
+      "role": "paint"
+    },
+    {
+      "name": "multiply-first/name/red-left",
+      "rect": [
+        148,
+        156,
+        8,
+        16
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ],
+      "panel": "name",
+      "row": 0,
+      "role": "backdrop"
+    },
+    {
+      "name": "multiply-first/name/red-top",
+      "rect": [
+        164,
+        178,
+        56,
+        4
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ],
+      "panel": "name",
+      "row": 0,
+      "role": "backdrop"
+    },
+    {
+      "name": "multiply-first/name/left-frame",
+      "rect": [
+        141,
+        152,
+        2,
+        24
+      ],
+      "rgb": [
+        0,
+        255,
+        0
+      ],
+      "panel": "name",
+      "row": 0,
+      "role": "frame"
+    },
+    {
+      "name": "multiply-first/name/top-frame",
+      "rect": [
+        148,
+        185,
+        88,
+        2
+      ],
+      "rgb": [
+        0,
+        255,
+        0
+      ],
+      "panel": "name",
+      "row": 0,
+      "role": "frame"
+    },
+    {
+      "name": "multiply-first/name/gap",
+      "rect": [
+        246,
+        156,
+        4,
+        16
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "name",
+      "row": 0,
+      "role": "gap"
+    },
+    {
+      "name": "multiply-first/flat/paint-interior",
+      "rect": [
+        292,
+        156,
+        56,
+        16
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "panel": "flat",
+      "row": 0,
+      "role": "paint"
+    },
+    {
+      "name": "multiply-first/flat/red-left",
+      "rect": [
+        276,
+        156,
+        8,
+        16
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ],
+      "panel": "flat",
+      "row": 0,
+      "role": "backdrop"
+    },
+    {
+      "name": "multiply-first/flat/red-top",
+      "rect": [
+        292,
+        178,
+        56,
+        4
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ],
+      "panel": "flat",
+      "row": 0,
+      "role": "backdrop"
+    },
+    {
+      "name": "multiply-first/flat/left-frame",
+      "rect": [
+        269,
+        152,
+        2,
+        24
+      ],
+      "rgb": [
+        0,
+        255,
+        0
+      ],
+      "panel": "flat",
+      "row": 0,
+      "role": "frame"
+    },
+    {
+      "name": "multiply-first/flat/top-frame",
+      "rect": [
+        276,
+        185,
+        88,
+        2
+      ],
+      "rgb": [
+        0,
+        255,
+        0
+      ],
+      "panel": "flat",
+      "row": 0,
+      "role": "frame"
+    },
+    {
+      "name": "multiply-first/flat/gap",
+      "rect": [
+        374,
+        156,
+        4,
+        16
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "flat",
+      "row": 0,
+      "role": "gap"
+    },
+    {
+      "name": "screen-first/array/paint-interior",
+      "rect": [
+        36,
+        100,
+        56,
+        16
+      ],
+      "rgb": [
+        255,
+        0,
+        255
+      ],
+      "panel": "array",
+      "row": 1,
+      "role": "paint"
+    },
+    {
+      "name": "screen-first/array/red-left",
+      "rect": [
+        20,
+        100,
+        8,
+        16
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ],
+      "panel": "array",
+      "row": 1,
+      "role": "backdrop"
+    },
+    {
+      "name": "screen-first/array/red-top",
+      "rect": [
+        36,
+        122,
+        56,
+        4
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ],
+      "panel": "array",
+      "row": 1,
+      "role": "backdrop"
+    },
+    {
+      "name": "screen-first/array/left-frame",
+      "rect": [
+        13,
+        96,
+        2,
+        24
+      ],
+      "rgb": [
+        0,
+        255,
+        0
+      ],
+      "panel": "array",
+      "row": 1,
+      "role": "frame"
+    },
+    {
+      "name": "screen-first/array/top-frame",
+      "rect": [
+        20,
+        129,
+        88,
+        2
+      ],
+      "rgb": [
+        0,
+        255,
+        0
+      ],
+      "panel": "array",
+      "row": 1,
+      "role": "frame"
+    },
+    {
+      "name": "screen-first/array/gap",
+      "rect": [
+        118,
+        100,
+        4,
+        16
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "array",
+      "row": 1,
+      "role": "gap"
+    },
+    {
+      "name": "screen-first/name/paint-interior",
+      "rect": [
+        164,
+        100,
+        56,
+        16
+      ],
+      "rgb": [
+        255,
+        0,
+        255
+      ],
+      "panel": "name",
+      "row": 1,
+      "role": "paint"
+    },
+    {
+      "name": "screen-first/name/red-left",
+      "rect": [
+        148,
+        100,
+        8,
+        16
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ],
+      "panel": "name",
+      "row": 1,
+      "role": "backdrop"
+    },
+    {
+      "name": "screen-first/name/red-top",
+      "rect": [
+        164,
+        122,
+        56,
+        4
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ],
+      "panel": "name",
+      "row": 1,
+      "role": "backdrop"
+    },
+    {
+      "name": "screen-first/name/left-frame",
+      "rect": [
+        141,
+        96,
+        2,
+        24
+      ],
+      "rgb": [
+        0,
+        255,
+        0
+      ],
+      "panel": "name",
+      "row": 1,
+      "role": "frame"
+    },
+    {
+      "name": "screen-first/name/top-frame",
+      "rect": [
+        148,
+        129,
+        88,
+        2
+      ],
+      "rgb": [
+        0,
+        255,
+        0
+      ],
+      "panel": "name",
+      "row": 1,
+      "role": "frame"
+    },
+    {
+      "name": "screen-first/name/gap",
+      "rect": [
+        246,
+        100,
+        4,
+        16
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "name",
+      "row": 1,
+      "role": "gap"
+    },
+    {
+      "name": "screen-first/flat/paint-interior",
+      "rect": [
+        292,
+        100,
+        56,
+        16
+      ],
+      "rgb": [
+        255,
+        0,
+        255
+      ],
+      "panel": "flat",
+      "row": 1,
+      "role": "paint"
+    },
+    {
+      "name": "screen-first/flat/red-left",
+      "rect": [
+        276,
+        100,
+        8,
+        16
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ],
+      "panel": "flat",
+      "row": 1,
+      "role": "backdrop"
+    },
+    {
+      "name": "screen-first/flat/red-top",
+      "rect": [
+        292,
+        122,
+        56,
+        4
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ],
+      "panel": "flat",
+      "row": 1,
+      "role": "backdrop"
+    },
+    {
+      "name": "screen-first/flat/left-frame",
+      "rect": [
+        269,
+        96,
+        2,
+        24
+      ],
+      "rgb": [
+        0,
+        255,
+        0
+      ],
+      "panel": "flat",
+      "row": 1,
+      "role": "frame"
+    },
+    {
+      "name": "screen-first/flat/top-frame",
+      "rect": [
+        276,
+        129,
+        88,
+        2
+      ],
+      "rgb": [
+        0,
+        255,
+        0
+      ],
+      "panel": "flat",
+      "row": 1,
+      "role": "frame"
+    },
+    {
+      "name": "screen-first/flat/gap",
+      "rect": [
+        374,
+        100,
+        4,
+        16
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "flat",
+      "row": 1,
+      "role": "gap"
+    },
+    {
+      "name": "multiply-first-repeat/array/paint-interior",
+      "rect": [
+        36,
+        44,
+        56,
+        16
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "panel": "array",
+      "row": 2,
+      "role": "paint"
+    },
+    {
+      "name": "multiply-first-repeat/array/red-left",
+      "rect": [
+        20,
+        44,
+        8,
+        16
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ],
+      "panel": "array",
+      "row": 2,
+      "role": "backdrop"
+    },
+    {
+      "name": "multiply-first-repeat/array/red-top",
+      "rect": [
+        36,
+        66,
+        56,
+        4
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ],
+      "panel": "array",
+      "row": 2,
+      "role": "backdrop"
+    },
+    {
+      "name": "multiply-first-repeat/array/left-frame",
+      "rect": [
+        13,
+        40,
+        2,
+        24
+      ],
+      "rgb": [
+        0,
+        255,
+        0
+      ],
+      "panel": "array",
+      "row": 2,
+      "role": "frame"
+    },
+    {
+      "name": "multiply-first-repeat/array/top-frame",
+      "rect": [
+        20,
+        73,
+        88,
+        2
+      ],
+      "rgb": [
+        0,
+        255,
+        0
+      ],
+      "panel": "array",
+      "row": 2,
+      "role": "frame"
+    },
+    {
+      "name": "multiply-first-repeat/array/gap",
+      "rect": [
+        118,
+        44,
+        4,
+        16
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "array",
+      "row": 2,
+      "role": "gap"
+    },
+    {
+      "name": "multiply-first-repeat/name/paint-interior",
+      "rect": [
+        164,
+        44,
+        56,
+        16
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "panel": "name",
+      "row": 2,
+      "role": "paint"
+    },
+    {
+      "name": "multiply-first-repeat/name/red-left",
+      "rect": [
+        148,
+        44,
+        8,
+        16
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ],
+      "panel": "name",
+      "row": 2,
+      "role": "backdrop"
+    },
+    {
+      "name": "multiply-first-repeat/name/red-top",
+      "rect": [
+        164,
+        66,
+        56,
+        4
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ],
+      "panel": "name",
+      "row": 2,
+      "role": "backdrop"
+    },
+    {
+      "name": "multiply-first-repeat/name/left-frame",
+      "rect": [
+        141,
+        40,
+        2,
+        24
+      ],
+      "rgb": [
+        0,
+        255,
+        0
+      ],
+      "panel": "name",
+      "row": 2,
+      "role": "frame"
+    },
+    {
+      "name": "multiply-first-repeat/name/top-frame",
+      "rect": [
+        148,
+        73,
+        88,
+        2
+      ],
+      "rgb": [
+        0,
+        255,
+        0
+      ],
+      "panel": "name",
+      "row": 2,
+      "role": "frame"
+    },
+    {
+      "name": "multiply-first-repeat/name/gap",
+      "rect": [
+        246,
+        44,
+        4,
+        16
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "name",
+      "row": 2,
+      "role": "gap"
+    },
+    {
+      "name": "multiply-first-repeat/flat/paint-interior",
+      "rect": [
+        292,
+        44,
+        56,
+        16
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "panel": "flat",
+      "row": 2,
+      "role": "paint"
+    },
+    {
+      "name": "multiply-first-repeat/flat/red-left",
+      "rect": [
+        276,
+        44,
+        8,
+        16
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ],
+      "panel": "flat",
+      "row": 2,
+      "role": "backdrop"
+    },
+    {
+      "name": "multiply-first-repeat/flat/red-top",
+      "rect": [
+        292,
+        66,
+        56,
+        4
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ],
+      "panel": "flat",
+      "row": 2,
+      "role": "backdrop"
+    },
+    {
+      "name": "multiply-first-repeat/flat/left-frame",
+      "rect": [
+        269,
+        40,
+        2,
+        24
+      ],
+      "rgb": [
+        0,
+        255,
+        0
+      ],
+      "panel": "flat",
+      "row": 2,
+      "role": "frame"
+    },
+    {
+      "name": "multiply-first-repeat/flat/top-frame",
+      "rect": [
+        276,
+        73,
+        88,
+        2
+      ],
+      "rgb": [
+        0,
+        255,
+        0
+      ],
+      "panel": "flat",
+      "row": 2,
+      "role": "frame"
+    },
+    {
+      "name": "multiply-first-repeat/flat/gap",
+      "rect": [
+        374,
+        44,
+        4,
+        16
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "flat",
+      "row": 2,
+      "role": "gap"
+    },
+    {
+      "name": "page/lower-left",
+      "rect": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "page",
+      "row": -1,
+      "role": "guard"
+    },
+    {
+      "name": "page/lower-right",
+      "rect": [
+        376,
+        4,
+        4,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "page",
+      "row": -1,
+      "role": "guard"
+    },
+    {
+      "name": "page/upper-left",
+      "rect": [
+        4,
+        192,
+        4,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "page",
+      "row": -1,
+      "role": "guard"
+    },
+    {
+      "name": "page/following-black",
+      "rect": [
+        370,
+        194,
+        4,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "panel": "page",
+      "row": -1,
+      "role": "guard"
+    }
+  ]
+}

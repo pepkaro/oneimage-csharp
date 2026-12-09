@@ -1,0 +1,56 @@
+{
+  "id": "ISO-BLEND-MODE-ARRAY-PRIORITY-01",
+  "license": "MIT",
+  "origin": "Independently authored standard blend-mode arrays and opaque endpoint geometry; no third-party assets",
+  "primary_clause_2008": "11.6.3",
+  "clauses_2008": [
+    "11.6.3",
+    "8.4.5/Table58",
+    "11.3.5/Table136"
+  ],
+  "pdf": {
+    "bytes": 1558,
+    "sha256": "bf99d4d5f561dcc75a7f1f8db6820e66bd9f7d207f065cf55c7dd5f806ef1768"
+  },
+  "oracle_sha256": "d45db1e981885da601f2f1c4cfee1d9c483783d7de600c991c70ae32f6adc84c",
+  "test": "tests/OneImage.Pdf.Tests/BlendModeArrayPriorityTests.cs",
+  "evidence": "tools/pdf-original-blend-mode-array-priority/reference-grading.json",
+  "settings": {
+    "page": 0,
+    "annotations": "off; none present",
+    "background": "opaque white",
+    "intent": "display",
+    "box": "explicit CropBox=MediaBox"
+  },
+  "expected": [
+    {
+      "file": "expected-72.png",
+      "dpi": 72,
+      "width": 384,
+      "height": 208,
+      "sha256": "330337f75ef6d3fb99f952ffab754661e20c08ef700e0a356ac6264748c3afae",
+      "engine": "PDFium 153.0.7999.0"
+    },
+    {
+      "file": "expected-144.png",
+      "dpi": 144,
+      "width": 768,
+      "height": 416,
+      "sha256": "1e6746582ba2a14eba89dc59ea51c2140d0cb890f3c52446301f1219bff01325",
+      "engine": "PDFium 153.0.7999.0"
+    }
+  ],
+  "reference_captures": 6,
+  "reference_visits": 208560,
+  "focused_product_rows": 2,
+  "focused_saved_frame_visits": 69520,
+  "full_project_CI": "pending",
+  "upstream_correspondence": {
+    "id": "mozilla:issue11279",
+    "scope": "first-supported blend-mode array selection",
+    "source_confirmed": true,
+    "actual_upstream_inputs_executed": 0,
+    "full_row_coverage": false
+  },
+  "new_generic_fallback_credit": 0
+}
