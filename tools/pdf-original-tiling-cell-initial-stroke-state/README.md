@@ -1,0 +1,17 @@
+# Tiling cells use parent-initial stroke state
+
+Original MIT raster integration for ISO32000-1:2008 §8.7.3.1 and §8.4.1/Table52. A reader obtains a tiling cell by installing the graphics state from the beginning of its parent stream, then painting and restoring the caller. Here the parent is the ordinary page stream: its initial width is1 and dash is solid. Later page w/d changes are not the cell's initial state.
+
+Two rows set page widths6/3 and dash arrays[2 2]/[3 1] with phases1/2. Each row compares a colored tiling cell with no w/d operators, an explicit1w/[]0d cell, and an independent filled rectangle. Cell Matrix4 maps the1-unit stroke to a4-unit page stripe. The cell sets its own black stroking color. All patterns have complete empty Resources,20×20 BBox and steps20. One1688-byte PDF1.7,256×192, eight objects, five streams,112 disjoint inset guards. No fonts, images, alpha, masks, recursive resources, borrowed artwork or external inputs.
+
+Six pinned reference views at72/144 DPI passed100,440 literal interior checks, zero wrong. Eighteen saved-capture comparisons reject forbidden inherited-width, inherited-dash and combined models. Two focused OneImage rows passed33,480 independently checked saved-product pixels, zero wrong. Standalone compilation used SDK10.0.403/runtime10.0.14, five hash-verified analyzers and warnings as errors, with zero diagnostics. Normal project build and full CI remain unverified.
+
+References: PDFium153.0.7999.0/pypdfium2 5.13.0; PDF.js6.5.438 build0a4153349/Canvas1.1.1/Node24.22.3; native MuPDF1.26.11/PyMuPDF1.26.6. Loaded OneImage/OneImage.Pdf1.11.1 and OnePDF/Fonts1.18 identities are recorded. Visible CropBox, opaque white, annotations off, display intent. Agreement covers declared interiors and dimensions, not antialiased edges or encoded-PNG equality.
+
+Narrow upstream association: PDF.js tiling_pattern_cell_state, zero-based manifest row1426 at d4da7f6542bfdf7f256db30f28fa7057c9006ca3, manifest blob f78b1186f3da8dcd5bcfba2d00ce341e41084006. Its about metadata specifies single-tile pattern fills after line-width, dash and stroke-alpha changes; [commit e45b149e](https://github.com/mozilla/pdf.js/commit/e45b149ebc8ef13b266af9b7f5a7b80a1ea4c554) documents starting direct cells from initial graphics state. The pinned source calls resetGraphicsState before ordinary direct cell painting. This original independently verifies only width and dash, without alpha or full-row/suite credit. No upstream PDF/image was retrieved or executed.
+
+Exact stock colored-pattern tests paint filled quadrants and test phase, scaling, clipping or pattern-as-stroke-color. Ordinary stroke/dash tests already cover their arithmetic, and OnePDF cell recording tests cover placement. Prior backdrop controls use filled cell objects and blends. The prior nonzero-BBox original uses filled quadrants and bare post-paint markers. Those assertions retain their existing credit; this adds only the page-initial cell stroke boundary. See source-verification.json for exact sources and the bounded audit.
+
+Replay python author.py, python self-test.py and python strict-structure.py. Verify loaded pins before references.py with PDFJS_ROOT; score with verify-captures.py and verify-wrong-models.py. Run TilingCellInitialStrokeStateTests and independently score saved RGBA with verify-product-captures.py. The numbered asset folder includes verify-assets.py. Frozen manifest status records original authoring; qualification-summary.json records later execution.
+
+Test only; no production change, merge or release.

@@ -1,0 +1,27 @@
+{
+  "primary": "ISO32000-1:2008 8.7.3.1; 8.4.1/Table52; ordinary S and d operators",
+  "source_url": "https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf",
+  "source_sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+  "physical_pages": [
+    {
+      "zero_based_page": 128,
+      "text_sha256": "7fde2e1a9137b049bc0d770cf01d6ac9374cedf735dc0f1d1d4dee3deb221237"
+    },
+    {
+      "zero_based_page": 129,
+      "text_sha256": "596b810b3c811c6619b361018a8bcd25df76c709a80f604e4b553705294651cb"
+    },
+    {
+      "zero_based_page": 183,
+      "text_sha256": "e6331f050f28edc8bd7c2578e0f81b34ffac64856be8d5569a5b01a410aaec34"
+    }
+  ],
+  "rules": [
+    "Page graphics state starts at Table52 values: line width1, solid dash.",
+    "Obtaining a tiling cell installs graphics state at beginning of its parent content stream and composes pattern Matrix before painting, then restores caller state.",
+    "This parent is the ordinary page stream, whose first operations are the later width/dash modifications; cell defaults are thus page-initial1 and solid.",
+    "All streams use finite positive widths, ordinary nonnegative dash arrays with positive sums, balanced valid path construction and painting, valid 4x affine matrices and complete local resources."
+  ],
+  "oracle": "Subject cell S has no w or d; initial1-unit solid stroke becomes4-unit-wide solid page stripe. Explicit1w and emptydash cell and independent flat rectangle give controls.",
+  "limitations": "No nested-parent initial-state, alpha reset, full visual row, or full-suite parity credit."
+}
