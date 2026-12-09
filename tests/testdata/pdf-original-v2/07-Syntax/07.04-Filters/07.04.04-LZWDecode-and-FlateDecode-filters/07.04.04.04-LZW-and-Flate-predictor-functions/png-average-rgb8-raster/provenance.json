@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "id": "ISO-PNG-AVERAGE-RGB8-RASTER-01",
+  "license": "MIT",
+  "origin": "Independently authored bounded RGB byte grid, ordinary stored zlib and flat paths; no borrowed PDF, font, image or private input",
+  "standard": "ISO32000-1:2008",
+  "primary_clause": "7.4.4.4/Tables9-10",
+  "parameters_clause": "7.4.4.3/Table8",
+  "image_clause": "8.9.3",
+  "contract": "RGB8 image samples reconstructed using PNG Average must reach raster painting in the same positions and colors as independently predecoded image bytes and flat paths.",
+  "fixture": {
+    "file": "original.pdf",
+    "bytes": 2159,
+    "sha256": "c36717dbceaae3aaae1ef7064ed833234c5175152dfcaa36584203fc4f537301",
+    "version": "1.7",
+    "page": 0,
+    "width": 400,
+    "height": 144
+  },
+  "oracle": {
+    "file": "oracle.json",
+    "sha256": "8a90d73ad53a134e774ac604b413434e0fba5ee3b9a2c50ab9b7861cc7327363",
+    "guards": 68,
+    "endpoint_cell_guards": 60,
+    "unscored_seed_cells_per_panel": 0,
+    "visits72": 16752,
+    "visits144": 67008,
+    "frozen_before_capture": true,
+    "edge_pixels_scored": false
+  },
+  "selected_expected_images": [
+    {
+      "dpi": 72,
+      "file": "expected-72.png",
+      "source_engine": "pdfium",
+      "sha256": "1ed7a981bf1fa126de80e2898d2c875c86a436f2de30a85093d54128e58ee5a8",
+      "width": 400,
+      "height": 144
+    },
+    {
+      "dpi": 144,
+      "file": "expected-144.png",
+      "source_engine": "pdfium",
+      "sha256": "17441985fa987992811345126dae254fbae936eb0e2db030f8edf1172d4d7f38",
+      "width": 800,
+      "height": 288
+    }
+  ],
+  "reference_views": 6,
+  "reference_guarded_visits": 251280,
+  "reference_wrong": 0,
+  "reference_agreement_scope": "Exact declared endpoint interiors and dimensions, not whole-image or encoded PNG equality",
+  "wrong_model_comparisons": 30,
+  "product_unique_rows": 2,
+  "product_guarded_visits": 83760,
+  "product_wrong": 0,
+  "executable_assertion": {
+    "path": "tests/OneImage.Pdf.Tests/PngAverageRgb8RasterTests.cs",
+    "class_name": "OneImage.Pdf.Tests.PngAverageRgb8RasterTests",
+    "method": "AveragePredictedRgbSamplesReachImagePainting",
+    "source_sha256": "12940b6c770453ce2648c27e13f9910fc119b1c3da6fbf2d1cee97f7b376f925"
+  },
+  "evidence_directory": "tools/pdf-original-png-average-rgb8-raster",
+  "normal_project_full_CI": "not run; focused compiler with five analyzers only",
+  "upstream_visual_correspondence": null,
+  "limits": "Historical implementation-only Average correspondence is documented separately. No new decoder arithmetic, filter-array alignment, historical case47 recovery or upstream visual/row/suite credit. Test-only; no product changes."
+}

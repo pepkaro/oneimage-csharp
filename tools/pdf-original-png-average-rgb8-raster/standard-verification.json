@@ -1,0 +1,32 @@
+{
+  "status": "Exact primary rule confirmed before captures",
+  "primary_sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+  "primary_bytes": 22491828,
+  "physical_pages": [
+    35,
+    36,
+    37
+  ],
+  "printed_pages": [
+    27,
+    28,
+    29
+  ],
+  "clauses": [
+    "7.4.4.3/Table8",
+    "7.4.4.4/Tables9-10"
+  ],
+  "png_rule": {
+    "url": "https://www.w3.org/TR/PNG-Filters.html",
+    "section": "6.5",
+    "rule": "floor((decoded left+decoded above)/2) with a sum wide enough for510; final byte reconstruction modulo256"
+  },
+  "findings": [
+    "Colors3,BitsPerComponent8,Columns5 are legal and match the encoded rows",
+    "Predictor13 and explicit row tag3 denote PNG Average",
+    "PNG predicts bytes with outside-image neighbors zero; rows are top-to-bottom"
+  ],
+  "writer_conforming": true,
+  "external_assets": 0,
+  "fixture_sha256": "c36717dbceaae3aaae1ef7064ed833234c5175152dfcaa36584203fc4f537301"
+}
