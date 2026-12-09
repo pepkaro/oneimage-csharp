@@ -1,0 +1,27 @@
+{
+  "id": "ISO-TYPE3-SHARED-IMAGE-RESOURCE-01",
+  "fixture_sha256": "979c626ae850557095b71df84086805fd66a449c066b1b7dde181a2c517123fc",
+  "oracle_sha256": "51f4d6e9dad5d267acda9bf4703708849cbfb7d9d19c548a87a5c2d898d92dd1",
+  "test_sha256": "a057d4adedb0989f7e721ea661899055a917c7af90ea49127b70e9645505de52",
+  "reference_captures": 12,
+  "reference_sessions": 6,
+  "reference_pixel_visits": 33720,
+  "reference_agreement": true,
+  "negative_scope": {
+    "second_page_omitted_image": 6,
+    "row_inversion": 12,
+    "page0_omission_control_only": 6,
+    "first_page_reuse": "analytic only"
+  },
+  "focused_compile": {
+    "passed": true,
+    "analyzers": 5,
+    "diagnostics": 0
+  },
+  "product_unique_rows": 2,
+  "product_executions": 2,
+  "product_page_outputs": 4,
+  "product_pixel_visits": 11240,
+  "normal_project_CI": "not run",
+  "upstream_scope": "Narrow Type3 image resource shared across two pages, PDF.js row393 issue10717; no whole-row/upstream-suite parity or new scalar/decoder/generic-session credit."
+}

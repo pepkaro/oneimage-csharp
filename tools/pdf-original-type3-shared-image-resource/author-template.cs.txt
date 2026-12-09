@@ -1,0 +1,95 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Original PDF corpus contributors
+using System;
+using System.IO;
+using System.Security.Cryptography;
+using System.Text.Json;
+using OneImage;
+using OneImage.Pdf;
+using Xunit;
+
+namespace OneImage.Pdf.Tests;
+
+// ISO32000-1:2008 9.6.5/Table112: one font-owned image on two pages in one load.
+// Prepared source: compilation and execution are pending.
+public sealed class Type3SharedImageResourceTests
+{
+    private const string Pdf = "__PDF_B64__";
+    private const string Oracle = "__ORACLE_B64__";
+
+    [Theory]
+    [InlineData(72)]
+    [InlineData(144)]
+    [Trait("Section", "9.6.5")]
+    public void FontOwnedImageRemainsAvailableOnTheNextPage(int dpi)
+    {
+        byte[] pdf = Decode(Pdf, "__PDF_HASH__");
+        byte[] oracleBytes = Decode(Oracle, "__ORACLE_HASH__");
+        using JsonDocument oracle = JsonDocument.Parse(oracleBytes);
+        int scale = dpi / 72;
+        var options = new PdfRenderOptions
+        {
+            Dpi = dpi, FirstPage = 0, PageCount = 2, Box = PdfPageBox.CropBox,
+            Annotations = PdfAnnotationRendering.None, GenerateAppearances = false,
+            Background = new Rgba32(255, 255, 255, 255)
+        };
+        var configuration = new ImageConfiguration().Add(new PdfFormat(options));
+        Image image = Image.Load(pdf, new LoadOptions { Configuration = configuration }, TestContext.Current.CancellationToken);
+        Assert.Equal(2, image.FrameCount);
+        // Keep both page pulls in this one loaded image; do not reopen between pages.
+        for (int page = 0; page < 2; page++)
+        {
+            ImageFrame frame = image.Frames[page];
+            Assert.Equal(292 * scale, frame.Width);
+            Assert.Equal(120 * scale, frame.Height);
+            Rgba32[] pixels = frame.ToArray<Rgba32>(maxDegree: 1, cancellationToken: TestContext.Current.CancellationToken);
+            JsonElement expected = oracle.RootElement.GetProperty("pages")[page];
+            int wrong = 0, visits = 0;
+            foreach (JsonElement probe in expected.GetProperty("regions").EnumerateArray())
+            {
+                JsonElement r = probe.GetProperty("rect"), rgb = probe.GetProperty("rgb");
+                int left = r[0].GetInt32() * scale, bottom = r[1].GetInt32() * scale;
+                int right = left + r[2].GetInt32() * scale, top = bottom + r[3].GetInt32() * scale;
+                for (int y = bottom; y < top; y++)
+                for (int x = left; x < right; x++)
+                {
+                    Rgba32 value = pixels[((frame.Height - 1 - y) * frame.Width) + x];
+                    visits++;
+                    if (value.R != rgb[0].GetByte() || value.G != rgb[1].GetByte() || value.B != rgb[2].GetByte() || value.A != 255) wrong++;
+                }
+            }
+            Assert.Equal(expected.GetProperty("visits72").GetInt32() * scale * scale, visits);
+            TestContext.Current.TestOutputHelper!.WriteLine($"dpi={dpi} page={page} visits={visits} wrong={wrong}");
+            Capture(pixels, frame.Width, frame.Height, dpi, page);
+            Assert.Equal(0, wrong);
+        }
+    }
+
+    private static byte[] Decode(string text, string expectedSha256)
+    {
+        byte[] bytes = Convert.FromBase64String(text);
+        Assert.Equal(expectedSha256, Convert.ToHexStringLower(SHA256.HashData(bytes)));
+        return bytes;
+    }
+
+    private static void Capture(Rgba32[] pixels, int width, int height, int dpi, int page)
+    {
+        string? folder = Environment.GetEnvironmentVariable("ORIGINAL_PDF_CASE_CAPTURE_DIR");
+        if (string.IsNullOrWhiteSpace(folder)) return;
+        Directory.CreateDirectory(folder);
+        byte[] rgba = new byte[pixels.Length * 4];
+        for (int i = 0; i < pixels.Length; i++)
+        {
+            rgba[i * 4] = pixels[i].R; rgba[(i * 4) + 1] = pixels[i].G;
+            rgba[(i * 4) + 2] = pixels[i].B; rgba[(i * 4) + 3] = pixels[i].A;
+        }
+        string name = "type3-shared-image-resource-" + dpi.ToString(System.Globalization.CultureInfo.InvariantCulture)
+            + "-p" + page.ToString(System.Globalization.CultureInfo.InvariantCulture);
+        File.WriteAllBytes(Path.Combine(folder, name + ".rgba"), rgba);
+        File.WriteAllText(Path.Combine(folder, name + ".json"), JsonSerializer.Serialize(new
+        {
+            width, height, dpi, page, format = "RGBA8",
+            sha256 = Convert.ToHexStringLower(SHA256.HashData(rgba))
+        }));
+    }
+}
