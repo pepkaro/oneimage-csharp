@@ -1,0 +1,27 @@
+{
+  "primary_pdf_sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+  "primary": "ISO32000-1:2008 9.3.6/Table106 mode0",
+  "support": [
+    "8.7.2 pattern coordinate system",
+    "8.7.3.1/Table75 coloured tiling",
+    "8.6.8/Table74 scn",
+    "9.4.4 text rendering matrix"
+  ],
+  "physical_pages_zero_based": [
+    181,
+    182,
+    253,
+    258,
+    259
+  ],
+  "text_hashes": {
+    "181": "f801eaa9ff8368356912884550b2c04148a4adff75a86b62abb29c286b2a973b",
+    "182": "943d29ab01e752145f70d5993b788fe1a97dd6c3fd014420eccde8c1f9281d18",
+    "253": "ce04cde468ac4e704d080cef8a99355b3afa5a6475018881077ae15e19d90a64",
+    "258": "6a35e538bd753e8d388bfb6ae02628cce620c3a662ef7bbb44cb20a6d3e1f281",
+    "259": "9b5950f563544903d81b95dbeed6312af58383b402acbb7e33d40ee41695e949"
+  },
+  "rule": "Mode0 fills glyph outlines using the current nonstroking colour. Patterns are colours; their Matrix maps to default parent/page coordinates, independently of the text matrix mapping glyph geometry. Quarter-turn Tm rotates glyphs, while the identity-Matrix page pattern remains vertical at page-x phase0.",
+  "legality": "PDF1.7;9ordinary acyclic objects;complete owned FontFile2/Identity-H/CIDFontType2 resources;positive ordinary200font size;finite quarter-turn Tm;complete colored cell resources and16positive steps;operators legal in BT;no malformed,security or font-repair input.",
+  "verified_before_capture": true
+}
