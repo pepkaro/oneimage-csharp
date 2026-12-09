@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "id": "ISO-FORM-PATTERN-RESOURCE-SCOPE-01",
+  "license": "MIT",
+  "origin": "Independently authored colored tiling cells, two Forms with identical bodies and independent flat geometry; no borrowed font, image, upstream or private PDF assets",
+  "standard": "ISO32000-1:2008 7.8.3/Table33 Pattern,8.10.2/Table95 Resources,8.6.8/Table74 scn,8.7.2-8.7.3",
+  "contract": "Each independent Form resolves P in its complete local Pattern dictionary, yielding distinct cells despite identical body bytes. A-B-A and page controls distinguish scope, binding and restoration.",
+  "fixture": {
+    "file": "original.pdf",
+    "bytes": 2912,
+    "sha256": "5eb513ebeb7ccc81218168d4138f9d32ebdeb1d33ada85c83df9b8c47d71d0ab",
+    "version": "1.7",
+    "page": 0,
+    "width": 656,
+    "height": 128
+  },
+  "oracle": {
+    "file": "oracle.json",
+    "sha256": "e195273154158c6c8ca35d6402e9596d067a69022ea22810491bd9325b14ef6e",
+    "guards": 92,
+    "visits72": 28864,
+    "visits144": 115456,
+    "frozen_before_capture": true,
+    "edge_pixels_scored": false
+  },
+  "selected_expected_images": [
+    {
+      "dpi": 72,
+      "file": "expected-72.png",
+      "source_engine": "pdfium",
+      "sha256": "d93020f08f5c81fdc897eb51e1839cddccb9ff63ac22249400436ffe5e7cac8b",
+      "width": 656,
+      "height": 128
+    },
+    {
+      "dpi": 144,
+      "file": "expected-144.png",
+      "source_engine": "pdfium",
+      "sha256": "37d46b5d72e13a40c4ac66adb9c3689a6e9c965d57874579d25b5aaa1f1760cf",
+      "width": 1312,
+      "height": 256
+    }
+  ],
+  "executable_assertion": {
+    "path": "tests/OneImage.Pdf.Tests/FormPatternResourceScopeTests.cs",
+    "method": "EachFormResolvesItsOwnPatternAcrossRepeatedInvocations",
+    "source_sha256": "e136ade75864ee57d395ef57a8da5bb011ab087bbbc20054617ed73ddebad08c"
+  },
+  "evidence_directory": "tools/pdf-original-form-pattern-resource-scope",
+  "upstream_correspondence": null,
+  "reference_views": 6,
+  "reference_guarded_visits": 432960,
+  "reference_wrong": 0,
+  "product_unique_rows": 2,
+  "product_guarded_visits": 144320,
+  "product_wrong": 0,
+  "wrong_model_comparisons": 18,
+  "compilation": {
+    "standalone_focused": true,
+    "analyzers": 5,
+    "warnings_as_errors": true,
+    "diagnostics": 0
+  },
+  "normal_project_full_CI": "Not run; unverified",
+  "scope": "Exact declared opaque interiors and dimensions, not whole-image byte equality.",
+  "new_credit": "One Form-local Pattern selection raster integration; no general Form scope, basic patterns, anchoring or upstream suite re-credit."
+}

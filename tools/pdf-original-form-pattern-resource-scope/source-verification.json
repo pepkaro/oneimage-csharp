@@ -1,0 +1,80 @@
+{
+  "original_pdf_sha256": "5eb513ebeb7ccc81218168d4138f9d32ebdeb1d33ada85c83df9b8c47d71d0ab",
+  "oracle_sha256": "e195273154158c6c8ca35d6402e9596d067a69022ea22810491bd9325b14ef6e",
+  "test_source_sha256": "e136ade75864ee57d395ef57a8da5bb011ab087bbbc20054617ed73ddebad08c",
+  "source_records": [
+    {
+      "repository": "pepkaro/onepdf-csharp",
+      "pin": "7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "path": "tests/OnePdf.Tests/Shading/TilingPatternTests.cs",
+      "blob": "3ff17c5d86116b3f7b4f08848a9ada66feaa4d98",
+      "source_sha256": "b879f1840e9639b688cbdaee7f3579243aa2a40a7c12b1b861893310724113d7",
+      "conclusion": "PatternsSelectedInAFormAreAnchoredToTheForm binds page and Form /P1 to the same object6; asserts matrices and distinct interpreted instances. It does not distinguish local A/B/page Pattern dictionaries with different cells. No anchor or basic tiling re-credit.",
+      "exact_remote_verified": true
+    },
+    {
+      "repository": "pepkaro/onepdf-csharp",
+      "pin": "7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "path": "src/OnePdf/Content/ContentInterpreter.cs",
+      "blob": "faf1a60298437ae9508babe2a2e7552f9f000093",
+      "source_sha256": "9c5e884bc98ff01472f9efa0b20a8055deeb75f572f48b71b46dc80d7ece33fd",
+      "conclusion": "Pattern operand lookup obtains the named object through _res.GetDictionary(Pattern). Source-route evidence only, not a runtime assertion or defect claim.",
+      "exact_remote_verified": true
+    },
+    {
+      "repository": "pepkaro/onepdf-csharp",
+      "pin": "7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "path": "src/OnePdf/Content/ContentInterpreter.Forms.cs",
+      "blob": "b3d32ceac595440403fb47a00f4e3fd19f0f46e6",
+      "source_sha256": "c4bdf170d9853724f97bf16ba31385b7352f352f76f0b6190fb6c7a3fd925bf3",
+      "conclusion": "RunFormContent installs complete Form Resources. This motivates a black-box selection witness; no implementation defect inferred.",
+      "exact_remote_verified": true
+    },
+    {
+      "repository": "pepkaro/onepdf-csharp",
+      "pin": "7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "path": "src/OnePdf/Content/ContentInterpreter.Patterns.cs",
+      "blob": "3592a1857b1282d441a4b7c01f810d144b18822d",
+      "source_sha256": "6182e3ddb8d123fd803f94f9be5feac6b9ac0f64c8f713ed3efa732b9449aedf",
+      "conclusion": "Pattern cache identity includes object reference, name and pattern base. The original uses distinct objects7/8/9; source inspection is not a cache/runtime result.",
+      "exact_remote_verified": true
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "pin": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "path": "tests/OneImage.Pdf.Tests/SpecTruth/ShadingTests.cs",
+      "blob": "3d3d10cf27ae8c1e0270cfb7ba35d190b6464c8f",
+      "source_sha256": "f7ada1ea487887d84b80e0f64abbf8bd0f9af340afb80689f2d1d7f9b79b1485",
+      "conclusion": "ColoredPatternRepeats and pattern matrix/stroke/BBox controls are standalone. No different complete local Pattern/P dictionaries on two Forms in the inspected assertions. Uncolored compatibility examples are not adopted.",
+      "exact_remote_verified": true
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "pin": "fc96ef968267bbdbcffc4d2ab638c4d20264ebdc",
+      "path": "tools/mit-pdf-corpus/generate.py",
+      "blob": "2bec22ea083ea4eb6a54f64335e581bf1f3b813f",
+      "source_sha256": "08d35a4dcfb8de6904a28b27acf39161236f4d29eaf72b489ea003c226919551",
+      "conclusion": "Original40-case standalone tiling case is distinct from this Form-local Pattern lookup; no basic tiling re-credit.",
+      "exact_remote_verified": true
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "pin": "3eb222907a3ee6c9100700a1c2743e7b2cf236c8",
+      "path": "tests/OneImage.Pdf.Tests/FormShadingNameScopeTests.cs",
+      "blob": "2b4f8e02b3c5e0cc0c3496ecbc4ac416fb021cfd",
+      "source_sha256": "59f7ea81d9580affec57450550561de432a8c81749cc1efa95fbffff699891f5",
+      "conclusion": "Exact #172 scoped Shading names use sh, not the Pattern subdictionary/scn route. The general Form-resource rule receives no new credit.",
+      "exact_remote_verified": true
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "pin": "9330f04a1f2dfb73f1c8934807b3dcefb08aebe8",
+      "path": "tests/OneImage.Pdf.Tests/FormFontResourceScopeTests.cs",
+      "blob": "3233fb37f90d76d04fbb4abccf5148de8c7642b0",
+      "source_sha256": "674a551bf143c076a8aca0ae576ea8c9659f7b172f57a4cbade90fe99425eab7",
+      "conclusion": "Exact #178 scoped Font bindings use text selection, not colored Pattern lookup. No font or general Form-resource isolation credit.",
+      "exact_remote_verified": true
+    }
+  ],
+  "scope": "Bounded exact comparison to same-object Form pattern anchoring, standalone tiling, existing Form-local Shading/Font tests, production routes and corpus ledger through203. No inaccessible-history absence, implementation-defect or upstream visual claim."
+}
