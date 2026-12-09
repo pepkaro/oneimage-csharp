@@ -1,0 +1,85 @@
+{
+  "schema": 1,
+  "id": "ISO-LITERAL-OCTAL-DIGIT-BOUNDARIES-01",
+  "license": "MIT",
+  "origin": "Independently authored geometric Type3 font and flat glyph controls; no external fonts, private or upstream assets.",
+  "standard": [
+    "ISO32000-1:2008 7.3.4.2/Table3",
+    "9.4.3 Text-showing operators",
+    "7.5.2 File Header"
+  ],
+  "contract": "One/two/three-digit octal escapes yield075a215a41324237; following2/7 remain separate glyphs. Compact hex and independent flat controls match.",
+  "fixture": {
+    "file": "original.pdf",
+    "bytes": 2810,
+    "sha256": "7a7a38d992f2c6c066ef7ffc77ce4e194441a0533f45b37d2753fc7b4bf56897",
+    "version": "1.7",
+    "page": 0,
+    "width": 640,
+    "height": 128
+  },
+  "oracle": {
+    "file": "oracle.json",
+    "sha256": "a4a96b4acd51f0437d60afab66b83be30b7609502ec72eea23e9d36eb7fb092e",
+    "guards": 158,
+    "visits72": 15168,
+    "visits144": 60672,
+    "frozen_before_capture": true,
+    "edge_pixels_scored": false
+  },
+  "selected_expected_images": [
+    {
+      "dpi": 72,
+      "file": "expected-72.png",
+      "source_engine": "pdfium",
+      "sha256": "409f1b0a0bad9d4f5f7e7781712c2d0dc555c0b504ba54b1d9d0f6da39ec558f",
+      "width": 640,
+      "height": 128
+    },
+    {
+      "dpi": 144,
+      "file": "expected-144.png",
+      "source_engine": "pdfium",
+      "sha256": "c507c52ef4c6d6851b9fb974919eef943ed1ad4aa0cfc831bd2e86b0ac08a106",
+      "width": 1280,
+      "height": 256
+    }
+  ],
+  "executable_assertion": {
+    "path": "tests/OneImage.Pdf.Tests/LiteralOctalDigitBoundaryTests.cs",
+    "method": "OctalDigitsProduceExactGlyphSequenceAndRetainFollowingDigit",
+    "source_sha256": "1cbe0ec7b3a71e4b9d94943542982f92ce422c267e9482a1e872942e237b8401"
+  },
+  "evidence_directory": "tools/pdf-original-literal-octal-digit-boundaries",
+  "upstream_correspondence": {
+    "status": "No verified upstream visual correspondence",
+    "pinned_pdfjs_manifest": {
+      "pin": "d4da7f6542bfdf7f256db30f28fa7057c9006ca3",
+      "blob": "f78b1186f3da8dcd5bcfba2d00ce341e41084006"
+    },
+    "source_association": {
+      "path": "test/unit/parser_spec.js",
+      "pin": "d4da7f6542bfdf7f256db30f28fa7057c9006ca3",
+      "blob": "56720d41544a6702507654fb84e68a77c12daeb0",
+      "assertion": "getString should ignore escaped CR and LF; uses octals101,102,103,104",
+      "credit": "No new unit arithmetic or visual-row/full-row/suite credit"
+    },
+    "scope": "Independent octal digit-boundary-to-text-raster integration only"
+  },
+  "reference_views": 6,
+  "reference_guarded_visits": 227520,
+  "reference_wrong": 0,
+  "product_unique_rows": 2,
+  "product_guarded_visits": 75840,
+  "product_wrong": 0,
+  "wrong_model_comparisons": 18,
+  "compilation": {
+    "standalone_focused": true,
+    "analyzers": 5,
+    "warnings_as_errors": true,
+    "diagnostics": 0
+  },
+  "normal_project_full_CI": "Not run; unverified",
+  "scope": "Declared opaque interiors and dimensions only, not full-image equality.",
+  "new_credit": "One octal escape boundary raster integration. No generic lexer arithmetic, literal strings, EOL, continuation, font metric or upstream visual/row/suite credit."
+}

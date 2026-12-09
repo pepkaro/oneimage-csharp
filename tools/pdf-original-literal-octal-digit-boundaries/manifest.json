@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "batch": "ISO-LITERAL-OCTAL-DIGIT-BOUNDARIES-01",
+  "status": "Frozen before captures; qualification receipt records measured results",
+  "cases": [
+    {
+      "id": "literal-octal-digit-boundaries",
+      "file": "original.pdf",
+      "sha256": "7a7a38d992f2c6c066ef7ffc77ce4e194441a0533f45b37d2753fc7b4bf56897",
+      "page": 0,
+      "page_count": 1,
+      "dpis": [
+        72,
+        144
+      ],
+      "width": 640,
+      "height": 128,
+      "user_unit": 1,
+      "license": "MIT",
+      "contract": "Octal escapes with one/two/three digits yield075a215a41324237. Three-digit escapes retain following digit2/7. Hex and flat controls match.",
+      "scope": "Octal-escape boundary raster integration only; no new lexer arithmetic, font metric, generic literal, continuation, EOL or upstream visual credit"
+    }
+  ]
+}

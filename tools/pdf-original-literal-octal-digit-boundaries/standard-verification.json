@@ -1,0 +1,42 @@
+{
+  "primary": "ISO32000-1:2008 7.3.4.2/Table3 with9.4.3 text-showing byte interpretation",
+  "source_url": "https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf",
+  "source_sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+  "physical_pages": [
+    {
+      "zero_based_page": 22,
+      "text_sha256": "444dc7d7707df4ddaf417177acb3bd3bce5f4c634d3faa15fe171e25655a77a1"
+    },
+    {
+      "zero_based_page": 23,
+      "text_sha256": "c409990450792603ff64687138a7b27e805ff4ff62df1eed4f4177b891e6502c"
+    },
+    {
+      "zero_based_page": 46,
+      "text_sha256": "93fa3f8d1c8075e120de376c4057833f6c284f4828a777371264b65643e3e1dd"
+    },
+    {
+      "zero_based_page": 47,
+      "text_sha256": "0e2b555ae0b28f0e820232d070931afa7b0a878435d9596dd61e4917d0e3927d"
+    },
+    {
+      "zero_based_page": 258,
+      "text_sha256": "6a35e538bd753e8d388bfb6ae02628cce620c3a662ef7bbb44cb20a6d3e1f281"
+    },
+    {
+      "zero_based_page": 267,
+      "text_sha256": "4fa4dcceee48df81d3a73e36505717bfcf5a06517869426e4e3ba96286c74224"
+    },
+    {
+      "zero_based_page": 268,
+      "text_sha256": "d9e02d771b0b6109f4dd8d9267d09bc919545dcfa7827903deeb50dcabaa0b2f"
+    }
+  ],
+  "rules": [
+    "One,two or three octal digits encode one byte; a following digit requires exactly three octal digits to terminate the escape.",
+    "Subject short escapes stop at non-octalZ; three-digit escapes retain following2/7. No overflow, EOL, unbalanced literal or malformed construct.",
+    "9.4.3: each byte in a simple-font string selects one character code; arbitrary0..255 bytes are allowed with prescribed escaping.",
+    "Font resources/widths/d1bounds complete; original geometric glyphs only. Binary marker and short nonstream lines verified."
+  ],
+  "oracle": "075a215a41324237: eight hand-enumerated glyphs, advance24; subject origins16,40,64,88,112,136,160,184. Hex and independent flat controls."
+}
