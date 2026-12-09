@@ -1,0 +1,111 @@
+{
+  "summary": {
+    "id": "ISO-TEXT-MATRIX-STROKE-WIDTH-01",
+    "unique_originals": 1,
+    "reference_captures": 6,
+    "reference_visits": 153600,
+    "reference_wrong": 0,
+    "focused_unique_rows": 2,
+    "focused_pass": 2,
+    "product_visits": 51200,
+    "product_wrong": 0,
+    "analyzers": 5,
+    "diagnostics": 0,
+    "normal_project_CI": "Pending; separate normal-project failure not retried",
+    "scope": "Uniform text matrix scales glyph geometry; line width remains in user space.",
+    "upstream_credit": "None; no exact pinned visual correspondence verified",
+    "new_font_or_decoder_credit": 0
+  },
+  "original": {
+    "bytes": 2235,
+    "sha256": "c4dc99eed3a76bcc0a1042efd47f63280936a3a140408071474af9ff952742d6",
+    "license": "MIT",
+    "rights": "Independent original PDF, geometry, flat controls and oracle; exact own MIT840byte geometric font reused; no new font design or borrowed assets"
+  },
+  "oracle_sha256": "72a074854e7c00e28f02b39b827c7c4c2623156444ddb77dcd531a95118b8583",
+  "test_sha256": "e7e959e0ab607c2e76b3825a2e4662ffc9803adffa738e161335663022ed278b",
+  "primary": {
+    "primary_pdf_sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+    "primary": "ISO32000-1:2008 9.3.6/Table106 mode1",
+    "physical_pages_zero_based": [
+      253
+    ],
+    "text_hashes": {
+      "253": "ce04cde468ac4e704d080cef8a99355b3afa5a6475018881077ae15e19d90a64"
+    },
+    "rule": "Uniform text-matrix scale changes glyph outlines; stroking graphics-state width is interpreted in user space. Tf100/Tm2 and Tf200/Tm1 both give40x60outlines and an8point stroke.",
+    "legality": "PDF1.7;8acyclic objects;owned embedded FontFile2/Identity-H;positive font sizes100,200;finite nonsingular uniform Tm;solid stroke8;all operators legal;no malformed/security input.",
+    "verified_before_capture": true
+  },
+  "expected": [
+    {
+      "dpi": 72,
+      "path": "expected-72.png",
+      "sha256": "2ebe5c330dc2a1637c1501e4a30bb9b1c0869690b57e966b48c32523bbbf38c5",
+      "dimensions": [
+        384,
+        144
+      ],
+      "engine": "PDFium"
+    },
+    {
+      "dpi": 144,
+      "path": "expected-144.png",
+      "sha256": "395c04f8c778968ba80b3d1bf5ef39a2a830423816b2b71f660ec94e805474c2",
+      "dimensions": [
+        768,
+        288
+      ],
+      "engine": "PDFium"
+    }
+  ],
+  "pins": {
+    "versions": {
+      "pdfium": "153.0.7999.0",
+      "pypdfium": "5.13.0",
+      "mupdf": "1.26.11",
+      "pymupdf": "1.26.6",
+      "pdfjs": "6.5.438",
+      "build": "0a4153349",
+      "canvas": "1.1.1",
+      "node": "24.22.3"
+    },
+    "hashes": [
+      {
+        "name": "libpdfium.so",
+        "sha256": "224f8ece41f7e35891f11c10073b7b7062d7a18e9ef870586162a85c46130f7d"
+      },
+      {
+        "name": "libmupdf.so.26.11",
+        "sha256": "2802c2bfedc5b2f4381d93dc2367c9987fa307fabc45c7a041d819c950cc5791"
+      },
+      {
+        "name": "pdfjs-dist/legacy/build/pdf.mjs",
+        "sha256": "2792b7c390ad6d5f4245d326b70deebbc990fa4bcac691412f6df886abb9e867"
+      },
+      {
+        "name": "pdfjs-dist/legacy/build/pdf.worker.mjs",
+        "sha256": "8336aabf764cb08c818555a2fd2545e4fed10837146de927564875c93b3c4f83"
+      },
+      {
+        "name": "@napi-rs/canvas-linux-x64-gnu/skia.linux-x64-gnu.node",
+        "sha256": "ef8a8b0c32ad747561d52d1a5961601ed8587b62eff30f4790afe749fc47d625"
+      }
+    ]
+  },
+  "settings": {
+    "page": 0,
+    "dpi": [
+      72,
+      144
+    ],
+    "box": "CropBox",
+    "background": "opaque white",
+    "annotations": "off",
+    "intent": "display"
+  },
+  "regression": "tests/OneImage.Pdf.Tests/TextMatrixStrokeWidthTests.cs",
+  "reference_evidence": "tools/pdf-original-text-matrix-stroke-width/reference-grading.json",
+  "product_evidence": "tools/pdf-original-text-matrix-stroke-width/focused-accounting.json",
+  "limits": "Exact guarded interiors only; no whole-image equality, full upstream row, normal-project/CI pass, merge or release"
+}
