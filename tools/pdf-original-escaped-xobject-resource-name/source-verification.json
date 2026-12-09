@@ -1,0 +1,80 @@
+{
+  "original_pdf_sha256": "bb7af92611a123c5083d57c6f0475bf8ba5574958e512c51ec9e9592c6c51e79",
+  "oracle_sha256": "99b4f4045190ba2984799cdec1ee225885f2ede6fadf7a0312b1240960a2e2c0",
+  "test_source_sha256": "de03ae4be41e134a7afc9c8a8ab1de8454d02c5c08be1a15200e15a94c717945",
+  "source_records": [
+    {
+      "repository": "pepkaro/onepdf-csharp",
+      "pin": "7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "path": "tests/OnePdf.Tests/Content/ContentLexerTests.cs",
+      "blob": "b8b0303803fd64c8711e8eb3e6a793dba9a3ba24",
+      "source_sha256": "4b8d64a4425db6088e3c4e46c72f3db2bc63a9d674c4737c322f32ab312803ef",
+      "conclusion": "StringsNamesAndOperators: /F#231 becomes /F#1; existing content lexer decoding; no Form painting assertion.",
+      "exact_remote_verified": true
+    },
+    {
+      "repository": "pepkaro/onepdf-csharp",
+      "pin": "7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "path": "tests/OnePdf.Tests/StructureTests.cs",
+      "blob": "57ded709e2b3312024a72303ed99942ae989c1f8",
+      "source_sha256": "82eb732844b5311fb214494b6e21e86112f15bb603b744b081156d5bb5349ccc",
+      "conclusion": "ObjectSyntaxIsParsed: /Na#20me value becomes Na me; existing object value parsing, not escaped resource key/Do pixel integration.",
+      "exact_remote_verified": true
+    },
+    {
+      "repository": "pepkaro/onepdf-csharp",
+      "pin": "7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "path": "tests/OnePdf.Tests/Content/TextFormsAndLayersTests.cs",
+      "blob": "1d67cb21287d450d2b1d9314c83bdfa1edb510b8",
+      "source_sha256": "4c4c8078ad7368111692267385370a036107931459b53b5832a2ce0471e7e38b",
+      "conclusion": "FormXObjectAppliesMatrixBBoxAndOwnResources uses plain /F and /G names, tests matrix/clip/resource state; no hex-spelling cross-route witness.",
+      "exact_remote_verified": true
+    },
+    {
+      "repository": "pepkaro/onepdf-csharp",
+      "pin": "7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "path": "src/OnePdf/Internal/Lexer.cs",
+      "blob": "95d90fff498346600e6454b4090052edddceedf7",
+      "source_sha256": "8dd8d63c9064dd07aeef26ae446de8267776b914d08c6d1eb9e38f94c5bd69d9",
+      "conclusion": "ReadName decodes valid #xx bytes before producing the name. Source-route evidence, not runtime result.",
+      "exact_remote_verified": true
+    },
+    {
+      "repository": "pepkaro/onepdf-csharp",
+      "pin": "7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "path": "src/OnePdf/Content/ContentLexer.cs",
+      "blob": "6cba9e697c65b6b805f4f220123b6707c6f6a377",
+      "source_sha256": "262476d4fd557aee9de7d6cb9968a6be989ea814a235d7122bbbbdf8668e2771",
+      "conclusion": "ReadName decodes valid #xx operand bytes. Source-route evidence, not runtime result.",
+      "exact_remote_verified": true
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "pin": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "path": "tests/OneImage.Pdf.Tests/SpecTruth/StructureTests.cs",
+      "blob": "4358860e445cf8243fb6ea73543526075f7bf70d",
+      "source_sha256": "1005d99e4199c7727f6b0164a3959cc61535e4082d0b62bc07076d7a9f113a91",
+      "conclusion": "Stock Form and resource/rendering controls use ordinary unescaped names; no corresponding spelling-crossed raster assertion in this inspected file.",
+      "exact_remote_verified": true
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "pin": "fc96ef968267bbdbcffc4d2ab638c4d20264ebdc",
+      "path": "tools/mit-pdf-corpus/generate.py",
+      "blob": "2bec22ea083ea4eb6a54f64335e581bf1f3b813f",
+      "source_sha256": "08d35a4dcfb8de6904a28b27acf39161236f4d29eaf72b489ea003c226919551",
+      "conclusion": "Original 40-case generator contains no #xx name escape; existing basic Form/color/pattern rules not new credit.",
+      "exact_remote_verified": true
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "pin": "7a531781132a8c3dbcd0548be095ec4b78f0730b",
+      "path": "tests/OneImage.Pdf.Tests/EncodingDifferencesIndirectNameTests.cs",
+      "blob": "e7da5ed4785d480e0e5c8278ec6ddffe19b229cb",
+      "source_sha256": "dfb3814613eb27029ca0ecf5ff4a66d111797b38cc75a52ace502e5bc8bbcf3a",
+      "conclusion": "Indirect glyph-name versus direct Encoding is a separate reference-resolution assertion, not name-spelling Form lookup.",
+      "exact_remote_verified": true
+    }
+  ],
+  "scope": "Bounded exact object/content name-decoding and Form assertions, initial corpus and v2 ledger with PR metadata through202; no inaccessible-history absence or upstream visual credit. No borrowed assets."
+}

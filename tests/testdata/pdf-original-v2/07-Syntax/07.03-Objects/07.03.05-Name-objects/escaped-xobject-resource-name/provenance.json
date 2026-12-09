@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "id": "ISO-ESCAPED-XOBJECT-RESOURCE-NAME-01",
+  "license": "MIT",
+  "origin": "Independently authored two asymmetric black Forms and flat rectangles; no borrowed font, image, upstream or private PDF assets",
+  "standard": "ISO32000-1:2008 7.3.5, with 7.8.3, 8.8/Table87 Do and 8.10.2",
+  "contract": "The same decoded byte name identifies the same XObject across legal #xx and direct regular-character spellings. Four Do invocations resolve two distinct Forms, with independent flat controls.",
+  "fixture": {
+    "file": "original.pdf",
+    "bytes": 1163,
+    "sha256": "bb7af92611a123c5083d57c6f0475bf8ba5574958e512c51ec9e9592c6c51e79",
+    "version": "1.7",
+    "page": 0,
+    "width": 496,
+    "height": 128
+  },
+  "oracle": {
+    "file": "oracle.json",
+    "sha256": "99b4f4045190ba2984799cdec1ee225885f2ede6fadf7a0312b1240960a2e2c0",
+    "guards": 40,
+    "visits72": 39776,
+    "visits144": 159104,
+    "frozen_before_capture": true,
+    "edge_pixels_scored": false
+  },
+  "selected_expected_images": [
+    {
+      "dpi": 72,
+      "file": "expected-72.png",
+      "source_engine": "pdfium",
+      "sha256": "daf45dd124277cf0dc1603a06fa4933423fa97639b3bdb112b5f52598904e606",
+      "width": 496,
+      "height": 128
+    },
+    {
+      "dpi": 144,
+      "file": "expected-144.png",
+      "source_engine": "pdfium",
+      "sha256": "35e217fa2d1d1f783cd635e71f4654cf4c4eb4ae3dfc2259dc3bf076fc0fcf82",
+      "width": 992,
+      "height": 256
+    }
+  ],
+  "executable_assertion": {
+    "path": "tests/OneImage.Pdf.Tests/EscapedXObjectResourceNameTests.cs",
+    "method": "DecodedResourceKeysAndOperandsInvokeTheSameOriginalForms",
+    "source_sha256": "de03ae4be41e134a7afc9c8a8ab1de8454d02c5c08be1a15200e15a94c717945"
+  },
+  "evidence_directory": "tools/pdf-original-escaped-xobject-resource-name",
+  "upstream_correspondence": null,
+  "reference_views": 6,
+  "reference_guarded_visits": 596640,
+  "reference_wrong": 0,
+  "product_unique_rows": 2,
+  "product_guarded_visits": 198880,
+  "product_wrong": 0,
+  "wrong_model_comparisons": 12,
+  "compilation": {
+    "standalone_focused": true,
+    "analyzers": 5,
+    "warnings_as_errors": true,
+    "diagnostics": 0
+  },
+  "normal_project_full_CI": "Not run; unverified",
+  "scope": "Exact declared opaque interiors and dimensions, not whole-image byte equality.",
+  "new_credit": "One alternate-name-spelling resource-to-raster fixture; no basic lexer, Form or upstream suite re-credit."
+}
