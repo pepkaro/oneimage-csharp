@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "id": "ISO-COMPATIBILITY-STROKE-STATE-01",
+  "license": "MIT",
+  "origin": "Independently authored page strokes inside and after balanced compatibility delimiters, with direct-stroke and independent flat controls. No fonts, images, private or upstream assets.",
+  "standard": [
+    "ISO32000-1:2008 7.8.2/Table32",
+    "8.4.3.2",
+    "8.4.4"
+  ],
+  "contract": "Known operators inside balanced BX/EX paint normally; a width12 change persists after EX. Direct width12 strokes and independent filled rectangles provide controls.",
+  "fixture": {
+    "file": "original.pdf",
+    "bytes": 730,
+    "sha256": "fd9480a0c805e4d16684a6b868047fe468cd5d0a48db71234b4e6502d8733e96",
+    "version": "1.7",
+    "page": 0,
+    "width": 416,
+    "height": 160
+  },
+  "oracle": {
+    "file": "oracle.json",
+    "sha256": "6e85fe05392ad03d14be7c07407d5269b948447231fd4c230865f7b9991b678e",
+    "guards": 44,
+    "visits72": 12432,
+    "visits144": 49728,
+    "frozen_before_capture": true,
+    "edge_pixels_scored": false
+  },
+  "selected_expected_images": [
+    {
+      "dpi": 72,
+      "file": "expected-72.png",
+      "source_engine": "pdfium",
+      "sha256": "84757cb0975a2eaec8a18656d370a44cea1e659fdb492b637bb128bc2fe9b459",
+      "width": 416,
+      "height": 160
+    },
+    {
+      "dpi": 144,
+      "file": "expected-144.png",
+      "source_engine": "pdfium",
+      "sha256": "cf15ef8d9359e9fe8fce1e3079067cac93fa16d680db1f5acc8d0532736bc4ea",
+      "width": 832,
+      "height": 320
+    }
+  ],
+  "executable_assertion": {
+    "path": "tests/OneImage.Pdf.Tests/CompatibilitySectionStrokeStateTests.cs",
+    "method": "KnownStrokeStatePersistsBeyondCompatibilitySection",
+    "source_sha256": "f7fb6bc04c1e107e3c95f2015a95ead578329b7a64c620813ed553bf1c181ba8"
+  },
+  "evidence_directory": "tools/pdf-original-compatibility-section-stroke-state",
+  "upstream_correspondence": {
+    "status": "No verified exact pinned upstream visual mapping",
+    "upstream_visual_credit": 0,
+    "scope": "Only known stroke execution inside compatibility delimiters and line-width persistence after EX; no duplicate diagnostic suppression, generic stroke, marked-content or full-clause/suite credit."
+  },
+  "reference_views": 6,
+  "reference_guarded_visits": 186480,
+  "reference_wrong": 0,
+  "product_unique_rows": 2,
+  "product_guarded_visits": 62160,
+  "product_wrong": 0,
+  "wrong_model_comparisons": 12,
+  "compilation": {
+    "standalone_focused": true,
+    "analyzers": 5,
+    "warnings_as_errors": true,
+    "diagnostics": 0,
+    "initial_test_only_failure": "CA1711 reserved Ex suffix; zero product rows executed before method rename"
+  },
+  "normal_project_full_CI": "Not run; unverified",
+  "scope": "Declared opaque interiors, alpha and dimensions; no full-image equality.",
+  "new_credit": "Only known stroke execution inside compatibility delimiters and line-width persistence after EX through raster integration. Existing diagnostic suppression, generic stroke and marked-content assertions retain credit. No upstream visual, full-clause or suite credit."
+}

@@ -1,0 +1,89 @@
+{
+  "scope": "Captured references reject two pre-frozen forbidden compatibility-section models, no new rendering",
+  "comparisons": [
+    {
+      "engine": "pdfium",
+      "dpi": 72,
+      "model": "ignore-entire-compatibility-section",
+      "visits": 12432,
+      "wrong_against_forbidden_model": 920
+    },
+    {
+      "engine": "pdfium",
+      "dpi": 72,
+      "model": "save-and-restore-at-BX-EX",
+      "visits": 12432,
+      "wrong_against_forbidden_model": 368
+    },
+    {
+      "engine": "mupdf",
+      "dpi": 72,
+      "model": "ignore-entire-compatibility-section",
+      "visits": 12432,
+      "wrong_against_forbidden_model": 920
+    },
+    {
+      "engine": "mupdf",
+      "dpi": 72,
+      "model": "save-and-restore-at-BX-EX",
+      "visits": 12432,
+      "wrong_against_forbidden_model": 368
+    },
+    {
+      "engine": "pdfjs",
+      "dpi": 72,
+      "model": "ignore-entire-compatibility-section",
+      "visits": 12432,
+      "wrong_against_forbidden_model": 920
+    },
+    {
+      "engine": "pdfjs",
+      "dpi": 72,
+      "model": "save-and-restore-at-BX-EX",
+      "visits": 12432,
+      "wrong_against_forbidden_model": 368
+    },
+    {
+      "engine": "pdfium",
+      "dpi": 144,
+      "model": "ignore-entire-compatibility-section",
+      "visits": 49728,
+      "wrong_against_forbidden_model": 3680
+    },
+    {
+      "engine": "pdfium",
+      "dpi": 144,
+      "model": "save-and-restore-at-BX-EX",
+      "visits": 49728,
+      "wrong_against_forbidden_model": 1472
+    },
+    {
+      "engine": "mupdf",
+      "dpi": 144,
+      "model": "ignore-entire-compatibility-section",
+      "visits": 49728,
+      "wrong_against_forbidden_model": 3680
+    },
+    {
+      "engine": "mupdf",
+      "dpi": 144,
+      "model": "save-and-restore-at-BX-EX",
+      "visits": 49728,
+      "wrong_against_forbidden_model": 1472
+    },
+    {
+      "engine": "pdfjs",
+      "dpi": 144,
+      "model": "ignore-entire-compatibility-section",
+      "visits": 49728,
+      "wrong_against_forbidden_model": 3680
+    },
+    {
+      "engine": "pdfjs",
+      "dpi": 144,
+      "model": "save-and-restore-at-BX-EX",
+      "visits": 49728,
+      "wrong_against_forbidden_model": 1472
+    }
+  ]
+}

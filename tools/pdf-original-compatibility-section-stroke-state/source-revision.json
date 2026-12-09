@@ -1,0 +1,33 @@
+{
+  "reason": "CA1711 reserves Ex method suffix; rename only test method, no assertion changes",
+  "old_method": "KnownStrokeStateInsideCompatibilitySectionsPersistsAfterEx",
+  "new_method": "KnownStrokeStatePersistsBeyondCompatibilitySection",
+  "old_source_sha256": "7ff3d8644e66d70ea754ed8c9c880d9299ec8392e49d77f09fdc63b2e2286b2f",
+  "new_source_sha256": "f7fb6bc04c1e107e3c95f2015a95ead578329b7a64c620813ed553bf1c181ba8",
+  "new_source_bytes": 15802,
+  "unchanged": {
+    "original.pdf": "fd9480a0c805e4d16684a6b868047fe468cd5d0a48db71234b4e6502d8733e96",
+    "oracle.json": "6e85fe05392ad03d14be7c07407d5269b948447231fd4c230865f7b9991b678e",
+    "model-proof.json": "cc32596d30b3a07f28631016e921f078075302b2261ac2897628f93389ad8b9d",
+    "manifest.json": "8c1272c7615398f07eb7559b044e3df70c89dec28a2d52f160bc87f0febbfc52"
+  },
+  "initial_compile": {
+    "exit_code": 1,
+    "diagnostic": "CA1711",
+    "product_executions": 0
+  },
+  "source_diff": [
+    "--- ",
+    "+++ ",
+    "@@ -20,7 +20,7 @@",
+    "     [InlineData(72)]",
+    "     [InlineData(144)]",
+    "     [Trait(\"Section\", \"7.8.2\")]",
+    "-    public void KnownStrokeStateInsideCompatibilitySectionsPersistsAfterEx(int dpi)",
+    "+    public void KnownStrokeStatePersistsBeyondCompatibilitySection(int dpi)",
+    "     {",
+    "         byte[] pdf = Decode(Pdf, \"fd9480a0c805e4d16684a6b868047fe468cd5d0a48db71234b4e6502d8733e96\");",
+    "         byte[] oracleBytes = Decode(Oracle, \"6e85fe05392ad03d14be7c07407d5269b948447231fd4c230865f7b9991b678e\");"
+  ],
+  "generator_replay_exit": 0
+}
