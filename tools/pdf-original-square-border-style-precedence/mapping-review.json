@@ -1,0 +1,28 @@
+{
+  "canonical_pdfjs_pin": "45a902c03843b5300dc799d535ad8f4fcdac0b30",
+  "manifest_blob": "f78b1186f3da8dcd5bcfba2d00ce341e41084006",
+  "alpha_bc": {
+    "row": 1387,
+    "id": "smask_alpha_bc",
+    "type": "eq",
+    "file_metadata_only": "pdfs/smask_alpha_bc.pdf",
+    "md5_metadata_only": "493e7aeef054aab09f325f48703d5ba8",
+    "maintainer_commit": "1658a792ce43c9506c35e90ce6e2c51d8c2d7ee1",
+    "commit_message": "Improve soft mask composition performance (bug 2033095)",
+    "proof": "Commit adds the exact descriptor and documents correct Alpha BC handling; pinnedcanvas.js explicitly ignores BC for Alpha output.",
+    "local_disposition": "Already covered by exactPR14 source, no new case, render, equivalence or coverage credit."
+  },
+  "square_border_candidate": {
+    "related_row": 969,
+    "related_id": "annotation-border-styles.pdf",
+    "type": "eq",
+    "annotations": true,
+    "introducing_commit": "6007a57291f333fd0ba21f9a23942b85ad164fee",
+    "commit_message": "Add tests and documentation for the annotation border style class",
+    "unit_file": "test/unit/annotation_layer_spec.js",
+    "unit_blob": "728c59e3d75100dcf7af103fbf84f83593c8787f",
+    "limit": "The commit documents the border-style class family; it does not establish the selected Square BS-over-Border width scene or equal native/Node static layer. No exact upstream visual mapping or full-row credit. No upstream assets were opened."
+  },
+  "upstream_inputs_executed": 0,
+  "upstream_new_credit": 0
+}

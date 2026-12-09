@@ -1,0 +1,19 @@
+# Square annotation border style precedence
+
+Original MIT PDF1.7 static appearance-generation integration case under ISO32000-1:2008 12.5.2/Table164, 12.5.4/Table166 and12.5.6.8/Table177. Exact primary text was read at physical pages391-396 and409-410: BS overrides legacy Border, AP is optional in PDF1.7, a border is entirely inside Rect, and Square is inscribed. This is not an AP-less PDF2.0 writer fixture.
+
+The subject has BS width12 and a conflicting legacy Border width4. Separate BS-only and legacy-only Square annotations and independently filled wide/thin rectangular rings provide controls. All three annotations are ordinary complete finite dictionaries with black color, transparent interior, zeroRD and F4 visibility. The seven-object original is1424bytes and has no fonts, images, filters, groups or external assets. No AP is supplied.
+
+Border precedence is distinct from optional appearance synthesis. These measured reference adapters use annotations-on display rendering and synthesize the missing Square appearance; the product explicitly uses AnnotationsView and GenerateAppearances true. This result does not require every PDF API to synthesize missing appearances, and is not a browser HTML/interactive annotation claim.
+
+All six reference captures at72/144DPI pass258780 exact opaque interior visits in78 frozen guards. Pins: PDFium153.0.7999.0/pypdfium2 5.13.0; PDF.js6.5.438/build0a4153349 with Canvas1.1.1/Node24.22.3; native MuPDF1.26.11/PyMuPDF1.26.6. Eighteen comparisons against legacy-Border-wins, ignored annotations and forced-wide annotations fail at frozen counts. The two selected expected PNGs are unchanged PDFium captures after agreement; all six actual captures are included. No antialiased-edge tolerance or whole-image equality is claimed.
+
+Two unique focused xUnit DPI rows executed once each and passed on pinned OneImage/OneImage.Pdf1.11.1 with bundled OnePDF/Fonts1.18. Independent saved-RGBA scoring passes86260 visits. Focused SDK10.0.403/.NET10.0.14 compilation used five analyzers, warnings as errors and zero diagnostics. Normal project build/full CI remain unverified. Clean generator replay reproduces all five original outputs and strict parsing validates the original graph.
+
+Thirteen exact source identities and published claims through192 were audited. Existing explicit-AP state, flags and fitting tests retain their credit; OnePDF generated-markup record/bounds assertions do not assert this painted-width scene. Both inspected OnePDF1.22/d813 and runtime1.18/7dfb share identical GenContext/MarkupAppearance source for this route. No new generic border parsing or unit credit is claimed.
+
+The stronger mapped Alpha SMask BC lead was skipped: exact PR14 already tests Alpha with BC[0.6], absent/Identity TR and transparent outside alpha. No new fixture or credit was added for it. PDF.js row969 annotation-border-styles.pdf documents the border-style family, not this exact Square scene or equal layer. Keep that association related-only, with zero upstream visual/full-row or suite-parity credit.
+
+Reproduce with node author.mjs followed by a clean output directory, then python strict-structure.py. Restore the exact pdfjs-package files as package.json/package-lock.json in an isolated dependency directory and run npm ci --ignore-scripts --no-audit --no-fund. Set PDFJS_ROOT to its node_modules/pdfjs-dist. Run python references.py, verify-captures.py and verify-wrong-models.py. The verifiers can check saved captures without rendering. verify-product-captures.py independently grades focused-test RGBA. For the supported xUnit runner, list with -list full/json -preEnumerateTheories, then run -automated async -parallelMode none -preEnumerateTheories.
+
+The unchanged source header/model labels describe the preparation snapshot; fresh measured receipts establish qualification. Tests/assets/evidence only, no production change or merge.
