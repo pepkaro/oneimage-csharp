@@ -1,0 +1,76 @@
+{
+  "id": "ISO-ANNOT-RECT-INDIRECT-COORDINATES-01",
+  "unique_rows": 2,
+  "total_executions": 2,
+  "passed": 2,
+  "failed": 0,
+  "skipped": 0,
+  "analyzers": 5,
+  "compiler_diagnostics": 0,
+  "source_sha256": "cee770a900ffea13180997c7345bc0ed23b1d50e0b497a3d5d1070eec1fa9827",
+  "source_embedded_bytes_verified": true,
+  "loaded": [
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OneImage",
+      "path": "OneImage.dll",
+      "sha256": "27da9db1ace8d5bdfd7467e4117d8b7e29755178f7e66c85e144a2218a1115a5",
+      "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OneImage.Pdf",
+      "path": "OneImage.Pdf.dll",
+      "sha256": "861cffeeee8bdf0e41840a54127db63fd644d563adbfda1a7efcb8ac06204d63",
+      "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OnePdf",
+      "path": "OnePdf.dll",
+      "sha256": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce",
+      "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "kind": "loaded-runtime-pin",
+      "name": "OnePdf.Fonts",
+      "path": "OnePdf.Fonts.dll",
+      "sha256": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17",
+      "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "framework": ".NET 10.0.14"
+    }
+  ],
+  "rows": [
+    {
+      "dpi": 72,
+      "width": 268,
+      "height": 104,
+      "visits": 6112,
+      "wrong": 0,
+      "rgba_sha256": "e23c7034445499a5977d288b4c01aa8fab147abd832df29a01f693115f75227d",
+      "png_sha256": "22ac73cb0e0d394ab538e4bfd59e3d765af21e33eda4818d59bb1125bb623e06"
+    },
+    {
+      "dpi": 144,
+      "width": 536,
+      "height": 208,
+      "visits": 24448,
+      "wrong": 0,
+      "rgba_sha256": "348283cd57402e9f67ac10108008f0e662fa84e337f258bcff00f55ea4c9fe24",
+      "png_sha256": "b1c430703369d189e604d93e7ad1b146a7eaa4b4af2931c32e9fadd97f267738"
+    }
+  ],
+  "execution_processes": 1,
+  "discovery_processes": 1,
+  "normal_project_builds": 0,
+  "full_ci_runs": 0,
+  "reference_captures_separate": 6,
+  "source_pins": {
+    "oneimage": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+    "onepdf_runtime": "7dfb0e36ef830358c9d854328564e4e7cdd4a924"
+  },
+  "scope": "OneImage raster integration using unchanged original. No new parser-unit, generic reference/fitting, whole-array, upstream scene or parity credit."
+}

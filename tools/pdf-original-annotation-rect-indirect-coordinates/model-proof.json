@@ -1,0 +1,117 @@
+{
+  "id": "ISO-ANNOT-RECT-INDIRECT-COORDINATES-01",
+  "scope": "Individual numeric Rect references resolve before normal static appearance placement; no parser-unit, new fitting rule or whole-array indirection credit",
+  "constructed_from": "Independent MIT literal objects, numeric values and geometry; no upstream input",
+  "page": [
+    268,
+    104
+  ],
+  "rect": [
+    20,
+    24,
+    76,
+    64
+  ],
+  "references": [
+    8,
+    9,
+    10,
+    11
+  ],
+  "numeric_objects": [
+    20,
+    24,
+    76,
+    64
+  ],
+  "direct_control": [
+    104,
+    24,
+    160,
+    64
+  ],
+  "flat_control": [
+    188,
+    24,
+    244,
+    64
+  ],
+  "appearance_bbox": [
+    -4,
+    6,
+    24,
+    26
+  ],
+  "appearance_matrix": [
+    1,
+    0,
+    0,
+    1,
+    0,
+    0
+  ],
+  "fitting_scale": [
+    2,
+    2
+  ],
+  "red_marker_size": [
+    14,
+    10
+  ],
+  "object_offsets": [
+    9,
+    58,
+    115,
+    274,
+    402,
+    604,
+    725,
+    858,
+    876,
+    894,
+    913
+  ],
+  "startxref": 932,
+  "objects": 11,
+  "streams": 2,
+  "regions": 23,
+  "model_comparisons": {
+    "72": {
+      "literal": {
+        "visits": 6112,
+        "wrong": 0
+      },
+      "omit-indirect-annotation": {
+        "visits": 6112,
+        "wrong": 1088
+      },
+      "object-numbers-as-coordinates": {
+        "visits": 6112,
+        "wrong": 1088
+      },
+      "transpose-rect-coordinate-axes": {
+        "visits": 6112,
+        "wrong": 352
+      }
+    },
+    "144": {
+      "literal": {
+        "visits": 24448,
+        "wrong": 0
+      },
+      "omit-indirect-annotation": {
+        "visits": 24448,
+        "wrong": 4352
+      },
+      "object-numbers-as-coordinates": {
+        "visits": 24448,
+        "wrong": 4352
+      },
+      "transpose-rect-coordinate-axes": {
+        "visits": 24448,
+        "wrong": 1408
+      }
+    }
+  },
+  "checks": "Hosted pure-JavaScript syntax and analytic flat-model checks only; no PDF parser, compiler, engine or product execution."
+}

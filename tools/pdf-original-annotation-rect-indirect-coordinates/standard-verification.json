@@ -1,0 +1,35 @@
+{
+  "standard": "ISO32000-1:2008",
+  "url": "https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf",
+  "bytes": 22491828,
+  "sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+  "pages_1based": [
+    29,
+    30,
+    96,
+    390,
+    391,
+    395,
+    396,
+    397
+  ],
+  "page_text_sha256": {
+    "29": "dd431f2ba2c5a0cc49370b2c040d9c3759e0022b36f0a472cd3eb2c051475218",
+    "30": "69538456a3b02ce4239a36cf52f5a38a28a47e77fa348a5bbbfe523355126575",
+    "96": "08ed2115b5b45edbbf74003f1a38a1b3fc21592f4f65af1846c999864dd40a4e",
+    "390": "790a79d8ab88fb071aab3433dc98784c6372be2992b566da4798a3c22e31136d",
+    "391": "3b60893f44a0b4a37d07fba4e030772559214db15b3c3ee838fd7e49ded6e1ad",
+    "395": "0ef44b968748969c8e1cc9585092217788e880717ee3926113ae77cca0944ee7",
+    "396": "d954f4e1f05497b1a882a9f366d57bbf2c08004bc1d007a85de86c46b1e3ff4b",
+    "397": "8afe4a556f6f5dc1efa75f41439026bc2ec91b56299f5edab11666a1f2d079fb"
+  },
+  "primary_reread": true,
+  "clauses": [
+    "12.5.2/Table164 Rect",
+    "7.3.10",
+    "7.9.5",
+    "12.5.5/Table168"
+  ],
+  "rule": "Any object may be indirect absent an explicit restriction. Rect is a four-number rectangle locating an annotation; no direct-only restriction applies. Explicit normal AP is fitted from its transformed BBox to Rect. Four individual coordinate references resolve to finite terminal integers20,24,76,64, no chains/cycles. Original known Stamp, AP N, ordinary F4, empty complete resources, identity Matrix and positive finite extents; no malformed, repair or exploit input.",
+  "scope": "Common Rect numeric-reference raster placement, not full-array indirection or new fitting/parser credit"
+}
