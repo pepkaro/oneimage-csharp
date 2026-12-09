@@ -1,0 +1,17 @@
+# DeviceGray image Decode output clipping
+
+Original MIT integration fixture under ISO32000-1:2008 8.9.5.2, Table89 and DeviceGray8.6.4.2. The exact primary standard was read at physical pages151,217-219: Decode endpoints may be outside the legal component range; mapped outputs outside it adjust to the nearest allowed value.
+
+Two complete raw samples33 and99 pass through Decode[-1 5] into exact unclipped values-19/85 and113/85, requiring black/white. Decode[2 -4] yields104/85 and-28/85, requiring white/black. Separate one-bit predecoded-image and independently filled flat controls match each row. Red frames, white exterior guards and a later page marker establish placement and state controls. The original is1737bytes with eight finite acyclic objects and no filters, fonts, masks or external assets.
+
+All six pinned72/144DPI reference views pass215100 exact opaque interior visits in51 frozen guards. PDFium153.0.7999.0/pypdfium2 5.13.0, PDF.js6.5.438/build0a4153349 with Canvas1.1.1/Node24.22.3, and native MuPDF1.26.11/PyMuPDF1.26.6 agree with every declared literal. All24 comparisons against four wrong models fail as intended. No boundary tolerance or whole-image parity claim. Two expected images are unchanged PDFium captures selected after agreement; all six actual captures are included.
+
+Two unique focused xUnit rows executed once each and passed on OneImage/OneImage.Pdf1.11.1 with bundled OnePDF/Fonts1.18. Independent saved-RGBA grading passes71700 visits. Focused SDK10.0.403/.NET10.0.14 compilation used five analyzers, warnings as errors and zero diagnostics. Normal project build/full CI remain pending. Inspected OnePDF1.22 source is separate from executed1.18 runtime.
+
+Exact stock ImageTests, the initial40-case author, canonical image author and drafts118/119/190 cover inversion, restricted mappings, Matte ordering and Decode indirection. This case adds only raw DeviceGray image output clipping; those rules retain their credit. OnePDF ImageLoader Encode/LUT and pinned PDF.js image.js decodeBuffer corroborate source routes. No exact eligible upstream visual correspondence, new unit credit, full-row coverage or suite parity is established.
+
+Replay with node author.mjs followed by a clean output directory argument. Restore pdfjs-package.json and its lock as package.json/package-lock.json in an isolated dependency directory and run npm ci --ignore-scripts --no-audit --no-fund. PDFJS_ROOT must point to its node_modules/pdfjs-dist. Run python references.py, verify-captures.py and verify-wrong-models.py. The last two check saved captures without rendering. strict-structure.py validates the exact graph; verify-product-captures.py grades saved focused-test RGBA independently.
+
+For the restored xUnit runner use -list full/json -preEnumerateTheories, then -automated async -parallelMode none -preEnumerateTheories. An initial unsupported reporter option executed zero tests. An initial PDF.js root configuration failed before a PDF.js view: two already completed native72DPI captures were retained without rerendering, and four missing views completed with the corrected installed distribution root. Acquisition receipts and the bounded resume adapter preserve that distinction.
+
+The unchanged source header and model-proof labels describe preparation; measured receipts establish present qualification. This is a tests-only draft, with no production change or merge.

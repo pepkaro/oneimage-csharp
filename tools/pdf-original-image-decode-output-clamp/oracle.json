@@ -1,0 +1,891 @@
+{
+  "schema": 1,
+  "id": "ISO-IMAGE-DECODE-OUTPUT-CLAMP-01",
+  "width": 280,
+  "height": 176,
+  "coordinate_system": "integer half-open PDF bottom-left rectangles; captures top-row-first",
+  "color": "exact opaque DeviceGray endpoint interiors; no edge or color-management-tolerance scoring",
+  "source_samples": [
+    33,
+    99
+  ],
+  "ascending_decode": [
+    -1,
+    5
+  ],
+  "ascending_unclipped_exact": [
+    "-19/85",
+    "113/85"
+  ],
+  "descending_decode": [
+    2,
+    -4
+  ],
+  "descending_unclipped_exact": [
+    "104/85",
+    "-28/85"
+  ],
+  "expected_ascending": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      255,
+      255,
+      255
+    ]
+  ],
+  "expected_descending": [
+    [
+      255,
+      255,
+      255
+    ],
+    [
+      0,
+      0,
+      0
+    ]
+  ],
+  "regions": [
+    {
+      "name": "ascending/subject/left",
+      "rect": [
+        20,
+        118,
+        24,
+        20
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "panel": "ascending/subject",
+      "role": "subject-sample"
+    },
+    {
+      "name": "ascending/subject/right",
+      "rect": [
+        52,
+        118,
+        24,
+        20
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "ascending/subject",
+      "role": "subject-sample"
+    },
+    {
+      "name": "ascending/subject/frame-left",
+      "rect": [
+        13,
+        116,
+        2,
+        24
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ],
+      "panel": "ascending/subject",
+      "role": "guard"
+    },
+    {
+      "name": "ascending/subject/frame-right",
+      "rect": [
+        81,
+        116,
+        2,
+        24
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ],
+      "panel": "ascending/subject",
+      "role": "guard"
+    },
+    {
+      "name": "ascending/subject/frame-top",
+      "rect": [
+        20,
+        145,
+        56,
+        2
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ],
+      "panel": "ascending/subject",
+      "role": "guard"
+    },
+    {
+      "name": "ascending/subject/frame-bottom",
+      "rect": [
+        20,
+        109,
+        56,
+        2
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ],
+      "panel": "ascending/subject",
+      "role": "guard"
+    },
+    {
+      "name": "ascending/subject/exterior-left",
+      "rect": [
+        8,
+        116,
+        2,
+        24
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "ascending/subject",
+      "role": "guard"
+    },
+    {
+      "name": "ascending/subject/exterior-right",
+      "rect": [
+        87,
+        116,
+        2,
+        24
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "ascending/subject",
+      "role": "guard"
+    },
+    {
+      "name": "ascending/predecoded/left",
+      "rect": [
+        108,
+        118,
+        24,
+        20
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "panel": "ascending/predecoded",
+      "role": "control-sample"
+    },
+    {
+      "name": "ascending/predecoded/right",
+      "rect": [
+        140,
+        118,
+        24,
+        20
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "ascending/predecoded",
+      "role": "control-sample"
+    },
+    {
+      "name": "ascending/predecoded/frame-left",
+      "rect": [
+        101,
+        116,
+        2,
+        24
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ],
+      "panel": "ascending/predecoded",
+      "role": "guard"
+    },
+    {
+      "name": "ascending/predecoded/frame-right",
+      "rect": [
+        169,
+        116,
+        2,
+        24
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ],
+      "panel": "ascending/predecoded",
+      "role": "guard"
+    },
+    {
+      "name": "ascending/predecoded/frame-top",
+      "rect": [
+        108,
+        145,
+        56,
+        2
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ],
+      "panel": "ascending/predecoded",
+      "role": "guard"
+    },
+    {
+      "name": "ascending/predecoded/frame-bottom",
+      "rect": [
+        108,
+        109,
+        56,
+        2
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ],
+      "panel": "ascending/predecoded",
+      "role": "guard"
+    },
+    {
+      "name": "ascending/predecoded/exterior-left",
+      "rect": [
+        96,
+        116,
+        2,
+        24
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "ascending/predecoded",
+      "role": "guard"
+    },
+    {
+      "name": "ascending/predecoded/exterior-right",
+      "rect": [
+        175,
+        116,
+        2,
+        24
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "ascending/predecoded",
+      "role": "guard"
+    },
+    {
+      "name": "ascending/flat/left",
+      "rect": [
+        196,
+        118,
+        24,
+        20
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "panel": "ascending/flat",
+      "role": "control-sample"
+    },
+    {
+      "name": "ascending/flat/right",
+      "rect": [
+        228,
+        118,
+        24,
+        20
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "ascending/flat",
+      "role": "control-sample"
+    },
+    {
+      "name": "ascending/flat/frame-left",
+      "rect": [
+        189,
+        116,
+        2,
+        24
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ],
+      "panel": "ascending/flat",
+      "role": "guard"
+    },
+    {
+      "name": "ascending/flat/frame-right",
+      "rect": [
+        257,
+        116,
+        2,
+        24
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ],
+      "panel": "ascending/flat",
+      "role": "guard"
+    },
+    {
+      "name": "ascending/flat/frame-top",
+      "rect": [
+        196,
+        145,
+        56,
+        2
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ],
+      "panel": "ascending/flat",
+      "role": "guard"
+    },
+    {
+      "name": "ascending/flat/frame-bottom",
+      "rect": [
+        196,
+        109,
+        56,
+        2
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ],
+      "panel": "ascending/flat",
+      "role": "guard"
+    },
+    {
+      "name": "ascending/flat/exterior-left",
+      "rect": [
+        184,
+        116,
+        2,
+        24
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "ascending/flat",
+      "role": "guard"
+    },
+    {
+      "name": "ascending/flat/exterior-right",
+      "rect": [
+        263,
+        116,
+        2,
+        24
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "ascending/flat",
+      "role": "guard"
+    },
+    {
+      "name": "descending/subject/left",
+      "rect": [
+        20,
+        46,
+        24,
+        20
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "descending/subject",
+      "role": "subject-sample"
+    },
+    {
+      "name": "descending/subject/right",
+      "rect": [
+        52,
+        46,
+        24,
+        20
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "panel": "descending/subject",
+      "role": "subject-sample"
+    },
+    {
+      "name": "descending/subject/frame-left",
+      "rect": [
+        13,
+        44,
+        2,
+        24
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ],
+      "panel": "descending/subject",
+      "role": "guard"
+    },
+    {
+      "name": "descending/subject/frame-right",
+      "rect": [
+        81,
+        44,
+        2,
+        24
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ],
+      "panel": "descending/subject",
+      "role": "guard"
+    },
+    {
+      "name": "descending/subject/frame-top",
+      "rect": [
+        20,
+        73,
+        56,
+        2
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ],
+      "panel": "descending/subject",
+      "role": "guard"
+    },
+    {
+      "name": "descending/subject/frame-bottom",
+      "rect": [
+        20,
+        37,
+        56,
+        2
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ],
+      "panel": "descending/subject",
+      "role": "guard"
+    },
+    {
+      "name": "descending/subject/exterior-left",
+      "rect": [
+        8,
+        44,
+        2,
+        24
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "descending/subject",
+      "role": "guard"
+    },
+    {
+      "name": "descending/subject/exterior-right",
+      "rect": [
+        87,
+        44,
+        2,
+        24
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "descending/subject",
+      "role": "guard"
+    },
+    {
+      "name": "descending/predecoded/left",
+      "rect": [
+        108,
+        46,
+        24,
+        20
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "descending/predecoded",
+      "role": "control-sample"
+    },
+    {
+      "name": "descending/predecoded/right",
+      "rect": [
+        140,
+        46,
+        24,
+        20
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "panel": "descending/predecoded",
+      "role": "control-sample"
+    },
+    {
+      "name": "descending/predecoded/frame-left",
+      "rect": [
+        101,
+        44,
+        2,
+        24
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ],
+      "panel": "descending/predecoded",
+      "role": "guard"
+    },
+    {
+      "name": "descending/predecoded/frame-right",
+      "rect": [
+        169,
+        44,
+        2,
+        24
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ],
+      "panel": "descending/predecoded",
+      "role": "guard"
+    },
+    {
+      "name": "descending/predecoded/frame-top",
+      "rect": [
+        108,
+        73,
+        56,
+        2
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ],
+      "panel": "descending/predecoded",
+      "role": "guard"
+    },
+    {
+      "name": "descending/predecoded/frame-bottom",
+      "rect": [
+        108,
+        37,
+        56,
+        2
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ],
+      "panel": "descending/predecoded",
+      "role": "guard"
+    },
+    {
+      "name": "descending/predecoded/exterior-left",
+      "rect": [
+        96,
+        44,
+        2,
+        24
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "descending/predecoded",
+      "role": "guard"
+    },
+    {
+      "name": "descending/predecoded/exterior-right",
+      "rect": [
+        175,
+        44,
+        2,
+        24
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "descending/predecoded",
+      "role": "guard"
+    },
+    {
+      "name": "descending/flat/left",
+      "rect": [
+        196,
+        46,
+        24,
+        20
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "descending/flat",
+      "role": "control-sample"
+    },
+    {
+      "name": "descending/flat/right",
+      "rect": [
+        228,
+        46,
+        24,
+        20
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "panel": "descending/flat",
+      "role": "control-sample"
+    },
+    {
+      "name": "descending/flat/frame-left",
+      "rect": [
+        189,
+        44,
+        2,
+        24
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ],
+      "panel": "descending/flat",
+      "role": "guard"
+    },
+    {
+      "name": "descending/flat/frame-right",
+      "rect": [
+        257,
+        44,
+        2,
+        24
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ],
+      "panel": "descending/flat",
+      "role": "guard"
+    },
+    {
+      "name": "descending/flat/frame-top",
+      "rect": [
+        196,
+        73,
+        56,
+        2
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ],
+      "panel": "descending/flat",
+      "role": "guard"
+    },
+    {
+      "name": "descending/flat/frame-bottom",
+      "rect": [
+        196,
+        37,
+        56,
+        2
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ],
+      "panel": "descending/flat",
+      "role": "guard"
+    },
+    {
+      "name": "descending/flat/exterior-left",
+      "rect": [
+        184,
+        44,
+        2,
+        24
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "descending/flat",
+      "role": "guard"
+    },
+    {
+      "name": "descending/flat/exterior-right",
+      "rect": [
+        263,
+        44,
+        2,
+        24
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "descending/flat",
+      "role": "guard"
+    },
+    {
+      "name": "following-page-marker",
+      "rect": [
+        265,
+        161,
+        6,
+        6
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "panel": "page",
+      "role": "following-marker"
+    },
+    {
+      "name": "paper-bottom",
+      "rect": [
+        4,
+        4,
+        264,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "page",
+      "role": "guard"
+    },
+    {
+      "name": "paper-top",
+      "rect": [
+        4,
+        156,
+        240,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "page",
+      "role": "guard"
+    }
+  ],
+  "visits72": 14340,
+  "visits144": 57360,
+  "models": {
+    "ignore_decode": {
+      "wrong72": 1920,
+      "wrong144": 7680
+    },
+    "clamp_decode_endpoints_before_mapping": {
+      "wrong72": 1920,
+      "wrong144": 7680
+    },
+    "force_subject_black": {
+      "wrong72": 960,
+      "wrong144": 3840
+    },
+    "force_subject_white": {
+      "wrong72": 960,
+      "wrong144": 3840
+    }
+  },
+  "scope": "DeviceGray image Decode output clipping only. Inversion, generic Decode, bit packing, pixel placement and indirect Decode remain existing coverage. No exact eligible upstream visual mapping established; no new unit or parity credit."
+}
