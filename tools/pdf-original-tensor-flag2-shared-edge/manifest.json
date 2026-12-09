@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "batch": "ISO-TENSOR-FLAG2-SHARED-EDGE-01",
+  "status": "Frozen preflight; zero native captures or product executions",
+  "cases": [
+    {
+      "id": "tensor-flag2-shared-edge",
+      "file": "original.pdf",
+      "sha256": "5a6a69677104119fc9d40ec1dac3638614460496b85d396335c9b8db92a14807",
+      "oracle_sha256": "c76e357f0ce1ec87021585476763a7ed0dee12d54b854140ceb90479b3687e74",
+      "page": 0,
+      "page_count": 1,
+      "dpis": [
+        72,
+        144
+      ],
+      "width": 560,
+      "height": 136,
+      "user_unit": 1,
+      "license": "MIT",
+      "contract": "A complete initial tensor patch followed by legal flag2 reuses its right boundary in prescribed order. Constant-black second patch matches a fully explicit flag0 control and flat rectangle.",
+      "scope": "Type7 flag2 geometry and continuation record consumption only. Existing flag1 and interior-point semantics retain credit; no new generic tessellation, color/function, all-flags or full upstream visual-row credit."
+    }
+  ]
+}
