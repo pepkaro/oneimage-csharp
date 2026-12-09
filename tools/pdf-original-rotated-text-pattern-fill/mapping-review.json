@@ -1,0 +1,16 @@
+{
+  "suite": "PDF.js",
+  "manifest_pin": "d4da7f6542bfdf7f256db30f28fa7057c9006ca3",
+  "manifest_blob": "f78b1186f3da8dcd5bcfba2d00ce341e41084006",
+  "row_zero_based": 775,
+  "id": "pattern_text_embedded_font",
+  "md5": "763b1b9efaecb2b5aefea71c39233f56",
+  "type": "eq",
+  "source_pr": 9090,
+  "source_commit": "e78fe842c779e12943fb06b0e763c78ceafe1424",
+  "source_title": "Fix pattern-filled text (embedded fonts only)",
+  "verified_description": "Glyphs and patterns need independent transforms; ctx.fillText used one transform for both; PR draws embedded glyphs as paths with independent pattern transform.",
+  "pinned_canvas_blob": "eef2ed01345854ae20fe7d966ac9d28287b7899c",
+  "pinned_route": "paintChar gets a path when patternFill and !font.missingFile; switches to patternFillTransform and fills scaledPath; showText computes fill pattern transform only when needsFill.",
+  "limits": "Embedded-font fill-pattern transform association only; no upstream asset, complete scene/page/full-row, fallback glyph or suite-parity credit."
+}
