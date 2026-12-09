@@ -1,0 +1,42 @@
+{
+  "original_pdf_sha256": "7c0363885067fa02bd0555b7e570dc04f58df11e6c96fbeb29bbb6c1b8e048c8",
+  "oracle_sha256": "865e919d19ec737046fa667b04cc1d73be352968b7a5ce63c1ada74a2aeb236a",
+  "test_source_sha256": "5224e6291a3d8f10aa24ee4c9938358fb8ad7017afd54441dd13fdf0a5c22e5e",
+  "source_records": [
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "pin": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "path": "tests/OneImage.Pdf.Tests/SpecTruth/ShadingTests.cs",
+      "blob": "3d3d10cf27ae8c1e0270cfb7ba35d190b6464c8f",
+      "source_sha256": "f7ada1ea487887d84b80e0f64abbf8bd0f9af340afb80689f2d1d7f9b79b1485",
+      "conclusion": "BBoxClipsTheCell and PatternMatrixTranslatesTheLattice use zero-origin BBoxes and score the fill; no bare post-paint CTM marker after a nonzero-origin BBox.",
+      "exact_remote_verified": true
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "pin": "ec9efa84e59689974767108d51052b1b43f205be",
+      "path": "tools/pdf-original-tiling-pattern-reflection/author.py",
+      "blob": "8c499c1965175cf385c7e7a30c4c389de73ef123",
+      "source_sha256": "d848911bf7d833614394788a05211687e9ea8d773fcedf148e173fef50f0faa6",
+      "conclusion": "Reflected artwork uses BBox[0,0,32,32] and explicit q/Q around panel translation; no nonzero-BBox implicit restoration witness.",
+      "exact_remote_verified": true
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "pin": "c09b6ed85a96fd51c64f990269c367410695c62d",
+      "path": "tools/pdf-original-tiling-bbox-wider-than-step/author.py",
+      "blob": "c42ddf82313478dd4a4786450081d3ea3d5e9dd0",
+      "source_sha256": "75f6bdcd156b555acee88221586b387a3d2e991a4d5bc3d58ed3bdbdba7a1aaa",
+      "conclusion": "Wide-cell versus compact-cell controls use zero-origin BBoxes and test XStep/motif location; no nonzero-origin post-paint state witness.",
+      "exact_remote_verified": true
+    }
+  ],
+  "additional_exact_patch_review": {
+    "path": "tests/OneImage.Pdf.Tests/PatternBackdropTests.cs",
+    "blob": "206170ee31448f9a9445ec4420f32964e80a99dd",
+    "patch_sha256": "e57231a50f9af5816c666c59e362fe5d65810ed58b3d5e92862cd3d8d1b4ead8",
+    "conclusion": "Exact275-line added test patch covers blending/coverage with zero-origin tiling BBoxes, including matrix-copy controls. No nonzero tiling BBox/post-paint CTM assertion identified.",
+    "scope": "Excluded from new blend, alpha, stencil or group credit"
+  },
+  "scope": "Bounded exact comparison to zero-origin BBox clipping/lattice tests, reflected-pattern and wide-cell originals, plus prior backdrop test patch. No nonzero tiling-BBox/bare-caller-marker witness identified. Existing phase, reflection, clipping and blending assertions retain their credit."
+}

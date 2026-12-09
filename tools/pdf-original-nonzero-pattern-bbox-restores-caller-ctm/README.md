@@ -1,0 +1,17 @@
+# Nonzero pattern BBox restores caller coordinates
+
+Original MIT raster integration for ISO32000-1:2008 §8.7.2 and §8.7.3.1/Table75. BBox is in pattern coordinates and may have a nonzero origin. The key cell is replicated by XStep/YStep; Matrix translation sets phase. The reader saves caller graphics state, installs the pattern state, paints the cell, then restores the saved state. Pattern internals must not displace later caller geometry.
+
+The subject uses a four-color16-unit cell with BBox[4 6 20 22] and identity Matrix. An independently normalized cell with BBox[0 0 16 16] and Matrix translation[4 6] is the second control. The third panel enumerates direct flat quadrant intersections. Each fill is followed immediately by a bare40×8 black page marker. There are no explicit q/Q/cm page operators that could hide a leaked internal translation. One4609-byte PDF1.7,256×160, six objects, three streams and168 disjoint inset guards. No fonts, images, alpha, masks, cycles or borrowed inputs.
+
+Six pinned reference views at72/144 DPI passed159,840 literal interior checks, zero wrong. Eighteen comparisons reject frozen forbidden x/y/xy caller-marker drift models. Two focused OneImage rows passed53,280 independently checked saved-product pixels, zero wrong. Standalone compilation used SDK10.0.403/runtime10.0.14, five hash-verified analyzers and warnings as errors, with zero diagnostics. Normal project build and full CI remain unverified.
+
+References: PDFium153.0.7999.0/pypdfium2 5.13.0; PDF.js6.5.438 build0a4153349/Canvas1.1.1/Node24.22.3; native MuPDF1.26.11/PyMuPDF1.26.6. Loaded OneImage/OneImage.Pdf1.11.1 and OnePDF/Fonts1.18 identities are recorded. Visible CropBox, opaque white, annotations off, display intent. Agreement covers declared interiors and dimensions, not antialiased edges or encoded PNG equality.
+
+Narrow upstream association: [PDF.js commit d3dc8f16](https://github.com/mozilla/pdf.js/commit/d3dc8f16b5ded12298a4d72b4684489811d642a0) documents an internal translation left active after painting a pattern with a nonzero BBox origin, displacing later graphics. Its tiling-pattern-box visual case is pinned in manifest d4da7f6542bfdf7f256db30f28fa7057c9006ca3, blob f78b1186f3da8dcd5bcfba2d00ce341e41084006, zero-based row778. This original uses independent color cells and markers, not the upstream cube or dash. Credit is caller-coordinate restoration only: no unseen source scene, full-row completion, generic phase/reflection/clip or suite parity. No upstream PDF/image was retrieved or executed.
+
+Exact stock BBox clipping and lattice-translation assertions use zero-origin BBoxes and score their fills. Earlier reflected-pattern and wide-cell originals also use zero-origin BBoxes; reflected panels have explicit q/Q. The exact prior backdrop test patch covers blending/coverage with zero-origin tiling BBoxes. These are retained controls, not new credit. See source-verification.json for exact pins and the bounded comparison.
+
+Replay python author.py, python self-test.py and python strict-structure.py. Verify loaded pins before references.py with PDFJS_ROOT; score with verify-captures.py and verify-wrong-models.py. Run NonzeroPatternBBoxCallerStateTests and independently score saved RGBA with verify-product-captures.py. The numbered asset folder includes verify-assets.py. Original frozen manifest status records authoring; qualification-summary.json records later execution.
+
+Test only; no production change, merge or release.
