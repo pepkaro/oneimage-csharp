@@ -1,0 +1,90 @@
+{
+  "guards": 23,
+  "visits72": 30448,
+  "visits144": 121792,
+  "wrong_models": {
+    "missing": {
+      "wrong72": 6160,
+      "wrong144": 24640
+    },
+    "straight": {
+      "wrong72": 528,
+      "wrong144": 2112
+    },
+    "control-polygon": {
+      "wrong72": 96,
+      "wrong144": 384
+    }
+  },
+  "xref_offsets": [
+    15,
+    64,
+    121,
+    276,
+    464
+  ],
+  "startxref": 664,
+  "streams": [
+    136,
+    29
+  ],
+  "points": [
+    [
+      24,
+      24
+    ],
+    [
+      24,
+      48
+    ],
+    [
+      24,
+      72
+    ],
+    [
+      24,
+      96
+    ],
+    [
+      56,
+      144
+    ],
+    [
+      88,
+      144
+    ],
+    [
+      120,
+      96
+    ],
+    [
+      120,
+      72
+    ],
+    [
+      120,
+      48
+    ],
+    [
+      120,
+      24
+    ],
+    [
+      88,
+      24
+    ],
+    [
+      56,
+      24
+    ]
+  ],
+  "surface": "x=24+96u; y=24+v*(72+144u*(1-u))",
+  "jacobian_min": 6912,
+  "corner_colors": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "flat_control": "Matches only frozen guards; no full-image equivalence claim"
+}

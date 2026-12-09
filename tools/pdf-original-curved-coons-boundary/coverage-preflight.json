@@ -1,0 +1,34 @@
+{
+  "id": "ISO-COONS-CURVED-BOUNDARY-01",
+  "primary": "ISO32000-1:2008 8.7.4.5.7/Table84",
+  "assertion": "A complete flag0 constant-black Coons patch follows four cubic boundary curves, including a nonstraight top edge; independent page cubic path and flat guarded controls.",
+  "prior": [
+    {
+      "pr": 217,
+      "head": "3c9bb5e8a33fa677fba5a3dcabc373d4a49047af",
+      "blob": "6ecf9b38ee3394bea50b8d806d45767bcb661cd7",
+      "assertion": "Flag3 continuation geometry is affine: first[24+72u,72+48v],second[96-72v,72-48u]; no curved boundary."
+    },
+    {
+      "pr": 218,
+      "head": "050ef4984f334581b6334973f7462162a84c6d1c",
+      "blob": "c0ad73d13bb6c505994ef5b970c8c5182348ac99",
+      "assertion": "Type7 flag2 rectangles; no curved boundary."
+    },
+    {
+      "repo": "OnePDF",
+      "pin": "7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "blob": "a8b91a686aeca1825d34ec7511aa7e6fbedad1aa",
+      "assertion": "CoonsPatchIsTessellatedIntoTheGeometryTheDeviceReceives explicitly uses straight boundaries and asserts centre50,50. TensorPatchInteriorPointsMoveTheSurface alters an interior point, not a Coons curved perimeter."
+    },
+    {
+      "repo": "OneImage",
+      "base": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "blob": "3d3d10cf27ae8c1e0270cfb7ba35d190b6464c8f",
+      "assertion": "Stock ShadingTests covers axial/radial/pattern paths, not mesh curved boundary."
+    }
+  ],
+  "oracle_design": "x=24+96u;y=24+v*(72+144u*(1-u));positive Jacobian96*(72+144u*(1-u))>=6912. Nonfolding top is cubic[(24,96),(56,144),(88,144),(120,96)] with peak132. All four color components are0, noFunction; no nonlinear tint/function or held packed12 route.",
+  "coverage": "Curved outer-boundary geometry only. No continuation-flag, parser tessellation, colour interpolation, decoder or upstream credit. No upstream visual correspondence proved.",
+  "holds": "Earlier mesh/color/calibration holds unchanged."
+}
