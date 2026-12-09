@@ -1,0 +1,124 @@
+{
+  "status": "hosted pure authoring/analytic checks only; no Node/native/PDF decoder/reference/compiler/product execution",
+  "structure": {
+    "objects": 8,
+    "xref_entries": 9,
+    "offsets": [
+      64,
+      113,
+      170,
+      779,
+      1818,
+      1934,
+      2050,
+      2167
+    ],
+    "startxref": 2282,
+    "ascii": true,
+    "stream_lengths": [
+      987,
+      23,
+      23,
+      24,
+      22
+    ]
+  },
+  "rows": [
+    {
+      "id": "negative-dividend",
+      "integer_operands": [
+        -2,
+        3
+      ],
+      "quotient": 0,
+      "literal_output": 1,
+      "stack_peak": 2,
+      "stack_final": 1,
+      "domain": [
+        0,
+        1
+      ],
+      "range": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "negative-divisor",
+      "integer_operands": [
+        2,
+        -3
+      ],
+      "quotient": 0,
+      "literal_output": 1,
+      "stack_peak": 2,
+      "stack_final": 1,
+      "domain": [
+        0,
+        1
+      ],
+      "range": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "both-negative",
+      "integer_operands": [
+        -7,
+        -2
+      ],
+      "quotient": 3,
+      "literal_output": 0,
+      "stack_peak": 2,
+      "stack_final": 1,
+      "domain": [
+        0,
+        1
+      ],
+      "range": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "both-positive",
+      "integer_operands": [
+        7,
+        2
+      ],
+      "quotient": 3,
+      "literal_output": 0,
+      "stack_peak": 2,
+      "stack_final": 1,
+      "domain": [
+        0,
+        1
+      ],
+      "range": [
+        0,
+        1
+      ]
+    }
+  ],
+  "geometry": {
+    "region_count": 52,
+    "visits72": 28496,
+    "visits144": 113984,
+    "independent_flat_point_analysis": true
+  },
+  "models": {
+    "floor_quotient": {
+      "wrong72": 4224,
+      "wrong144": 16896
+    },
+    "ceiling_quotient": {
+      "wrong72": 4224,
+      "wrong144": 16896
+    },
+    "nearest_integer_quotient": {
+      "wrong72": 8448,
+      "wrong144": 33792
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "unique_rows": 2,
+  "execution_count": 2,
+  "passed": 2,
+  "failed": 0,
+  "skipped": 0,
+  "discovery_rows": 2,
+  "discovery_executions": 0,
+  "pass_records": [
+    {
+      "test_id": "04b4499a1160d635f0fd1a9179f14e57d42691244203cb558de0f0510c10fcf5",
+      "case_id": "3345871ea9b6f8e8b357decab84f02baa1ad3d2b1a74f6a5cb620c282468df2e",
+      "output": "dpi=72 samples=28496 wrong=0\n",
+      "seconds": 0.197
+    },
+    {
+      "test_id": "95c3efcf3ea6c7756a33d586a8670c48361099e8101492fd7bff550cb3ab1a07",
+      "case_id": "d87144db855954524150048396ab50e4127c4d421f3016531f28f2e1e056f097",
+      "output": "dpi=144 samples=113984 wrong=0\n",
+      "seconds": 0.044
+    }
+  ],
+  "loaded_runtime_pins": [
+    {
+      "name": "OneImage",
+      "sha256": "27da9db1ace8d5bdfd7467e4117d8b7e29755178f7e66c85e144a2218a1115a5",
+      "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "name": "OneImage.Pdf",
+      "sha256": "861cffeeee8bdf0e41840a54127db63fd644d563adbfda1a7efcb8ac06204d63",
+      "version": "1.11.1+eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "name": "OnePdf",
+      "sha256": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce",
+      "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "framework": ".NET 10.0.14"
+    },
+    {
+      "name": "OnePdf.Fonts",
+      "sha256": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17",
+      "version": "1.18.0+7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "framework": ".NET 10.0.14"
+    }
+  ],
+  "duplicate_output_events_not_executions": true,
+  "compile": {
+    "exit": 0,
+    "analyzers": 5,
+    "warnings_as_errors": true,
+    "full_CI": "not run; focused compiler only",
+    "test_source_sha256": "42ca4af3c998c76f9f4237a7777a827f01582507fb88717ca5a8876d1d30860c"
+  },
+  "normal_project_build_full_CI": "not run; no claim"
+}

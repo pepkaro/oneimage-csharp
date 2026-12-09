@@ -1,0 +1,197 @@
+{
+  "source_count": 17,
+  "records": [
+    {
+      "label": "stock-shading",
+      "repository": "pepkaro/oneimage-csharp",
+      "ref": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "path": "tests/OneImage.Pdf.Tests/SpecTruth/ShadingTests.cs",
+      "git_blob": "3d3d10cf27ae8c1e0270cfb7ba35d190b6464c8f",
+      "bytes": 20926,
+      "sha256": "f7ada1ea487887d84b80e0f64abbf8bd0f9af340afb80689f2d1d7f9b79b1485",
+      "assertion": "Exact rendered function assertions cover exponential, stitching, sampled functions and arrays; no idiv program.",
+      "verified_this_turn": true
+    },
+    {
+      "label": "OnePDF-numeric",
+      "repository": "pepkaro/onepdf-csharp",
+      "ref": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+      "path": "tests/OnePdf.Tests/Functions/FunctionTests.cs",
+      "git_blob": "98d33b87f2bfaa39486fbdb03a08db03874eaa3c",
+      "bytes": 30789,
+      "sha256": "989e891d1801f31d205aa9e80d891c83f0558e01d53ccc710e2df0627b84dc0d",
+      "assertion": "Existing valid rows -7 2 idiv=-3; 7 -2 idiv=-3; -7 -2 idiv=3. Numeric behavior already covered; no new unit credit.",
+      "verified_this_turn": true
+    },
+    {
+      "label": "shipping-PS",
+      "repository": "pepkaro/onepdf-csharp",
+      "ref": "7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "path": "src/OnePdf/Functions/PostScriptFunction.cs",
+      "git_blob": "399fcc53ad1cc536841acad98349a78b167ec5a6",
+      "bytes": 34886,
+      "sha256": "b58232d44a2412efbb4a361b6eebdecded3e1e991f1bfbf52f423132b2580f9e",
+      "assertion": "Ordinary Idiv execution uses bounded integer quotient. Source support, not runtime result.",
+      "verified_this_turn": true
+    },
+    {
+      "label": "upstream-unit",
+      "repository": "mozilla/pdf.js",
+      "ref": "45a902c03843b5300dc799d535ad8f4fcdac0b30",
+      "path": "test/unit/postscript_spec.js",
+      "git_blob": "c468f08b93e7c9aaef586124cfc5ddefc1724805",
+      "bytes": 78700,
+      "sha256": "5f8ec33af861447683e33e74326469f11894ea25799b3c22fa7a1ea7a9dca5fc",
+      "assertion": "Pinned compiles idiv asserts valid 7/2 integer quotient3. Unit-family correspondence only. Excluded input rows ignored.",
+      "verified_this_turn": true
+    },
+    {
+      "label": "upstream-JS-route",
+      "repository": "mozilla/pdf.js",
+      "ref": "45a902c03843b5300dc799d535ad8f4fcdac0b30",
+      "path": "src/core/postscript/js_evaluator.js",
+      "git_blob": "8ee4660e6eb97c6b3f7f70c4a99109b440e9c5a4",
+      "bytes": 22691,
+      "sha256": "5e676e28c3760e2d6cf3b3672261ce073214dec5023fa8d64dd277ec51d890f2",
+      "assertion": "TOKEN.idiv discards fractional quotient via Math.trunc for nonzero denominator; source route only.",
+      "verified_this_turn": true
+    },
+    {
+      "label": "upstream-AST",
+      "repository": "mozilla/pdf.js",
+      "ref": "45a902c03843b5300dc799d535ad8f4fcdac0b30",
+      "path": "src/core/postscript/ast.js",
+      "git_blob": "15071b42e414fcc629c03153f6ad2b4a6aa5623f",
+      "bytes": 42744,
+      "sha256": "4fda362075ba9b5df6fcd6b3d1e4b713d3b36490bb1b743e74b0f7547844f642",
+      "assertion": "Constant ordinary idiv evaluation uses Math.trunc; no visual-suite inference.",
+      "verified_this_turn": true
+    },
+    {
+      "label": "retained-catalog",
+      "repository": "pepkaro/oneimage-csharp",
+      "ref": "e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd",
+      "path": "tools/pdf-original-corpus-v2/CATALOG.md",
+      "git_blob": "4eac5aedda21a63e0204f0d1b95a8b3e94be3943",
+      "bytes": 86104,
+      "sha256": "1de8701774d906024c7cc29f95e7c2f2e58f47063fe2be156b77f31dacb25dfd",
+      "assertion": "No idiv scene. Resource-category page/Form and sibling cases already describe resource isolation.",
+      "verified_this_turn": true
+    },
+    {
+      "label": "retained-cases",
+      "repository": "pepkaro/oneimage-csharp",
+      "ref": "e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd",
+      "path": "tools/pdf-original-corpus-v2/cases.json",
+      "git_blob": "a9a09eee2bb2ce8d9184cc6e5e3f9003d6f85811",
+      "bytes": 345339,
+      "sha256": "829a5a678990516c22d48fe2374fcdf93395b6c3f2819183eb73538ffa0f4074",
+      "assertion": "Exact index has no idiv literal or named calculator behavior; metadata scoped, no proof about inaccessible history.",
+      "verified_this_turn": true
+    },
+    {
+      "label": "duplicate-generator",
+      "repository": "pepkaro/oneimage-csharp",
+      "ref": "e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd",
+      "path": "tools/pdf-original-corpus-v2/resources2/generator.py",
+      "git_blob": "632ab82ab7b0af7bd31a7281588e39d231f95dec",
+      "bytes": 6009,
+      "sha256": "e12ed4d6760b38ba4b6a38ca2982564b0ea1209cdaab3481e858a624786e8fa6",
+      "assertion": "Actual original generator confirms distinct ColorSpace/XObject same-name page/Form and sibling controls; skip proposed color-space scope case.",
+      "verified_this_turn": true
+    },
+    {
+      "label": "first40",
+      "repository": "pepkaro/oneimage-csharp",
+      "ref": "fc96ef968267bbdbcffc4d2ab638c4d20264ebdc",
+      "path": "tools/mit-pdf-corpus/generate.py",
+      "git_blob": "2bec22ea083ea4eb6a54f64335e581bf1f3b813f",
+      "bytes": 11631,
+      "sha256": "08d35a4dcfb8de6904a28b27acf39161236f4d29eaf72b489ea003c226919551",
+      "assertion": "No idiv program in the exact initial40 original generator.",
+      "verified_this_turn": true
+    },
+    {
+      "label": "PR121-author",
+      "repository": "pepkaro/oneimage-csharp",
+      "ref": "e4eb58eaa1768690a478dd98188aa6197669c373",
+      "path": "tools/pdf-original-calculator-shading-branches/author.py",
+      "git_blob": "adda0f0445ee755c526ae632c9657285b7b30c1c",
+      "bytes": 4921,
+      "sha256": "5cb34ee3449180f63a72fd156b72526f77a470934297080952dfa75d488cdab8",
+      "assertion": "Exact authored Type4/rendered tint source inspected; no idiv operator. Retain its existing assertions and credit.",
+      "verified_this_turn": true
+    },
+    {
+      "label": "PR174-author",
+      "repository": "pepkaro/oneimage-csharp",
+      "ref": "8402832b68d38435c9b792215aba1bd1c650de08",
+      "path": "tools/pdf-original-negative-exponent-tint/author.py",
+      "git_blob": "01249b5406f99b687e2b84493287f5f648575514",
+      "bytes": 4510,
+      "sha256": "0546e04522de8a9bb75219136ccffd340a0a8caaca163760a24cada7ac331390",
+      "assertion": "Exact authored Type4/rendered tint source inspected; no idiv operator. Retain its existing assertions and credit.",
+      "verified_this_turn": true
+    },
+    {
+      "label": "PR181-author",
+      "repository": "pepkaro/oneimage-csharp",
+      "ref": "1d3caff493bc777f752b577bef7b94f70678cfae",
+      "path": "tools/pdf-original-calculator-atan-tint/author.mjs",
+      "git_blob": "4f10fb4ac045c70ace21edc08321fccf3d660906",
+      "bytes": 7763,
+      "sha256": "20618a617c8631fefa0302fda13f895f414e16ca714af81ed95f2754cf472d72",
+      "assertion": "Exact authored Type4/rendered tint source inspected; no idiv operator. Retain its existing assertions and credit.",
+      "verified_this_turn": true
+    },
+    {
+      "label": "PR182-author",
+      "repository": "pepkaro/oneimage-csharp",
+      "ref": "a9c4f4054a7aea30d3f413f03a0db7a3fd734cbb",
+      "path": "tools/pdf-original-calculator-trig-degree-tint/author.mjs",
+      "git_blob": "9af3a3ef4e2e41f52b9943957be480fd11385ed8",
+      "bytes": 7507,
+      "sha256": "2122c171b153fcc37d37d07b3740d6a912f38ec589c32935f1dce4b89792e362",
+      "assertion": "Exact authored Type4/rendered tint source inspected; no idiv operator. Retain its existing assertions and credit.",
+      "verified_this_turn": true
+    },
+    {
+      "label": "PR184-author",
+      "repository": "pepkaro/oneimage-csharp",
+      "ref": "961f1546cd30cd542b7dec16cec91f815bcbdd74",
+      "path": "tools/pdf-original-calculator-bitshift-tint/author.mjs",
+      "git_blob": "30cba712cac141943c25c686a8f381981d3d7234",
+      "bytes": 7604,
+      "sha256": "43d31e93ce398c1860a22898498f57d06dba52791c4cb63444b1f064e6d5364f",
+      "assertion": "Exact authored Type4/rendered tint source inspected; no idiv operator. Retain its existing assertions and credit.",
+      "verified_this_turn": true
+    },
+    {
+      "label": "PR189-author",
+      "repository": "pepkaro/oneimage-csharp",
+      "ref": "6ee354c1b505a26ab7149516b2436d08b36140e6",
+      "path": "tools/pdf-original-calculator-roll-tint/author.mjs",
+      "git_blob": "70bc85a53fc8a6a719dd0502059f6a9f8618738b",
+      "bytes": 5897,
+      "sha256": "f2fd824e33d524f90bce504c7a6a0eb7c4ca61cdd191ad13f9d4780ad260091f",
+      "assertion": "Exact authored Type4/rendered tint source inspected; no idiv operator. Retain its existing assertions and credit.",
+      "verified_this_turn": true
+    },
+    {
+      "label": "PR191-author",
+      "repository": "pepkaro/oneimage-csharp",
+      "ref": "90fb49a4f2add2181a595c048acc93653a7e6d8c",
+      "path": "tools/pdf-original-calculator-range-clamp/author.mjs",
+      "git_blob": "06e3af09f79b526fb9113c8624df4b085e398be0",
+      "bytes": 6145,
+      "sha256": "c5fb4bb2fd7303b0584ff6b9342f789e39840404b7dae8374f69e999641c9505",
+      "assertion": "Exact authored Type4/rendered tint source inspected; no idiv operator. Retain its existing assertions and credit.",
+      "verified_this_turn": true
+    }
+  ],
+  "main": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+  "latest_pr": 193,
+  "claims_reconciled_through": 193,
+  "new_numeric_credit": 0,
+  "new_upstream_visual_credit": 0
+}

@@ -1,0 +1,991 @@
+{
+  "schema": 1,
+  "id": "ISO-CALCULATOR-SIGNED-IDIV-TINT-01",
+  "width": 384,
+  "height": 240,
+  "coordinate_system": "integer half-open PDF bottom-left rectangles; captures top-row-first",
+  "color": "exact opaque black/white/green interiors; no antialiased-edge scoring",
+  "annotations": false,
+  "rows": [
+    {
+      "id": "negative-dividend",
+      "a": -2,
+      "b": 3,
+      "offset": 1,
+      "expected": 1,
+      "program": "{ pop -2 3 idiv 1 add }"
+    },
+    {
+      "id": "negative-divisor",
+      "a": 2,
+      "b": -3,
+      "offset": 1,
+      "expected": 1,
+      "program": "{ pop 2 -3 idiv 1 add }"
+    },
+    {
+      "id": "both-negative",
+      "a": -7,
+      "b": -2,
+      "offset": -3,
+      "expected": 0,
+      "program": "{ pop -7 -2 idiv 3 sub }"
+    },
+    {
+      "id": "both-positive",
+      "a": 7,
+      "b": 2,
+      "offset": -3,
+      "expected": 0,
+      "program": "{ pop 7 2 idiv 3 sub }"
+    }
+  ],
+  "models": {
+    "floor_quotient": {
+      "wrong72": 4224,
+      "wrong144": 16896,
+      "overrides": {
+        "negative-dividend/subject/interior": [
+          0,
+          0,
+          0
+        ],
+        "negative-divisor/subject/interior": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "ceiling_quotient": {
+      "wrong72": 4224,
+      "wrong144": 16896,
+      "overrides": {
+        "both-negative/subject/interior": [
+          255,
+          255,
+          255
+        ],
+        "both-positive/subject/interior": [
+          255,
+          255,
+          255
+        ]
+      }
+    },
+    "nearest_integer_quotient": {
+      "wrong72": 8448,
+      "wrong144": 33792,
+      "overrides": {
+        "negative-dividend/subject/interior": [
+          0,
+          0,
+          0
+        ],
+        "negative-divisor/subject/interior": [
+          0,
+          0,
+          0
+        ],
+        "both-negative/subject/interior": [
+          255,
+          255,
+          255
+        ],
+        "both-positive/subject/interior": [
+          255,
+          255,
+          255
+        ]
+      }
+    }
+  },
+  "visits72": 28496,
+  "visits144": 113984,
+  "regions": [
+    {
+      "name": "negative-dividend/subject/interior",
+      "rect": [
+        20,
+        180,
+        88,
+        24
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "subject",
+      "row": 0,
+      "role": "interior"
+    },
+    {
+      "name": "negative-dividend/subject/left-frame",
+      "rect": [
+        13,
+        180,
+        2,
+        24
+      ],
+      "rgb": [
+        0,
+        255,
+        0
+      ],
+      "panel": "subject",
+      "row": 0,
+      "role": "frame"
+    },
+    {
+      "name": "negative-dividend/subject/top-frame",
+      "rect": [
+        20,
+        209,
+        88,
+        2
+      ],
+      "rgb": [
+        0,
+        255,
+        0
+      ],
+      "panel": "subject",
+      "row": 0,
+      "role": "frame"
+    },
+    {
+      "name": "negative-dividend/subject/gap",
+      "rect": [
+        118,
+        184,
+        4,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "subject",
+      "row": 0,
+      "role": "gap"
+    },
+    {
+      "name": "negative-dividend/type2/interior",
+      "rect": [
+        148,
+        180,
+        88,
+        24
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "type2",
+      "row": 0,
+      "role": "interior"
+    },
+    {
+      "name": "negative-dividend/type2/left-frame",
+      "rect": [
+        141,
+        180,
+        2,
+        24
+      ],
+      "rgb": [
+        0,
+        255,
+        0
+      ],
+      "panel": "type2",
+      "row": 0,
+      "role": "frame"
+    },
+    {
+      "name": "negative-dividend/type2/top-frame",
+      "rect": [
+        148,
+        209,
+        88,
+        2
+      ],
+      "rgb": [
+        0,
+        255,
+        0
+      ],
+      "panel": "type2",
+      "row": 0,
+      "role": "frame"
+    },
+    {
+      "name": "negative-dividend/type2/gap",
+      "rect": [
+        246,
+        184,
+        4,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "type2",
+      "row": 0,
+      "role": "gap"
+    },
+    {
+      "name": "negative-dividend/flat/interior",
+      "rect": [
+        276,
+        180,
+        88,
+        24
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "flat",
+      "row": 0,
+      "role": "interior"
+    },
+    {
+      "name": "negative-dividend/flat/left-frame",
+      "rect": [
+        269,
+        180,
+        2,
+        24
+      ],
+      "rgb": [
+        0,
+        255,
+        0
+      ],
+      "panel": "flat",
+      "row": 0,
+      "role": "frame"
+    },
+    {
+      "name": "negative-dividend/flat/top-frame",
+      "rect": [
+        276,
+        209,
+        88,
+        2
+      ],
+      "rgb": [
+        0,
+        255,
+        0
+      ],
+      "panel": "flat",
+      "row": 0,
+      "role": "frame"
+    },
+    {
+      "name": "negative-dividend/flat/gap",
+      "rect": [
+        374,
+        184,
+        4,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "flat",
+      "row": 0,
+      "role": "gap"
+    },
+    {
+      "name": "negative-divisor/subject/interior",
+      "rect": [
+        20,
+        132,
+        88,
+        24
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "subject",
+      "row": 1,
+      "role": "interior"
+    },
+    {
+      "name": "negative-divisor/subject/left-frame",
+      "rect": [
+        13,
+        132,
+        2,
+        24
+      ],
+      "rgb": [
+        0,
+        255,
+        0
+      ],
+      "panel": "subject",
+      "row": 1,
+      "role": "frame"
+    },
+    {
+      "name": "negative-divisor/subject/top-frame",
+      "rect": [
+        20,
+        161,
+        88,
+        2
+      ],
+      "rgb": [
+        0,
+        255,
+        0
+      ],
+      "panel": "subject",
+      "row": 1,
+      "role": "frame"
+    },
+    {
+      "name": "negative-divisor/subject/gap",
+      "rect": [
+        118,
+        136,
+        4,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "subject",
+      "row": 1,
+      "role": "gap"
+    },
+    {
+      "name": "negative-divisor/type2/interior",
+      "rect": [
+        148,
+        132,
+        88,
+        24
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "type2",
+      "row": 1,
+      "role": "interior"
+    },
+    {
+      "name": "negative-divisor/type2/left-frame",
+      "rect": [
+        141,
+        132,
+        2,
+        24
+      ],
+      "rgb": [
+        0,
+        255,
+        0
+      ],
+      "panel": "type2",
+      "row": 1,
+      "role": "frame"
+    },
+    {
+      "name": "negative-divisor/type2/top-frame",
+      "rect": [
+        148,
+        161,
+        88,
+        2
+      ],
+      "rgb": [
+        0,
+        255,
+        0
+      ],
+      "panel": "type2",
+      "row": 1,
+      "role": "frame"
+    },
+    {
+      "name": "negative-divisor/type2/gap",
+      "rect": [
+        246,
+        136,
+        4,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "type2",
+      "row": 1,
+      "role": "gap"
+    },
+    {
+      "name": "negative-divisor/flat/interior",
+      "rect": [
+        276,
+        132,
+        88,
+        24
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "flat",
+      "row": 1,
+      "role": "interior"
+    },
+    {
+      "name": "negative-divisor/flat/left-frame",
+      "rect": [
+        269,
+        132,
+        2,
+        24
+      ],
+      "rgb": [
+        0,
+        255,
+        0
+      ],
+      "panel": "flat",
+      "row": 1,
+      "role": "frame"
+    },
+    {
+      "name": "negative-divisor/flat/top-frame",
+      "rect": [
+        276,
+        161,
+        88,
+        2
+      ],
+      "rgb": [
+        0,
+        255,
+        0
+      ],
+      "panel": "flat",
+      "row": 1,
+      "role": "frame"
+    },
+    {
+      "name": "negative-divisor/flat/gap",
+      "rect": [
+        374,
+        136,
+        4,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "flat",
+      "row": 1,
+      "role": "gap"
+    },
+    {
+      "name": "both-negative/subject/interior",
+      "rect": [
+        20,
+        84,
+        88,
+        24
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "panel": "subject",
+      "row": 2,
+      "role": "interior"
+    },
+    {
+      "name": "both-negative/subject/left-frame",
+      "rect": [
+        13,
+        84,
+        2,
+        24
+      ],
+      "rgb": [
+        0,
+        255,
+        0
+      ],
+      "panel": "subject",
+      "row": 2,
+      "role": "frame"
+    },
+    {
+      "name": "both-negative/subject/top-frame",
+      "rect": [
+        20,
+        113,
+        88,
+        2
+      ],
+      "rgb": [
+        0,
+        255,
+        0
+      ],
+      "panel": "subject",
+      "row": 2,
+      "role": "frame"
+    },
+    {
+      "name": "both-negative/subject/gap",
+      "rect": [
+        118,
+        88,
+        4,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "subject",
+      "row": 2,
+      "role": "gap"
+    },
+    {
+      "name": "both-negative/type2/interior",
+      "rect": [
+        148,
+        84,
+        88,
+        24
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "panel": "type2",
+      "row": 2,
+      "role": "interior"
+    },
+    {
+      "name": "both-negative/type2/left-frame",
+      "rect": [
+        141,
+        84,
+        2,
+        24
+      ],
+      "rgb": [
+        0,
+        255,
+        0
+      ],
+      "panel": "type2",
+      "row": 2,
+      "role": "frame"
+    },
+    {
+      "name": "both-negative/type2/top-frame",
+      "rect": [
+        148,
+        113,
+        88,
+        2
+      ],
+      "rgb": [
+        0,
+        255,
+        0
+      ],
+      "panel": "type2",
+      "row": 2,
+      "role": "frame"
+    },
+    {
+      "name": "both-negative/type2/gap",
+      "rect": [
+        246,
+        88,
+        4,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "type2",
+      "row": 2,
+      "role": "gap"
+    },
+    {
+      "name": "both-negative/flat/interior",
+      "rect": [
+        276,
+        84,
+        88,
+        24
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "panel": "flat",
+      "row": 2,
+      "role": "interior"
+    },
+    {
+      "name": "both-negative/flat/left-frame",
+      "rect": [
+        269,
+        84,
+        2,
+        24
+      ],
+      "rgb": [
+        0,
+        255,
+        0
+      ],
+      "panel": "flat",
+      "row": 2,
+      "role": "frame"
+    },
+    {
+      "name": "both-negative/flat/top-frame",
+      "rect": [
+        276,
+        113,
+        88,
+        2
+      ],
+      "rgb": [
+        0,
+        255,
+        0
+      ],
+      "panel": "flat",
+      "row": 2,
+      "role": "frame"
+    },
+    {
+      "name": "both-negative/flat/gap",
+      "rect": [
+        374,
+        88,
+        4,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "flat",
+      "row": 2,
+      "role": "gap"
+    },
+    {
+      "name": "both-positive/subject/interior",
+      "rect": [
+        20,
+        36,
+        88,
+        24
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "panel": "subject",
+      "row": 3,
+      "role": "interior"
+    },
+    {
+      "name": "both-positive/subject/left-frame",
+      "rect": [
+        13,
+        36,
+        2,
+        24
+      ],
+      "rgb": [
+        0,
+        255,
+        0
+      ],
+      "panel": "subject",
+      "row": 3,
+      "role": "frame"
+    },
+    {
+      "name": "both-positive/subject/top-frame",
+      "rect": [
+        20,
+        65,
+        88,
+        2
+      ],
+      "rgb": [
+        0,
+        255,
+        0
+      ],
+      "panel": "subject",
+      "row": 3,
+      "role": "frame"
+    },
+    {
+      "name": "both-positive/subject/gap",
+      "rect": [
+        118,
+        40,
+        4,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "subject",
+      "row": 3,
+      "role": "gap"
+    },
+    {
+      "name": "both-positive/type2/interior",
+      "rect": [
+        148,
+        36,
+        88,
+        24
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "panel": "type2",
+      "row": 3,
+      "role": "interior"
+    },
+    {
+      "name": "both-positive/type2/left-frame",
+      "rect": [
+        141,
+        36,
+        2,
+        24
+      ],
+      "rgb": [
+        0,
+        255,
+        0
+      ],
+      "panel": "type2",
+      "row": 3,
+      "role": "frame"
+    },
+    {
+      "name": "both-positive/type2/top-frame",
+      "rect": [
+        148,
+        65,
+        88,
+        2
+      ],
+      "rgb": [
+        0,
+        255,
+        0
+      ],
+      "panel": "type2",
+      "row": 3,
+      "role": "frame"
+    },
+    {
+      "name": "both-positive/type2/gap",
+      "rect": [
+        246,
+        40,
+        4,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "type2",
+      "row": 3,
+      "role": "gap"
+    },
+    {
+      "name": "both-positive/flat/interior",
+      "rect": [
+        276,
+        36,
+        88,
+        24
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "panel": "flat",
+      "row": 3,
+      "role": "interior"
+    },
+    {
+      "name": "both-positive/flat/left-frame",
+      "rect": [
+        269,
+        36,
+        2,
+        24
+      ],
+      "rgb": [
+        0,
+        255,
+        0
+      ],
+      "panel": "flat",
+      "row": 3,
+      "role": "frame"
+    },
+    {
+      "name": "both-positive/flat/top-frame",
+      "rect": [
+        276,
+        65,
+        88,
+        2
+      ],
+      "rgb": [
+        0,
+        255,
+        0
+      ],
+      "panel": "flat",
+      "row": 3,
+      "role": "frame"
+    },
+    {
+      "name": "both-positive/flat/gap",
+      "rect": [
+        374,
+        40,
+        4,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "flat",
+      "row": 3,
+      "role": "gap"
+    },
+    {
+      "name": "page/lower-left",
+      "rect": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "page",
+      "row": -1,
+      "role": "guard"
+    },
+    {
+      "name": "page/lower-right",
+      "rect": [
+        376,
+        4,
+        4,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "page",
+      "row": -1,
+      "role": "guard"
+    },
+    {
+      "name": "page/upper-left",
+      "rect": [
+        4,
+        224,
+        4,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "page",
+      "row": -1,
+      "role": "guard"
+    },
+    {
+      "name": "page/following-black",
+      "rect": [
+        370,
+        226,
+        4,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "panel": "page",
+      "row": -1,
+      "role": "guard"
+    }
+  ]
+}
