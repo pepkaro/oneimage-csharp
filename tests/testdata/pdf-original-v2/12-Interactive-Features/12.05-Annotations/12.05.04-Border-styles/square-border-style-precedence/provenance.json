@@ -1,0 +1,47 @@
+{
+  "id": "ISO-ANNOTATION-BORDER-STYLE-PRECEDENCE-01",
+  "license": "MIT",
+  "origin": "Independently authored ordinary bounded PDF1.7 Square dictionaries and flat paths; no third-party assets",
+  "clauses_2008": [
+    "12.5.2/Table164",
+    "12.5.4/Table166",
+    "12.5.6.8/Table177"
+  ],
+  "pdf": {
+    "bytes": 1424,
+    "sha256": "27a9c33d0bfb4bbf85c9f0fe6e0a9d7b777da4e9771d9ab6e877a17bb921ceac"
+  },
+  "oracle_sha256": "be66d071ed3572158e0543a7ac23ae893526bcac0544ebfe7719f6ed215b2302",
+  "test": "tests/OneImage.Pdf.Tests/SquareBorderStylePrecedenceTests.cs",
+  "evidence": "tools/pdf-original-square-border-style-precedence/reference-grading.json",
+  "settings": {
+    "page": 0,
+    "annotations": "on; generated static Square appearances",
+    "background": "opaque white",
+    "intent": "display",
+    "box": "explicit CropBox=MediaBox"
+  },
+  "expected": [
+    {
+      "file": "expected-72.png",
+      "dpi": 72,
+      "width": 456,
+      "height": 128,
+      "sha256": "ccd4e5d08dc0585f62d71ae2390a10916e033c6ba6af0b5376668597aa95fb03",
+      "engine": "PDFium 153.0.7999.0"
+    },
+    {
+      "file": "expected-144.png",
+      "dpi": 144,
+      "width": 912,
+      "height": 256,
+      "sha256": "069168d66109d47df097c228189a5dccb47cd14e8d9dd5784745fa72b521fe41",
+      "engine": "PDFium 153.0.7999.0"
+    }
+  ],
+  "reference_captures": 6,
+  "focused_product_rows": 2,
+  "full_project_CI": "pending",
+  "upstream_visual_credit": 0,
+  "new_unit_credit": 0
+}

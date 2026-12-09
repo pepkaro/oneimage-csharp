@@ -1,0 +1,140 @@
+{
+  "exact_sources": [
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "ref": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "path": "tests/OneImage.Pdf.Tests/SpecTruth/StructureTests.cs",
+      "git_blob": "4358860e445cf8243fb6ea73543526075f7bf70d",
+      "bytes": 10200,
+      "sha256": "1005d99e4199c7727f6b0164a3959cc61535e4082d0b62bc07076d7a9f113a91",
+      "assertion": "Annotation tests141-193 provide explicit-AP state, reversed Rect and View/Print flag assertions, not generated Square BS-over-Border width interiors.",
+      "verified": true
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "ref": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "path": "src/OneImage.Pdf/PdfRenderOptions.cs",
+      "git_blob": "43ff536ffcfa9b58b6c60d6b090d876ec9c726f8",
+      "bytes": 4025,
+      "sha256": "6adfbbd8a0be5bbd4885b4be8cbd64f1400eded200c8eef0f31ab6a6a79731a2",
+      "assertion": "Annotations View and GenerateAppearances true are supported public settings, with no effect when annotations None; explicit preflight uses View/true.",
+      "verified": true
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "ref": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "path": "tests/OneImage.Pdf.Tests/SpecTruth/TransparencyTests.cs",
+      "git_blob": "80cbbdc404b382071e8365f090ea9fbc94283c47",
+      "bytes": 22933,
+      "sha256": "62ad72b5836c4fb2730f1fb0beaae688080f09cacbb07b48736d19f38788f1d2",
+      "assertion": "Stock AlphaMaskIsGroupOpacity covers basic Alpha mask behavior; BC-specific candidate is reconciled against laterPR14 below.",
+      "verified": true
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "ref": "73ec976252dd55daccb19840c01d2ede7763aa6d",
+      "path": "tests/OneImage.Pdf.Tests/SpecTruth/TransparencyTests.cs",
+      "git_blob": "9ecf9b37b4910e5b1ca302bd0c672cade17c4110",
+      "bytes": 25181,
+      "sha256": "299deb7b5e584bb63243361084e8e51751a1dcc4dc9fe7ec6f11d838f69cad7b",
+      "assertion": "Duplicate Alpha BC assertion: SoftMaskTransferWithBackdrop(false,\"\",0.2,0.0) and false/Identity use BC[0.6] yet expected alpha outside0; no new Alpha BC fixture or coverage.",
+      "verified": true
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "ref": "fc96ef968267bbdbcffc4d2ab638c4d20264ebdc",
+      "path": "tools/mit-pdf-corpus/generate.py",
+      "git_blob": "2bec22ea083ea4eb6a54f64335e581bf1f3b813f",
+      "bytes": 11631,
+      "sha256": "08d35a4dcfb8de6904a28b27acf39161236f4d29eaf72b489ea003c226919551",
+      "assertion": "Initial40 authored corpus defines Alpha/Luminosity mask cases without BC; no new credit beyond the exact later duplicate.",
+      "verified": true
+    },
+    {
+      "repository": "pepkaro/onepdf-csharp",
+      "ref": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+      "path": "tests/OnePdf.Tests/Content/AppearanceGenerationTests.cs",
+      "git_blob": "e8482ff9f14ac606b0e10995bcaa3bd2383df93a",
+      "bytes": 22491,
+      "sha256": "761bdc87c8d24a9f3bcbae747c43530a55d63713d6de0284a98a7d3dd0781a4d",
+      "assertion": "Ordinary MarkupsWithoutAppearances tests generated subtype records and page-contained bounds, including Square. Inspected assertions do not grade BS-versus-Border painted-width interiors. Unrelated excluded-input tests are not used or investigated.",
+      "verified": true
+    },
+    {
+      "repository": "pepkaro/onepdf-csharp",
+      "ref": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+      "path": "src/OnePdf/Appearance/MarkupAppearance.cs",
+      "git_blob": "b400cefd8d57adec7e60d4357c6b85183c5eef59",
+      "bytes": 29887,
+      "sha256": "fc4cb5f95c11182aa967a7c6b42a682909b922e69440a17119ac3d055a4e833f",
+      "assertion": "Square route65-85 insets rectangle by half the chosen width then strokes; both inspected1.22 and active-runtime1.18 source objects are identical. Source support only, not measured runtime behavior.",
+      "verified": true
+    },
+    {
+      "repository": "pepkaro/onepdf-csharp",
+      "ref": "7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "path": "src/OnePdf/Appearance/MarkupAppearance.cs",
+      "git_blob": "b400cefd8d57adec7e60d4357c6b85183c5eef59",
+      "bytes": 29887,
+      "sha256": "fc4cb5f95c11182aa967a7c6b42a682909b922e69440a17119ac3d055a4e833f",
+      "assertion": "Square route65-85 insets rectangle by half the chosen width then strokes; both inspected1.22 and active-runtime1.18 source objects are identical. Source support only, not measured runtime behavior.",
+      "verified": true
+    },
+    {
+      "repository": "pepkaro/onepdf-csharp",
+      "ref": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+      "path": "src/OnePdf/Appearance/GenContext.cs",
+      "git_blob": "b13313c7d997de7a558dfbe39382f0f6479b208f",
+      "bytes": 6617,
+      "sha256": "a7fa0349fade052815df1b1ecd2910dd7bb36ca00858e67084211f4a552f3c4f",
+      "assertion": "Border87-102 selects BS dictionary before legacy Border. Existing parser/style behavior is not claimed as new; future case tests static appearance-to-raster integration.",
+      "verified": true
+    },
+    {
+      "repository": "pepkaro/onepdf-csharp",
+      "ref": "7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "path": "src/OnePdf/Appearance/GenContext.cs",
+      "git_blob": "b13313c7d997de7a558dfbe39382f0f6479b208f",
+      "bytes": 6617,
+      "sha256": "a7fa0349fade052815df1b1ecd2910dd7bb36ca00858e67084211f4a552f3c4f",
+      "assertion": "Border87-102 selects BS dictionary before legacy Border. Existing parser/style behavior is not claimed as new; future case tests static appearance-to-raster integration.",
+      "verified": true
+    },
+    {
+      "repository": "mozilla/pdf.js",
+      "ref": "45a902c03843b5300dc799d535ad8f4fcdac0b30",
+      "path": "src/core/annotation.js",
+      "git_blob": "c4aac71a82f50e8e2c399110c2693e7508088404",
+      "bytes": 179259,
+      "sha256": "d4fe6b052f59e4036449783ef5015b47a45bdeae883538f66f058c7fa330cf8a",
+      "assertion": "setBorderStyle1156-1184 selects BS before Border; SquareAnnotation4714-4745 constructs a default normal appearance if absent, inscribed by half-width. Native/Node Canvas route is source-supported, not a measured adapter result.",
+      "verified": true
+    },
+    {
+      "repository": "mozilla/pdf.js",
+      "ref": "45a902c03843b5300dc799d535ad8f4fcdac0b30",
+      "path": "src/display/canvas.js",
+      "git_blob": "eef2ed01345854ae20fe7d966ac9d28287b7899c",
+      "bytes": 146161,
+      "sha256": "d3ee050b84a0924f168cc10ce5bedb96080de1ad0ae4ca61f62b4bbaa379d44d",
+      "assertion": "Alpha BC1353-1415 ignored for alpha output; matches the already-covered BC candidate. No further hold rerun.",
+      "verified": true
+    },
+    {
+      "repository": "mozilla/pdf.js",
+      "ref": "45a902c03843b5300dc799d535ad8f4fcdac0b30",
+      "path": "test/test_manifest.json",
+      "git_blob": "f78b1186f3da8dcd5bcfba2d00ce341e41084006",
+      "bytes": 357084,
+      "sha256": "e8424a0d29fe2601578898cb9ddbdfa50aa7c0985f54f928a638c157ef75ec5c",
+      "assertion": "Canonical row1387 smask_alpha_bc is exact eq metadata and narrowly documented by maintainer commit; row969 annotation-border-styles.pdf is an annotation-enabled eq family descriptor, not proof of the selected Square scene.",
+      "verified": true
+    }
+  ],
+  "current_claims_through": 192,
+  "main": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+  "new_assertion": "Generated PDF1.7 Square BS-over-Border painted-width precedence, with BS-only/legacy-only and independent flat controls; appearance synthesis is explicitly enabled.",
+  "retained_credit": "Existing explicit-AP state, flags, fitting and border parsing assertions retain their coverage. No new unit or upstream visual credit.",
+  "upstream_visual_mapping": null,
+  "scope": "Exact inspected reachable sources and current published claims; no unseen-history absence or suite-parity claim."
+}
