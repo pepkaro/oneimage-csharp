@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "ISO-TILING-CELL-INITIAL-STROKE-01",
+  "license": "MIT",
+  "origin": "Independently authored opaque geometric strokes and direct flat rectangles. No external fonts, images, upstream or private assets.",
+  "standard": [
+    "ISO32000-1:2008 8.7.3.1",
+    "8.4.1/Table52"
+  ],
+  "contract": "Inside colored tiling cells use page-stream-entry1-unit solid line state, not later caller widths6/3 and dash arrays[2 2]/[3 1]. Matrix4 makes4-unit-wide solid page stripes; explicit-state cell and flat controls match.",
+  "fixture": {
+    "file": "original.pdf",
+    "bytes": 1688,
+    "sha256": "8afd29677a76130a422b2859b25de2a1f5a9e93e24308e6cbfec8a630a2ca58c",
+    "version": "1.7",
+    "page": 0,
+    "width": 256,
+    "height": 192
+  },
+  "oracle": {
+    "file": "oracle.json",
+    "sha256": "c026a1b77f7f285031d4c4bf0e61e74ffa1d7609f755b6aaca471b5d603a7197",
+    "guards": 112,
+    "visits72": 6696,
+    "visits144": 26784,
+    "frozen_before_capture": true,
+    "edge_pixels_scored": false
+  },
+  "selected_expected_images": [
+    {
+      "dpi": 72,
+      "file": "expected-72.png",
+      "source_engine": "pdfium",
+      "sha256": "b280ad6cd46077911f251d864ffa0a75647c24e10703e3f1c94aa42527b27288",
+      "width": 256,
+      "height": 192
+    },
+    {
+      "dpi": 144,
+      "file": "expected-144.png",
+      "source_engine": "pdfium",
+      "sha256": "9c6d37753624f2da2e3d01561a21022d549d339503cda8f213cf78f6db70cfa7",
+      "width": 512,
+      "height": 384
+    }
+  ],
+  "executable_assertion": {
+    "path": "tests/OneImage.Pdf.Tests/TilingCellInitialStrokeStateTests.cs",
+    "method": "CellsUseParentInitialWidthAndDashRatherThanLaterCallerState",
+    "source_sha256": "8db06a3b800e799ebd6d6d040af751056792024d978e431ce786874bba67d7b8"
+  },
+  "evidence_directory": "tools/pdf-original-tiling-cell-initial-stroke-state",
+  "upstream_correspondence": {
+    "source_repository": "mozilla/pdf.js",
+    "pin": "d4da7f6542bfdf7f256db30f28fa7057c9006ca3",
+    "manifest_blob": "f78b1186f3da8dcd5bcfba2d00ce341e41084006",
+    "row": 1426,
+    "source_case": {
+      "id": "tiling_pattern_cell_state",
+      "file": "pdfs/tiling_pattern_cell_state.pdf",
+      "md5": "90b0372ae9280cb46a723ad549f01bfc",
+      "rounds": 1,
+      "type": "eq",
+      "about": "Single-tile pattern fills after setting the line width, the dash and the stroke alpha."
+    },
+    "documented_commit": "e45b149ebc8ef13b266af9b7f5a7b80a1ea4c554",
+    "commit_message": "Start directly drawn tiling pattern cells from the initial graphics state",
+    "visual_mapping": "Only initial cell line width and dash versus later caller modifications. Stroke alpha, full row and suite equivalence are not claimed.",
+    "originality": "New MIT opaque 4x-scaled geometric strokes and flat rectangles, no upstream PDF or artwork acquired."
+  },
+  "reference_views": 6,
+  "reference_guarded_visits": 100440,
+  "reference_wrong": 0,
+  "product_unique_rows": 2,
+  "product_guarded_visits": 33480,
+  "product_wrong": 0,
+  "wrong_model_comparisons": 18,
+  "compilation": {
+    "standalone_focused": true,
+    "analyzers": 5,
+    "warnings_as_errors": true,
+    "diagnostics": 0
+  },
+  "normal_project_full_CI": "Not run; unverified",
+  "scope": "Declared opaque interiors and dimensions only, not full-image equality.",
+  "new_credit": "One tiling-cell page-initial width/dash raster integration narrowly associated with PDF.js row1426; no alpha, full-row, duplicate basic stroke or suite credit."
+}

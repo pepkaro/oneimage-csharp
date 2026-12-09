@@ -1,0 +1,18 @@
+{
+  "source_repository": "mozilla/pdf.js",
+  "pin": "d4da7f6542bfdf7f256db30f28fa7057c9006ca3",
+  "manifest_blob": "f78b1186f3da8dcd5bcfba2d00ce341e41084006",
+  "row": 1426,
+  "source_case": {
+    "id": "tiling_pattern_cell_state",
+    "file": "pdfs/tiling_pattern_cell_state.pdf",
+    "md5": "90b0372ae9280cb46a723ad549f01bfc",
+    "rounds": 1,
+    "type": "eq",
+    "about": "Single-tile pattern fills after setting the line width, the dash and the stroke alpha."
+  },
+  "documented_commit": "e45b149ebc8ef13b266af9b7f5a7b80a1ea4c554",
+  "commit_message": "Start directly drawn tiling pattern cells from the initial graphics state",
+  "visual_mapping": "Only initial cell line width and dash versus later caller modifications. Stroke alpha, full row and suite equivalence are not claimed.",
+  "originality": "New MIT opaque 4x-scaled geometric strokes and flat rectangles, no upstream PDF or artwork acquired."
+}

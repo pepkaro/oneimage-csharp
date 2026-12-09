@@ -1,0 +1,53 @@
+{
+  "scope": "Bounded exact-source audit, not unseen-history absence",
+  "records": [
+    {
+      "path": "tests/OneImage.Pdf.Tests/SpecTruth/ShadingTests.cs",
+      "repository": "pepkaro/oneimage-csharp",
+      "ref": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "assertion": "ColoredPatternRepeats/PatternMatrixScalesTheCell/PatternIgnoresTheCtm use filled colored quadrants. TilingPatternAsStrokeColor strokes the page with the pattern; its cell does not stroke. None changes caller w/d and observes an unset cell w/d.",
+      "git_blob": "3d3d10cf27ae8c1e0270cfb7ba35d190b6464c8f",
+      "bytes": 20926,
+      "sha256": "f7ada1ea487887d84b80e0f64abbf8bd0f9af340afb80689f2d1d7f9b79b1485"
+    },
+    {
+      "path": "tests/OneImage.Pdf.Tests/SpecTruth/StrokeTests.cs",
+      "repository": "pepkaro/oneimage-csharp",
+      "ref": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "assertion": "DashPattern, DashScalesWithTheMatrix and LineParametersRestoredByQ already cover ordinary stroke/dash rules; no tiling cell initial-state boundary.",
+      "git_blob": "1e847f6bd7c18eabf10a73ae886e765e893d2718",
+      "bytes": 12843,
+      "sha256": "58cb3cb1983c70596076c5377509fc03169acda6bb97ea7b01d8d0727820b964"
+    },
+    {
+      "path": "tests/OnePdf.Tests/Shading/TilingPatternTests.cs",
+      "repository": "pepkaro/onepdf-csharp",
+      "ref": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+      "assertion": "Inspected ordinary ColouredPatternIsInterpretedOnceIntoACell, NestedPatternsAreAnchoredToTheirParentCell and PatternsSelectedInAFormAreAnchoredToTheForm assertions are semantic recording/placement controls, not caller width/dash versus cell raster controls. Unrelated excluded tests not pursued.",
+      "git_blob": "3ff17c5d86116b3f7b4f08848a9ada66feaa4d98",
+      "bytes": 13680,
+      "sha256": "b879f1840e9639b688cbdaee7f3579243aa2a40a7c12b1b861893310724113d7"
+    },
+    {
+      "path": "src/display/pattern_helper.js",
+      "repository": "mozilla/pdf.js",
+      "ref": "d4da7f6542bfdf7f256db30f28fa7057c9006ca3",
+      "assertion": "The pinned ordinary direct-cell route calls owner.resetGraphicsState before painting the cell.",
+      "git_blob": "51d4874d503f0bad42427d8fb575b3b3d03b5820",
+      "bytes": 30743,
+      "sha256": "c4ff59df8c078a72508658f6e1c987bb74b9afe152a3ef8321d24e6b14c7b7e7"
+    }
+  ],
+  "prior_PR29": {
+    "path": "tests/OneImage.Pdf.Tests/PatternBackdropTests.cs",
+    "blob": "206170ee31448f9a9445ec4420f32964e80a99dd",
+    "patch_sha256": "e57231a50f9af5816c666c59e362fe5d65810ed58b3d5e92862cd3d8d1b4ead8",
+    "conclusion": "Exact275-line added test patch covers blending/coverage with zero-origin tiling BBoxes, including matrix-copy controls. No nonzero tiling BBox/post-paint CTM assertion identified.",
+    "scope": "Excluded from new blend, alpha, stencil or group credit"
+  },
+  "prior_PR208": {
+    "head": "3c66499978ff2ff95cfcdcbaedef783a3e8f61fc",
+    "source_sha256": "5224e6291a3d8f10aa24ee4c9938358fb8ad7017afd54441dd13fdf0a5c22e5e",
+    "distinction": "Cell is filled quadrants and bare caller markers; no cell stroke or later page dash to initial-cell comparison."
+  }
+}
