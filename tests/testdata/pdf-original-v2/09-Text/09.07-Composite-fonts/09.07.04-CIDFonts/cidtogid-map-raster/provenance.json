@@ -1,0 +1,129 @@
+{
+  "summary": {
+    "id": "ISO-CIDTOGID-RASTER-01",
+    "unique_originals": 1,
+    "reference_captures": 6,
+    "reference_visits": 207420,
+    "reference_wrong": 0,
+    "focused_unique_rows": 2,
+    "focused_pass": 2,
+    "product_visits": 69140,
+    "product_wrong": 0,
+    "analyzers": 5,
+    "diagnostics": 0,
+    "normal_project_CI": "Pending; separate project-build hold not retried",
+    "scope": "Supplemental nonidentity CIDToGIDMap raster integration; consistent metrics, identity map and independent flat controls",
+    "new_font_design_credit": 0,
+    "classification": "Supplemental raster integration",
+    "parser_mapping_credit": 0,
+    "upstream_credit": "None; related OpenType embedding fix is a different route"
+  },
+  "original": {
+    "bytes": 2683,
+    "sha256": "aaff40569f04ddca0f09fba894893fb7a4c0e3c714aed1c682a615021dfd9bfa",
+    "license": "MIT",
+    "rights": "Independent original document, pattern, geometry, controls and oracle; own MIT geometric font reused exactly from #122; no upstream/private/borrowed font or image assets"
+  },
+  "font": {
+    "bytes": 840,
+    "sha256": "3b84fed754260e6ff2febebca17848ca39adc2840675cef8525e3a7f7b0ee3eb",
+    "origin_commit": "41e617bda4baa13851808163b0d9e5b89d5e5a88",
+    "license": "MIT",
+    "new_design_credit": 0
+  },
+  "oracle_sha256": "dc5e487a9d4d8841cbbb77490f770c9b295dac8b40ac6115a0e13cd28b43478b",
+  "test_sha256": "cec2b51826b71be8e7a6adab999dac4b1fe935a301b7242be2efa97fc1ef5d9c",
+  "primary": {
+    "primary_pdf_sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+    "primary": "ISO32000-1:2008 9.7.4.2/Table117",
+    "support": [
+      "9.7.4.3 CID glyph metrics",
+      "9.7.5.2/Table119 Identity-H",
+      "9.4.4 rendering"
+    ],
+    "physical_pages_zero_based": [
+      277,
+      278,
+      282
+    ],
+    "text_hashes": {
+      "277": "721609f3c0983280d9809b18cc4453720ef003dbcf2ebf92bf7baa872baab3c1",
+      "278": "022e4ba581610cda720d33a08f7445e87761a1906487c8efd900fe28479967fd",
+      "282": "53f58aacf10469114dda7aa0c39e9549f2a03f76fd989a996c67187f4a0857a9"
+    },
+    "rule": "A stream CIDToGIDMap in an embedded CIDFontType2 selects each glyph using the big-endian pair at2*c. Identity-H source codes are two-byte CIDs. W metrics are per CID and must match mapped font glyph widths. CID1->GID2 uses800, CID2->GID1 uses600; identity control uses600/800.",
+    "legality": "PDF1.7;11ordinary finite acyclic objects;complete owned TrueType FontFile2/Identity-H/CIDFontType2 resources;ordinary100font size;positive finite geometry;valid map values0/2/1;no missing/invalid glyphs or undefined used CIDs. No repair,malformed,crash or security input.",
+    "verified_before_capture": true
+  },
+  "expected": [
+    {
+      "dpi": 72,
+      "path": "expected-72.png",
+      "sha256": "45e616afd3275f8a57c7c7f289ef8644bc1505fc68ff79cd8d528e451a4ca3c3",
+      "dimensions": [
+        624,
+        112
+      ],
+      "engine": "PDFium"
+    },
+    {
+      "dpi": 144,
+      "path": "expected-144.png",
+      "sha256": "1657ecc22e18a38b74e380a5508da3fec4ae267a8fba9d369a8bd8f674265c73",
+      "dimensions": [
+        1248,
+        224
+      ],
+      "engine": "PDFium"
+    }
+  ],
+  "pins": {
+    "versions": {
+      "pdfium": "153.0.7999.0",
+      "pypdfium": "5.13.0",
+      "mupdf": "1.26.11",
+      "pymupdf": "1.26.6",
+      "pdfjs": "6.5.438",
+      "build": "0a4153349",
+      "canvas": "1.1.1",
+      "node": "24.22.3"
+    },
+    "hashes": [
+      {
+        "name": "libpdfium.so",
+        "sha256": "224f8ece41f7e35891f11c10073b7b7062d7a18e9ef870586162a85c46130f7d"
+      },
+      {
+        "name": "libmupdf.so.26.11",
+        "sha256": "2802c2bfedc5b2f4381d93dc2367c9987fa307fabc45c7a041d819c950cc5791"
+      },
+      {
+        "name": "pdfjs-dist/legacy/build/pdf.mjs",
+        "sha256": "2792b7c390ad6d5f4245d326b70deebbc990fa4bcac691412f6df886abb9e867"
+      },
+      {
+        "name": "pdfjs-dist/legacy/build/pdf.worker.mjs",
+        "sha256": "8336aabf764cb08c818555a2fd2545e4fed10837146de927564875c93b3c4f83"
+      },
+      {
+        "name": "@napi-rs/canvas-linux-x64-gnu/skia.linux-x64-gnu.node",
+        "sha256": "ef8a8b0c32ad747561d52d1a5961601ed8587b62eff30f4790afe749fc47d625"
+      }
+    ]
+  },
+  "settings": {
+    "page": 0,
+    "dpi": [
+      72,
+      144
+    ],
+    "box": "CropBox",
+    "background": "opaque white",
+    "annotations": "off",
+    "intent": "display"
+  },
+  "regression": "tests/OneImage.Pdf.Tests/CidToGidRasterTests.cs",
+  "reference_evidence": "tools/pdf-original-cidtogid-map-raster/reference-grading.json",
+  "product_evidence": "tools/pdf-original-cidtogid-map-raster/focused-accounting.json",
+  "limits": "Exact guarded interiors only; no full-image equality, complete upstream row, normal-project/CI pass, merge or release"
+}

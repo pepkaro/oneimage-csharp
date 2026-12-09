@@ -1,0 +1,22 @@
+{
+  "primary_pdf_sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+  "primary": "ISO32000-1:2008 9.7.4.2/Table117",
+  "support": [
+    "9.7.4.3 CID glyph metrics",
+    "9.7.5.2/Table119 Identity-H",
+    "9.4.4 rendering"
+  ],
+  "physical_pages_zero_based": [
+    277,
+    278,
+    282
+  ],
+  "text_hashes": {
+    "277": "721609f3c0983280d9809b18cc4453720ef003dbcf2ebf92bf7baa872baab3c1",
+    "278": "022e4ba581610cda720d33a08f7445e87761a1906487c8efd900fe28479967fd",
+    "282": "53f58aacf10469114dda7aa0c39e9549f2a03f76fd989a996c67187f4a0857a9"
+  },
+  "rule": "A stream CIDToGIDMap in an embedded CIDFontType2 selects each glyph using the big-endian pair at2*c. Identity-H source codes are two-byte CIDs. W metrics are per CID and must match mapped font glyph widths. CID1->GID2 uses800, CID2->GID1 uses600; identity control uses600/800.",
+  "legality": "PDF1.7;11ordinary finite acyclic objects;complete owned TrueType FontFile2/Identity-H/CIDFontType2 resources;ordinary100font size;positive finite geometry;valid map values0/2/1;no missing/invalid glyphs or undefined used CIDs. No repair,malformed,crash or security input.",
+  "verified_before_capture": true
+}
