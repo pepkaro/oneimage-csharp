@@ -1,0 +1,84 @@
+// SPDX-License-Identifier: MIT
+using System;
+using System.IO;
+using System.Security.Cryptography;
+using System.Text.Json;
+using OneImage;
+using OneImage.Pdf;
+using Xunit;
+
+namespace OneImage.Pdf.Tests;
+
+// ISO32000-1:2008 11.6.5.2/Table144: BC is consulted only for Luminosity.
+// Original MIT group/path masks; Alpha variants, Luminosity and flat controls.
+public sealed class AlphaSoftMaskBackdropTests
+{
+    private const string Pdf = "@@PDF@@";
+    private const string Oracle = "@@ORACLE@@";
+
+    [Theory]
+    [InlineData(72)]
+    [InlineData(144)]
+    [Trait("Section", "11.6.5.2")]
+    public void AlphaSoftMasksIgnoreTheBackdropColorEntry(int dpi)
+    {
+        byte[] pdf = Decode(Pdf, "@@PDF_HASH@@");
+        byte[] oracleBytes = Decode(Oracle, "@@ORACLE_HASH@@");
+        using JsonDocument oracle = JsonDocument.Parse(oracleBytes);
+        int scale = dpi / 72;
+        var options = new PdfRenderOptions
+        {
+            Dpi = dpi, FirstPage = 0, PageCount = 1, Box = PdfPageBox.CropBox,
+            Annotations = PdfAnnotationRendering.None, GenerateAppearances = false,
+            Background = new Rgba32(255, 255, 255, 255)
+        };
+        var configuration = new ImageConfiguration().Add(new PdfFormat(options));
+        Image image = Image.Load(pdf, new LoadOptions { Configuration = configuration }, TestContext.Current.CancellationToken);
+        Assert.Equal(624 * scale, image.Width);
+        Assert.Equal(144 * scale, image.Height);
+        Rgba32[] pixels = image.ToArray<Rgba32>(maxDegree: 1, cancellationToken: TestContext.Current.CancellationToken);
+        int visits = 0, wrong = 0;
+        foreach (JsonElement p in oracle.RootElement.GetProperty("regions").EnumerateArray())
+        {
+            JsonElement r = p.GetProperty("rect"), rgb = p.GetProperty("rgb");
+            for (int y = r[1].GetInt32() * scale; y < (r[1].GetInt32() + r[3].GetInt32()) * scale; y++)
+            for (int x = r[0].GetInt32() * scale; x < (r[0].GetInt32() + r[2].GetInt32()) * scale; x++)
+            {
+                Rgba32 v = pixels[((image.Height - 1 - y) * image.Width) + x];
+                visits++;
+                if (v.R != rgb[0].GetByte() || v.G != rgb[1].GetByte() || v.B != rgb[2].GetByte() || v.A != 255) wrong++;
+            }
+        }
+        Assert.Equal(@@VISITS@@ * scale * scale, visits);
+        TestContext.Current.TestOutputHelper!.WriteLine($"dpi={dpi} samples={visits} wrong={wrong}");
+        Capture(pixels, image.Width, image.Height, dpi);
+        Assert.Equal(0, wrong);
+    }
+
+    private static byte[] Decode(string value, string expected)
+    {
+        byte[] b = Convert.FromBase64String(value);
+        Assert.Equal(expected, Convert.ToHexStringLower(SHA256.HashData(b)));
+        return b;
+    }
+
+    private static void Capture(Rgba32[] pixels, int width, int height, int dpi)
+    {
+        string? folder = Environment.GetEnvironmentVariable("ORIGINAL_PDF_CASE_CAPTURE_DIR");
+        if (string.IsNullOrWhiteSpace(folder)) return;
+        Directory.CreateDirectory(folder);
+        byte[] rgba = new byte[pixels.Length * 4];
+        for (int i = 0; i < pixels.Length; i++)
+        {
+            rgba[i * 4] = pixels[i].R; rgba[(i * 4) + 1] = pixels[i].G;
+            rgba[(i * 4) + 2] = pixels[i].B; rgba[(i * 4) + 3] = pixels[i].A;
+        }
+        string name = "alpha-softmask-ignores-bc-" + dpi.ToString(System.Globalization.CultureInfo.InvariantCulture);
+        File.WriteAllBytes(Path.Combine(folder, name + ".rgba"), rgba);
+        File.WriteAllText(Path.Combine(folder, name + ".json"), JsonSerializer.Serialize(new
+        {
+            width, height, dpi, format = "RGBA8",
+            sha256 = Convert.ToHexStringLower(SHA256.HashData(rgba))
+        }));
+    }
+}

@@ -1,0 +1,25 @@
+{
+  "document": "PDF32000-1:2008",
+  "url": "https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf",
+  "sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+  "primary": [
+    "11.6.5.2/Table144"
+  ],
+  "support": [
+    "11.5.2 group-alpha mask derivation",
+    "11.5.3 group-luminosity mask derivation",
+    "8.4.5 ExtGState"
+  ],
+  "reasoning": [
+    "BC is an optional group-space component array, consulted only for Luminosity soft masks. It is a permitted ignored entry when S is Alpha.",
+    "Alpha mask values come only from group alpha; constituent colors are ignored. Outside the group BBox, Identity maps the zero input to zero.",
+    "For the contrasting Luminosity BC1 control, opaque black group marks have luminosity0; unpainted and outside-BBox regions have the white-backdrop luminosity1.",
+    "The shared isolated DeviceGray group paints only the left32x64 portion of BBox64x64. Three Alpha BC variants must therefore agree with the independently filled black rectangle; white interior/exterior guards reject baked-in BC.",
+    "All values are normal0/1 endpoints, with Identity TR, complete resources, finite coordinates and no image, decoder, font, recursion, alpha quantization or color-management dependency."
+  ],
+  "inspected_physical_pages_zero_based": [
+    353,
+    354
+  ],
+  "legality": "Original PDF1.7 untagged page and ordinary transparency-group XObject; valid acyclic resource graph and four legal soft-mask dictionaries."
+}
