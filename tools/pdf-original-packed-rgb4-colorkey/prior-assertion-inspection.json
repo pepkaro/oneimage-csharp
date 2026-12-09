@@ -1,0 +1,31 @@
+{
+  "prior": [
+    {
+      "repo": "pepkaro/oneimage-csharp",
+      "pin": "e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd",
+      "path": "tools/pdf-original-corpus-v2/images/generate.py",
+      "blob": "0a8770744cc94eeb489ece96cfd6b75d02390371",
+      "assertion": "img-gray4-inverted-decode and img-indexed4-reversed-decode have no Mask"
+    },
+    {
+      "path": "tools/pdf-original-corpus-v2/colorkeyendpoints/generate.py",
+      "blob": "9672c68b4bd73d4e9ff76e057590586d1fe8143b",
+      "assertion": "RGB8 encoded component keys before reversed Decode; no packed RGB4"
+    },
+    {
+      "repo": "pepkaro/onepdf-csharp",
+      "pin": "7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "path": "tests/OnePdf.Tests/Images/ImageSemanticsTests.cs",
+      "blob": "761807bc6ca218d04cdd2c73837d57ae6890572b",
+      "assertion": "Four-bit Gray unpacked samples [0,255,136] separate from Gray8/ RGB8/Indexed8 masking assertions; no RGB4 colour-key predicate."
+    },
+    {
+      "path": "tests/OnePdf.Tests/Images/ImageSweep.cs",
+      "blob": "86a750a3c6b9637c49f3d249c8894b83d27482e2",
+      "assertion": "Sweep counts outcomes and sample length; does not assert mask pixel identities."
+    }
+  ],
+  "catalog_blob": "a9a09eee2bb2ce8d9184cc6e5e3f9003d6f85811",
+  "catalog_entries": 102,
+  "scope": "New raster integration assertion only; no new generic masking, unpacking, or decoder arithmetic credit; no full upstream row credit"
+}
