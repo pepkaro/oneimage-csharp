@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "id": "ISO-LITERAL-STRING-LINE-CONTINUATION-01",
+  "license": "MIT",
+  "origin": "Independently authored one-em geometric Type3 glyph, continued literal strings, PDF and flat controls; no external fonts, upstream or private assets",
+  "standard": [
+    "ISO32000-1:2008 7.3.4.2 Literal strings"
+  ],
+  "contract": "Each subject literal with physical LF, CR or CRLF after reverse solidus decodes to three code65 glyphs at16,40,64; a hex-string and independent flat control match.",
+  "fixture": {
+    "file": "original.pdf",
+    "bytes": 1708,
+    "sha256": "54f6a90c4dfb780323cec5b1c5c9087a6d8030a110fecd25a2132c953803349a",
+    "version": "1.7",
+    "page": 0,
+    "width": 400,
+    "height": 192
+  },
+  "oracle": {
+    "file": "oracle.json",
+    "sha256": "ee04c8bdc263261fb55b01390346b9c139490a5cc51840d6a1427fe217735ab1",
+    "guards": 74,
+    "visits72": 25024,
+    "visits144": 100096,
+    "frozen_before_capture": true,
+    "edge_pixels_scored": false
+  },
+  "selected_expected_images": [
+    {
+      "dpi": 72,
+      "file": "expected-72.png",
+      "source_engine": "pdfium",
+      "sha256": "a948955b78330c8eb827ad0102db092634a5e71dc6dfe198d99e6418e86a08b3",
+      "width": 400,
+      "height": 192
+    },
+    {
+      "dpi": 144,
+      "file": "expected-144.png",
+      "source_engine": "pdfium",
+      "sha256": "d04e0ee36b7e5beafe654c265cfa1105c915698338e2e4b22b01e30fbe644650",
+      "width": 800,
+      "height": 384
+    }
+  ],
+  "executable_assertion": {
+    "path": "tests/OneImage.Pdf.Tests/LiteralStringLineContinuationTests.cs",
+    "method": "EscapedPhysicalLineEndingsContributeNoGlyphOrAdvance",
+    "source_sha256": "a4390646e5087492c8ae3b8e28d9bdd009a9ca15629062aa217f45f1921d395f"
+  },
+  "evidence_directory": "tools/pdf-original-literal-string-line-continuation",
+  "upstream_correspondence": null,
+  "reference_views": 6,
+  "reference_guarded_visits": 375360,
+  "reference_wrong": 0,
+  "product_unique_rows": 2,
+  "product_guarded_visits": 125120,
+  "product_wrong": 0,
+  "wrong_model_comparisons": 18,
+  "compilation": {
+    "standalone_focused": true,
+    "analyzers": 5,
+    "warnings_as_errors": true,
+    "diagnostics": 0
+  },
+  "normal_project_full_CI": "Not run; unverified",
+  "scope": "Declared opaque interiors and dimensions only, not full-image equality.",
+  "new_credit": "One LF/CR/CRLF literal-string continuation raster integration; no lexer, glyph, basic advance or upstream suite re-credit."
+}

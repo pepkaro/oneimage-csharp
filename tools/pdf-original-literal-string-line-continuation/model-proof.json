@@ -1,0 +1,68 @@
+{
+  "status": "independent analytic control, not native render",
+  "physical_endings": [
+    "LF",
+    "CR",
+    "CRLF"
+  ],
+  "subject_literal_hex": [
+    "28415c0a415c0a4129",
+    "28415c0d415c0d4129",
+    "28415c0d0a415c0d0a4129"
+  ],
+  "expected_decoded_hex": "414141",
+  "glyph_origins": [
+    16,
+    40,
+    64
+  ],
+  "glyph_size": 16,
+  "advance": 24,
+  "objects": 6,
+  "streams": 2,
+  "xref_offsets": [
+    9,
+    58,
+    115,
+    263,
+    951,
+    1412
+  ],
+  "startxref": 1504,
+  "stream_lengths": [
+    638,
+    43
+  ],
+  "guards": 74,
+  "visits72": 25024,
+  "visits144": 100096,
+  "models": {
+    "end_marker_becomes_visible_glyph": {
+      "subject_offsets": [
+        0,
+        24,
+        48,
+        72,
+        96
+      ],
+      "wrong72": 1152,
+      "wrong144": 4608
+    },
+    "end_marker_becomes_blank_advance": {
+      "subject_offsets": [
+        0,
+        48,
+        96
+      ],
+      "wrong72": 1008,
+      "wrong144": 4032
+    },
+    "continuation_drops_following_glyphs": {
+      "subject_offsets": [
+        0
+      ],
+      "wrong72": 864,
+      "wrong144": 3456
+    }
+  }
+}

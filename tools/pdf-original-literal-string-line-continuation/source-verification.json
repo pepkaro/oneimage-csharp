@@ -1,0 +1,44 @@
+{
+  "original_pdf_sha256": "54f6a90c4dfb780323cec5b1c5c9087a6d8030a110fecd25a2132c953803349a",
+  "oracle_sha256": "ee04c8bdc263261fb55b01390346b9c139490a5cc51840d6a1427fe217735ab1",
+  "test_source_sha256": "a4390646e5087492c8ae3b8e28d9bdd009a9ca15629062aa217f45f1921d395f",
+  "source_records": [
+    {
+      "repository": "pepkaro/onepdf-csharp",
+      "pin": "7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "path": "tests/OnePdf.Tests/Content/ContentLexerTests.cs",
+      "blob": "b8b0303803fd64c8711e8eb3e6a793dba9a3ba24",
+      "source_sha256": "4b8d64a4425db6088e3c4e46c72f3db2bc63a9d674c4737c322f32ab312803ef",
+      "conclusion": "StringsNamesAndOperators already asserts CRLF continuation produces no character. Parser credit retained; new witness only raster integration across LF/CR/CRLF.",
+      "exact_remote_verified": true
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "pin": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "path": "tests/OneImage.Pdf.Tests/SpecTruth/TextPositionTests.cs",
+      "blob": "7a8b3e5851d71005b137ad2571118b56c3d2abf3",
+      "source_sha256": "8c2b8e0217acb18e926683b9160074508a948194e7f598884e09cfa33f00efce",
+      "conclusion": "Exact Tj and spacing raster assertions use plain strings; font metrics and advancement are controls only.",
+      "exact_remote_verified": true
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "pin": "dd8e8684eb057faa8d155803388ccaa439b89a58",
+      "path": "tools/pdf-original-balanced-literal-parentheses-paint/author.mjs",
+      "blob": "292856d44c0c1f539c1cffa21ad2b266383b5004",
+      "source_sha256": "2944647d7380cf7e7e409605df6446fc6d600257c46ba4b9ee6e5ae26243dcd2",
+      "conclusion": "Balanced parenthesis handling is distinct from escaped physical line endings; no parenthesis credit.",
+      "exact_remote_verified": true
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "pin": "fc96ef968267bbdbcffc4d2ab638c4d20264ebdc",
+      "path": "tools/mit-pdf-corpus/generate.py",
+      "blob": "2bec22ea083ea4eb6a54f64335e581bf1f3b813f",
+      "source_sha256": "08d35a4dcfb8de6904a28b27acf39161236f4d29eaf72b489ea003c226919551",
+      "conclusion": "Exact initial original generator has no continued literal-string witness. No initial corpus or glyph coverage re-credit.",
+      "exact_remote_verified": true
+    }
+  ],
+  "scope": "Bounded exact four-source comparison, published catalog102 views and draft metadata through205. Existing CRLF lexer assertion retains its parser credit. No inaccessible-history absence or upstream visual-row claim."
+}
