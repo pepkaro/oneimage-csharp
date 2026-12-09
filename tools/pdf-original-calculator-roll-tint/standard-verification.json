@@ -1,0 +1,46 @@
+{
+  "primary": "ISO 32000-1:2008 7.10.5 / Table 42",
+  "secondary": "8.6.6.4 Separation tint transform",
+  "url": "https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf",
+  "bytes": 22491828,
+  "sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+  "physical_pages_read": [
+    105,
+    106,
+    165,
+    166,
+    167
+  ],
+  "postscript_reference": {
+    "url": "https://www.adobe.com/jp/print/postscript/pdfs/PLRM.pdf",
+    "bytes": 7771729,
+    "sha256": "6b29e79e4ab64aaa61a3fb27a0f36838c01f2530362873ac316bdb493a1bab6b",
+    "physical_pages_read": [
+      664,
+      665
+    ],
+    "printed_pages": [
+      650,
+      651
+    ],
+    "operator": "roll"
+  },
+  "paraphrase": "Table 42 permits sub, dup, exch and roll with PostScript semantics. The roll count is a nonnegative integer and the signed shift is an integer, with enough operands present. Positive one cycles the top object deeper; negative one cycles the deepest selected object to the top. Both valid programs start with one tint and leave three finite numeric RGB outputs. The ordinary named Separation uses its alternate transform for additive display.",
+  "bounds": {
+    "tint": [
+      0,
+      1
+    ],
+    "roll_count": 3,
+    "shifts": [
+      1,
+      -1
+    ],
+    "peak_stack": 5,
+    "output_count": 3,
+    "fonts": 0,
+    "images": 0,
+    "loops": 0
+  },
+  "observed_contract_correction": "The frozen required-pins snapshot inherited two-page session metadata. The original PDF, manifest, strict checker and actual adapters are single-page: page 0 only at 72 and 144 DPI. No fixture or pixel predicate changed."
+}
