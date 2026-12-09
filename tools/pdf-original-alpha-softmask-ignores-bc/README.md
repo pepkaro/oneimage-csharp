@@ -1,0 +1,17 @@
+# Alpha soft masks ignore the backdrop color entry
+
+Original MIT rendering regression for ISO32000-1:2008 §11.6.5.2/Table144. BC is a legal optional array but is consulted only when S is Luminosity. An Alpha mask uses group alpha, disregarding colors and BC. Identity TR leaves zero alpha outside the group BBox.
+
+A shared isolated DeviceGray group has BBox[0 0 64 64] and an opaque black32x64 left rectangle. Five panels compare Alpha BC[1], Alpha BC[0], Alpha with BC absent, a contrasting Luminosity BC[1] control and an independent flat Alpha rectangle. Each masked target is96x96, exposing both unpainted interior and exterior group regions. The three Alpha panels must match the flat panel. The Luminosity control is black in the complementary area because its white backdrop is meaningful. All values are ordinary black/white and alpha0/1 endpoints, with Identity TR, complete empty group resources and finite acyclic dictionaries. There is no font, image, decoder, nonidentity transfer, fractional-alpha or color-management dependency.
+
+The1598-byte PDF1.7 is624x144 with nine objects, two streams and67 disjoint inset guards. All six pinned reference views at72/144DPI pass343,080 literal interior visits with zero wrong. Eighteen captured-reference/model comparisons reject white BC baked into all alpha, using Luminosity instead of Alpha, and applying BC outside the group. Two unique focused OneImage rows pass114,360 independently rescored saved-RGBA visits with zero wrong. SDK10.0.403/runtime10.0.14 compilation uses five hash-verified analyzers and warnings as errors, producing zero diagnostics. Normal project/full CI remains unverified.
+
+References: PDFium153.0.7999.0/pypdfium2 5.13.0; PDF.js6.5.438 build0a4153349/Canvas1.1.1/Node24.22.3; native MuPDF1.26.11/PyMuPDF1.26.6. Loaded OneImage/OneImage.Pdf1.11.1 and OnePDF/Fonts1.18 identities are recorded. Opaque white, CropBox, annotations off, display intent, page0. Agreement concerns declared interiors, alpha and dimensions, not antialiased boundaries or encoded PNG equality.
+
+Exact prior stock assertions cover Alpha group opacity without BC and white BC only under Luminosity. The OnePDF bracket assertion reports Luminosity BC0 metadata, while transfer tests address function tables. The original40-case generator has no BC variants. The exact two owned embedded originals in draft103 contain no BC token and target image/stencil caller-mask ownership; draft169 targets null image-SMask fallback. Those assertions retain their existing credit. This new scene paints normal page paths and adds only the Alpha BC gate.
+
+Pinned PDF.js manifest row1386 smask_alpha_bc is an eq visual case. The inspected source commit1658a792ce43c9506c35e90ce6e2c51d8c2d7ee1 gates backdrop use on Luminosity and excludes BC from Alpha output. This independently authored fixture has that narrow correspondence; no upstream PDF or expected image was fetched. The broader commit's transfer, mirrored-path, optimized composition, performance and full-row/page behavior receive no credit.
+
+Replay python author.py, python strict-structure.py and python self-test.py. Verify loaded pins before references.py with PDFJS_ROOT, then score verify-captures.py and verify-wrong-models.py. Run AlphaSoftMaskBackdropTests and score saved RGBA with verify-product-captures.py. The numbered folder includes verify-assets.py. The frozen manifest records authoring; qualification-summary.json records actual qualification.
+
+Test only; no production change, merge or release.

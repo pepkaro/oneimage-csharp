@@ -1,0 +1,14 @@
+{
+  "status": "Verified narrow visual/source correspondence, not full-row equivalence",
+  "repository": "mozilla/pdf.js",
+  "pin": "d4da7f6542bfdf7f256db30f28fa7057c9006ca3",
+  "manifest_blob": "f78b1186f3da8dcd5bcfba2d00ce341e41084006",
+  "row_zero_based": 1386,
+  "id": "smask_alpha_bc",
+  "type": "eq",
+  "md5": "493e7aeef054aab09f325f48703d5ba8",
+  "source_commit": "1658a792ce43c9506c35e90ce6e2c51d8c2d7ee1",
+  "source_behavior": "The inspected canvas change gates backdrop use on Luminosity and excludes BC from Alpha output; the commit registers the eq smask_alpha_bc case.",
+  "relationship": "Only Alpha BC ignoring, verified with independent black/white variants and controls. No original input/page identity, optimized-path, transfer, mirroring, performance, full-row or suite credit.",
+  "upstream_assets_retrieved": false
+}

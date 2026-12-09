@@ -1,0 +1,50 @@
+[
+  {
+    "repo": "pepkaro/oneimage-csharp",
+    "pin": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+    "path": "tests/OneImage.Pdf.Tests/SpecTruth/TransparencyTests.cs",
+    "blob": "80cbbdc404b382071e8365f090ea9fbc94283c47",
+    "conclusion": "AlphaMaskIsGroupOpacity and AlphaMaskWithTranslucentGroupContent have no BC contrast; LuminosityMaskBackdropColor sets white BC only under Luminosity. Existing alpha and luminosity behavior retains credit.",
+    "source_sha256": "62ad72b5836c4fb2730f1fb0beaae688080f09cacbb07b48736d19f38788f1d2"
+  },
+  {
+    "repo": "pepkaro/onepdf-csharp",
+    "pin": "7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+    "path": "tests/OnePdf.Tests/Content/SoftMaskTransferTests.cs",
+    "blob": "40058576594497b290506eb48a97bb72afab7afb",
+    "conclusion": "Transfer-table identity/function semantics are already covered, not the Alpha BC rendering gate; the new fixture uses only Identity and earns no transfer-function credit.",
+    "source_sha256": "285f44221f39828395e470f36d8eed267120cbc7f5853dc9d344bb15c8414d26"
+  },
+  {
+    "repo": "pepkaro/onepdf-csharp",
+    "pin": "7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+    "path": "tests/OnePdf.Tests/Content/TextFormsAndLayersTests.cs",
+    "blob": "1d67cb21287d450d2b1d9314c83bdfa1edb510b8",
+    "conclusion": "SoftMaskIsDefinedInABracketAndReferencedById records Luminosity BC0 metadata and state ids. That parser output is separate from a pixel assertion that Alpha ignores BC; recursive/limit cases were not pursued.",
+    "source_sha256": "4c4c8078ad7368111692267385370a036107931459b53b5832a2ce0471e7e38b"
+  },
+  {
+    "repo": "pepkaro/oneimage-csharp",
+    "pin": "c51a11b53bfa687e43e3ac35c83946059fee78a8",
+    "path": "tests/OneImage.Pdf.Tests/ImageCallerSoftMaskTests.cs",
+    "blob": "0d077389b1b1ef4fbe95ec1b76c8a215f01bf495",
+    "conclusion": "Image and stencil caller-mask ownership assertions retain their credit. Static inspection of the exact two owned embedded originals finds no /BC token; their hashes are recorded separately. New target is an ordinary page path, not image-owned-mask precedence.",
+    "source_sha256": "ca34737152d57e7ac3ccd688397e8a773c58f6bd81fa0bea45721d298e1336f4"
+  },
+  {
+    "repo": "pepkaro/oneimage-csharp",
+    "pin": "081d7396499af9303e7e32bcadd222b27b9e1429",
+    "path": "tools/pdf-original-image-smask-null-fallback/author.py",
+    "blob": "87264295c045bef98400de3d54e46af8003d8f3a",
+    "conclusion": "Optional null image SMask/explicit-mask fallback is separate from graphics-state Alpha BC gating; no null, image-mask, fallback or opacity re-credit.",
+    "source_sha256": "07c32dc9099ade0d120e0a0d6826555789a51cda5aae34e95437dcd7c5db8ba1"
+  },
+  {
+    "repo": "pepkaro/oneimage-csharp",
+    "pin": "fc96ef968267bbdbcffc4d2ab638c4d20264ebdc",
+    "path": "tools/mit-pdf-corpus/generate.py",
+    "blob": "2bec22ea083ea4eb6a54f64335e581bf1f3b813f",
+    "conclusion": "Original Alpha/Luminosity groups lack BC variants; their fractional mask/color semantics retain existing credit.",
+    "source_sha256": "08d35a4dcfb8de6904a28b27acf39161236f4d29eaf72b489ea003c226919551"
+  }
+]
