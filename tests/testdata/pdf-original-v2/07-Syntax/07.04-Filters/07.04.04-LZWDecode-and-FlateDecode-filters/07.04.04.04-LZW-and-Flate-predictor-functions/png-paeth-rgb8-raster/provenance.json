@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "id": "ISO-PNG-PAETH-RGB8-RASTER-01",
+  "license": "MIT",
+  "origin": "Independently authored bounded RGB byte grid, ordinary stored zlib and flat paths; no borrowed PDF, font, image or private input",
+  "standard": "ISO32000-1:2008",
+  "primary_clause": "7.4.4.4/Tables9-10",
+  "parameters_clause": "7.4.4.3/Table8",
+  "image_clause": "8.9.3",
+  "contract": "RGB8 image samples reconstructed using PNG Paeth must reach raster painting in the same positions and colors as independently predecoded image bytes and flat paths.",
+  "fixture": {
+    "file": "original.pdf",
+    "bytes": 2265,
+    "sha256": "1b023e42039daa23215682e0efd36cf99823e65b0dee0031b125b8f24abaf657",
+    "version": "1.7",
+    "page": 0,
+    "width": 400,
+    "height": 144
+  },
+  "oracle": {
+    "file": "oracle.json",
+    "sha256": "72a68f418c235b4af6170c664984e3f1c99a3f630f2f953ba404417d37e2ae5b",
+    "guards": 62,
+    "endpoint_cell_guards": 54,
+    "unscored_seed_cells_per_panel": 2,
+    "visits72": 15888,
+    "visits144": 63552,
+    "frozen_before_capture": true,
+    "edge_pixels_scored": false
+  },
+  "selected_expected_images": [
+    {
+      "dpi": 72,
+      "file": "expected-72.png",
+      "source_engine": "pdfium",
+      "sha256": "ffe380599d1aa07818902bde57b6fcad1f780927404c8ec30c1b3f12d43e3f28",
+      "width": 400,
+      "height": 144
+    },
+    {
+      "dpi": 144,
+      "file": "expected-144.png",
+      "source_engine": "pdfium",
+      "sha256": "fa34b92c89cd6a5a53da93efc14d075816f4dfa1bb55d52fe285f08accb8bb20",
+      "width": 800,
+      "height": 288
+    }
+  ],
+  "reference_views": 6,
+  "reference_guarded_visits": 238320,
+  "reference_wrong": 0,
+  "reference_agreement_scope": "Exact declared endpoint interiors and dimensions, not whole-image or encoded PNG equality",
+  "wrong_model_comparisons": 24,
+  "product_unique_rows": 2,
+  "product_guarded_visits": 79440,
+  "product_wrong": 0,
+  "executable_assertion": {
+    "path": "tests/OneImage.Pdf.Tests/PngPaethRgb8RasterTests.cs",
+    "class_name": "OneImage.Pdf.Tests.PngPaethRgb8RasterTests",
+    "method": "PaethPredictedRgbSamplesReachImagePainting",
+    "source_sha256": "0bed8d9696036c8125fa6dd99a2edb2e18e691a57b352116576920e3b9115684"
+  },
+  "evidence_directory": "tools/pdf-original-png-paeth-rgb8-raster",
+  "normal_project_full_CI": "not run; focused compiler with five analyzers only",
+  "upstream_visual_correspondence": null,
+  "limits": "Historical implementation-only Paeth correspondence is documented separately. No new decoder arithmetic, filter-array alignment, historical case47 recovery or upstream visual/row/suite credit. Test-only; no product changes."
+}

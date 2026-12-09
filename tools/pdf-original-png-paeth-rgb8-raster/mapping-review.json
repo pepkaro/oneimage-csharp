@@ -1,0 +1,26 @@
+{
+  "status": "No eligible pinned upstream visual correspondence established for this candidate",
+  "pdfjs_pin": "45a902c03843b5300dc799d535ad8f4fcdac0b30",
+  "implementation": {
+    "path": "src/core/predictor_stream.js",
+    "git_blob": "9623901da73e4a332af13200485a89a682f2c7e0",
+    "behavior": "Paeth first-pixel above-byte addition and predictor neighborhood"
+  },
+  "historical_implementation_change": {
+    "commit": "c4699a46daeffee2165626850a0757740e42fbab",
+    "url": "https://github.com/mozilla/pdf.js/commit/c4699a46daeffee2165626850a0757740e42fbab",
+    "title": "fix bugs with predictors, png predictor type 0 and 5 (ie noop and paeth)",
+    "changed_files": [
+      "pdf.js"
+    ],
+    "added_visual_test": false,
+    "narrow_correspondence": "Correct Paeth first-pixel row reconstruction; original fixture has an independently scored first-pixel-above wrong model."
+  },
+  "credit": {
+    "pinned_visual_rows": 0,
+    "full_upstream_rows": 0,
+    "new_unit_coverage": 0,
+    "new_qualified_cases": 0
+  },
+  "limits": "The historical commit changes implementation only. Do not label it an exact pinned visual case or full-row coverage."
+}
