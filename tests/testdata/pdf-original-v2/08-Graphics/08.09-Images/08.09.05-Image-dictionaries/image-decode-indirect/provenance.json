@@ -1,0 +1,46 @@
+{
+  "id": "ISO-IMAGE-DECODE-INDIRECT-01",
+  "license": "MIT",
+  "origin": "Independently authored bounded geometric PDF with one raw sample byte; no third-party assets",
+  "clauses_2008": [
+    "7.3.10",
+    "8.9.5.1/Table89",
+    "8.9.5.2"
+  ],
+  "pdf": {
+    "bytes": 1524,
+    "sha256": "837ccc57c1612dd1e5e516f745cc6f34d3b8a4cfce918075a462946166027b66"
+  },
+  "oracle_sha256": "ab1358694a3f587f0665a0c55311b0472eecfd93ea75172700eb0fe15790c1ea",
+  "test": "tests/OneImage.Pdf.Tests/IndirectImageDecodeTests.cs",
+  "evidence": "tools/pdf-original-image-decode-indirect/reference-grading.json",
+  "settings": {
+    "page": 0,
+    "annotations": "off",
+    "background": "opaque white",
+    "intent": "display",
+    "box": "explicit CropBox=MediaBox"
+  },
+  "expected": [
+    {
+      "file": "expected-72.png",
+      "dpi": 72,
+      "width": 336,
+      "height": 128,
+      "sha256": "731afdba0d9485b15f7ebd46484730d811fd8e6897bba7c9f2b7e4caa0a78c9b",
+      "engine": "PDFium 153.0.7999.0"
+    },
+    {
+      "file": "expected-144.png",
+      "dpi": 144,
+      "width": 672,
+      "height": 256,
+      "sha256": "0842e1ce0c5276b27d0061a6f7fb378da4e4372876a4213f804a17e2ade1682d",
+      "engine": "PDFium 153.0.7999.0"
+    }
+  ],
+  "reference_captures": 6,
+  "focused_product_rows": 2,
+  "full_project_CI": "pending",
+  "upstream_credit": 0
+}

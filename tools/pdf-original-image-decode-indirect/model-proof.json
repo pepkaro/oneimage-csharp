@@ -1,0 +1,30 @@
+{
+  "id": "ISO-IMAGE-DECODE-INDIRECT-01",
+  "status": "prepared analytic predictions; no renderer execution",
+  "source_byte_hex": "40",
+  "source_bits": [
+    0,
+    1
+  ],
+  "padding_bits": 6,
+  "decoded_values": [
+    1,
+    0
+  ],
+  "model_expectations": {
+    "ignore_all_decode": [
+      4608,
+      18432
+    ],
+    "ignore_whole_array": [
+      1536,
+      6144
+    ],
+    "ignore_element_references": [
+      1536,
+      6144
+    ]
+  },
+  "flat_control_independent": true,
+  "upstream_visual_credit": 0
+}

@@ -1,0 +1,22 @@
+{
+  "standard": "ISO 32000-1:2008",
+  "url": "https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf",
+  "bytes": 22491828,
+  "sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+  "physical_pages_read": [
+    29,
+    214,
+    215,
+    217,
+    218,
+    219
+  ],
+  "clauses": [
+    "7.3.10",
+    "8.9.5.1/Table89",
+    "8.9.5.2"
+  ],
+  "basis": "The general rule permits an ordinary indirect object as a dictionary value or array element. Decode is an array of numeric min/max pairs, one pair for DeviceGray, with no direct-only restriction stated. Reversed endpoints [1 0] explicitly map zero to white and maximum sample to black. All three shallow acyclic Decode graphs resolve to the same finite pair.",
+  "construction": "Three normal unfiltered 2x1 DeviceGray images, one bit/component, payload0x40 with two samples0/1 and six zero padding bits; no masks, fonts or external assets. Complete image dictionaries and fixed page resources.",
+  "primary_text_stored": false
+}
