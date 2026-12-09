@@ -1,0 +1,331 @@
+{
+  "schema_version": 1,
+  "id": "tiling-cell-local-shading-pattern-scope",
+  "width": 656,
+  "height": 128,
+  "coordinates": "PDF bottom-left; half-open integer guard rectangles",
+  "dpis": [
+    72,
+    144
+  ],
+  "background": [
+    255,
+    255,
+    255,
+    255
+  ],
+  "regions": [
+    {
+      "name": "panel0",
+      "rect": [
+        20,
+        36,
+        56,
+        56
+      ],
+      "rgb": [
+        0,
+        255,
+        0
+      ]
+    },
+    {
+      "name": "panel1",
+      "rect": [
+        100,
+        36,
+        56,
+        56
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "panel2",
+      "rect": [
+        180,
+        36,
+        56,
+        56
+      ],
+      "rgb": [
+        0,
+        0,
+        255
+      ]
+    },
+    {
+      "name": "panel3",
+      "rect": [
+        260,
+        36,
+        56,
+        56
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "panel4",
+      "rect": [
+        340,
+        36,
+        56,
+        56
+      ],
+      "rgb": [
+        0,
+        255,
+        0
+      ]
+    },
+    {
+      "name": "panel5",
+      "rect": [
+        420,
+        36,
+        56,
+        56
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "panel6",
+      "rect": [
+        500,
+        36,
+        56,
+        56
+      ],
+      "rgb": [
+        0,
+        0,
+        255
+      ]
+    },
+    {
+      "name": "panel7",
+      "rect": [
+        580,
+        36,
+        56,
+        56
+      ],
+      "rgb": [
+        0,
+        255,
+        0
+      ]
+    },
+    {
+      "name": "gap0",
+      "rect": [
+        84,
+        36,
+        8,
+        56
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "gap1",
+      "rect": [
+        164,
+        36,
+        8,
+        56
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "gap2",
+      "rect": [
+        244,
+        36,
+        8,
+        56
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "gap3",
+      "rect": [
+        324,
+        36,
+        8,
+        56
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "gap4",
+      "rect": [
+        404,
+        36,
+        8,
+        56
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "gap5",
+      "rect": [
+        484,
+        36,
+        8,
+        56
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "gap6",
+      "rect": [
+        564,
+        36,
+        8,
+        56
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "bottom-white",
+      "rect": [
+        0,
+        0,
+        656,
+        16
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "below",
+      "rect": [
+        12,
+        24,
+        632,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "above",
+      "rect": [
+        12,
+        100,
+        632,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "orientation",
+      "rect": [
+        20,
+        114,
+        16,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "models": {
+    "page_binding_used_in_cells": {
+      "panel_overrides": {
+        "1": [
+          0,
+          255,
+          0
+        ],
+        "2": [
+          0,
+          255,
+          0
+        ],
+        "3": [
+          0,
+          255,
+          0
+        ]
+      },
+      "wrong72": 9408,
+      "wrong144": 37632
+    },
+    "first_cell_binding_reused": {
+      "panel_overrides": {
+        "2": [
+          255,
+          0,
+          0
+        ]
+      },
+      "wrong72": 3136,
+      "wrong144": 12544
+    },
+    "last_cell_binding_leaks_to_A_repeat": {
+      "panel_overrides": {
+        "3": [
+          0,
+          0,
+          255
+        ]
+      },
+      "wrong72": 3136,
+      "wrong144": 12544
+    }
+  },
+  "scope": "Pattern-local nested Sh0 resolves independently in two complete colored tiling resource dictionaries; page-before/A-B-A/page-after plus flat controls."
+}

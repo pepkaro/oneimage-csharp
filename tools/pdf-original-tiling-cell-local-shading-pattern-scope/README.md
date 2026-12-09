@@ -1,0 +1,17 @@
+# Nested shading-pattern names are local to each tiling cell
+
+Original MIT raster integration for ISO32000-1:2008 §7.8.3 resource dictionaries, §8.6.8/Table74 scn, §8.7.2 nested patterns and §8.7.3.1/Table75 tiling Resources. PDF expressly permits one pattern inside another and keeps patterns local to their defining context. Each colored tiling cell has a complete resource dictionary.
+
+The two outer patterns contain byte-identical streams selecting Sh0 and filling a16×16 cell. Their distinct local Pattern dictionaries bind Sh0 to red and blue Type2 shading patterns. The page has a third green Sh0. Eight panels show page-before, A, B, A-repeat, page-after and independent flat red/blue/green controls. Constant endpoint functions avoid gradient quantization. One2356-byte PDF1.7,656×128, twelve objects, three streams and19 disjoint inset guards. All steps are16 and all matrices are identity. No fonts, images, alpha, uncolored patterns, recursive cycles, malformed or borrowed inputs.
+
+Six pinned reference views at72/144 DPI passed657,600 literal interior checks, zero wrong. Eighteen comparisons reject frozen wrong-resource-scope models. Two focused OneImage rows passed219,200 independently checked saved-product pixels, zero wrong. Standalone compilation used SDK10.0.403/runtime10.0.14, five hash-verified analyzers and warnings as errors, with zero diagnostics. Normal project build and full CI remain unverified.
+
+References: PDFium153.0.7999.0/pypdfium2 5.13.0; PDF.js6.5.438 build0a4153349/Canvas1.1.1/Node24.22.3; native MuPDF1.26.11/PyMuPDF1.26.6. Loaded OneImage/OneImage.Pdf1.11.1 and OnePDF/Fonts1.18 identities are recorded. Visible CropBox, opaque white, annotations off, display intent. Agreement covers declared interiors and dimensions, not antialiased edges or encoded PNG equality.
+
+The narrow upstream association is documented by [PDF.js issue13780](https://github.com/mozilla/pdf.js/issues/13780): issue6737 has two outer patterns with their own resource dictionaries reusing an inner shading-pattern name for different shadings. Pinned manifest d4da7f6542bfdf7f256db30f28fa7057c9006ca3, blob f78b1186f3da8dcd5bcfba2d00ce341e41084006, zero-based row172 records issue6737 as eq. This independently authored variation uses constant axial shadings instead of the documented radial shadings. Only resource-name isolation is associated; no radial geometry, unseen scene/page fidelity, full-row or suite parity claim. No upstream PDF or image was retrieved or executed.
+
+Existing NestedPatternsAreAnchoredToTheirParentCell tests one inner binding, and deterministic recording shares the same inner object. Stock raster tiling tests use direct cell colors. Draft204 tests Form-owned Pattern dictionaries. These are retained controls, not re-credited as new nesting, anchoring, general Form scope or basic shading behavior. See source-verification.json for exact pins and bounded comparisons.
+
+Replay python author.py, python self-test.py and python strict-structure.py. Verify loaded pins before references.py with PDFJS_ROOT; score with verify-captures.py and verify-wrong-models.py. Run TilingPatternLocalShadingScopeTests and independently score saved RGBA with verify-product-captures.py. The numbered asset folder includes verify-assets.py. Original frozen manifest status records authoring; qualification-summary.json records later execution.
+
+Test only; no production change, merge or release.

@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "id": "ISO-TILING-CELL-LOCAL-SHADING-PATTERN-SCOPE-01",
+  "license": "MIT",
+  "origin": "Independently authored colored tiling cells, constant endpoint shadings and flat controls; no external fonts, upstream or private assets",
+  "standard": [
+    "ISO32000-1:2008 7.8.3",
+    "8.6.8/Table74 scn",
+    "8.7.2",
+    "8.7.3.1/Table75 Resources"
+  ],
+  "contract": "Two identical outer tiling streams select different nested Sh0 shading patterns from complete local resource dictionaries; page-before/A-B-A/page-after and flat endpoint-color controls.",
+  "fixture": {
+    "file": "original.pdf",
+    "bytes": 2356,
+    "sha256": "e23c27c6837205705f2ff33db05e803d6e5b17d35a98127b7416ba26c445f7a8",
+    "version": "1.7",
+    "page": 0,
+    "width": 656,
+    "height": 128
+  },
+  "oracle": {
+    "file": "oracle.json",
+    "sha256": "676107a02412115f6618dc280c0d49a9430fc823ff2c5e20149fa99775a8ed94",
+    "guards": 19,
+    "visits72": 43840,
+    "visits144": 175360,
+    "frozen_before_capture": true,
+    "edge_pixels_scored": false
+  },
+  "selected_expected_images": [
+    {
+      "dpi": 72,
+      "file": "expected-72.png",
+      "source_engine": "pdfium",
+      "sha256": "4f92866ac59d5e79cd02e56e62f71a6c9b204453e585746d63dd122d4c374c6e",
+      "width": 656,
+      "height": 128
+    },
+    {
+      "dpi": 144,
+      "file": "expected-144.png",
+      "source_engine": "pdfium",
+      "sha256": "c851baa3c65c51f0c2fe2ed080eb11ba61ebe3f16a4d8902fa01651103864b71",
+      "width": 1312,
+      "height": 256
+    }
+  ],
+  "executable_assertion": {
+    "path": "tests/OneImage.Pdf.Tests/TilingPatternLocalShadingScopeTests.cs",
+    "method": "NestedShadingPatternNamesStayLocalToEachTilingCell",
+    "source_sha256": "2df97b41abafe0d62bceebb7f5c274548fa7d25ed939459e2feac6f6bdf995cc"
+  },
+  "evidence_directory": "tools/pdf-original-tiling-cell-local-shading-pattern-scope",
+  "upstream_correspondence": {
+    "case": "tiling-cell-local-shading-pattern-scope",
+    "upstream_id": "mozilla:issue6737",
+    "pin": "d4da7f6542bfdf7f256db30f28fa7057c9006ca3",
+    "manifest_blob": "f78b1186f3da8dcd5bcfba2d00ce341e41084006",
+    "row_zero_based": 172,
+    "source_record": {
+      "id": "issue6737",
+      "file": "pdfs/issue6737.pdf",
+      "md5": "6f091967ad15ba63855c56049e86c68b",
+      "rounds": 1,
+      "link": true,
+      "lastPage": 1,
+      "type": "eq"
+    },
+    "behavior_documentation": "https://github.com/mozilla/pdf.js/issues/13780",
+    "verified_narrow_association": "Two outer patterns have complete distinct local resource dictionaries which reuse one inner pattern name for different shading patterns.",
+    "original_variation": "Independently authored constant axial shadings replace the documented source's radial shadings; no original geometry, font, PDF bytes or images are copied.",
+    "credit_limit": "Nested Pattern resource-name isolation only. No radial geometry, unseen scene/page fidelity, full-row completion or suite parity.",
+    "upstream_assets_retrieved": 0,
+    "actual_upstream_execution": 0,
+    "full_row_credit": false,
+    "suite_parity": false
+  },
+  "reference_views": 6,
+  "reference_guarded_visits": 657600,
+  "reference_wrong": 0,
+  "product_unique_rows": 2,
+  "product_guarded_visits": 219200,
+  "product_wrong": 0,
+  "wrong_model_comparisons": 18,
+  "compilation": {
+    "standalone_focused": true,
+    "analyzers": 5,
+    "warnings_as_errors": true,
+    "diagnostics": 0
+  },
+  "normal_project_full_CI": "Not run; unverified",
+  "scope": "Declared opaque interiors and dimensions only, not full-image equality.",
+  "new_credit": "One nested Pattern-local resource-name isolation raster integration, narrowly associated with the documented issue6737 behavior; no radial geometry, full-row completion or suite credit."
+}

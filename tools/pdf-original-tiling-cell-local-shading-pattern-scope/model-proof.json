@@ -1,0 +1,141 @@
+{
+  "status": "independent analytic control, not native render",
+  "objects": 12,
+  "streams": 3,
+  "xref_offsets": [
+    9,
+    58,
+    115,
+    296,
+    709,
+    954,
+    1199,
+    1288,
+    1377,
+    1466,
+    1654,
+    1842
+  ],
+  "startxref": 2030,
+  "stream_lengths": [
+    362,
+    36,
+    36
+  ],
+  "outer_body_sha256": "3e26b67a441890804497389531cc882acaa0c9d778f80e751277b125f2d5ee77",
+  "outer_bodies_identical": true,
+  "outer_pattern_objects": [
+    5,
+    6
+  ],
+  "inner_pattern_objects": {
+    "page": 7,
+    "A": 8,
+    "B": 9
+  },
+  "shade_objects": {
+    "A": 10,
+    "B": 11,
+    "page": 12
+  },
+  "panel_bases": [
+    16,
+    96,
+    176,
+    256,
+    336,
+    416,
+    496,
+    576
+  ],
+  "panel_colors": [
+    [
+      0,
+      255,
+      0
+    ],
+    [
+      255,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      255
+    ],
+    [
+      255,
+      0,
+      0
+    ],
+    [
+      0,
+      255,
+      0
+    ],
+    [
+      255,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      255
+    ],
+    [
+      0,
+      255,
+      0
+    ]
+  ],
+  "guards": 19,
+  "visits72": 43840,
+  "visits144": 175360,
+  "models": {
+    "page_binding_used_in_cells": {
+      "panel_overrides": {
+        "1": [
+          0,
+          255,
+          0
+        ],
+        "2": [
+          0,
+          255,
+          0
+        ],
+        "3": [
+          0,
+          255,
+          0
+        ]
+      },
+      "wrong72": 9408,
+      "wrong144": 37632
+    },
+    "first_cell_binding_reused": {
+      "panel_overrides": {
+        "2": [
+          255,
+          0,
+          0
+        ]
+      },
+      "wrong72": 3136,
+      "wrong144": 12544
+    },
+    "last_cell_binding_leaks_to_A_repeat": {
+      "panel_overrides": {
+        "3": [
+          0,
+          0,
+          255
+        ]
+      },
+      "wrong72": 3136,
+      "wrong144": 12544
+    }
+  }
+}
