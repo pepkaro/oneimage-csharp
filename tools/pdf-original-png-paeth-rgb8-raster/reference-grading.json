@@ -1,0 +1,2060 @@
+{
+  "scope": "Original RGB8 Paeth raster integration versus predecoded and flat controls; endpoint interiors, annotations off; existing predictor arithmetic retains its credit, no upstream visual-manifest credit",
+  "records": [
+    {
+      "id": "png-paeth-rgb8-raster",
+      "engine": "pdfium",
+      "dpi": 72,
+      "page": 0,
+      "settings": {
+        "background": "white",
+        "annotations": "off",
+        "intent": "display",
+        "page_box": "CropBox falling back to MediaBox",
+        "physical_scale": "dpi/72 with declared page transform"
+      },
+      "input_sha256": "1b023e42039daa23215682e0efd36cf99823e65b0dee0031b125b8f24abaf657",
+      "output": "references/png-paeth-rgb8-raster-72-pdfium.png",
+      "sha256": "ffe380599d1aa07818902bde57b6fcad1f780927404c8ec30c1b3f12d43e3f28",
+      "metadata": {
+        "engine": "PDFium",
+        "version": "153.0.7999.0",
+        "binding": "5.13.0",
+        "width": 400,
+        "height": 144,
+        "rotation": "page-declared",
+        "pixels_per_canvas_unit": 1.0,
+        "authored_user_unit": 1
+      },
+      "visits": 15888,
+      "wrong": 0,
+      "regions": [
+        {
+          "id": "paeth-r0-c1",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "paeth-r0-c2",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "paeth-r0-c3",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "paeth-r0-c4",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "paeth-r1-c1",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "paeth-r1-c2",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "paeth-r1-c3",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "paeth-r1-c4",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "paeth-r2-c0",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "paeth-r2-c1",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "paeth-r2-c2",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "paeth-r2-c3",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "paeth-r2-c4",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "paeth-r3-c0",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "paeth-r3-c1",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "paeth-r3-c2",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "paeth-r3-c3",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "paeth-r3-c4",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "paeth-frame",
+          "wrong": 0,
+          "visits": 160
+        },
+        {
+          "id": "raw-r0-c1",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "raw-r0-c2",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "raw-r0-c3",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "raw-r0-c4",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "raw-r1-c1",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "raw-r1-c2",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "raw-r1-c3",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "raw-r1-c4",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "raw-r2-c0",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "raw-r2-c1",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "raw-r2-c2",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "raw-r2-c3",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "raw-r2-c4",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "raw-r3-c0",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "raw-r3-c1",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "raw-r3-c2",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "raw-r3-c3",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "raw-r3-c4",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "raw-frame",
+          "wrong": 0,
+          "visits": 160
+        },
+        {
+          "id": "flat-r0-c1",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "flat-r0-c2",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "flat-r0-c3",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "flat-r0-c4",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "flat-r1-c1",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "flat-r1-c2",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "flat-r1-c3",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "flat-r1-c4",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "flat-r2-c0",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "flat-r2-c1",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "flat-r2-c2",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "flat-r2-c3",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "flat-r2-c4",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "flat-r3-c0",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "flat-r3-c1",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "flat-r3-c2",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "flat-r3-c3",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "flat-r3-c4",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "flat-frame",
+          "wrong": 0,
+          "visits": 160
+        },
+        {
+          "id": "gap-left",
+          "wrong": 0,
+          "visits": 864
+        },
+        {
+          "id": "gap-right",
+          "wrong": 0,
+          "visits": 864
+        },
+        {
+          "id": "page-bottom",
+          "wrong": 0,
+          "visits": 2944
+        },
+        {
+          "id": "page-top",
+          "wrong": 0,
+          "visits": 2944
+        },
+        {
+          "id": "orientation-witness",
+          "wrong": 0,
+          "visits": 16
+        }
+      ]
+    },
+    {
+      "id": "png-paeth-rgb8-raster",
+      "engine": "mupdf",
+      "dpi": 72,
+      "page": 0,
+      "settings": {
+        "background": "white",
+        "annotations": "off",
+        "intent": "display",
+        "page_box": "CropBox falling back to MediaBox",
+        "physical_scale": "dpi/72 with declared page transform"
+      },
+      "input_sha256": "1b023e42039daa23215682e0efd36cf99823e65b0dee0031b125b8f24abaf657",
+      "output": "references/png-paeth-rgb8-raster-72-mupdf.png",
+      "sha256": "ec9a9869d52788535ecd547376c47bcea98d6c6b5fff729ac08e1fbc54d49e79",
+      "metadata": {
+        "engine": "MuPDF",
+        "version": "1.26.11",
+        "binding": "1.26.6",
+        "width": 400,
+        "height": 144,
+        "rotation": "page-declared"
+      },
+      "visits": 15888,
+      "wrong": 0,
+      "regions": [
+        {
+          "id": "paeth-r0-c1",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "paeth-r0-c2",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "paeth-r0-c3",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "paeth-r0-c4",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "paeth-r1-c1",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "paeth-r1-c2",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "paeth-r1-c3",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "paeth-r1-c4",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "paeth-r2-c0",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "paeth-r2-c1",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "paeth-r2-c2",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "paeth-r2-c3",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "paeth-r2-c4",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "paeth-r3-c0",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "paeth-r3-c1",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "paeth-r3-c2",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "paeth-r3-c3",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "paeth-r3-c4",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "paeth-frame",
+          "wrong": 0,
+          "visits": 160
+        },
+        {
+          "id": "raw-r0-c1",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "raw-r0-c2",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "raw-r0-c3",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "raw-r0-c4",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "raw-r1-c1",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "raw-r1-c2",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "raw-r1-c3",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "raw-r1-c4",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "raw-r2-c0",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "raw-r2-c1",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "raw-r2-c2",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "raw-r2-c3",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "raw-r2-c4",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "raw-r3-c0",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "raw-r3-c1",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "raw-r3-c2",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "raw-r3-c3",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "raw-r3-c4",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "raw-frame",
+          "wrong": 0,
+          "visits": 160
+        },
+        {
+          "id": "flat-r0-c1",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "flat-r0-c2",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "flat-r0-c3",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "flat-r0-c4",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "flat-r1-c1",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "flat-r1-c2",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "flat-r1-c3",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "flat-r1-c4",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "flat-r2-c0",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "flat-r2-c1",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "flat-r2-c2",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "flat-r2-c3",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "flat-r2-c4",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "flat-r3-c0",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "flat-r3-c1",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "flat-r3-c2",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "flat-r3-c3",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "flat-r3-c4",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "flat-frame",
+          "wrong": 0,
+          "visits": 160
+        },
+        {
+          "id": "gap-left",
+          "wrong": 0,
+          "visits": 864
+        },
+        {
+          "id": "gap-right",
+          "wrong": 0,
+          "visits": 864
+        },
+        {
+          "id": "page-bottom",
+          "wrong": 0,
+          "visits": 2944
+        },
+        {
+          "id": "page-top",
+          "wrong": 0,
+          "visits": 2944
+        },
+        {
+          "id": "orientation-witness",
+          "wrong": 0,
+          "visits": 16
+        }
+      ]
+    },
+    {
+      "id": "png-paeth-rgb8-raster",
+      "engine": "pdfjs",
+      "dpi": 72,
+      "page": 0,
+      "settings": {
+        "background": "white",
+        "annotations": "off",
+        "intent": "display",
+        "page_box": "CropBox falling back to MediaBox",
+        "physical_scale": "dpi/72 with declared page transform"
+      },
+      "input_sha256": "1b023e42039daa23215682e0efd36cf99823e65b0dee0031b125b8f24abaf657",
+      "output": "references/png-paeth-rgb8-raster-72-pdfjs.png",
+      "sha256": "28619b0e73886f24e530d30d8e3bbd92210715f9fc9e42aeb770113da1fea203",
+      "metadata": {
+        "engine": "PDF.js",
+        "version": "6.5.438",
+        "build": "0a4153349",
+        "canvas": "@napi-rs/canvas1.1.1",
+        "runtime": "v24.22.3",
+        "backend": "Node Canvas, not native browser",
+        "width": 400,
+        "height": 144,
+        "dpi": 72,
+        "page": 0,
+        "annotations": "off",
+        "intent": "display",
+        "background": "white",
+        "rotation": "page-declared",
+        "systemFonts": false,
+        "xfa": false,
+        "eval": false
+      },
+      "visits": 15888,
+      "wrong": 0,
+      "regions": [
+        {
+          "id": "paeth-r0-c1",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "paeth-r0-c2",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "paeth-r0-c3",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "paeth-r0-c4",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "paeth-r1-c1",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "paeth-r1-c2",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "paeth-r1-c3",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "paeth-r1-c4",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "paeth-r2-c0",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "paeth-r2-c1",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "paeth-r2-c2",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "paeth-r2-c3",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "paeth-r2-c4",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "paeth-r3-c0",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "paeth-r3-c1",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "paeth-r3-c2",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "paeth-r3-c3",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "paeth-r3-c4",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "paeth-frame",
+          "wrong": 0,
+          "visits": 160
+        },
+        {
+          "id": "raw-r0-c1",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "raw-r0-c2",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "raw-r0-c3",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "raw-r0-c4",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "raw-r1-c1",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "raw-r1-c2",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "raw-r1-c3",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "raw-r1-c4",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "raw-r2-c0",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "raw-r2-c1",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "raw-r2-c2",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "raw-r2-c3",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "raw-r2-c4",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "raw-r3-c0",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "raw-r3-c1",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "raw-r3-c2",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "raw-r3-c3",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "raw-r3-c4",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "raw-frame",
+          "wrong": 0,
+          "visits": 160
+        },
+        {
+          "id": "flat-r0-c1",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "flat-r0-c2",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "flat-r0-c3",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "flat-r0-c4",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "flat-r1-c1",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "flat-r1-c2",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "flat-r1-c3",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "flat-r1-c4",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "flat-r2-c0",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "flat-r2-c1",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "flat-r2-c2",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "flat-r2-c3",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "flat-r2-c4",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "flat-r3-c0",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "flat-r3-c1",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "flat-r3-c2",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "flat-r3-c3",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "flat-r3-c4",
+          "wrong": 0,
+          "visits": 144
+        },
+        {
+          "id": "flat-frame",
+          "wrong": 0,
+          "visits": 160
+        },
+        {
+          "id": "gap-left",
+          "wrong": 0,
+          "visits": 864
+        },
+        {
+          "id": "gap-right",
+          "wrong": 0,
+          "visits": 864
+        },
+        {
+          "id": "page-bottom",
+          "wrong": 0,
+          "visits": 2944
+        },
+        {
+          "id": "page-top",
+          "wrong": 0,
+          "visits": 2944
+        },
+        {
+          "id": "orientation-witness",
+          "wrong": 0,
+          "visits": 16
+        }
+      ]
+    },
+    {
+      "id": "png-paeth-rgb8-raster",
+      "engine": "pdfium",
+      "dpi": 144,
+      "page": 0,
+      "settings": {
+        "background": "white",
+        "annotations": "off",
+        "intent": "display",
+        "page_box": "CropBox falling back to MediaBox",
+        "physical_scale": "dpi/72 with declared page transform"
+      },
+      "input_sha256": "1b023e42039daa23215682e0efd36cf99823e65b0dee0031b125b8f24abaf657",
+      "output": "references/png-paeth-rgb8-raster-144-pdfium.png",
+      "sha256": "fa34b92c89cd6a5a53da93efc14d075816f4dfa1bb55d52fe285f08accb8bb20",
+      "metadata": {
+        "engine": "PDFium",
+        "version": "153.0.7999.0",
+        "binding": "5.13.0",
+        "width": 800,
+        "height": 288,
+        "rotation": "page-declared",
+        "pixels_per_canvas_unit": 2.0,
+        "authored_user_unit": 1
+      },
+      "visits": 63552,
+      "wrong": 0,
+      "regions": [
+        {
+          "id": "paeth-r0-c1",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "paeth-r0-c2",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "paeth-r0-c3",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "paeth-r0-c4",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "paeth-r1-c1",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "paeth-r1-c2",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "paeth-r1-c3",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "paeth-r1-c4",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "paeth-r2-c0",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "paeth-r2-c1",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "paeth-r2-c2",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "paeth-r2-c3",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "paeth-r2-c4",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "paeth-r3-c0",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "paeth-r3-c1",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "paeth-r3-c2",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "paeth-r3-c3",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "paeth-r3-c4",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "paeth-frame",
+          "wrong": 0,
+          "visits": 640
+        },
+        {
+          "id": "raw-r0-c1",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "raw-r0-c2",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "raw-r0-c3",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "raw-r0-c4",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "raw-r1-c1",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "raw-r1-c2",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "raw-r1-c3",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "raw-r1-c4",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "raw-r2-c0",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "raw-r2-c1",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "raw-r2-c2",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "raw-r2-c3",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "raw-r2-c4",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "raw-r3-c0",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "raw-r3-c1",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "raw-r3-c2",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "raw-r3-c3",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "raw-r3-c4",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "raw-frame",
+          "wrong": 0,
+          "visits": 640
+        },
+        {
+          "id": "flat-r0-c1",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "flat-r0-c2",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "flat-r0-c3",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "flat-r0-c4",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "flat-r1-c1",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "flat-r1-c2",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "flat-r1-c3",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "flat-r1-c4",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "flat-r2-c0",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "flat-r2-c1",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "flat-r2-c2",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "flat-r2-c3",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "flat-r2-c4",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "flat-r3-c0",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "flat-r3-c1",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "flat-r3-c2",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "flat-r3-c3",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "flat-r3-c4",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "flat-frame",
+          "wrong": 0,
+          "visits": 640
+        },
+        {
+          "id": "gap-left",
+          "wrong": 0,
+          "visits": 3456
+        },
+        {
+          "id": "gap-right",
+          "wrong": 0,
+          "visits": 3456
+        },
+        {
+          "id": "page-bottom",
+          "wrong": 0,
+          "visits": 11776
+        },
+        {
+          "id": "page-top",
+          "wrong": 0,
+          "visits": 11776
+        },
+        {
+          "id": "orientation-witness",
+          "wrong": 0,
+          "visits": 64
+        }
+      ]
+    },
+    {
+      "id": "png-paeth-rgb8-raster",
+      "engine": "mupdf",
+      "dpi": 144,
+      "page": 0,
+      "settings": {
+        "background": "white",
+        "annotations": "off",
+        "intent": "display",
+        "page_box": "CropBox falling back to MediaBox",
+        "physical_scale": "dpi/72 with declared page transform"
+      },
+      "input_sha256": "1b023e42039daa23215682e0efd36cf99823e65b0dee0031b125b8f24abaf657",
+      "output": "references/png-paeth-rgb8-raster-144-mupdf.png",
+      "sha256": "63402bbe78258a131ad63d7dbe32297686e13cc69cbf78598eb08c755bfd0e5c",
+      "metadata": {
+        "engine": "MuPDF",
+        "version": "1.26.11",
+        "binding": "1.26.6",
+        "width": 800,
+        "height": 288,
+        "rotation": "page-declared"
+      },
+      "visits": 63552,
+      "wrong": 0,
+      "regions": [
+        {
+          "id": "paeth-r0-c1",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "paeth-r0-c2",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "paeth-r0-c3",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "paeth-r0-c4",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "paeth-r1-c1",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "paeth-r1-c2",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "paeth-r1-c3",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "paeth-r1-c4",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "paeth-r2-c0",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "paeth-r2-c1",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "paeth-r2-c2",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "paeth-r2-c3",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "paeth-r2-c4",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "paeth-r3-c0",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "paeth-r3-c1",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "paeth-r3-c2",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "paeth-r3-c3",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "paeth-r3-c4",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "paeth-frame",
+          "wrong": 0,
+          "visits": 640
+        },
+        {
+          "id": "raw-r0-c1",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "raw-r0-c2",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "raw-r0-c3",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "raw-r0-c4",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "raw-r1-c1",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "raw-r1-c2",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "raw-r1-c3",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "raw-r1-c4",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "raw-r2-c0",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "raw-r2-c1",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "raw-r2-c2",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "raw-r2-c3",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "raw-r2-c4",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "raw-r3-c0",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "raw-r3-c1",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "raw-r3-c2",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "raw-r3-c3",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "raw-r3-c4",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "raw-frame",
+          "wrong": 0,
+          "visits": 640
+        },
+        {
+          "id": "flat-r0-c1",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "flat-r0-c2",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "flat-r0-c3",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "flat-r0-c4",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "flat-r1-c1",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "flat-r1-c2",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "flat-r1-c3",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "flat-r1-c4",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "flat-r2-c0",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "flat-r2-c1",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "flat-r2-c2",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "flat-r2-c3",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "flat-r2-c4",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "flat-r3-c0",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "flat-r3-c1",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "flat-r3-c2",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "flat-r3-c3",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "flat-r3-c4",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "flat-frame",
+          "wrong": 0,
+          "visits": 640
+        },
+        {
+          "id": "gap-left",
+          "wrong": 0,
+          "visits": 3456
+        },
+        {
+          "id": "gap-right",
+          "wrong": 0,
+          "visits": 3456
+        },
+        {
+          "id": "page-bottom",
+          "wrong": 0,
+          "visits": 11776
+        },
+        {
+          "id": "page-top",
+          "wrong": 0,
+          "visits": 11776
+        },
+        {
+          "id": "orientation-witness",
+          "wrong": 0,
+          "visits": 64
+        }
+      ]
+    },
+    {
+      "id": "png-paeth-rgb8-raster",
+      "engine": "pdfjs",
+      "dpi": 144,
+      "page": 0,
+      "settings": {
+        "background": "white",
+        "annotations": "off",
+        "intent": "display",
+        "page_box": "CropBox falling back to MediaBox",
+        "physical_scale": "dpi/72 with declared page transform"
+      },
+      "input_sha256": "1b023e42039daa23215682e0efd36cf99823e65b0dee0031b125b8f24abaf657",
+      "output": "references/png-paeth-rgb8-raster-144-pdfjs.png",
+      "sha256": "c284001c04772b438f0c4ba55a74f2398c12f6830ad56c885c795c19edacacf0",
+      "metadata": {
+        "engine": "PDF.js",
+        "version": "6.5.438",
+        "build": "0a4153349",
+        "canvas": "@napi-rs/canvas1.1.1",
+        "runtime": "v24.22.3",
+        "backend": "Node Canvas, not native browser",
+        "width": 800,
+        "height": 288,
+        "dpi": 144,
+        "page": 0,
+        "annotations": "off",
+        "intent": "display",
+        "background": "white",
+        "rotation": "page-declared",
+        "systemFonts": false,
+        "xfa": false,
+        "eval": false
+      },
+      "visits": 63552,
+      "wrong": 0,
+      "regions": [
+        {
+          "id": "paeth-r0-c1",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "paeth-r0-c2",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "paeth-r0-c3",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "paeth-r0-c4",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "paeth-r1-c1",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "paeth-r1-c2",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "paeth-r1-c3",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "paeth-r1-c4",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "paeth-r2-c0",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "paeth-r2-c1",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "paeth-r2-c2",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "paeth-r2-c3",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "paeth-r2-c4",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "paeth-r3-c0",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "paeth-r3-c1",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "paeth-r3-c2",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "paeth-r3-c3",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "paeth-r3-c4",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "paeth-frame",
+          "wrong": 0,
+          "visits": 640
+        },
+        {
+          "id": "raw-r0-c1",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "raw-r0-c2",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "raw-r0-c3",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "raw-r0-c4",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "raw-r1-c1",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "raw-r1-c2",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "raw-r1-c3",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "raw-r1-c4",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "raw-r2-c0",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "raw-r2-c1",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "raw-r2-c2",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "raw-r2-c3",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "raw-r2-c4",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "raw-r3-c0",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "raw-r3-c1",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "raw-r3-c2",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "raw-r3-c3",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "raw-r3-c4",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "raw-frame",
+          "wrong": 0,
+          "visits": 640
+        },
+        {
+          "id": "flat-r0-c1",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "flat-r0-c2",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "flat-r0-c3",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "flat-r0-c4",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "flat-r1-c1",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "flat-r1-c2",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "flat-r1-c3",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "flat-r1-c4",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "flat-r2-c0",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "flat-r2-c1",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "flat-r2-c2",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "flat-r2-c3",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "flat-r2-c4",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "flat-r3-c0",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "flat-r3-c1",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "flat-r3-c2",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "flat-r3-c3",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "flat-r3-c4",
+          "wrong": 0,
+          "visits": 576
+        },
+        {
+          "id": "flat-frame",
+          "wrong": 0,
+          "visits": 640
+        },
+        {
+          "id": "gap-left",
+          "wrong": 0,
+          "visits": 3456
+        },
+        {
+          "id": "gap-right",
+          "wrong": 0,
+          "visits": 3456
+        },
+        {
+          "id": "page-bottom",
+          "wrong": 0,
+          "visits": 11776
+        },
+        {
+          "id": "page-top",
+          "wrong": 0,
+          "visits": 11776
+        },
+        {
+          "id": "orientation-witness",
+          "wrong": 0,
+          "visits": 64
+        }
+      ]
+    }
+  ],
+  "agreement": true
+}

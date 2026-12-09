@@ -1,0 +1,29 @@
+{
+  "status": "Exact primary rule confirmed before captures",
+  "primary_sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+  "primary_bytes": 22491828,
+  "physical_pages": [
+    35,
+    36,
+    37
+  ],
+  "printed_pages": [
+    27,
+    28,
+    29
+  ],
+  "clauses": [
+    "7.4.4.3/Table8",
+    "7.4.4.4/Tables9-10",
+    "8.9.3"
+  ],
+  "findings": [
+    "Predictor14 selects PNG Paeth on encoding; each incoming row supplies its actual filter tag",
+    "Colors3, BitsPerComponent8 and Columns5 are legal and match encoding",
+    "Top-to-bottom rows; components outside image zero; PNG prediction byte-wise"
+  ],
+  "input": "original.pdf",
+  "input_sha256": "1b023e42039daa23215682e0efd36cf99823e65b0dee0031b125b8f24abaf657",
+  "writer_conforming": true,
+  "external_assets": 0
+}
