@@ -1,0 +1,150 @@
+{
+  "source_count": 14,
+  "records": [
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "ref": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "path": "tests/OneImage.Pdf.Tests/SpecTruth/TransparencyTests.cs",
+      "git_blob": "80cbbdc404b382071e8365f090ea9fbc94283c47",
+      "bytes": 22933,
+      "sha256": "62ad72b5836c4fb2730f1fb0beaae688080f09cacbb07b48736d19f38788f1d2",
+      "assertion": "BlendModeArrayUsesFirstKnown uses [/NoSuchMode /Multiply]; both first-known and last-known models pick Multiply there. Named SeparableBlendMode rows test formulas, not priority between two supported names. No new generic blend/fallback credit.",
+      "verified_this_turn": true
+    },
+    {
+      "repository": "pepkaro/onepdf-csharp",
+      "ref": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+      "path": "tests/OnePdf.Tests/Content/InterpreterTests.cs",
+      "git_blob": "41a57b97a16c51637fa7cd34e8052bedd9fcc99a",
+      "bytes": 16032,
+      "sha256": "10d7f9071b81049992dca1411b3059c871c225eb2e5f7b52fc356a3a76c5069e",
+      "assertion": "Existing valid-context array selection checks [/Bogus /Screen]; does not discriminate first from last when both modes are supported. Excluded unrelated inputs are ignored.",
+      "verified_this_turn": true
+    },
+    {
+      "repository": "pepkaro/onepdf-csharp",
+      "ref": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+      "path": "tests/OnePdf.Tests/Content/DisplayListTests.cs",
+      "git_blob": "c6a19b7ff355635f9ee64c028f42dc7876cc143c",
+      "bytes": 13550,
+      "sha256": "e5090dd421e56c81f93eacb909aa7c5e03fa50a989c950ebb114568c1673446b",
+      "assertion": "Exact inspected display-list tests contain no selected BM array priority scene.",
+      "verified_this_turn": true
+    },
+    {
+      "repository": "pepkaro/onepdf-csharp",
+      "ref": "7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "path": "src/OnePdf/Content/ContentInterpreter.Forms.cs",
+      "git_blob": "b3d32ceac595440403fb47a00f4e3fd19f0f46e6",
+      "bytes": 26190,
+      "sha256": "c4bdf170d9853724f97bf16ba31385b7352f352f76f0b6190fb6c7a3fd925bf3",
+      "assertion": "ApplyExtGState BM calls BlendModeName; array loop returns first standard name. Multiply and Screen both recognized. Shipping parser source route only.",
+      "verified_this_turn": true
+    },
+    {
+      "repository": "pepkaro/onepdf-csharp",
+      "ref": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+      "path": "src/OnePdf/Content/ContentInterpreter.Forms.cs",
+      "git_blob": "b3d32ceac595440403fb47a00f4e3fd19f0f46e6",
+      "bytes": 26190,
+      "sha256": "c4bdf170d9853724f97bf16ba31385b7352f352f76f0b6190fb6c7a3fd925bf3",
+      "assertion": "Same exact source as shipping1.18 for this route; not a current1.22 runtime result.",
+      "verified_this_turn": true
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "ref": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "path": "src/OneImage.Pdf/Render/CanvasDevice.cs",
+      "git_blob": "aa5faac546935eb91037b3cb9db1d053fb89feca",
+      "bytes": 22288,
+      "sha256": "0eb32952d127eb48a748d5d761bee980b3221e9cb97e80e266cd8438496d8970",
+      "assertion": "Opaque fills use ParseBlend(state.BlendMode); both Multiply and Screen map to native OneImage modes. Source route only.",
+      "verified_this_turn": true
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "ref": "db25cf4775f6c831ab51bb6f21961d6362a33db6",
+      "path": "tools/pdf-original-blend-default-reset/author.py",
+      "git_blob": "2bdb9ed442ad177bc06e6ff26a5be2c9c7d3df6b",
+      "bytes": 4391,
+      "sha256": "f4e2d6a1e36bf9e5bdc7f10031a0ba21527c56513e970a9c4d0335852c258354",
+      "assertion": "Exact #126 author uses named Screen and Normal plus omitted BM; no two-supported-name array.",
+      "verified_this_turn": true
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "ref": "fb7b3043d22e088c7821e5aac95c3470582cec8d",
+      "path": "tools/pdf-original-group-blend-reset/author.py",
+      "git_blob": "081765eb156f9ab0b4172b41ffa890472d28b899",
+      "bytes": 4264,
+      "sha256": "2b951410c13b43c41f63d0434b4588551d67a901b2218551e452ac932c5ad30f",
+      "assertion": "Exact #160 author tests group child Normal reset with named Normal/Screen; no BM array.",
+      "verified_this_turn": true
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "ref": "fc96ef968267bbdbcffc4d2ab638c4d20264ebdc",
+      "path": "tools/mit-pdf-corpus/generate.py",
+      "git_blob": "2bec22ea083ea4eb6a54f64335e581bf1f3b813f",
+      "bytes": 11631,
+      "sha256": "08d35a4dcfb8de6904a28b27acf39161236f4d29eaf72b489ea003c226919551",
+      "assertion": "Exact initial40 original author uses named Screen, ColorDodge, Multiply, not this array-order witness.",
+      "verified_this_turn": true
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "ref": "e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd",
+      "path": "tools/pdf-original-corpus-v2/CATALOG.md",
+      "git_blob": "4eac5aedda21a63e0204f0d1b95a8b3e94be3943",
+      "bytes": 86104,
+      "sha256": "1de8701774d906024c7cc29f95e7c2f2e58f47063fe2be156b77f31dacb25dfd",
+      "assertion": "Retained catalog has no described two-supported-name BM ordering scene. Metadata only, not an inaccessible-history absence claim.",
+      "verified_this_turn": true
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "ref": "e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd",
+      "path": "tools/pdf-original-corpus-v2/cases.json",
+      "git_blob": "a9a09eee2bb2ce8d9184cc6e5e3f9003d6f85811",
+      "bytes": 345339,
+      "sha256": "829a5a678990516c22d48fe2374fcdf93395b6c3f2819183eb73538ffa0f4074",
+      "assertion": "Exact canonical retained case descriptions inspected; existing blend and alpha scenes keep their credit.",
+      "verified_this_turn": true
+    },
+    {
+      "repository": "mozilla/pdf.js",
+      "ref": "45a902c03843b5300dc799d535ad8f4fcdac0b30",
+      "path": "src/core/evaluator.js",
+      "git_blob": "a02cf78da6ba522326477f89d6cec3348e5ddaee",
+      "bytes": 181896,
+      "sha256": "625da95ad762bfc5221764fd26bf83cca603489c64e33fc4f1ffd71e6daf32be",
+      "assertion": "normalizeBlendMode135-147 iterates array in order and returns first supported; comment explicitly fixes issue11279.pdf. Both known modes supported.",
+      "verified_this_turn": true
+    },
+    {
+      "repository": "mozilla/pdf.js",
+      "ref": "45a902c03843b5300dc799d535ad8f4fcdac0b30",
+      "path": "test/test_manifest.json",
+      "git_blob": "f78b1186f3da8dcd5bcfba2d00ce341e41084006",
+      "bytes": 357084,
+      "sha256": "e8424a0d29fe2601578898cb9ddbdfa50aa7c0985f54f928a638c157ef75ec5c",
+      "assertion": "Canonical row438 / index437 issue11279,eq,rounds1,md5 03361d24f3ed63b93f77abf731f8fc73. Descriptor only; no upstream asset accessed.",
+      "verified_this_turn": true
+    },
+    {
+      "repository": "mozilla/pdf.js",
+      "ref": "d4da7f6542bfdf7f256db30f28fa7057c9006ca3",
+      "path": "test/test_manifest.json",
+      "git_blob": "f78b1186f3da8dcd5bcfba2d00ce341e41084006",
+      "bytes": 357084,
+      "sha256": "e8424a0d29fe2601578898cb9ddbdfa50aa7c0985f54f928a638c157ef75ec5c",
+      "assertion": "Same full blob and contents as canonical45a9 pin,1505rows/1276eq. Retain canonical ID mozilla:issue11279 and tracker42 index437.",
+      "verified_this_turn": true
+    }
+  ],
+  "main": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+  "claims_reconciled_through": 194,
+  "latest_pr": 194,
+  "upstream_scope": "Narrow first-supported array selection linked to mozilla:issue11279; no full scene/full-row or suite equivalence",
+  "actual_upstream_inputs_executed": 0
+}

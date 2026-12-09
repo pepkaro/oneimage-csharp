@@ -1,0 +1,23 @@
+{
+  "standard": "ISO 32000-1:2008",
+  "url": "https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf",
+  "bytes": 22491828,
+  "sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+  "primary_clause": "11.6.3 Specifying Blending Colour Space and Blend Mode",
+  "secondary_clauses": [
+    "8.4.5/Table58 BM entry",
+    "11.3.5/Table136 Multiply and Screen"
+  ],
+  "physical_pages_read": [
+    130,
+    138,
+    332,
+    333,
+    352
+  ],
+  "basis": "BM may be a name or an array of standard blend-mode names; an array selects its first recognized entry. Multiply and Screen are both standard separable modes. An opaque red backdrop and opaque blue source produce literal black with Multiply, magenta with Screen and blue with Normal. Components are endpoints0/1, no conversion tolerance or edge scoring.",
+  "construction": "Only supported names in two reversed arrays, separate name-only and independent flat controls, no groups, annotations, images, fonts, unknown modes or external assets.",
+  "scope": "Narrow supported-array preference rendering; existing unknown-name fallback and formula tests retain their credit. Source-confirmed issue11279 visual-behavior correspondence only, no exact scene/full-row equivalence.",
+  "unchanged_test_trait": "11.3.5 identifies the blend-function association; primary physical fixture folder follows11.6.3. Frozen source, oracle and PDF unchanged.",
+  "primary_text_stored": false
+}
