@@ -1,0 +1,35 @@
+{
+  "synthetic_only": true,
+  "not_PDF_evidence": true,
+  "guards": 19,
+  "disjoint": true,
+  "rows": [
+    {
+      "dpi": 72,
+      "visits": 43840,
+      "wrong": 0,
+      "wrong_origin": 256,
+      "altered_interior": 1,
+      "wrong_dimensions_rejected": true,
+      "wrong_models": {
+        "page_binding_used_in_cells": 9408,
+        "first_cell_binding_reused": 3136,
+        "last_cell_binding_leaks_to_A_repeat": 3136
+      }
+    },
+    {
+      "dpi": 144,
+      "visits": 175360,
+      "wrong": 0,
+      "wrong_origin": 1024,
+      "altered_interior": 1,
+      "wrong_dimensions_rejected": true,
+      "wrong_models": {
+        "page_binding_used_in_cells": 37632,
+        "first_cell_binding_reused": 12544,
+        "last_cell_binding_leaks_to_A_repeat": 12544
+      }
+    }
+  ],
+  "missing_engine_rejected": true
+}

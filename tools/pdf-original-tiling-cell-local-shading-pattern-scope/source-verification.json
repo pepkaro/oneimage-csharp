@@ -1,0 +1,44 @@
+{
+  "original_pdf_sha256": "e23c27c6837205705f2ff33db05e803d6e5b17d35a98127b7416ba26c445f7a8",
+  "oracle_sha256": "676107a02412115f6618dc280c0d49a9430fc823ff2c5e20149fa99775a8ed94",
+  "test_source_sha256": "2df97b41abafe0d62bceebb7f5c274548fa7d25ed939459e2feac6f6bdf995cc",
+  "source_records": [
+    {
+      "repository": "pepkaro/onepdf-csharp",
+      "pin": "7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "path": "tests/OnePdf.Tests/Shading/TilingPatternTests.cs",
+      "blob": "3ff17c5d86116b3f7b4f08848a9ada66feaa4d98",
+      "source_sha256": "b879f1840e9639b688cbdaee7f3579243aa2a40a7c12b1b861893310724113d7",
+      "conclusion": "NestedPatternsAreAnchoredToTheirParentCell has one outer and one inner pattern; RecordingIsDeterministic shares the same P1 object. Neither contrasts identical inner names bound to different shading patterns in two outer cells. No nesting/anchoring re-credit.",
+      "exact_remote_verified": true
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "pin": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "path": "tests/OneImage.Pdf.Tests/SpecTruth/ShadingTests.cs",
+      "blob": "3d3d10cf27ae8c1e0270cfb7ba35d190b6464c8f",
+      "source_sha256": "f7ada1ea487887d84b80e0f64abbf8bd0f9af340afb80689f2d1d7f9b79b1485",
+      "conclusion": "Colored tiling controls paint direct cell colors; shading-pattern and tiling tests do not bind the same nested shading-pattern name differently in two outer tiling Resources dictionaries. Basic pattern/color/shading rules are controls only.",
+      "exact_remote_verified": true
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "pin": "79e9301e56a87df002dab02a1b5ca5834697a5b8",
+      "path": "tools/pdf-original-form-pattern-resource-scope/author.mjs",
+      "blob": "0160e11cb50643a83642ba84b7a58925f9329280",
+      "source_sha256": "4f9b59a3fdd227a9bfd992fb2a3589e6d1b62300bad1a70a42288750f76143b7",
+      "conclusion": "Draft204 contrasts Pattern bindings owned by Form dictionaries. This case tests Pattern dictionaries owned by distinct tiling cells, with nested Type2 shading patterns; no Form-scope credit.",
+      "exact_remote_verified": true
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "pin": "e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd",
+      "path": "tools/pdf-original-corpus-v2/cases.json",
+      "blob": "a9a09eee2bb2ce8d9184cc6e5e3f9003d6f85811",
+      "source_sha256": "829a5a678990516c22d48fe2374fcdf93395b6c3f2819183eb73538ffa0f4074",
+      "conclusion": "Exact102-view original catalog includes page/Form resource scopes but no listed competing Pattern-local shading-pattern bindings. Bounded catalog evidence only, not inaccessible-history absence.",
+      "exact_remote_verified": true
+    }
+  ],
+  "scope": "Bounded exact four-source comparison and draft metadata through206. Nested-pattern anchoring and Form-owned Pattern scope are existing controls; this adds competing nested shading-pattern bindings in two outer tiling dictionaries."
+}

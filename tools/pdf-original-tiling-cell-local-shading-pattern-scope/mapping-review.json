@@ -1,0 +1,24 @@
+{
+  "case": "tiling-cell-local-shading-pattern-scope",
+  "upstream_id": "mozilla:issue6737",
+  "pin": "d4da7f6542bfdf7f256db30f28fa7057c9006ca3",
+  "manifest_blob": "f78b1186f3da8dcd5bcfba2d00ce341e41084006",
+  "row_zero_based": 172,
+  "source_record": {
+    "id": "issue6737",
+    "file": "pdfs/issue6737.pdf",
+    "md5": "6f091967ad15ba63855c56049e86c68b",
+    "rounds": 1,
+    "link": true,
+    "lastPage": 1,
+    "type": "eq"
+  },
+  "behavior_documentation": "https://github.com/mozilla/pdf.js/issues/13780",
+  "verified_narrow_association": "Two outer patterns have complete distinct local resource dictionaries which reuse one inner pattern name for different shading patterns.",
+  "original_variation": "Independently authored constant axial shadings replace the documented source's radial shadings; no original geometry, font, PDF bytes or images are copied.",
+  "credit_limit": "Nested Pattern resource-name isolation only. No radial geometry, unseen scene/page fidelity, full-row completion or suite parity.",
+  "upstream_assets_retrieved": 0,
+  "actual_upstream_execution": 0,
+  "full_row_credit": false,
+  "suite_parity": false
+}

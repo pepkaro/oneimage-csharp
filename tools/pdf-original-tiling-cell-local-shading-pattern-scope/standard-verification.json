@@ -1,0 +1,27 @@
+{
+  "edition": "ISO32000-1:2008",
+  "source": "https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf",
+  "sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+  "verified": true,
+  "physical_pages": {
+    "90": "17b7124f7ddf268dcdc733185c6a4fafcffc31be285904fab22cd612bfc6e006",
+    "180": "5dd5b631029dca4be1c6f58f4a838bec157606b4fb2fb6f84e3fb400cca999a1",
+    "181": "49e8479e31b5ee65214610f5603d99f1ad4a42dcc9a5b6934c01c5595d9e4410",
+    "182": "f801eaa9ff8368356912884550b2c04148a4adff75a86b62abb29c286b2a973b",
+    "183": "943d29ab01e752145f70d5993b788fe1a97dd6c3fd014420eccde8c1f9281d18",
+    "188": "ce196c73f41593df67b927de29357427758ab5c83df3f6e60721887058d5fcb8",
+    "189": "0eae886f84e5bed9686c7d7edf8fdee30d485b735bed6392ff4b2ad4e3199eb8",
+    "190": "2ab68b72ff12e775adc9f7a611450ac04a083da91baf4da0b5599a7d7ad838ed",
+    "192": "cf9bbc77b8f6d6840201023c16a0ba53ea8c8ebad3f4dce0334cd65906ad8caa",
+    "193": "2f9654ab56346c75a183fe0aad782fa8264471fc9a934d3ae68e1cb10237cf15"
+  },
+  "rules": [
+    "7.8.3 resource names are local to their current content/resource context.",
+    "8.7.2 explicitly permits an inner pattern used within another pattern; all PDF patterns are local to their defining context.",
+    "8.7.3.1/Table75 requires a tiling pattern Resources dictionary to contain all named resources its stream needs. Both colored PaintType1 cells have complete Pattern dictionaries.",
+    "8.6.8 scn selects a Pattern from the current resources. Type2 shading patterns carry a valid DeviceRGB axial shading; constant Type2 endpoint functions and Extend true/true provide exact endpoint colors."
+  ],
+  "legality": "PDF1.7;12 finite acyclic objects; positive nonzero16-unit tiling steps; PaintType1/TilingType1; identical valid cell bodies with different complete local dictionaries; no uncolored stencils, alpha, fonts, masks, recursive cycles or external assets",
+  "coverage": "Nested Pattern-local name binding only; no nesting/anchoring or generic Form-scope re-credit",
+  "status": "Exact retained primary rules verified before reference capture"
+}
