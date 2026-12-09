@@ -1,0 +1,85 @@
+{
+  "id": "ISO-ANNOT-RECT-INDIRECT-COORDINATES-01",
+  "license": "MIT independently authored original",
+  "primary": "12.5.2/Table164",
+  "secondary": [
+    "7.3.10",
+    "7.9.5",
+    "12.5.5"
+  ],
+  "pdf": {
+    "bytes": 1237,
+    "sha256": "1e6f33982189ceddf94e12b55a547221ef83914b77586a29ca9b2156cdf0ebec"
+  },
+  "oracle": {
+    "bytes": 4637,
+    "sha256": "16ce55906027fd48dbbba46ecf2783738d7491f93f71dcc6202f22136dfcc9fa"
+  },
+  "test": {
+    "path": "tests/OneImage.Pdf.Tests/AnnotationRectIndirectCoordinatesTests.cs",
+    "sha256": "cee770a900ffea13180997c7345bc0ed23b1d50e0b497a3d5d1070eec1fa9827",
+    "method": "IndirectRectCoordinatesMatchDirectAndFlatPlacement"
+  },
+  "selected_expected": [
+    {
+      "file": "expected-72.png",
+      "dpi": 72,
+      "source_engine": "PDFium153.0.7999.0",
+      "sha256": "13030baa889540165ade39763d33a4020cd7caac1a3be09009c220f7aa123c43",
+      "width": 268,
+      "height": 104
+    },
+    {
+      "file": "expected-144.png",
+      "dpi": 144,
+      "source_engine": "PDFium153.0.7999.0",
+      "sha256": "7f22e2554e166b609012e41d5524c8e4f4269278b499a378f16e7b768484b7c7",
+      "width": 536,
+      "height": 208
+    }
+  ],
+  "reference_captures": 6,
+  "reference_probe_visits": 91680,
+  "reference_wrong": 0,
+  "focused_product_rows": 2,
+  "focused_product_visits": 30560,
+  "focused_product_wrong": 0,
+  "normal_project_builds": 0,
+  "full_ci_runs": 0,
+  "assertion_scope": "Only individual indirect numeric Rect coordinates before static normal appearance fitting. Direct annotation and independent page geometry are controls. No generic indirection, new fitting rule, full rectangle-array object or parser-unit credit.",
+  "upstream": {
+    "pin": "45a902c03843b5300dc799d535ad8f4fcdac0b30",
+    "manifest_blob": "f78b1186f3da8dcd5bcfba2d00ce341e41084006",
+    "row": 184,
+    "id": "issue7115",
+    "type": "eq",
+    "annotations": true,
+    "maintainer_commit": "13d7a5070ec50ac944954185279b88c424f7283f",
+    "source_patch_sha256": "84964ab19d46abbf1e03557e8e3aad601923ccca29687f1cac7e42b2340d7208",
+    "scope": "Common Rect numeric-coordinate resolution only; no upstream input or original Link scene fetched."
+  },
+  "settings": {
+    "page": 0,
+    "dpi": [
+      72,
+      144
+    ],
+    "box": "CropBox=MediaBox",
+    "rotation": 0,
+    "user_unit": 1,
+    "background": "opaque white",
+    "annotations": "on/View",
+    "generate_appearances": false,
+    "dimensions": [
+      [
+        268,
+        104
+      ],
+      [
+        536,
+        208
+      ]
+    ]
+  },
+  "limits": "Selected expected images are exact PDFium captures after all three engines passed declared interiors. Unscored edges/full-image RGB equality are not a parity claim. Exact focused compile is separate from normal project build/full CI."
+}
