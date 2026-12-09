@@ -1,0 +1,26 @@
+{
+  "primary_pdf_sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+  "primary": "ISO32000-1:2008 8.9.6.4 Colour Key Masking",
+  "support": [
+    "8.9.3 Sample Representation",
+    "8.9.5.1 Table89",
+    "8.9.5.2 Decode Arrays"
+  ],
+  "physical_pages_zero_based": [
+    211,
+    214,
+    216,
+    217,
+    221
+  ],
+  "text_hashes": {
+    "211": "f00f84f66518783f1bab1eceab171c2c22a905e3dc2d1ce6dcb8802829e31d4b",
+    "214": "431ec73068cedfaba7c8b844de830469a3a55d7cedc33df058b33bf291d4434a",
+    "216": "00dfb53efa70e36537e50859e842a028069a7f1dbef0b02415ea4685c20dc26e",
+    "217": "1ffefd11dce0df0f49a6fbd7f9f3bf41b9c9a42606b8fcc5751460cb02413b3f",
+    "221": "694035432a6416855284e0f7cd73c8f70204356242e8f00c2750fa46bb53cb2f"
+  },
+  "rule": "Mask array has 2*n integer limits in0..2^bpc-1. A source sample is unpainted iff every stored component before Decode lies inclusively within its limit pair. Four-bit RGB components are high-bit-first and interleaved, with each row byte-aligned. Decode maps each component linearly; equal endpoints1,1 give opaque white where not masked.",
+  "legality": "PDF1.7;7ordinary acyclic objects;complete RGB4 and RGB8 image streams;Mask integers in permitted ranges;finite positive dimensions/CTMs;no fonts,filter compression,annotations,malformed or security inputs.",
+  "verified_before_capture": true
+}
