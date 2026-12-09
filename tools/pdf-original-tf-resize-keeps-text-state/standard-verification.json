@@ -1,0 +1,24 @@
+{
+  "edition": "ISO 32000-1:2008",
+  "source": "https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf",
+  "sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+  "verified": true,
+  "physical_pages": {
+    "251": "ea505dde38cb0452d78b9c85d72f149b89e66c6ff29fc4e28c0a818f62ed7831",
+    "252": "75b1eab79b654c22bb93789e54b19e4d905f03a1b7cad829b454888bd37e4e90",
+    "257": "e9b2e5f59141d09ebeadfe434d72f47a8d7da02bb047491fbc66f201156e11e4",
+    "260": "9b5950f563544903d81b95dbeed6312af58383b402acbb7e33d40ee41695e949",
+    "267": "717acecf7756937e3dd96e963a852a2e0f63052f362e1bfedfeab110386c2513",
+    "268": "4fa4dcceee48df81d3a73e36505717bfcf5a06517869426e4e3ba96286c74224",
+    "269": "d9e02d771b0b6109f4dd8d9267d09bc919545dcfa7827903deeb50dcabaa0b2f"
+  },
+  "rules": [
+    "Table105 Tf selects font and size; it does not reset Tc or the text matrix.",
+    "9.3.2 Tc is in unscaled text space and is not scaled by font size.",
+    "9.4.4 advances update Tm; with one-em width, unit horizontal scale and Tc6 the successive offsets are 0,26,72 at sizes20,40,20.",
+    "Type3 d1 metrics precede the glyph path; one-em square and width1000 agree."
+  ],
+  "legality": "PDF1.7; positive sizes; finite bounded operands; one complete Type3 encoding; balanced BT/ET; no font assets or compatibility inputs",
+  "coverage": "Sequential resize with retained accumulated position and character spacing only; exact bounded seven-source audit; no upstream correspondence claim",
+  "status": "Exact retained primary rules verified before reference capture"
+}

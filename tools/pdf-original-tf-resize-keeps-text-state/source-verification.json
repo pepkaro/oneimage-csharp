@@ -1,0 +1,71 @@
+{
+  "original_pdf_sha256": "5ca1ebea2dc37303ca1a5299c643a28ac63852c103dd496318763a91d438d1e6",
+  "oracle_sha256": "9cb481a601a4a50246e35645c2a582c2e1a385eb0050cea91869a0b28dc1bbbe",
+  "test_source_sha256": "8a5a9d3003c2a0f756c3ebaf92995a182a624563a3c853249c00aa09bc53cf1f",
+  "source_records": [
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "pin": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "path": "tests/OneImage.Pdf.Tests/SpecTruth/TextPositionTests.cs",
+      "blob": "7a8b3e5851d71005b137ad2571118b56c3d2abf3",
+      "source_sha256": "8c2b8e0217acb18e926683b9160074508a948194e7f598884e09cfa33f00efce",
+      "conclusion": "CharacterSpacing, TextMatrixScalesWithFontSize and TextStatePersistsButTheMatrixResetsAtBt use fixed sizes or separate text objects. No mid-object Tf resize retaining both accumulated Tm and Tc in these exact assertions.",
+      "exact_remote_verified": true
+    },
+    {
+      "repository": "pepkaro/onepdf-csharp",
+      "pin": "7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "path": "tests/OnePdf.Tests/Content/FontJoinTests.cs",
+      "blob": "e300de206563408f93e1b6ce727de1cafc9115ad",
+      "source_sha256": "84dd10dbc408a67c3288be0a7069f2b31b3642e08727db5c2c39238bbb5d2ac2",
+      "conclusion": "HorizontalScalingCharacterAndWordSpacingFollowTheFontWidths has one Tf at fixed size10; Type3 matrix tests also use fixed size. These are retained controls, not new font-size/spacing basics.",
+      "exact_remote_verified": true
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "pin": "669333b7f728cdfbfb56a6b7600aaaea95a470fd",
+      "path": "tools/pdf-original-form-text-font-restore/author.py",
+      "blob": "e0ecc8452fefef1f46c435e75320589ce1813d53",
+      "source_sha256": "97a8e507bc9598730fdc2db6eed600e2a87703700201d05193a0aeb14e22b395",
+      "conclusion": "Form font restoration uses separate BT/ET with explicit positioning. It does not exercise sequential positive Tf sizes within one text object.",
+      "exact_remote_verified": true
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "pin": "4cdf53853c90a087529bec23d49b77bba066bb41",
+      "path": "tools/pdf-original-negative-font-size-character-spacing/author.py",
+      "blob": "b9860dc050a6ddc5e1803d6bcece6dcbe9833dd1",
+      "source_sha256": "eedca9ac80215f4631018fb57ce9e80dd511d5d352b4d32d5342ac5c3146d5f3",
+      "conclusion": "Negative font-size spacing is fixed per panel; no negative-size or basic unscaled Tc re-credit.",
+      "exact_remote_verified": true
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "pin": "e66c98ce50658df0b5b118f443c99b2aa2707d02",
+      "path": "tools/pdf-original-type3-fontmatrix-character-spacing/author.py",
+      "blob": "d69a4678ae717feafcd9d76f530b2991b0142793",
+      "source_sha256": "dcbb929ba62b8ef6f9706c7d1be7a0e7919c27b0285f85eb7e753c98c3142662",
+      "conclusion": "Nonuniform Type3 FontMatrix versus Tc uses fixed Tf20 per text object; no FontMatrix or basic Tc re-credit.",
+      "exact_remote_verified": true
+    },
+    {
+      "repository": "pepkaro/onepdf-csharp",
+      "pin": "7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "path": "src/OnePdf/Content/ContentInterpreter.Text.cs",
+      "blob": "a15a45cb72b17bdb9f50e245e5756707c5d8b653",
+      "source_sha256": "fb2f2d48ab1172a1f94d26828464cb345c2652dba538ead9cd073b5345531920",
+      "conclusion": "Tf dispatches SelectFont, which updates FontSize and font selection; Tm/Tlm and CharSpace are separate state fields. Source route only, not a runtime pass or defect claim.",
+      "exact_remote_verified": true
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "pin": "fc96ef968267bbdbcffc4d2ab638c4d20264ebdc",
+      "path": "tools/mit-pdf-corpus/generate.py",
+      "blob": "2bec22ea083ea4eb6a54f64335e581bf1f3b813f",
+      "source_sha256": "08d35a4dcfb8de6904a28b27acf39161236f4d29eaf72b489ea003c226919551",
+      "conclusion": "Original Type3 shape cases set one size per text object; no generic glyph or initial corpus re-credit.",
+      "exact_remote_verified": true
+    }
+  ],
+  "scope": "Bounded exact seven-source comparison. Existing fixed-size Tc, font scaling, Form font restoration and Type3 FontMatrix assertions do not test this sequential resize interaction. No inaccessible-history absence or upstream visual claim."
+}

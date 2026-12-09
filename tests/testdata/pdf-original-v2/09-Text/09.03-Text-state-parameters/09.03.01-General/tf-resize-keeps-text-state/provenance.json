@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "id": "ISO-TF-RESIZE-KEEPS-TEXT-STATE-01",
+  "license": "MIT",
+  "origin": "Independently authored one-em geometric Type3 glyph, PDF and flat controls; no external fonts, upstream or private assets",
+  "standard": [
+    "ISO32000-1:2008 9.3.1/Table105 Tf",
+    "9.3.2 Tc",
+    "9.4.4 Text Space Details"
+  ],
+  "contract": "At sizes20,40,20 with Tc6, successive subject glyph origins are16,42,88. Tf changes font size while preserving character spacing and accumulated text position.",
+  "fixture": {
+    "file": "original.pdf",
+    "bytes": 1353,
+    "sha256": "5ca1ebea2dc37303ca1a5299c643a28ac63852c103dd496318763a91d438d1e6",
+    "version": "1.7",
+    "page": 0,
+    "width": 384,
+    "height": 128
+  },
+  "oracle": {
+    "file": "oracle.json",
+    "sha256": "9cb481a601a4a50246e35645c2a582c2e1a385eb0050cea91869a0b28dc1bbbe",
+    "guards": 38,
+    "visits72": 22984,
+    "visits144": 91936,
+    "frozen_before_capture": true,
+    "edge_pixels_scored": false
+  },
+  "selected_expected_images": [
+    {
+      "dpi": 72,
+      "file": "expected-72.png",
+      "source_engine": "pdfium",
+      "sha256": "5e07867e84ce1aa836b85a22aca9ebc8fe58d811d5d592ec5447f4cefddc67ee",
+      "width": 384,
+      "height": 128
+    },
+    {
+      "dpi": 144,
+      "file": "expected-144.png",
+      "source_engine": "pdfium",
+      "sha256": "5fa5e2230bdc4b15bba960ae0a40ee93e57c7a9294eee5e7e94effe9758795aa",
+      "width": 768,
+      "height": 256
+    }
+  ],
+  "executable_assertion": {
+    "path": "tests/OneImage.Pdf.Tests/FontResizeTextStateTests.cs",
+    "method": "TfResizePreservesAccumulatedTextPositionAndCharacterSpacing",
+    "source_sha256": "8a5a9d3003c2a0f756c3ebaf92995a182a624563a3c853249c00aa09bc53cf1f"
+  },
+  "evidence_directory": "tools/pdf-original-tf-resize-keeps-text-state",
+  "upstream_correspondence": null,
+  "reference_views": 6,
+  "reference_guarded_visits": 344760,
+  "reference_wrong": 0,
+  "product_unique_rows": 2,
+  "product_guarded_visits": 114920,
+  "product_wrong": 0,
+  "wrong_model_comparisons": 18,
+  "compilation": {
+    "standalone_focused": true,
+    "analyzers": 5,
+    "warnings_as_errors": true,
+    "diagnostics": 0
+  },
+  "normal_project_full_CI": "Not run; unverified",
+  "scope": "Declared opaque interiors and dimensions only, not full-image equality.",
+  "new_credit": "One sequential Tf resize text-state raster integration; no basic Tc/font-size, parser, glyph or upstream suite re-credit."
+}

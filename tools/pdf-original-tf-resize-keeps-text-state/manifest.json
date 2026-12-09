@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "batch": "ISO-TF-RESIZE-KEEPS-TEXT-STATE-01",
+  "status": "frozen provisional preflight; exact primary reread and all native gates pending",
+  "cases": [
+    {
+      "id": "tf-resize-keeps-text-state",
+      "file": "original.pdf",
+      "sha256": "5ca1ebea2dc37303ca1a5299c643a28ac63852c103dd496318763a91d438d1e6",
+      "page": 0,
+      "page_count": 1,
+      "dpis": [
+        72,
+        144
+      ],
+      "width": 384,
+      "height": 128,
+      "user_unit": 1,
+      "license": "MIT",
+      "contract": "Within one BT/ET, Tf20->Tf40->Tf20 preserves accumulated Tm and fixed Tc6. One-em square glyphs paint at literal x16,42,88; independent positioned and flat controls.",
+      "scope": "Font-size reselection state transition only; no basic glyph, Tc, signed size, ToUnicode, reading-order or upstream visual re-credit"
+    }
+  ]
+}
