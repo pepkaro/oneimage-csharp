@@ -1,0 +1,24 @@
+{
+  "standard": "ISO 32000-1:2008",
+  "url": "https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf",
+  "bytes": 22491828,
+  "sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+  "physical_pages_read": [
+    100,
+    101,
+    105,
+    106,
+    107,
+    193,
+    194
+  ],
+  "clauses": [
+    "7.10.1/Table38",
+    "7.10.5/Table42",
+    "8.7.4.5.3/Table80"
+  ],
+  "basis": "Table38 allows a Range lower bound equal to its upper bound and requires output clipping to that interval. Both calculator programs consume one input and leave one numeric result, matching one Range pair; all values and stack operations are ordinary and finite. The axial function Domain must contain the shading Domain, and every function/shading here has [0 1].",
+  "construction": "Type4 { pop 1 } with Range[0 0] yields black; { pop 0 } with Range[1 1] yields white. Same-program broad Range[0 1], independent Type2 constants and flat fills discriminate ignored Range and constant-output models.",
+  "scope": "Separate Type4 raster integration; earlier sampled/equal-endpoint and numeric-unit credit retained. No upstream visual mapping.",
+  "primary_text_stored": false
+}

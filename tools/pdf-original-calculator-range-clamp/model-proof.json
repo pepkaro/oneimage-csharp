@@ -1,0 +1,46 @@
+{
+  "id": "ISO-CALCULATOR-RANGE-CLAMP-01",
+  "status": "prepared analytic predictions; no reference or product execution",
+  "upper": {
+    "program": "{ pop 1 }",
+    "raw": 1,
+    "range": [
+      0,
+      0
+    ],
+    "clipped": 0,
+    "broad": 1
+  },
+  "lower": {
+    "program": "{ pop 0 }",
+    "raw": 0,
+    "range": [
+      1,
+      1
+    ],
+    "clipped": 1,
+    "broad": 0
+  },
+  "input_domain": [
+    0,
+    1
+  ],
+  "outputs": 1,
+  "peak_stack": 1,
+  "models": {
+    "ignore_output_range": [
+      1920,
+      7680
+    ],
+    "force_all_type4_black": [
+      1920,
+      7680
+    ],
+    "force_all_type4_white": [
+      1920,
+      7680
+    ]
+  },
+  "numeric_unit_credit": 0,
+  "upstream_visual_credit": 0
+}
