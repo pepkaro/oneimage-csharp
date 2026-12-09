@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "id": "ISO-GRAY-SHORTCUT-CLEARS-PATTERN-01",
+  "license": "MIT",
+  "origin": "Independently authored colored stripe pattern and flat rectangles; no borrowed font, image, upstream or private PDF assets",
+  "standard": "ISO32000-1:2008 8.6.8/Table74 g and 8.7.3",
+  "contract": "After colored Pattern selection, the complete 0 g shortcut selects DeviceGray black for the following fill. Explicit pattern reselection and independent cs/sc flat controls distinguish the result.",
+  "fixture": {
+    "file": "original.pdf",
+    "bytes": 1024,
+    "sha256": "efcfb9666fb059f4c7f20bd5894ac896d5f90a83d6bbc56c31ed48a5a29ccbe9",
+    "version": "1.7",
+    "page": 0,
+    "width": 640,
+    "height": 160
+  },
+  "oracle": {
+    "file": "oracle.json",
+    "sha256": "b485f62f3e8b94a7d97f88d4305ff41b51ab771bca7ccd4c999f5970dd6907f2",
+    "guards": 85,
+    "visits72": 40280,
+    "visits144": 161120,
+    "frozen_before_capture": true,
+    "edge_pixels_scored": false
+  },
+  "selected_expected_images": [
+    {
+      "dpi": 72,
+      "file": "expected-72.png",
+      "source_engine": "pdfium",
+      "sha256": "01b80caaec49ce407dbdcaa0d4379028ee73c0473465b2030a2d80b0a9880aef",
+      "width": 640,
+      "height": 160
+    },
+    {
+      "dpi": 144,
+      "file": "expected-144.png",
+      "source_engine": "pdfium",
+      "sha256": "7236426a53fb593d925906653d1f6ef6ec14673084db71d80fc0d436ef31a6c4",
+      "width": 1280,
+      "height": 320
+    }
+  ],
+  "executable_assertion": {
+    "path": "tests/OneImage.Pdf.Tests/GrayShortcutClearsPatternTests.cs",
+    "method": "GrayShortcutReplacesTheActivePatternBeforeFilling",
+    "source_sha256": "7fe5c3178b5e09ad517785d17d94d1ba30bcf3da3d3e2e832df98321eaaa47df"
+  },
+  "evidence_directory": "tools/pdf-original-gray-shortcut-clears-pattern",
+  "upstream_correspondence": null,
+  "reference_views": 6,
+  "reference_guarded_visits": 604200,
+  "reference_wrong": 0,
+  "product_unique_rows": 2,
+  "product_guarded_visits": 201400,
+  "product_wrong": 0,
+  "wrong_model_comparisons": 12,
+  "compilation": {
+    "standalone_focused": true,
+    "analyzers": 5,
+    "warnings_as_errors": true,
+    "diagnostics": 0
+  },
+  "normal_project_full_CI": "Not run; unverified",
+  "scope": "Exact declared opaque interiors and dimensions, not whole-image byte equality.",
+  "new_credit": "One shortcut state-transition raster integration fixture; no basic Gray, standalone pattern or upstream suite re-credit."
+}

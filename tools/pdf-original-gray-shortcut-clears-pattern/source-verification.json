@@ -1,0 +1,62 @@
+{
+  "original_pdf_sha256": "efcfb9666fb059f4c7f20bd5894ac896d5f90a83d6bbc56c31ed48a5a29ccbe9",
+  "oracle_sha256": "b485f62f3e8b94a7d97f88d4305ff41b51ab771bca7ccd4c999f5970dd6907f2",
+  "test_source_sha256": "7fe5c3178b5e09ad517785d17d94d1ba30bcf3da3d3e2e832df98321eaaa47df",
+  "source_records": [
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "pin": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "path": "tests/OneImage.Pdf.Tests/SpecTruth/GeometryTests.cs",
+      "blob": "73db589cb4cbc4031e3fe81fc30a223e97ebe435",
+      "sha256": "80786ff5d3300aaf52fb2c9c68911f61cfe05754216e4fca18bb426eb57c7b0c",
+      "scope": "DeviceGray, independent fill/stroke and q/Q colors are existing basic coverage.",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12/tests/OneImage.Pdf.Tests/SpecTruth/GeometryTests.cs"
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "pin": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "path": "tests/OneImage.Pdf.Tests/SpecTruth/ShadingTests.cs",
+      "blob": "3d3d10cf27ae8c1e0270cfb7ba35d190b6464c8f",
+      "sha256": "f7ada1ea487887d84b80e0f64abbf8bd0f9af340afb80689f2d1d7f9b79b1485",
+      "scope": "ColoredPatternRepeats, pattern matrix and TilingPatternAsStrokeColor cover standalone pattern painting; selected eligible assertions contain no following g-to-solid fill.",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12/tests/OneImage.Pdf.Tests/SpecTruth/ShadingTests.cs"
+    },
+    {
+      "repository": "pepkaro/onepdf-csharp",
+      "pin": "7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "path": "tests/OnePdf.Tests/Content/InterpreterTests.cs",
+      "blob": "41a57b97a16c51637fa7cd34e8052bedd9fcc99a",
+      "sha256": "10d7f9071b81049992dca1411b3059c871c225eb2e5f7b52fc356a3a76c5069e",
+      "scope": "ColorOperatorsAndSpaces starts with g and PatternColourNamesTheResolvedPattern resolves a pattern; neither is this Pattern-to-g raster transition.",
+      "url": "https://github.com/pepkaro/onepdf-csharp/blob/7dfb0e36ef830358c9d854328564e4e7cdd4a924/tests/OnePdf.Tests/Content/InterpreterTests.cs"
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "pin": "fc96ef968267bbdbcffc4d2ab638c4d20264ebdc",
+      "path": "tools/mit-pdf-corpus/generate.py",
+      "blob": "2bec22ea083ea4eb6a54f64335e581bf1f3b813f",
+      "sha256": "08d35a4dcfb8de6904a28b27acf39161236f4d29eaf72b489ea003c226919551",
+      "scope": "The colored-pattern original uses one /Pattern cs /Tiles scn fill without a subsequent g reset; it remains credited only for standalone tiling.",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/fc96ef968267bbdbcffc4d2ab638c4d20264ebdc/tools/mit-pdf-corpus/generate.py"
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "pin": "fc96ef968267bbdbcffc4d2ab638c4d20264ebdc",
+      "path": "tests/OneImage.Pdf.Tests/NovelPdfCorpusTests.cs",
+      "blob": "2c0401db7c64de6d1e082439877a2a169966bea7",
+      "sha256": "0574e795b34b39c96942a3f888d0459ae6c502ed148ab005c872d6633e5de204",
+      "scope": "Existing original 40-case raster assertions; no new credit for their underlying standalone patterns.",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/fc96ef968267bbdbcffc4d2ab638c4d20264ebdc/tests/OneImage.Pdf.Tests/NovelPdfCorpusTests.cs"
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "pin": "e393ba3d2e737050365b61dddb525d64d3f7bf25",
+      "path": "tools/pdf-original-sh-caller-colors/author.py",
+      "blob": "14743692687fadf40eff529df95326f2dcfd445a",
+      "sha256": "df148e03173a41fe6758db400f1ccb9ec4f4d5bf51ff3b10a5d3b801387f7fa3",
+      "scope": "Direct sh preserves caller DeviceRGB fill/stroke; no Pattern selection or gray shortcut subject.",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/e393ba3d2e737050365b61dddb525d64d3f7bf25/tools/pdf-original-sh-caller-colors/author.py"
+    }
+  ],
+  "scope": "Bounded exact Gray, standalone tiling, parser color/pattern, original corpus and direct-sh caller-color sources; no global history absence or upstream visual credit. No borrowed assets."
+}
