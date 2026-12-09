@@ -1,0 +1,61 @@
+{
+  "scope": "Bounded exact source/claim audit; no absence claim for inaccessible history",
+  "records": [
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "ref": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "path": "tests/OneImage.Pdf.Tests/SpecTruth/TextPositionTests.cs",
+      "assertion": "D1GlyphUsesTheCurrentFillColor paints one path-only glyph in blue; D0GlyphKeepsItsOwnColor covers colored glyphs. The new assertion reuses one image-mask glyph through red-blue-red, not generic d1 tint semantics.",
+      "git_blob": "7a8b3e5851d71005b137ad2571118b56c3d2abf3",
+      "bytes": 11089,
+      "sha256": "8c2b8e0217acb18e926683b9160074508a948194e7f598884e09cfa33f00efce"
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "ref": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "path": "tests/OneImage.Pdf.Tests/SpecTruth/ImageTests.cs",
+      "assertion": "ImageMaskPaintsWithTheFillColor directly invokes a stencil. It does not repeat a font-owned stencil inside one d1 glyph with changing caller colors. Decode/padding/mask arithmetic retains existing credit.",
+      "git_blob": "376ebb255fbeb59940587774adf36e9031b7791b",
+      "bytes": 19880,
+      "sha256": "611eb266f1ca5b95c764e1840970a28b9337c489cd1e84b265a2eeefe7231cff"
+    },
+    {
+      "repository": "pepkaro/onepdf-csharp",
+      "ref": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+      "path": "tests/OnePdf.Tests/Content/FontJoinTests.cs",
+      "assertion": "Inspected ordinary Type3GlyphsRunAsContentWithTheFontMatrixInTheCtm and D1GlyphsIgnoreColourOperatorsAndD0GlyphsKeepTheirs use path glyphs and semantic recording. No image-mask glyph retint raster witness.",
+      "git_blob": "e300de206563408f93e1b6ce727de1cafc9115ad",
+      "bytes": 10171,
+      "sha256": "84dd10dbc408a67c3288be0a7069f2b31b3642e08727db5c2c39238bbb5d2ac2"
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "ref": "774be7ec282aef34247f6325707eec878b2b5d7a",
+      "path": "tools/pdf-original-type3-shared-image-resource/author.mjs",
+      "assertion": "PR187 uses d0 and an8-bit DeviceRGB image with own colors on two pages. Distinct from uncolored d1 stencil tint reuse. No resource-owner/two-page credit added.",
+      "git_blob": "3c9271512c87c7eb58c9ea95e558e493e0092fe6",
+      "bytes": 6182,
+      "sha256": "323457499e5f58ffa4b26a94bb45ca03131430826131b369fe0b2a23016dcd1a"
+    },
+    {
+      "repository": "mozilla/pdf.js",
+      "ref": "d4da7f6542bfdf7f256db30f28fa7057c9006ca3",
+      "path": "src/display/canvas.js",
+      "assertion": "Pinned showType3Text runs glyph operator lists; paintImageMaskXObject calls the ordinary mask canvas route. Source-route evidence only, not visual-manifest correspondence.",
+      "git_blob": "eef2ed01345854ae20fe7d966ac9d28287b7899c",
+      "bytes": 146161,
+      "sha256": "d3ee050b84a0924f168cc10ce5bedb96080de1ad0ae4ca61f62b4bbaa379d44d"
+    }
+  ],
+  "skipped_candidates": [
+    {
+      "candidate": "cm inside unfinished path",
+      "reason": "Not writer-conforming under8.2/Figure9; not authored or executed."
+    },
+    {
+      "candidate": "moveto-only subpath",
+      "reason": "Exact MoveOnlyIsNotADegenerateStroke in PR23 and mixed/trailing controls in PR24 already cover it; no new credit."
+    }
+  ],
+  "claim_review": "Current drafts through210 and retained102-case index inspected; prior d1 tint, image stencil and d0 RGB-resource assertions kept separate."
+}
