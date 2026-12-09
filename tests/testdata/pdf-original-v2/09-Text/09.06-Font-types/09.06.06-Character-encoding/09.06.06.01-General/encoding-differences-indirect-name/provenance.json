@@ -1,0 +1,35 @@
+{
+  "id": "ISO-ENCODING-DIFFERENCES-INDIRECT-NAME-01",
+  "license": "MIT",
+  "input_sha256": "6b3d0a491e818772b8a574cf2fe6a192f6a7d17f05ab68d3080915ca414dbaa5",
+  "oracle_sha256": "818744f5a190e666f2ebdf2058d6dee2907672b419acaacc0f4d65de5bbde435",
+  "test_sha256": "dfb3814613eb27029ca0ecf5ff4a66d111797b38cc75a52ace502e5bc8bbcf3a",
+  "clauses": [
+    "7.3.10",
+    "9.6.5/Table113",
+    "9.6.6.1/Table114",
+    "9.6.6.3"
+  ],
+  "expected_images": {
+    "72": {
+      "file": "expected-72.png",
+      "sha256": "1f54601b94393d19aa2fcda72faa7e7cd96ea8fd09cd0c1be4ca6d06d427ed61"
+    },
+    "144": {
+      "file": "expected-144.png",
+      "sha256": "e84c82786ed42676a37b42a4f88842e0442cb52621c9d9d4ed8abfda2c5c9869"
+    }
+  },
+  "settings": {
+    "page": 0,
+    "annotations": "off",
+    "background": "opaque white",
+    "page_box": "explicit CropBox equals MediaBox",
+    "dpis": [
+      72,
+      144
+    ]
+  },
+  "evidence": "../../../../../../../../tools/pdf-original-encoding-differences-indirect-name",
+  "scope": "Selected unchanged PDFium captures after six-reference interior/dimension agreement; no whole-image parity claim."
+}
