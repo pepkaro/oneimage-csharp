@@ -1,0 +1,31 @@
+{
+  "standard": "ISO 32000-1:2008",
+  "url": "https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf",
+  "bytes": 22491828,
+  "sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+  "physical_pages_read": [
+    100,
+    101,
+    105,
+    106,
+    107,
+    165,
+    166
+  ],
+  "clauses": [
+    "7.10.1/Table38",
+    "7.10.5/Table42",
+    "8.6.6.4"
+  ],
+  "basis": "Table42 permits idiv,pop,add,sub with corresponding PostScript semantics. Every function consumes one tint and leaves one number, with required Domain/Range[0 1]. Ordinary named Separation uses its alternate DeviceGray transform on the display route. No All/None colorants, missing or invalid operands, zero divisors, overflow, font assets.",
+  "plrm": {
+    "url": "https://www.adobe.com/jp/print/postscript/pdfs/PLRM.pdf",
+    "bytes": 7771729,
+    "sha256": "6b29e79e4ab64aaa61a3fb27a0f36838c01f2530362873ac316bdb493a1bab6b"
+  },
+  "plrm_physical_page_read": 619,
+  "plrm_printed_page": 605,
+  "idiv_semantics": "Integer operands; integer quotient discards fractional part. Literal results0,0,3,3 before offsets; offsets yield1,1,0,0.",
+  "scope": "Tint-painting integration only; signed integer numeric cases already covered; no upstream visual credit",
+  "primary_text_stored": false
+}

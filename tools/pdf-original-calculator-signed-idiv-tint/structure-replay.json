@@ -1,0 +1,33 @@
+{
+  "valid_bounded_original": true,
+  "pdf_version": "1.7",
+  "pages": 1,
+  "objects": 8,
+  "functions": [
+    {
+      "id": "negative-dividend",
+      "program": "{ pop -2 3 idiv 1 add }",
+      "input_count": 1,
+      "output_count": 1
+    },
+    {
+      "id": "negative-divisor",
+      "program": "{ pop 2 -3 idiv 1 add }",
+      "input_count": 1,
+      "output_count": 1
+    },
+    {
+      "id": "both-negative",
+      "program": "{ pop -7 -2 idiv 3 sub }",
+      "input_count": 1,
+      "output_count": 1
+    },
+    {
+      "id": "both-positive",
+      "program": "{ pop 7 2 idiv 3 sub }",
+      "input_count": 1,
+      "output_count": 1
+    }
+  ],
+  "external_assets": false
+}

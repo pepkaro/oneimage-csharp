@@ -1,0 +1,48 @@
+{
+  "id": "ISO-CALCULATOR-SIGNED-IDIV-TINT-01",
+  "license": "MIT",
+  "origin": "Independently authored ordinary finite integer-only calculator functions and flat geometry; no third-party assets",
+  "clauses_2008": [
+    "7.10.5/Table42",
+    "8.6.6.4"
+  ],
+  "pdf": {
+    "bytes": 2526,
+    "sha256": "2fb072bf30de500bf4c0f7831ea86e2b9f78002607aaec8b7b1d3e145fc0ba19"
+  },
+  "oracle_sha256": "27a31328c2369a218f8a9a2631f0c5d254c2638081bd549da524bfe3e019ee93",
+  "test": "tests/OneImage.Pdf.Tests/CalculatorSignedIdivTintTests.cs",
+  "evidence": "tools/pdf-original-calculator-signed-idiv-tint/reference-grading.json",
+  "settings": {
+    "page": 0,
+    "annotations": "off; none present",
+    "background": "opaque white",
+    "intent": "display",
+    "box": "explicit CropBox=MediaBox"
+  },
+  "expected": [
+    {
+      "file": "expected-72.png",
+      "dpi": 72,
+      "width": 384,
+      "height": 240,
+      "sha256": "aeb87095504d740e52a103b2bfb3e0f5cf656a0a3adb4861c4c7afe78f3a7ba7",
+      "engine": "PDFium 153.0.7999.0"
+    },
+    {
+      "file": "expected-144.png",
+      "dpi": 144,
+      "width": 768,
+      "height": 480,
+      "sha256": "6f0d0184de303be810bda3c7d8082c24ac2c6a750dd07e0e10fe9ca4aec1346c",
+      "engine": "PDFium 153.0.7999.0"
+    }
+  ],
+  "reference_captures": 6,
+  "reference_visits": 427440,
+  "focused_product_rows": 2,
+  "focused_saved_frame_visits": 142480,
+  "full_project_CI": "pending",
+  "upstream_visual_credit": 0,
+  "new_numeric_unit_credit": 0
+}
