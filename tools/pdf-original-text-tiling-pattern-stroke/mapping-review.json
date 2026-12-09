@@ -1,0 +1,42 @@
+{
+  "primary": "ISO32000-1:2008 9.3.6/Table106",
+  "narrow_association": {
+    "suite": "PDF.js",
+    "manifest_pin": "d4da7f6542bfdf7f256db30f28fa7057c9006ca3",
+    "id": "issue20513",
+    "type": "eq",
+    "source_fix_pr": 20515,
+    "source_fix_commit": "eccbcbe5eb69c7e3b84585cb460cc60ea3d69b61",
+    "fix_title": "Get glyph contours when stroking using a pattern",
+    "pinned_source": {
+      "path": "src/core/evaluator.js",
+      "blob": "7c97d21416b4e28289a3d962b311efc25dc23c24",
+      "line": 1037
+    },
+    "demonstrated": "TrueType glyph outline painting with strokeColorSpace Pattern",
+    "limits": "Second visual route only; no upstream asset read, upstream page/scene equivalence, full-row coverage or suite parity."
+  },
+  "prior": {
+    "base": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+    "canonical": "e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd",
+    "text95": "534cb525079492255e4f4f9b2ad731476a4b143f",
+    "strokeClip159": "3988f280dcf07a657f790439431b4f386ffe8df6",
+    "fillStrokeClip180": "fa5f95c9bacbe135a44f5c636db88e2eb470469b",
+    "shadingStroke213": "16929411ec63016a75c86cd7ddadff304343a215"
+  },
+  "novelty": "Exact prior text fixtures use no Pattern resource; pattern-dash fixture has no Font resource. Canonical text/scale/leading/quote generators do not select patterns. The new assertion combines TrueType Tr1 outline extraction and coloured tiling-pattern stroke painting; no credit for generic Tr1, tiling, font design or glyph decoding.",
+  "skipped": [
+    {
+      "id": "colour-key-before-Decode",
+      "reason": "Exact duplicate",
+      "source_blob": "ac37b75f6f6e28fbb81f5066c3b08b0c6191ef03"
+    },
+    {
+      "id": "axial-Domain-rescale",
+      "reason": "Exact duplicate",
+      "source_blob": "3d3d10cf27ae8c1e0270cfb7ba35d190b6464c8f",
+      "assertion": "ShadingDomainRescalesT"
+    }
+  ],
+  "excluded": "Changing graphics state inside a path was rejected before authoring by8.2/Figure9; only conforming ordinary page/text/path objects appear in the selected fixture."
+}
