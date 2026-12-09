@@ -1,0 +1,32 @@
+{
+  "status": "Official amended paragraphs verified before reference capture; bounded conforming original",
+  "declared_pdf_version": "2.0",
+  "rules": [
+    {
+      "clause": "7.3.4.2",
+      "url": "https://pdf-issues.pdfa.org/32000-2-2020/clause07.html",
+      "interpretation": "Literal strings delimit character data with parentheses; balanced pairs within the string do not require special treatment. Outer delimiters are not data. Thus ((X)) supplies bytes 0x28 0x58 0x29."
+    },
+    {
+      "clause": "9.4.3",
+      "url": "https://pdf-issues.pdfa.org/32000-2-2020/clause09.html",
+      "interpretation": "Literal-string processing precedes interpretation by text-showing operators. These resulting one-byte codes select the authored simple Type3 glyphs."
+    },
+    {
+      "clause": "9.6.4",
+      "url": "https://pdf-issues.pdfa.org/32000-2-2020/clause09.html",
+      "interpretation": "Type3 d1 horizontal widths match the Widths array and use zero vertical advance. All three CharProcs use wx1000, wy0, tight declared bounds and ordinary filled rectangles."
+    }
+  ],
+  "legality": {
+    "external_assets": 0,
+    "finite_coordinates": true,
+    "bounded_one_page": true,
+    "balanced_text_objects": 3,
+    "no_image_decoding": true,
+    "no_annotation_synthesis": true,
+    "no_unsupported_qQ_text_sequence": true,
+    "controls": "Ordinary literal aliases L/X/R reuse the same glyph procedures; independent explicit Tm positions and flat rectangle controls establish visible positions."
+  },
+  "exclusions": "No malformed, crash, stress, security or exploit inputs; no upstream PDF/font/image retrieval."
+}

@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "id": "ISO-BALANCED-LITERAL-PARENTHESES-RASTER-01",
+  "license": "MIT",
+  "origin": "Independently authored PDF and Type3 rectangle glyphs; no borrowed font, image, upstream or private PDF assets",
+  "standard": "ISO32000-2:2020 amended 7.3.4.2 and 9.4.3",
+  "contract": "The inner balanced parentheses in ((X)) Tj are data bytes 28 and 29. Authored Type3 marks match ordinary aliases, explicit-position and flat controls.",
+  "fixture": {
+    "file": "original.pdf",
+    "bytes": 1906,
+    "sha256": "de52da5f05a389dec964e9c07f15465ab4b2c6c6e13ac1e2bfc3d1f0bcfc42ec",
+    "version": "2.0",
+    "page": 0,
+    "width": 512,
+    "height": 192
+  },
+  "oracle": {
+    "file": "oracle.json",
+    "sha256": "e2861635a7aeecd8e96dfc441738f551b44519fd03e55435b364852f2e2a4df9",
+    "guards": 57,
+    "visits72": 55968,
+    "visits144": 223872,
+    "frozen_before_capture": true,
+    "edge_pixels_scored": false
+  },
+  "selected_expected_images": [
+    {
+      "dpi": 72,
+      "file": "expected-72.png",
+      "source_engine": "pdfium",
+      "sha256": "60e7a8a3c5e7b02bb1ea3fed7ac6b173541357c848632fbcc8fb0f487a87e019",
+      "width": 512,
+      "height": 192
+    },
+    {
+      "dpi": 144,
+      "file": "expected-144.png",
+      "source_engine": "pdfium",
+      "sha256": "e031b7310d092634fd4d97af32953da3450e2811b27200ad1d9e4e9c264c4210",
+      "width": 1024,
+      "height": 384
+    }
+  ],
+  "executable_assertion": {
+    "path": "tests/OneImage.Pdf.Tests/BalancedLiteralParenthesesPaintTests.cs",
+    "method": "BalancedParenthesesRemainVisibleCharacterCodesInTextPainting",
+    "source_sha256": "6c93fa30e63812ad59b1447fe7d3a0b70af410aec040619c9dea7556c911a9c8"
+  },
+  "evidence_directory": "tools/pdf-original-balanced-literal-parentheses-paint",
+  "upstream_correspondence": null,
+  "reference_views": 6,
+  "reference_guarded_visits": 839520,
+  "reference_wrong": 0,
+  "product_unique_rows": 2,
+  "product_guarded_visits": 279840,
+  "product_wrong": 0,
+  "wrong_model_comparisons": 18,
+  "compilation": {
+    "standalone_focused": true,
+    "analyzers": 5,
+    "warnings_as_errors": true,
+    "diagnostics": 0
+  },
+  "normal_project_full_CI": "Not run; unverified",
+  "scope": "Exact declared opaque interiors and dimensions, not whole-image byte equality.",
+  "new_credit": "One raster integration fixture only; no lexer or upstream suite re-credit."
+}

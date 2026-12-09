@@ -1,0 +1,61 @@
+{
+  "original_pdf_sha256": "de52da5f05a389dec964e9c07f15465ab4b2c6c6e13ac1e2bfc3d1f0bcfc42ec",
+  "oracle_sha256": "e2861635a7aeecd8e96dfc441738f551b44519fd03e55435b364852f2e2a4df9",
+  "test_source_sha256": "6c93fa30e63812ad59b1447fe7d3a0b70af410aec040619c9dea7556c911a9c8",
+  "source_records": [
+    {
+      "repository": "pepkaro/onepdf-csharp",
+      "pin": "7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "path": "tests/OnePdf.Tests/Content/ContentLexerTests.cs",
+      "blob": "b8b0303803fd64c8711e8eb3e6a793dba9a3ba24",
+      "sha256": "4b8d64a4425db6088e3c4e46c72f3db2bc63a9d674c4737c322f32ab312803ef",
+      "assertion": "StringsNamesAndOperators: Assert.Equal([\"(a(b)c)\", \"ShowText\"], Tokens(\"(a(b)c) Tj\"));",
+      "line": 55,
+      "disposition": "Existing nested-literal lexer coverage; no new lexer or numeric/parser credit.",
+      "url": "https://github.com/pepkaro/onepdf-csharp/blob/7dfb0e36ef830358c9d854328564e4e7cdd4a924/tests/OnePdf.Tests/Content/ContentLexerTests.cs"
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "pin": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "path": "tests/OneImage.Pdf.Tests/SpecTruth/TextPositionTests.cs",
+      "blob": "7a8b3e5851d71005b137ad2571118b56c3d2abf3",
+      "sha256": "8c2b8e0217acb18e926683b9160074508a948194e7f598884e09cfa33f00efce",
+      "audited_methods": [
+        "TjAdvancesByTheGlyphWidth",
+        "TdIsRelativeToTheLineStart",
+        "RotatedTextMatrixAdvancesAlongTheBaseline",
+        "TextMatrixScalesWithFontSize",
+        "CharacterSpacing",
+        "WordSpacingAppliesOnlyToTheSpaceCode",
+        "HorizontalScaling",
+        "HorizontalScalingAppliesToCharacterSpacing",
+        "TextRise",
+        "TjArrayAdjustment",
+        "TjArrayAdjustmentWithHorizontalScaling",
+        "TStarUsesTheLeading",
+        "QuoteOperatorsMoveToTheNextLine",
+        "TdCapitalSetsTheLeading",
+        "TextStatePersistsButTheMatrixResetsAtBt",
+        "CtmAppliesToText",
+        "NonUniformFontMatrix",
+        "D1GlyphUsesTheCurrentFillColor",
+        "D0GlyphKeepsItsOwnColor",
+        "RenderModeOnType3",
+        "ClipModeDoesNotClipType3Text",
+        "ClipModeClipsToTheGlyphOutline"
+      ],
+      "disposition": "Width, positioning, Type3 metrics/color and clipping already covered. No focused balanced-literal raster assertion identified in this bounded exact source.",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12/tests/OneImage.Pdf.Tests/SpecTruth/TextPositionTests.cs"
+    },
+    {
+      "repository": "mozilla/pdf.js",
+      "pin": "d4da7f6542bfdf7f256db30f28fa7057c9006ca3",
+      "path": "test/unit/parser_spec.js",
+      "blob": "56720d41544a6702507654fb84e68a77c12daeb0",
+      "sha256": "cb356be6d3434506f51438e65a1d713233e952262711359a80eba29627b0b972",
+      "disposition": "Only ordinary getString subsection considered; no verified balanced-parenthesis visual mapping established. No assets retrieved; malformed/EOF cases excluded from investigation.",
+      "url": "https://github.com/mozilla/pdf.js/blob/d4da7f6542bfdf7f256db30f28fa7057c9006ca3/test/unit/parser_spec.js"
+    }
+  ],
+  "scope": "Bounded exact lexer and stock raster sources; parsing is already covered. No global history absence or upstream visual credit. No borrowed assets."
+}

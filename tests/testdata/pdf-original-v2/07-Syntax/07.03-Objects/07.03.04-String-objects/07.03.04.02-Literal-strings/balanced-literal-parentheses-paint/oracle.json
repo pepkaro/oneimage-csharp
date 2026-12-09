@@ -1,0 +1,968 @@
+{
+  "id": "balanced-literal-parentheses-paint",
+  "version": 1,
+  "width": 512,
+  "height": 192,
+  "page": 0,
+  "dpis": [
+    72,
+    144
+  ],
+  "coordinates": "PDF bottom-left integer guard rectangles; opaque interiors only; capture rows flipped once",
+  "regions": [
+    {
+      "name": "raw-left-stem",
+      "rect": [
+        18,
+        114,
+        4,
+        28
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "raw-left-bottom",
+      "rect": [
+        26,
+        114,
+        4,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "raw-left-top",
+      "rect": [
+        26,
+        138,
+        4,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "raw-left-hollow",
+      "rect": [
+        26,
+        122,
+        4,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "raw-center",
+      "rect": [
+        50,
+        114,
+        20,
+        28
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "raw-right-stem",
+      "rect": [
+        98,
+        114,
+        4,
+        28
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "raw-right-bottom",
+      "rect": [
+        90,
+        114,
+        4,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "raw-right-top",
+      "rect": [
+        90,
+        138,
+        4,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "raw-right-hollow",
+      "rect": [
+        90,
+        122,
+        4,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "raw-first-gap",
+      "rect": [
+        36,
+        114,
+        8,
+        28
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "raw-second-gap",
+      "rect": [
+        76,
+        114,
+        8,
+        28
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "raw-below",
+      "rect": [
+        18,
+        102,
+        84,
+        6
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "raw-above",
+      "rect": [
+        18,
+        148,
+        84,
+        6
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "alias-left-stem",
+      "rect": [
+        146,
+        114,
+        4,
+        28
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "alias-left-bottom",
+      "rect": [
+        154,
+        114,
+        4,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "alias-left-top",
+      "rect": [
+        154,
+        138,
+        4,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "alias-left-hollow",
+      "rect": [
+        154,
+        122,
+        4,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "alias-center",
+      "rect": [
+        178,
+        114,
+        20,
+        28
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "alias-right-stem",
+      "rect": [
+        226,
+        114,
+        4,
+        28
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "alias-right-bottom",
+      "rect": [
+        218,
+        114,
+        4,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "alias-right-top",
+      "rect": [
+        218,
+        138,
+        4,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "alias-right-hollow",
+      "rect": [
+        218,
+        122,
+        4,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "alias-first-gap",
+      "rect": [
+        164,
+        114,
+        8,
+        28
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "alias-second-gap",
+      "rect": [
+        204,
+        114,
+        8,
+        28
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "alias-below",
+      "rect": [
+        146,
+        102,
+        84,
+        6
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "alias-above",
+      "rect": [
+        146,
+        148,
+        84,
+        6
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "positioned-left-stem",
+      "rect": [
+        274,
+        114,
+        4,
+        28
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "positioned-left-bottom",
+      "rect": [
+        282,
+        114,
+        4,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "positioned-left-top",
+      "rect": [
+        282,
+        138,
+        4,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "positioned-left-hollow",
+      "rect": [
+        282,
+        122,
+        4,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "positioned-center",
+      "rect": [
+        306,
+        114,
+        20,
+        28
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "positioned-right-stem",
+      "rect": [
+        354,
+        114,
+        4,
+        28
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "positioned-right-bottom",
+      "rect": [
+        346,
+        114,
+        4,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "positioned-right-top",
+      "rect": [
+        346,
+        138,
+        4,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "positioned-right-hollow",
+      "rect": [
+        346,
+        122,
+        4,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "positioned-first-gap",
+      "rect": [
+        292,
+        114,
+        8,
+        28
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "positioned-second-gap",
+      "rect": [
+        332,
+        114,
+        8,
+        28
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "positioned-below",
+      "rect": [
+        274,
+        102,
+        84,
+        6
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "positioned-above",
+      "rect": [
+        274,
+        148,
+        84,
+        6
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "flat-left-stem",
+      "rect": [
+        402,
+        114,
+        4,
+        28
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "flat-left-bottom",
+      "rect": [
+        410,
+        114,
+        4,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "flat-left-top",
+      "rect": [
+        410,
+        138,
+        4,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "flat-left-hollow",
+      "rect": [
+        410,
+        122,
+        4,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "flat-center",
+      "rect": [
+        434,
+        114,
+        20,
+        28
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "flat-right-stem",
+      "rect": [
+        482,
+        114,
+        4,
+        28
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "flat-right-bottom",
+      "rect": [
+        474,
+        114,
+        4,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "flat-right-top",
+      "rect": [
+        474,
+        138,
+        4,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "flat-right-hollow",
+      "rect": [
+        474,
+        122,
+        4,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "flat-first-gap",
+      "rect": [
+        420,
+        114,
+        8,
+        28
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "flat-second-gap",
+      "rect": [
+        460,
+        114,
+        8,
+        28
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "flat-below",
+      "rect": [
+        402,
+        102,
+        84,
+        6
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "flat-above",
+      "rect": [
+        402,
+        148,
+        84,
+        6
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "paper-bottom",
+      "rect": [
+        8,
+        8,
+        496,
+        80
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "paper-top",
+      "rect": [
+        48,
+        176,
+        456,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "paper-left",
+      "rect": [
+        0,
+        104,
+        12,
+        48
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "paper-right",
+      "rect": [
+        500,
+        104,
+        12,
+        48
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "orientation-black",
+      "rect": [
+        20,
+        178,
+        16,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "visits72": 55968,
+  "models": {
+    "raw_closing_mark_omitted": {
+      "overrides": {
+        "raw-right-stem": [
+          255,
+          255,
+          255
+        ],
+        "raw-right-bottom": [
+          255,
+          255,
+          255
+        ],
+        "raw-right-top": [
+          255,
+          255,
+          255
+        ]
+      },
+      "wrong72": 144,
+      "wrong144": 576
+    },
+    "raw_parenthesis_marks_omitted": {
+      "overrides": {
+        "raw-left-stem": [
+          255,
+          255,
+          255
+        ],
+        "raw-left-bottom": [
+          255,
+          255,
+          255
+        ],
+        "raw-left-top": [
+          255,
+          255,
+          255
+        ],
+        "raw-right-stem": [
+          255,
+          255,
+          255
+        ],
+        "raw-right-bottom": [
+          255,
+          255,
+          255
+        ],
+        "raw-right-top": [
+          255,
+          255,
+          255
+        ]
+      },
+      "wrong72": 288,
+      "wrong144": 1152
+    },
+    "all_text_parenthesis_marks_omitted": {
+      "overrides": {
+        "raw-left-stem": [
+          255,
+          255,
+          255
+        ],
+        "raw-left-bottom": [
+          255,
+          255,
+          255
+        ],
+        "raw-left-top": [
+          255,
+          255,
+          255
+        ],
+        "raw-right-stem": [
+          255,
+          255,
+          255
+        ],
+        "raw-right-bottom": [
+          255,
+          255,
+          255
+        ],
+        "raw-right-top": [
+          255,
+          255,
+          255
+        ],
+        "alias-left-stem": [
+          255,
+          255,
+          255
+        ],
+        "alias-left-bottom": [
+          255,
+          255,
+          255
+        ],
+        "alias-left-top": [
+          255,
+          255,
+          255
+        ],
+        "alias-right-stem": [
+          255,
+          255,
+          255
+        ],
+        "alias-right-bottom": [
+          255,
+          255,
+          255
+        ],
+        "alias-right-top": [
+          255,
+          255,
+          255
+        ],
+        "positioned-left-stem": [
+          255,
+          255,
+          255
+        ],
+        "positioned-left-bottom": [
+          255,
+          255,
+          255
+        ],
+        "positioned-left-top": [
+          255,
+          255,
+          255
+        ],
+        "positioned-right-stem": [
+          255,
+          255,
+          255
+        ],
+        "positioned-right-bottom": [
+          255,
+          255,
+          255
+        ],
+        "positioned-right-top": [
+          255,
+          255,
+          255
+        ]
+      },
+      "wrong72": 864,
+      "wrong144": 3456
+    }
+  }
+}
