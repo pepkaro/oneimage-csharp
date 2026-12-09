@@ -1,0 +1,47 @@
+{
+  "id": "ISO-CALCULATOR-RANGE-CLAMP-01",
+  "license": "MIT",
+  "origin": "Independently authored ordinary bounded PDF and simple calculator programs; no third-party assets",
+  "clauses_2008": [
+    "7.10.1/Table38",
+    "7.10.5",
+    "8.7.4.5.3/Table80"
+  ],
+  "pdf": {
+    "bytes": 2735,
+    "sha256": "c6538923a7f0c5aac48c6d5e3abdf1866b71901b06a3307f4ce8bd8a2d4a6f0a"
+  },
+  "oracle_sha256": "58c94b9fde8960cdb18a5c3d5b5807e5f72373a214b4c703598983126f5eab1c",
+  "test": "tests/OneImage.Pdf.Tests/CalculatorRangeClampTests.cs",
+  "evidence": "tools/pdf-original-calculator-range-clamp/reference-grading.json",
+  "settings": {
+    "page": 0,
+    "annotations": "off",
+    "background": "opaque white",
+    "intent": "display",
+    "box": "explicit CropBox=MediaBox"
+  },
+  "expected": [
+    {
+      "file": "expected-72.png",
+      "dpi": 72,
+      "width": 368,
+      "height": 176,
+      "sha256": "1c4301a5dc28a34ff972e37de01cd9f93c2ae8e891af0de224af4d16dd6b7d8b",
+      "engine": "PDFium 153.0.7999.0"
+    },
+    {
+      "file": "expected-144.png",
+      "dpi": 144,
+      "width": 736,
+      "height": 352,
+      "sha256": "fb4792c4551963b636e3b839573b1696664081aba53d185a0ee0ed52d606f0dc",
+      "engine": "PDFium 153.0.7999.0"
+    }
+  ],
+  "reference_captures": 6,
+  "focused_product_rows": 2,
+  "full_project_CI": "pending",
+  "upstream_visual_credit": 0,
+  "new_unit_credit": 0
+}
