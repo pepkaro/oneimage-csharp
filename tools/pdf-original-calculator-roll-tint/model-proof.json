@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "id": "ISO-CALCULATOR-ROLL-TINT-01",
+  "status": "analytic authoring proof only; not a product failure",
+  "input_domain": [
+    0,
+    1
+  ],
+  "programs": {
+    "positive": "{ 1 exch sub 1 exch dup 3 1 roll }",
+    "negative": "{ 1 exch sub 1 exch dup 3 -1 roll }"
+  },
+  "pre_roll_tuple": "[1,1-t,1-t]",
+  "expected": {
+    "positive": "[1-t,1,1-t]",
+    "negative": "[1-t,1-t,1]"
+  },
+  "max_stack_depth": 5,
+  "output_arity": 3,
+  "roll_count": 3,
+  "roll_shifts": [
+    1,
+    -1
+  ],
+  "models": [
+    {
+      "name": "ignore-final-roll",
+      "positive_full": [
+        255,
+        0,
+        0
+      ],
+      "negative_full": [
+        255,
+        0,
+        0
+      ],
+      "wrong_subject_visits72": 1920,
+      "wrong_subject_visits144": 7680
+    },
+    {
+      "name": "reverse-roll-sign",
+      "positive_full": [
+        0,
+        0,
+        255
+      ],
+      "negative_full": [
+        0,
+        255,
+        0
+      ],
+      "wrong_subject_visits72": 1920,
+      "wrong_subject_visits144": 7680
+    }
+  ],
+  "zero_tint_white_in_all_models": true,
+  "scalar_roll_credit": false,
+  "visual_manifest_mapping": false
+}

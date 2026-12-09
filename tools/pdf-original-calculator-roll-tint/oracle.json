@@ -1,0 +1,1222 @@
+{
+  "schema": 1,
+  "id": "ISO-CALCULATOR-ROLL-TINT-01",
+  "width": 384,
+  "height": 256,
+  "coordinate_system": "integer half-open rectangles, PDF bottom-left; convert to top-row-first capture indexing",
+  "color": "exact opaque endpoint RGB/alpha255; no antialiased edge scoring",
+  "programs": {
+    "positive": "{ 1 exch sub 1 exch dup 3 1 roll }",
+    "negative": "{ 1 exch sub 1 exch dup 3 -1 roll }"
+  },
+  "mathematical_outputs": {
+    "positive": "[1-t,1,1-t]",
+    "negative": "[1-t,1-t,1]"
+  },
+  "regions": [
+    {
+      "name": "positive-zero/subject/core",
+      "rect": [
+        32,
+        216,
+        56,
+        16
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "positive-zero/subject/lower-corner",
+      "rect": [
+        26,
+        210,
+        8,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "positive-zero/subject/upper-corner",
+      "rect": [
+        86,
+        234,
+        8,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "positive-zero/subject/red-left",
+      "rect": [
+        21,
+        212,
+        2,
+        24
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "positive-zero/subject/red-top",
+      "rect": [
+        28,
+        241,
+        64,
+        2
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "positive-zero/subject/white-left",
+      "rect": [
+        16,
+        212,
+        2,
+        24
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "positive-zero/subject/white-below",
+      "rect": [
+        28,
+        200,
+        64,
+        2
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "positive-zero/type2-control/core",
+      "rect": [
+        152,
+        216,
+        56,
+        16
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "positive-zero/type2-control/lower-corner",
+      "rect": [
+        146,
+        210,
+        8,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "positive-zero/type2-control/upper-corner",
+      "rect": [
+        206,
+        234,
+        8,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "positive-zero/type2-control/red-left",
+      "rect": [
+        141,
+        212,
+        2,
+        24
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "positive-zero/type2-control/red-top",
+      "rect": [
+        148,
+        241,
+        64,
+        2
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "positive-zero/type2-control/white-left",
+      "rect": [
+        136,
+        212,
+        2,
+        24
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "positive-zero/type2-control/white-below",
+      "rect": [
+        148,
+        200,
+        64,
+        2
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "positive-zero/flat-control/core",
+      "rect": [
+        272,
+        216,
+        56,
+        16
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "positive-zero/flat-control/lower-corner",
+      "rect": [
+        266,
+        210,
+        8,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "positive-zero/flat-control/upper-corner",
+      "rect": [
+        326,
+        234,
+        8,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "positive-zero/flat-control/red-left",
+      "rect": [
+        261,
+        212,
+        2,
+        24
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "positive-zero/flat-control/red-top",
+      "rect": [
+        268,
+        241,
+        64,
+        2
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "positive-zero/flat-control/white-left",
+      "rect": [
+        256,
+        212,
+        2,
+        24
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "positive-zero/flat-control/white-below",
+      "rect": [
+        268,
+        200,
+        64,
+        2
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "positive-full/subject/core",
+      "rect": [
+        32,
+        160,
+        56,
+        16
+      ],
+      "rgb": [
+        0,
+        255,
+        0
+      ]
+    },
+    {
+      "name": "positive-full/subject/lower-corner",
+      "rect": [
+        26,
+        154,
+        8,
+        4
+      ],
+      "rgb": [
+        0,
+        255,
+        0
+      ]
+    },
+    {
+      "name": "positive-full/subject/upper-corner",
+      "rect": [
+        86,
+        178,
+        8,
+        4
+      ],
+      "rgb": [
+        0,
+        255,
+        0
+      ]
+    },
+    {
+      "name": "positive-full/subject/red-left",
+      "rect": [
+        21,
+        156,
+        2,
+        24
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "positive-full/subject/red-top",
+      "rect": [
+        28,
+        185,
+        64,
+        2
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "positive-full/subject/white-left",
+      "rect": [
+        16,
+        156,
+        2,
+        24
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "positive-full/subject/white-below",
+      "rect": [
+        28,
+        144,
+        64,
+        2
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "positive-full/type2-control/core",
+      "rect": [
+        152,
+        160,
+        56,
+        16
+      ],
+      "rgb": [
+        0,
+        255,
+        0
+      ]
+    },
+    {
+      "name": "positive-full/type2-control/lower-corner",
+      "rect": [
+        146,
+        154,
+        8,
+        4
+      ],
+      "rgb": [
+        0,
+        255,
+        0
+      ]
+    },
+    {
+      "name": "positive-full/type2-control/upper-corner",
+      "rect": [
+        206,
+        178,
+        8,
+        4
+      ],
+      "rgb": [
+        0,
+        255,
+        0
+      ]
+    },
+    {
+      "name": "positive-full/type2-control/red-left",
+      "rect": [
+        141,
+        156,
+        2,
+        24
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "positive-full/type2-control/red-top",
+      "rect": [
+        148,
+        185,
+        64,
+        2
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "positive-full/type2-control/white-left",
+      "rect": [
+        136,
+        156,
+        2,
+        24
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "positive-full/type2-control/white-below",
+      "rect": [
+        148,
+        144,
+        64,
+        2
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "positive-full/flat-control/core",
+      "rect": [
+        272,
+        160,
+        56,
+        16
+      ],
+      "rgb": [
+        0,
+        255,
+        0
+      ]
+    },
+    {
+      "name": "positive-full/flat-control/lower-corner",
+      "rect": [
+        266,
+        154,
+        8,
+        4
+      ],
+      "rgb": [
+        0,
+        255,
+        0
+      ]
+    },
+    {
+      "name": "positive-full/flat-control/upper-corner",
+      "rect": [
+        326,
+        178,
+        8,
+        4
+      ],
+      "rgb": [
+        0,
+        255,
+        0
+      ]
+    },
+    {
+      "name": "positive-full/flat-control/red-left",
+      "rect": [
+        261,
+        156,
+        2,
+        24
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "positive-full/flat-control/red-top",
+      "rect": [
+        268,
+        185,
+        64,
+        2
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "positive-full/flat-control/white-left",
+      "rect": [
+        256,
+        156,
+        2,
+        24
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "positive-full/flat-control/white-below",
+      "rect": [
+        268,
+        144,
+        64,
+        2
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "negative-zero/subject/core",
+      "rect": [
+        32,
+        104,
+        56,
+        16
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "negative-zero/subject/lower-corner",
+      "rect": [
+        26,
+        98,
+        8,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "negative-zero/subject/upper-corner",
+      "rect": [
+        86,
+        122,
+        8,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "negative-zero/subject/red-left",
+      "rect": [
+        21,
+        100,
+        2,
+        24
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "negative-zero/subject/red-top",
+      "rect": [
+        28,
+        129,
+        64,
+        2
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "negative-zero/subject/white-left",
+      "rect": [
+        16,
+        100,
+        2,
+        24
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "negative-zero/subject/white-below",
+      "rect": [
+        28,
+        88,
+        64,
+        2
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "negative-zero/type2-control/core",
+      "rect": [
+        152,
+        104,
+        56,
+        16
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "negative-zero/type2-control/lower-corner",
+      "rect": [
+        146,
+        98,
+        8,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "negative-zero/type2-control/upper-corner",
+      "rect": [
+        206,
+        122,
+        8,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "negative-zero/type2-control/red-left",
+      "rect": [
+        141,
+        100,
+        2,
+        24
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "negative-zero/type2-control/red-top",
+      "rect": [
+        148,
+        129,
+        64,
+        2
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "negative-zero/type2-control/white-left",
+      "rect": [
+        136,
+        100,
+        2,
+        24
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "negative-zero/type2-control/white-below",
+      "rect": [
+        148,
+        88,
+        64,
+        2
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "negative-zero/flat-control/core",
+      "rect": [
+        272,
+        104,
+        56,
+        16
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "negative-zero/flat-control/lower-corner",
+      "rect": [
+        266,
+        98,
+        8,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "negative-zero/flat-control/upper-corner",
+      "rect": [
+        326,
+        122,
+        8,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "negative-zero/flat-control/red-left",
+      "rect": [
+        261,
+        100,
+        2,
+        24
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "negative-zero/flat-control/red-top",
+      "rect": [
+        268,
+        129,
+        64,
+        2
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "negative-zero/flat-control/white-left",
+      "rect": [
+        256,
+        100,
+        2,
+        24
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "negative-zero/flat-control/white-below",
+      "rect": [
+        268,
+        88,
+        64,
+        2
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "negative-full/subject/core",
+      "rect": [
+        32,
+        48,
+        56,
+        16
+      ],
+      "rgb": [
+        0,
+        0,
+        255
+      ]
+    },
+    {
+      "name": "negative-full/subject/lower-corner",
+      "rect": [
+        26,
+        42,
+        8,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        255
+      ]
+    },
+    {
+      "name": "negative-full/subject/upper-corner",
+      "rect": [
+        86,
+        66,
+        8,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        255
+      ]
+    },
+    {
+      "name": "negative-full/subject/red-left",
+      "rect": [
+        21,
+        44,
+        2,
+        24
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "negative-full/subject/red-top",
+      "rect": [
+        28,
+        73,
+        64,
+        2
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "negative-full/subject/white-left",
+      "rect": [
+        16,
+        44,
+        2,
+        24
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "negative-full/subject/white-below",
+      "rect": [
+        28,
+        32,
+        64,
+        2
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "negative-full/type2-control/core",
+      "rect": [
+        152,
+        48,
+        56,
+        16
+      ],
+      "rgb": [
+        0,
+        0,
+        255
+      ]
+    },
+    {
+      "name": "negative-full/type2-control/lower-corner",
+      "rect": [
+        146,
+        42,
+        8,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        255
+      ]
+    },
+    {
+      "name": "negative-full/type2-control/upper-corner",
+      "rect": [
+        206,
+        66,
+        8,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        255
+      ]
+    },
+    {
+      "name": "negative-full/type2-control/red-left",
+      "rect": [
+        141,
+        44,
+        2,
+        24
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "negative-full/type2-control/red-top",
+      "rect": [
+        148,
+        73,
+        64,
+        2
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "negative-full/type2-control/white-left",
+      "rect": [
+        136,
+        44,
+        2,
+        24
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "negative-full/type2-control/white-below",
+      "rect": [
+        148,
+        32,
+        64,
+        2
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "negative-full/flat-control/core",
+      "rect": [
+        272,
+        48,
+        56,
+        16
+      ],
+      "rgb": [
+        0,
+        0,
+        255
+      ]
+    },
+    {
+      "name": "negative-full/flat-control/lower-corner",
+      "rect": [
+        266,
+        42,
+        8,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        255
+      ]
+    },
+    {
+      "name": "negative-full/flat-control/upper-corner",
+      "rect": [
+        326,
+        66,
+        8,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        255
+      ]
+    },
+    {
+      "name": "negative-full/flat-control/red-left",
+      "rect": [
+        261,
+        44,
+        2,
+        24
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "negative-full/flat-control/red-top",
+      "rect": [
+        268,
+        73,
+        64,
+        2
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "negative-full/flat-control/white-left",
+      "rect": [
+        256,
+        44,
+        2,
+        24
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "negative-full/flat-control/white-below",
+      "rect": [
+        268,
+        32,
+        64,
+        2
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "black-page-marker",
+      "rect": [
+        362,
+        246,
+        4,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "white-page-exterior",
+      "rect": [
+        4,
+        4,
+        8,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    }
+  ]
+}
