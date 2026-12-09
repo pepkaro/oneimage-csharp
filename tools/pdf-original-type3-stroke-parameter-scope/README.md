@@ -1,0 +1,17 @@
+# Type3 glyph stroke parameters stay local
+
+ISO32000-1:2008 §9.6.5 saves graphics state before invoking a Type3 glyph and restores it afterward. The glyph must initialize stroke parameters it depends on. This original d1 glyph sets width250, butt caps, miter join, miter limit10 and dash[250 250]0 before painting a short horizontal stroke. It has no colour-setting operator or explicit q/Q. FontMatrix.001 and Tf32 map that stroke to width8 with dash8/8. Its accurate BBox[125 125 875 375] and width1000 match the font dictionary.
+
+The caller sets width4 with a solid dash, shows the glyph, then strokes a96-point horizontal page path without resetting stroke parameters. That path must remain thin and solid. The next panel explicitly resets caller stroke parameters after the identical glyph; the final panel uses independent filled rectangles for both the glyph and following stroke. No generic clip-restoration, page q/Q, stroke-math or glyph-metrics assertion is newly credited.
+
+The independently authored MIT PDF1.7 has seven objects, two streams, one page416x160 and71 disjoint inset black/white guards. An initial analytic receipt mistakenly said three streams. The initial generator/model/freeze and a pre-capture correction receipt are preserved. The correction changed only that metadata: the PDF, oracle, C# test and manifest bytes remained unchanged. Corrected generation replays exactly before rendering.
+
+All six pinned reference views at72/144DPI pass160,560 literal interior visits with zero wrong. Eighteen captured-reference comparisons reject pre-frozen synthetic models retaining the glyph's width, dash or both in the following caller stroke. Synthetic arrays are verifier self-tests, not PDF evidence. Two unique focused OneImage rows pass53,520 independently rescored saved-RGBA visits with zero wrong. SDK10.0.403/runtime10.0.14 compilation uses five hash-verified analyzers and warnings as errors, with zero diagnostics. Normal project/full CI remains unverified.
+
+Reference identities: PDFium153.0.7999.0/pypdfium2 5.13.0; PDF.js6.5.438 build0a4153349/Canvas1.1.1/Node24.22.3; native MuPDF1.26.11/PyMuPDF1.26.6. Loaded OneImage/OneImage.Pdf1.11.1 and bundled OnePDF/Fonts1.18 are recorded. Page0, visible CropBox, white background, annotations off, display intent. Agreement concerns declared interiors, alpha and dimensions, not antialiased edges or encoded PNG equality. There is no standalone OnePDF1.22 runtime grade.
+
+Exact prior assertions were inspected: stock D1 fill/positioning; explicit page q/Q line-state restoration; OnePDF Type3 invocation CTMs; the Type3 glyph clip-scope original; the TrueType text-stroke state original; and the original40 generator's filled Type3 glyphs. None contains this exact glyph-local width/dash setter followed by a caller stroke. Their existing assertions retain credit. No exact pinned upstream visual mapping is established for this narrow stroke-parameter case, so no upstream row or suite coverage is claimed.
+
+Replay python author.py, python strict-structure.py and python self-test.py. Verify loaded pins, run references.py with PDFJS_ROOT, then verify-captures.py and verify-wrong-models.py. Run Type3StrokeParameterScopeTests and independently score saved RGBA with verify-product-captures.py. The numbered fixture folder has verify-assets.py. The authoring manifest and qualification summary distinguish frozen inputs from measured results.
+
+Test only; no production change, merge or release.
