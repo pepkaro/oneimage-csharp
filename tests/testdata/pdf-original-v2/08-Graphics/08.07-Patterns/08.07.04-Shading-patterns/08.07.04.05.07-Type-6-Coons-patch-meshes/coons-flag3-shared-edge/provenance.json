@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "id": "ISO-COONS-FLAG3-SHARED-EDGE-01",
+  "license": "MIT",
+  "origin": "Independently authored rectangular Coons patches with flag3, fully explicit flag0 controls and an independent flat rectangle. No fonts, images, copied or private assets.",
+  "standard": [
+    "ISO32000-1:2008 8.7.4.5.7/Tables84-85"
+  ],
+  "contract": "After a complete first patch, flag3 reuses previous points10,11,12,1 and supplies8new points plus2colors; the rectangular constant-black patch matches fully explicit flag0 and flat controls.",
+  "fixture": {
+    "file": "original.pdf",
+    "bytes": 1260,
+    "sha256": "b2f7a3c9d93fb524805e209685803db59f118743845e6f19c104b5c9315ea31c",
+    "version": "1.7",
+    "page": 0,
+    "width": 416,
+    "height": 160
+  },
+  "oracle": {
+    "file": "oracle.json",
+    "sha256": "2b25fe7e88597c5243ea55b2ef1d6fa833da15122bb493359d2ecc91f7be5a47",
+    "guards": 20,
+    "visits72": 24448,
+    "visits144": 97792,
+    "frozen_before_capture": true,
+    "edge_pixels_scored": false
+  },
+  "selected_expected_images": [
+    {
+      "dpi": 72,
+      "file": "expected-72.png",
+      "source_engine": "pdfium",
+      "sha256": "8a04d131e117ff78587a502c91bfd78c770b6369a07a388c01d52356ceeba2dd",
+      "width": 416,
+      "height": 160
+    },
+    {
+      "dpi": 144,
+      "file": "expected-144.png",
+      "source_engine": "pdfium",
+      "sha256": "c2c4713efd3ad90efc982644557b4a3ae531567f15e64c808ab67c7968c99d7d",
+      "width": 832,
+      "height": 320
+    }
+  ],
+  "executable_assertion": {
+    "path": "tests/OneImage.Pdf.Tests/CoonsFlagThreeContinuationTests.cs",
+    "method": "CoonsFlagThreeReusesThePreviousBottomEdge",
+    "source_sha256": "83db1eebfabbadaa8d0d797cd062022f7be5d609e7545de27b82d97b7fec6629"
+  },
+  "evidence_directory": "tools/pdf-original-coons-flag3-shared-edge",
+  "upstream_correspondence": {
+    "status": "Verified narrow pinned visual/source correspondence; qualification receipt separately records measured results",
+    "repository": "mozilla/pdf.js",
+    "pin": "d4da7f6542bfdf7f256db30f28fa7057c9006ca3",
+    "manifest_blob": "f78b1186f3da8dcd5bcfba2d00ce341e41084006",
+    "row_zero_based": 952,
+    "id": "issue4227",
+    "type": "eq",
+    "file_label": "pdfs/coons-allflags-withfunction.pdf",
+    "md5": "c5f79c24bf9eb66698be0e4ecaa1bdf8",
+    "registration_fix_commit": "c85fa00d6288d594bde1258fd186ec3c16efa3ac",
+    "source_path": "src/core/pattern.js",
+    "pinned_source_blob": "ef8467cb68b6c3fab207b1a45c6f7fd6c1a94968",
+    "pinned_source_sha256": "bc6742705b644d3f6eaba5bb47832edc3fff880aaaafe410247cebf0172aff70",
+    "relationship": "Registration commit and current decoder link this visual row to Coons continuation flags1-3. This original exercises flag3 geometry and shortened record alignment only, without Function or varying corner colors.",
+    "eligibility": "Public issue4227 describes white areas in Coons gradients and carries image-quality/shading-pattern labels. No security or malformed reproduction is attempted.",
+    "upstream_asset_bytes_retrieved": 0,
+    "upstream_visual_passing_credit": 0,
+    "excluded_credit": [
+      "flags1/2 coverage",
+      "corner color permutation",
+      "nonlinear function handling",
+      "original file/page identity",
+      "full row or suite parity"
+    ]
+  },
+  "reference_views": 6,
+  "reference_guarded_visits": 366720,
+  "reference_wrong": 0,
+  "product_unique_rows": 2,
+  "product_guarded_visits": 122240,
+  "product_wrong": 0,
+  "wrong_model_comparisons": 18,
+  "compilation": {
+    "standalone_focused": true,
+    "analyzers": 5,
+    "warnings_as_errors": true,
+    "diagnostics": 0
+  },
+  "normal_project_full_CI": "Not run; unverified",
+  "scope": "Declared opaque interiors, alpha and dimensions; no full-image equality.",
+  "new_credit": "Only Coons flag3 shared-edge geometry and shortened record raster integration. Existing flag1, parser tessellation, corner-color and Function assertions retain credit. Narrow upstream source correspondence only; no full visual-row, all-flags or suite credit."
+}

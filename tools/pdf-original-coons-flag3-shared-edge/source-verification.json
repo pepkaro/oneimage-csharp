@@ -1,0 +1,66 @@
+[
+  {
+    "repository": "pepkaro/oneimage-csharp",
+    "pin": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+    "path": "tests/OneImage.Pdf.Tests/SpecTruth/ShadingTests.cs",
+    "blob": "3d3d10cf27ae8c1e0270cfb7ba35d190b6464c8f",
+    "source_sha256": "f7ada1ea487887d84b80e0f64abbf8bd0f9af340afb80689f2d1d7f9b79b1485",
+    "conclusion": "The exact stock assertions cover functional/axial/radial shading and patterns; no Coons continuation payload or raster witness."
+  },
+  {
+    "repository": "pepkaro/onepdf-csharp",
+    "pin": "7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+    "path": "tests/OnePdf.Tests/Shading/MeshShadingTests.cs",
+    "blob": "a8b91a686aeca1825d34ec7511aa7e6fbedad1aa",
+    "source_sha256": "7d262577b1736e1b0f023fe35d99a9a3b76fcc1f26c27eb3e87502983f1bb40b",
+    "conclusion": "CoonsPatchesShareAnEdgeThroughTheFlag uses valid flag1 and checks shared coordinates/corner parameters and geometry. No valid flag3 continuation in the inspected ordinary assertions. Excluded input tests are not pursued."
+  },
+  {
+    "repository": "pepkaro/onepdf-csharp",
+    "pin": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+    "path": "tests/OnePdf.Tests/Shading/MeshShadingTests.cs",
+    "blob": "a8b91a686aeca1825d34ec7511aa7e6fbedad1aa",
+    "source_sha256": "7d262577b1736e1b0f023fe35d99a9a3b76fcc1f26c27eb3e87502983f1bb40b",
+    "conclusion": "Same blob as the tested product source; the flag1 assertion is unchanged at this later semantic pin."
+  },
+  {
+    "repository": "pepkaro/onepdf-csharp",
+    "pin": "7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+    "path": "tests/OnePdf.Tests/Shading/ShadingSnapshotTests.cs",
+    "blob": "874a1a247d58ad39096ed7e78ee8356fc2ab1f8e",
+    "source_sha256": "550cb67631db1163e5add5921a4d377fbf2491bdab033272e541cf621967aa42",
+    "conclusion": "Coons(false) emits one complete flag0 patch followed by flag1; its display-list snapshots do not supply a valid flag3 raster witness."
+  },
+  {
+    "repository": "pepkaro/onepdf-csharp",
+    "pin": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+    "path": "tests/OnePdf.Tests/Shading/ShadingSnapshotTests.cs",
+    "blob": "874a1a247d58ad39096ed7e78ee8356fc2ab1f8e",
+    "source_sha256": "550cb67631db1163e5add5921a4d377fbf2491bdab033272e541cf621967aa42",
+    "conclusion": "Same snapshot-source blob at the later semantic pin."
+  },
+  {
+    "repository": "pepkaro/onepdf-csharp",
+    "pin": "7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+    "path": "src/OnePdf/Shading/MeshDecoder.cs",
+    "blob": "e91b28393cf69903b3107035347e6cd4c3c3a3e1",
+    "source_sha256": "d86903a7dafeb4ad02a610355dac4cada1d13eec26d00ef13eb75e867b33145e",
+    "conclusion": "DecodePatches has an ordinary valid flag3 route: previous p30,p20,p10,p00 form the new p00..p03; eight new Coons boundary points and two corner components follow. Implementation attribution only, not a test pass or new decoder-rule credit."
+  },
+  {
+    "repository": "pepkaro/oneimage-csharp",
+    "pin": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+    "path": "src/OneImage.Pdf/Render/ShadingBrush.cs",
+    "blob": "a7e36431e6694d68378c28460402b00bad2a4ed2",
+    "source_sha256": "8142e899240efcbb038c9cf576b0d6d174bd252d1f1f9f6cd5918384754fdc36",
+    "conclusion": "ShadingType>=4 with decoded Mesh uses MeshRaster.Render. The proposed case reaches this raster route; source support is not execution evidence."
+  },
+  {
+    "repository": "pepkaro/oneimage-csharp",
+    "pin": "e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd",
+    "path": "tools/pdf-original-corpus-v2/cases.json",
+    "blob": "a9a09eee2bb2ce8d9184cc6e5e3f9003d6f85811",
+    "source_sha256": "829a5a678990516c22d48fe2374fcdf93395b6c3f2819183eb73538ffa0f4074",
+    "conclusion": "Complete102-entry catalog metadata has no mesh/Coons/tensor case association. This metadata alone is not proof of global historical absence."
+  }
+]
