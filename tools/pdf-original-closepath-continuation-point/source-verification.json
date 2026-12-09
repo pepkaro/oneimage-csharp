@@ -1,0 +1,164 @@
+{
+  "original_pdf_sha256": "909e8c20d77f810dc012ca111e15e36560c8f469dedcaefef32315f39c472c62",
+  "oracle_sha256": "1ff5f3551592958382637dc6d70464e189620a6d204cae0bbba792f939814026",
+  "test_source_sha256": "0a77e2cd2fd5a17fba07751269903d9b7f05f58e3b3f6ec5685b8559e3f94f1a",
+  "source_records": [
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "ref": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "path": "tests/OneImage.Pdf.Tests/SpecTruth/GeometryTests.cs",
+      "git_blob": "73db589cb4cbc4031e3fe81fc30a223e97ebe435",
+      "bytes": 26311,
+      "sha256": "80786ff5d3300aaf52fb2c9c68911f61cfe05754216e4fca18bb426eb57c7b0c",
+      "assertion": "PolygonRectangleEqualsRe ends h immediately with f; FillClosesOpenSubpaths omits h then fills. No line appended after h in these exact ordinary cases. Existing closure, fill rules and CTM/clip tests retain their credit."
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "ref": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "path": "tests/OneImage.Pdf.Tests/SpecTruth/StrokeTests.cs",
+      "git_blob": "1e847f6bd7c18eabf10a73ae886e765e893d2718",
+      "bytes": 12843,
+      "sha256": "58cb3cb1983c70596076c5377509fc03169acda6bb97ea7b01d8d0727820b964",
+      "assertion": "ClosedSubpathJoinsTheStart and CloseAndStrokeJoinsTheStart paint immediately after closure; cap/join/width/miter/dash rules already covered. The candidate asserts only a following line's origin."
+    },
+    {
+      "repository": "pepkaro/onepdf-csharp",
+      "ref": "7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "path": "src/OnePdf/Content/ContentInterpreter.cs",
+      "git_blob": "faf1a60298437ae9508babe2a2e7552f9f000093",
+      "bytes": 35167,
+      "sha256": "9c5e884bc98ff01472f9efa0b20a8055deeb75f572f48b71b46dc80d7ece33fd",
+      "assertion": "ContentOp.Close invokes PathBuilder.Close; following Line invokes LineTo when current point exists. Implementation source route, no new runtime claim."
+    },
+    {
+      "repository": "pepkaro/onepdf-csharp",
+      "ref": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+      "path": "src/OnePdf/Content/ContentInterpreter.cs",
+      "git_blob": "faf1a60298437ae9508babe2a2e7552f9f000093",
+      "bytes": 35167,
+      "sha256": "9c5e884bc98ff01472f9efa0b20a8055deeb75f572f48b71b46dc80d7ece33fd",
+      "assertion": "Same exact interpreter blob as shipping1.18; no1.22 runtime result claimed."
+    },
+    {
+      "repository": "pepkaro/onepdf-csharp",
+      "ref": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+      "path": "src/OnePdf/Rendering/PdfGeometry.cs",
+      "git_blob": "4a5ac5df08745e5d9f4045358a61c2001227aa41",
+      "bytes": 10003,
+      "sha256": "93f1c5b838757bf554edaad122b6f6b9990fda351fcff367ac6771ece680e498",
+      "assertion": "PathBuilder.Close appends Close and resets CurX/CurY to _startX/_startY; source evidence for legal continuation, not a raster result."
+    },
+    {
+      "repository": "pepkaro/onepdf-csharp",
+      "ref": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+      "path": "tests/OnePdf.Tests/Content/InterpreterTests.cs",
+      "git_blob": "41a57b97a16c51637fa7cd34e8052bedd9fcc99a",
+      "bytes": 16032,
+      "sha256": "10d7f9071b81049992dca1411b3059c871c225eb2e5f7b52fc356a3a76c5069e",
+      "assertion": "Only inspected ordinary assertions: FilledRectangleIsReportedInUserSpaceWithTheFullMatrix, AllPaintingOperatorsMapToFillAndStroke and CurvesVAndYUseTheCurrentPointAndEndPoint. No h-then-l origin assertion in these. Excluded unrelated tests and fixture assets were not investigated."
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "ref": "e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd",
+      "path": "tools/pdf-original-corpus-v2/geometry/generate.py",
+      "git_blob": "dcdac41134ed99d4496132ff8128689e6242b30b",
+      "bytes": 6769,
+      "sha256": "b03df26f1accc273aee45c5eb9d8b65deff9d63969203d22db189f0781bb46cb",
+      "assertion": "Eight exact ordinary geometry scenes have no h-followed-by-l continuation."
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "ref": "e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd",
+      "path": "tools/pdf-original-corpus-v2/joins/generate.py",
+      "git_blob": "a75106e4485d0583ab067cfc9b14c7766547c3b9",
+      "bytes": 3410,
+      "sha256": "ff9ffcce6eb16a5ca7276150d068a6ae70de7193124c92ea1cbfa2828d54eb52",
+      "assertion": "Ordinary open90-degree cap/join scenes, no close-then-line."
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "ref": "e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd",
+      "path": "tools/pdf-original-corpus-v2/stroke/generate.py",
+      "git_blob": "60a030321f8298fc75c28fad8119c031049afc13",
+      "bytes": 3307,
+      "sha256": "2d8fa4ee755731bd3dfed2725416f2e73ddf37198a65c2a025214e20c8851eba",
+      "assertion": "Ordinary single open line cap scenes, no close-then-line."
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "ref": "fc96ef968267bbdbcffc4d2ab638c4d20264ebdc",
+      "path": "tools/mit-pdf-corpus/generate.py",
+      "git_blob": "2bec22ea083ea4eb6a54f64335e581bf1f3b813f",
+      "bytes": 11631,
+      "sha256": "08d35a4dcfb8de6904a28b27acf39161236f4d29eaf72b489ea003c226919551",
+      "assertion": "Initial40 generator has h immediately followed by paint in relevant shapes, not appended line after h."
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "ref": "e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd",
+      "path": "tools/pdf-original-corpus-v2/CATALOG.md",
+      "git_blob": "4eac5aedda21a63e0204f0d1b95a8b3e94be3943",
+      "bytes": 86104,
+      "sha256": "1de8701774d906024c7cc29f95e7c2f2e58f47063fe2be156b77f31dacb25dfd",
+      "assertion": "Exact catalog describes basic closure/joins and path-state cases; no claimed h-following-line witness. Metadata scope, not unseen-history absence."
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "ref": "e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd",
+      "path": "tools/pdf-original-corpus-v2/cases.json",
+      "git_blob": "a9a09eee2bb2ce8d9184cc6e5e3f9003d6f85811",
+      "bytes": 345339,
+      "sha256": "829a5a678990516c22d48fe2374fcdf93395b6c3f2819183eb73538ffa0f4074",
+      "assertion": "Exact case index preserves earlier rule associations; candidate is scoped to new rendered continuation assertion."
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "ref": "5debd75b2b98145f0ef634790089e4e81dab69d4",
+      "path": "tools/pdf-original-meeting-open-subpaths/author.py",
+      "git_blob": "ae987207c3460b66a204088f141e704516b4431c",
+      "bytes": 4982,
+      "sha256": "d09d4a2633db1e0f64d8c9ba3140223e839c97a5c4bbd954cb0cb4d9b2a1b4b9",
+      "assertion": "Separate open contours share an endpoint; no h. Does not assert current point after closure."
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "ref": "5123a4c541f65e692e15a941285e289e2a5de5fc",
+      "path": "tools/pdf-original-current-subpath-close/author.py",
+      "git_blob": "63438caf6d438f66e4ecd9ab6c7bc17dc03df8c9",
+      "bytes": 3511,
+      "sha256": "1680f736c7ba4ef0072a6feae561b75db4f951cfc5264df4ae5b8e9595b599de",
+      "assertion": "b* equals h B* for last-contour closure; h is followed by paint, not a new l."
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "ref": "05fcc9aece8a2744c80825a37217438ff3e6f4ab",
+      "path": "tools/pdf-original-closed-round-join-ignores-projecting-caps/author.py",
+      "git_blob": "36bfa62dd9cf5010fe68b1300a24ba6ee937e088",
+      "bytes": 4700,
+      "sha256": "2d1b2e6c9700880b00a3c4ad50b2910073c5091428261e0634f70d07846d7448",
+      "assertion": "h S closes a round-join contour; no line after h. Closed cap independence retains its credit."
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "ref": "8157ec0747c8a0795407b360a5c473f2c7b89035",
+      "path": "tools/pdf-original-rectangle-append-subpath/author.py",
+      "git_blob": "81f876ebaa8bd4de51a6805b8d014f98bb95dda0",
+      "bytes": 4467,
+      "sha256": "3fbb062c7e429a68d1a0dfc3d55b62cbf02f34e3f769b8105d1c40746ffe93c1",
+      "assertion": "Separate re follows an open L; expanded rectangle control ends h S. It does not test l after h."
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "ref": "9bb26cf1d3dc570fd496c6cf6a918c0365a5414d",
+      "path": "tools/pdf-original-contents-path-continuity/author.py",
+      "git_blob": "10a1b9481e8a70d764009860c3713e1540f40dd0",
+      "bytes": 4214,
+      "sha256": "826f8a0cbf3377334984edd93e22db2636564a6267154a52711f04352217a2f7",
+      "assertion": "Pending open path/current point span content streams; no closure followed by l. Stream continuity remains separate."
+    }
+  ],
+  "published_PR_claims_audited_through": 195,
+  "published_PR_metadata_records": 125,
+  "scope": "Source-scoped visual continuation after h; no generic closure, join, cap, path-lifetime or parser unit re-credit.",
+  "limits": "Source-scoped rendering assertion only. No unseen-history absence, generic closure, join, cap, path lifetime or parser unit re-credit. No upstream input retrieved."
+}

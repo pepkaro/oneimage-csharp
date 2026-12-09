@@ -1,0 +1,36 @@
+{
+  "standard": "ISO32000-1:2008",
+  "primary_url": "https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf",
+  "bytes": 22491828,
+  "sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+  "primary_clauses": [
+    "8.5.2.1/Table59 h and l",
+    "8.5.3.2"
+  ],
+  "pages": [
+    {
+      "physical_index": 139,
+      "printed_page": "132",
+      "extracted_text_sha256": "d9729a665e2335f9793576f757c4258dfd29a687fd1f9334ddc61fa198067e55"
+    },
+    {
+      "physical_index": 140,
+      "printed_page": "133",
+      "extracted_text_sha256": "8378cbfe22fdba82c986bfab3239390b8819bcc4f53db96db24ad6c185da7a82"
+    },
+    {
+      "physical_index": 141,
+      "printed_page": "134",
+      "extracted_text_sha256": "e42a233696ecb1faf5146ac4ed59f81c4ad98139b66cb6d70939e3d3ac3b08fa"
+    },
+    {
+      "physical_index": 142,
+      "printed_page": "135",
+      "extracted_text_sha256": "c7ef97cb4b43d2022db3d45326552b4628db0a30b378f27e54fe17441a9357eb"
+    }
+  ],
+  "rule_summary": "h appends the segment reaching the starting point and terminates that subpath; a following path segment begins a new subpath. l appends from the current point. The path itself is not ended until S. The exact original starts with m and uses ordinary finite numeric operands; h followed by l without intervening painting is conforming.",
+  "conforming_sequence": true,
+  "oracle_change": false,
+  "primary_copyright_bytes_in_evidence": false
+}

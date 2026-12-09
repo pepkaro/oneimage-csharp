@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "id": "ISO-CLOSEPATH-CONTINUATION-POINT-01",
+  "license": "MIT",
+  "origin": "Independently authored finite path geometry; no borrowed PDF, font, image or private input",
+  "standard": "ISO32000-1:2008",
+  "primary_clause": "8.5.2.1/Table59 h and l",
+  "controls_clause": "8.5.3.2",
+  "contract": "After h reaches the closed contour start, a following l begins a new subpath from that endpoint; the closed contour remains. Explicit m and independent filled rectangles are controls.",
+  "fixture": {
+    "file": "original.pdf",
+    "bytes": 978,
+    "sha256": "909e8c20d77f810dc012ca111e15e36560c8f469dedcaefef32315f39c472c62",
+    "version": "1.7",
+    "page": 0,
+    "width": 416,
+    "height": 112
+  },
+  "oracle": {
+    "file": "oracle.json",
+    "sha256": "1ff5f3551592958382637dc6d70464e189620a6d204cae0bbba792f939814026",
+    "guards": 40,
+    "visits72": 2416,
+    "visits144": 9664,
+    "frozen_before_capture": true,
+    "edge_pixels_scored": false
+  },
+  "selected_expected_images": [
+    {
+      "dpi": 72,
+      "file": "expected-72.png",
+      "source_engine": "pdfium",
+      "sha256": "bf34ec1c394ac35069fcb4582a4ef5371ad8d5eddb71fcdd2635a35a2863664a",
+      "width": 416,
+      "height": 112
+    },
+    {
+      "dpi": 144,
+      "file": "expected-144.png",
+      "source_engine": "pdfium",
+      "sha256": "d29fbf26f4c96db2b57c72808e90a51818b7ff823103d2980b698dcfddb9670f",
+      "width": 832,
+      "height": 224
+    }
+  ],
+  "reference_views": 6,
+  "reference_guarded_visits": 36240,
+  "reference_wrong": 0,
+  "reference_agreement_scope": "Exact declared opaque interiors and dimensions, not whole-image or encoded-file equality",
+  "wrong_model_comparisons": 18,
+  "product_unique_rows": 2,
+  "product_guarded_visits": 12080,
+  "product_wrong": 0,
+  "executable_assertion": {
+    "path": "tests/OneImage.Pdf.Tests/ClosePathContinuationTests.cs",
+    "class": "OneImage.Pdf.Tests.ClosePathContinuationTests",
+    "method": "LineAfterCloseStartsAtTheClosedContourOrigin",
+    "source_sha256": "0a77e2cd2fd5a17fba07751269903d9b7f05f58e3b3f6ec5685b8559e3f94f1a"
+  },
+  "evidence_directory": "tools/pdf-original-closepath-continuation-point",
+  "normal_project_full_CI": "not run; focused compile with five analyzers only",
+  "upstream_correspondence": null,
+  "limits": "No generic closure/cap/join or unit re-credit; no upstream row/suite parity; test-only addition; no product changes"
+}

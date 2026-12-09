@@ -1,0 +1,754 @@
+{
+  "schema": 1,
+  "id": "ISO-CLOSEPATH-CONTINUATION-POINT-01",
+  "width": 416,
+  "height": 112,
+  "coordinate_system": "integer half-open PDF bottom-left rectangles; captures top-row-first",
+  "color": "exact opaque black/white/green interiors; no antialiased-edge scoring",
+  "annotations": false,
+  "contract": "A line following h begins at the endpoint reached by h, the original subpath start; the closed contour remains. Explicit m and flat filled rectangles are independent controls.",
+  "panels": [
+    {
+      "id": "subject",
+      "dx": 0
+    },
+    {
+      "id": "explicit-move-control",
+      "dx": 136
+    },
+    {
+      "id": "flat-control",
+      "dx": 272
+    }
+  ],
+  "geometry": {
+    "closed_contour": [
+      [
+        20,
+        30
+      ],
+      [
+        60,
+        30
+      ],
+      [
+        60,
+        70
+      ],
+      [
+        20,
+        70
+      ]
+    ],
+    "postclose_line": [
+      [
+        20,
+        30
+      ],
+      [
+        100,
+        30
+      ]
+    ],
+    "stroke_width": 8,
+    "cap": "butt",
+    "join": "miter",
+    "miter_limit": 10,
+    "ring_rectangles": [
+      [
+        16,
+        26,
+        48,
+        8
+      ],
+      [
+        16,
+        66,
+        48,
+        8
+      ],
+      [
+        16,
+        34,
+        8,
+        32
+      ],
+      [
+        56,
+        34,
+        8,
+        32
+      ]
+    ],
+    "continuation_rectangle": [
+      20,
+      26,
+      80,
+      8
+    ],
+    "wrong_diagonal": [
+      [
+        20,
+        70
+      ],
+      [
+        100,
+        30
+      ]
+    ]
+  },
+  "models": {
+    "keep_preclose_endpoint": {
+      "wrong72": 40,
+      "wrong144": 160,
+      "overrides": {
+        "subject/continuation-tail": [
+          255,
+          255,
+          255
+        ],
+        "subject/wrong-old-endpoint-diagonal": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "drop_continuation": {
+      "wrong72": 32,
+      "wrong144": 128,
+      "overrides": {
+        "subject/continuation-tail": [
+          255,
+          255,
+          255
+        ]
+      }
+    },
+    "lose_closed_contour": {
+      "wrong72": 224,
+      "wrong144": 896,
+      "overrides": {
+        "subject/closed-top": [
+          255,
+          255,
+          255
+        ],
+        "subject/closed-left": [
+          255,
+          255,
+          255
+        ],
+        "subject/closed-right": [
+          255,
+          255,
+          255
+        ]
+      }
+    }
+  },
+  "visits72": 2416,
+  "visits144": 9664,
+  "regions": [
+    {
+      "name": "subject/closed-bottom",
+      "rect": [
+        28,
+        28,
+        24,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "panel": "subject"
+    },
+    {
+      "name": "subject/closed-top",
+      "rect": [
+        28,
+        68,
+        24,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "panel": "subject"
+    },
+    {
+      "name": "subject/closed-left",
+      "rect": [
+        18,
+        40,
+        4,
+        16
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "panel": "subject"
+    },
+    {
+      "name": "subject/closed-right",
+      "rect": [
+        58,
+        40,
+        4,
+        16
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "panel": "subject"
+    },
+    {
+      "name": "subject/hole",
+      "rect": [
+        30,
+        40,
+        16,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "subject"
+    },
+    {
+      "name": "subject/continuation-tail",
+      "rect": [
+        72,
+        28,
+        8,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "panel": "subject"
+    },
+    {
+      "name": "subject/wrong-old-endpoint-diagonal",
+      "rect": [
+        80,
+        38,
+        4,
+        2
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "subject"
+    },
+    {
+      "name": "subject/beyond-butt-end",
+      "rect": [
+        102,
+        28,
+        2,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "subject"
+    },
+    {
+      "name": "subject/upper-right-paper",
+      "rect": [
+        80,
+        62,
+        12,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "subject"
+    },
+    {
+      "name": "subject/below-tail",
+      "rect": [
+        76,
+        22,
+        16,
+        2
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "subject"
+    },
+    {
+      "name": "subject/frame",
+      "rect": [
+        11,
+        40,
+        2,
+        16
+      ],
+      "rgb": [
+        0,
+        255,
+        0
+      ],
+      "panel": "subject"
+    },
+    {
+      "name": "subject/right-paper-gap",
+      "rect": [
+        114,
+        40,
+        8,
+        16
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "subject"
+    },
+    {
+      "name": "explicit-move-control/closed-bottom",
+      "rect": [
+        164,
+        28,
+        24,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "panel": "explicit-move-control"
+    },
+    {
+      "name": "explicit-move-control/closed-top",
+      "rect": [
+        164,
+        68,
+        24,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "panel": "explicit-move-control"
+    },
+    {
+      "name": "explicit-move-control/closed-left",
+      "rect": [
+        154,
+        40,
+        4,
+        16
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "panel": "explicit-move-control"
+    },
+    {
+      "name": "explicit-move-control/closed-right",
+      "rect": [
+        194,
+        40,
+        4,
+        16
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "panel": "explicit-move-control"
+    },
+    {
+      "name": "explicit-move-control/hole",
+      "rect": [
+        166,
+        40,
+        16,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "explicit-move-control"
+    },
+    {
+      "name": "explicit-move-control/continuation-tail",
+      "rect": [
+        208,
+        28,
+        8,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "panel": "explicit-move-control"
+    },
+    {
+      "name": "explicit-move-control/wrong-old-endpoint-diagonal",
+      "rect": [
+        216,
+        38,
+        4,
+        2
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "explicit-move-control"
+    },
+    {
+      "name": "explicit-move-control/beyond-butt-end",
+      "rect": [
+        238,
+        28,
+        2,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "explicit-move-control"
+    },
+    {
+      "name": "explicit-move-control/upper-right-paper",
+      "rect": [
+        216,
+        62,
+        12,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "explicit-move-control"
+    },
+    {
+      "name": "explicit-move-control/below-tail",
+      "rect": [
+        212,
+        22,
+        16,
+        2
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "explicit-move-control"
+    },
+    {
+      "name": "explicit-move-control/frame",
+      "rect": [
+        147,
+        40,
+        2,
+        16
+      ],
+      "rgb": [
+        0,
+        255,
+        0
+      ],
+      "panel": "explicit-move-control"
+    },
+    {
+      "name": "explicit-move-control/right-paper-gap",
+      "rect": [
+        250,
+        40,
+        8,
+        16
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "explicit-move-control"
+    },
+    {
+      "name": "flat-control/closed-bottom",
+      "rect": [
+        300,
+        28,
+        24,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "panel": "flat-control"
+    },
+    {
+      "name": "flat-control/closed-top",
+      "rect": [
+        300,
+        68,
+        24,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "panel": "flat-control"
+    },
+    {
+      "name": "flat-control/closed-left",
+      "rect": [
+        290,
+        40,
+        4,
+        16
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "panel": "flat-control"
+    },
+    {
+      "name": "flat-control/closed-right",
+      "rect": [
+        330,
+        40,
+        4,
+        16
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "panel": "flat-control"
+    },
+    {
+      "name": "flat-control/hole",
+      "rect": [
+        302,
+        40,
+        16,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "flat-control"
+    },
+    {
+      "name": "flat-control/continuation-tail",
+      "rect": [
+        344,
+        28,
+        8,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "panel": "flat-control"
+    },
+    {
+      "name": "flat-control/wrong-old-endpoint-diagonal",
+      "rect": [
+        352,
+        38,
+        4,
+        2
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "flat-control"
+    },
+    {
+      "name": "flat-control/beyond-butt-end",
+      "rect": [
+        374,
+        28,
+        2,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "flat-control"
+    },
+    {
+      "name": "flat-control/upper-right-paper",
+      "rect": [
+        352,
+        62,
+        12,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "flat-control"
+    },
+    {
+      "name": "flat-control/below-tail",
+      "rect": [
+        348,
+        22,
+        16,
+        2
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "flat-control"
+    },
+    {
+      "name": "flat-control/frame",
+      "rect": [
+        283,
+        40,
+        2,
+        16
+      ],
+      "rgb": [
+        0,
+        255,
+        0
+      ],
+      "panel": "flat-control"
+    },
+    {
+      "name": "flat-control/right-paper-gap",
+      "rect": [
+        386,
+        40,
+        8,
+        16
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "flat-control"
+    },
+    {
+      "name": "page/lower-left",
+      "rect": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "page"
+    },
+    {
+      "name": "page/lower-right",
+      "rect": [
+        408,
+        4,
+        4,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "page"
+    },
+    {
+      "name": "page/upper-left",
+      "rect": [
+        4,
+        100,
+        4,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "page"
+    },
+    {
+      "name": "page/black-witness",
+      "rect": [
+        402,
+        98,
+        4,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "panel": "page"
+    }
+  ]
+}
