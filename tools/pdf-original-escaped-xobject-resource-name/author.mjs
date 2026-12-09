@@ -1,0 +1,30 @@
+// SPDX-License-Identifier: MIT
+import fs from "node:fs";import path from "node:path";import crypto from "node:crypto";import {fileURLToPath} from "node:url";
+const root=path.dirname(fileURLToPath(import.meta.url)),H=s=>crypto.createHash("sha256").update(s,"utf8").digest("hex"),B=s=>Buffer.from(s,"utf8").toString("base64");
+const build=function(template,H,B){
+const slug="escaped-xobject-resource-name",W=496,Ht=128,origins=[16,96,176,256,336,416],names=["escaped-key-plain-call","escaped-key-escaped-call","plain-key-plain-call","plain-key-escaped-call","flat-a","flat-b"];
+const a="0 g\n0 0 16 64 re f\n16 0 48 16 re f\n",b="0 g\n48 0 16 64 re f\n0 48 48 16 re f\n";
+let content="0 g\n";const operands=["MarkA","Mark#41","MarkB","Mark#42"];
+for(let i=0;i<4;i++)content+=`q 1 0 0 1 ${origins[i]} 32 cm /${operands[i]} Do Q\n`;
+content+="336 32 16 64 re f\n352 32 48 16 re f\n464 32 16 64 re f\n416 80 48 16 re f\n16 112 24 8 re f\n";
+const stream=(s,e="")=>`<< ${e} /Length ${s.length} >>\nstream\n${s}\nendstream`;
+const form="/Type /XObject /Subtype /Form /FormType 1 /BBox [0 0 64 64] /Resources << >>";
+const objs=["<< /Type /Catalog /Pages 2 0 R >>","<< /Type /Pages /Count 1 /Kids [3 0 R] >>",
+`<< /Type /Page /Parent 2 0 R /MediaBox [0 0 ${W} ${Ht}] /CropBox [0 0 ${W} ${Ht}] /Resources << /XObject << /Mark#41 5 0 R /MarkB 6 0 R >> >> /Contents 4 0 R >>`,stream(content),stream(a,form),stream(b,form)];
+let pdf="%PDF-1.7\n",offsets=[];objs.forEach((s,i)=>{offsets.push(pdf.length);pdf+=`${i+1} 0 obj\n${s}\nendobj\n`;});const xref=pdf.length,id=H("original MIT "+slug).slice(0,32);
+pdf+="xref\n0 7\n0000000000 65535 f \n"+offsets.map(x=>String(x).padStart(10,"0")+" 00000 n \n").join("")+`trailer\n<< /Size 7 /Root 1 0 R /ID [<${id}><${id}>] >>\nstartxref\n${xref}\n%%EOF\n`;
+const regions=[];for(let i=0;i<6;i++){const x=origins[i],shape=i<2||i===4?"a":"b",rs=shape==="a"?[["left-ink",[x+2,34,12,60],0],["bottom-ink",[x+18,34,44,12],0],["open-interior",[x+18,50,44,44],255]]:[["right-ink",[x+50,34,12,60],0],["top-ink",[x+2,82,44,12],0],["open-interior",[x+2,34,44,44],255]];
+for(const[n,r,v]of rs)regions.push({name:names[i]+"-"+n,rect:r,rgb:[v,v,v]});
+regions.push({name:names[i]+"-above",rect:[x,100,64,2],rgb:[255,255,255]},{name:names[i]+"-below",rect:[x,26,64,2],rgb:[255,255,255]});}
+for(let i=0;i<5;i++)regions.push({name:"inter-panel-"+i,rect:[origins[i]+66,32,12,64],rgb:[255,255,255]});
+regions.push({name:"paper-bottom",rect:[8,8,480,16],rgb:[255,255,255]},{name:"paper-top",rect:[48,104,440,16],rgb:[255,255,255]},{name:"orientation",rect:[20,114,16,4],rgb:[0,0,0]},{name:"paper-left",rect:[0,0,2,128],rgb:[255,255,255]},{name:"paper-right",rect:[494,0,2,128],rgb:[255,255,255]});
+const visits=regions.reduce((n,r)=>n+r.rect[2]*r.rect[3],0);
+const models={dictionary_escapes_not_decoded:{blank_panels:[0,1],wrong72:2496,wrong144:9984},operand_escapes_not_decoded:{blank_panels:[1,3],wrong72:2496,wrong144:9984}};
+const oracle=JSON.stringify({schema_version:1,id:slug,width:W,height:Ht,coordinates:"PDF bottom-left, half-open integer guard rectangles",dpis:[72,144],background:[255,255,255,255],regions,models,scope:"Exact interior guards only; no full-image equality or prior lexer credit"},null,2)+"\n";
+let cs=template.replace("@@PDF@@",B(pdf)).replace("@@ORACLE@@",B(oracle)).replace("@@PDF_HASH@@",H(pdf)).replace("@@ORACLE_HASH@@",H(oracle)).replace("@@VISITS@@",String(visits));
+return {"original.pdf":pdf,"oracle.json":oracle,"EscapedXObjectResourceNameTests.cs":cs,"manifest.json":JSON.stringify({schema_version:1,batch:"ISO-ESCAPED-XOBJECT-RESOURCE-NAME-01",status:"provisional frozen preflight; exact primary-page/native replay/reference/product gates pending",cases:[{id:slug,file:"original.pdf",sha256:H(pdf),page:0,page_count:1,dpis:[72,144],width:W,height:Ht,user_unit:1,license:"MIT",contract:"Different permitted spellings of the same name bind and invoke the same Form XObject: /Mark#41 key with /MarkA and /Mark#41 operands; /MarkB key with /MarkB and /Mark#42 operands. Independent flat A/B geometry controls.",scope:"Raster lookup integration only; existing name-object/content lexer decoding and basic Form invocation are not new credit; no upstream visual mapping"}]},null,2)+"\n","model-proof.json":JSON.stringify({status:"analytic preflight only; not PDF-rendered evidence",objects:6,streams:3,xref_offsets:offsets,startxref:xref,panel_origins:origins,panel_y:32,panel_size:[64,64],shape_a_rects:[[0,0,16,64],[16,0,48,16]],shape_b_rects:[[48,0,16,64],[0,48,48,16]],dictionary_names:{MarkA:"Mark#41",MarkB:"MarkB"},operands,guards:regions.length,visits72:visits,visits144:visits*4,models,scope_exclusions:"No duplicate decoded dictionary keys, invalid escapes, binary or zero bytes, fonts, images, masks, transparency, recursion, optional appearance synthesis, external assets or malformed-input compatibility."},null,2)+"\n"};
+};
+const files=build(fs.readFileSync(path.join(root,"author-template.cs.txt"),"utf8"),H,B),expected={"schema_version":1,"files":{"original.pdf":{"bytes":1163,"sha256":"bb7af92611a123c5083d57c6f0475bf8ba5574958e512c51ec9e9592c6c51e79"},"oracle.json":{"bytes":8067,"sha256":"99b4f4045190ba2984799cdec1ee225885f2ede6fadf7a0312b1240960a2e2c0"},"EscapedXObjectResourceNameTests.cs":{"bytes":16262,"sha256":"de03ae4be41e134a7afc9c8a8ab1de8454d02c5c08be1a15200e15a94c717945"},"manifest.json":{"bytes":959,"sha256":"2092f189d90df3f6f64d53a752e284640996fd96f04f9330c5b014742e79cde9"},"model-proof.json":{"bytes":1330,"sha256":"c7c91bf9151c5b2cb4185325157273d413e9b07d04391281f7d4c13cf5fc3f79"}}};
+for(const[n,s]of Object.entries(files)){if(Buffer.byteLength(s)!==expected.files[n].bytes||H(s)!==expected.files[n].sha256)throw Error("Frozen output mismatch "+n);const p=path.join(root,n);if(fs.existsSync(p)&&!fs.readFileSync(p).equals(Buffer.from(s)))throw Error("Refusing to overwrite different bytes "+n);}
+for(const[n,s]of Object.entries(files))if(!fs.existsSync(path.join(root,n)))fs.writeFileSync(path.join(root,n),s);
+console.log(JSON.stringify({outputs:Object.keys(files).length,all_frozen_hashes_match:true}));
