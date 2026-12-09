@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "id": "ISO-TYPE3-STROKE-PARAMETER-SCOPE-01",
+  "license": "MIT",
+  "origin": "Independently authored geometric Type3 glyph and page paths, with explicit-reset and independent flat controls. No external fonts or upstream assets.",
+  "standard": [
+    "ISO32000-1:2008 9.6.5",
+    "8.4.3",
+    "9.6.5/Table113"
+  ],
+  "contract": "A stroked Type3 glyph initializes its own width250 and dash250/250; after invocation, caller width4 and solid dash still govern the following page stroke.",
+  "fixture": {
+    "file": "original.pdf",
+    "bytes": 1322,
+    "sha256": "b3a2c3cf2f67cce4e4e5400220a349aeaa2c776a5a8f01cfbafea95c427fc2d5",
+    "version": "1.7",
+    "page": 0,
+    "width": 416,
+    "height": 160
+  },
+  "oracle": {
+    "file": "oracle.json",
+    "sha256": "3e5f35e9ba8457780358962e0a2bc9abd0dc99348a674cd02039807d0497604a",
+    "guards": 71,
+    "visits72": 10704,
+    "visits144": 42816,
+    "frozen_before_capture": true,
+    "edge_pixels_scored": false
+  },
+  "selected_expected_images": [
+    {
+      "dpi": 72,
+      "file": "expected-72.png",
+      "source_engine": "pdfium",
+      "sha256": "4c8b05ec5d3ea398187e284208253c3a93ac01de42b2146a5b6c76485a7f4cca",
+      "width": 416,
+      "height": 160
+    },
+    {
+      "dpi": 144,
+      "file": "expected-144.png",
+      "source_engine": "pdfium",
+      "sha256": "6021d7779def902113b14c657c341ff207e9332e29a2ff44ad8860fbee11bb6f",
+      "width": 832,
+      "height": 320
+    }
+  ],
+  "executable_assertion": {
+    "path": "tests/OneImage.Pdf.Tests/Type3StrokeParameterScopeTests.cs",
+    "method": "GlyphStrokeParametersDoNotChangeTheFollowingPageStroke",
+    "source_sha256": "d02de761fa82f10b4048719de2588a4b31959242acf0d371fe8a0891c931eb28"
+  },
+  "evidence_directory": "tools/pdf-original-type3-stroke-parameter-scope",
+  "upstream_correspondence": {
+    "status": "No verified exact upstream visual correspondence",
+    "upstream_visual_credit": 0,
+    "scope": "Only Type3 glyph-local width/dash isolation from a following page stroke. Prior generic clip, explicit page q/Q, stroke math and glyph metrics retain credit.",
+    "upstream_assets_retrieved": false
+  },
+  "reference_views": 6,
+  "reference_guarded_visits": 160560,
+  "reference_wrong": 0,
+  "product_unique_rows": 2,
+  "product_guarded_visits": 53520,
+  "product_wrong": 0,
+  "wrong_model_comparisons": 18,
+  "compilation": {
+    "standalone_focused": true,
+    "analyzers": 5,
+    "warnings_as_errors": true,
+    "diagnostics": 0
+  },
+  "normal_project_full_CI": "Not run; unverified",
+  "scope": "Declared opaque interiors, alpha and dimensions; no full-image equality.",
+  "new_credit": "Only glyph-local stroke width/dash isolation from the following caller page stroke. Prior generic clip, page q/Q, glyph metrics and stroke math retain credit. No upstream visual, full-clause or suite credit."
+}

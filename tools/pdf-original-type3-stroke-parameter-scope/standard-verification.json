@@ -1,0 +1,25 @@
+{
+  "document": "PDF32000-1:2008",
+  "url": "https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf",
+  "sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+  "primary": [
+    "9.6.5"
+  ],
+  "support": [
+    "8.4.3 stroke parameters",
+    "9.6.5/Table112 Type3 font dictionary",
+    "9.6.5/Table113 d1"
+  ],
+  "inspected_physical_pages_zero_based": [
+    266,
+    267,
+    268
+  ],
+  "reasoning": [
+    "The graphics state is saved before Type3 glyph invocation and restored afterward; glyph changes do not persist in the caller.",
+    "A stroked glyph must initialize line width, join, cap and dash. This original explicitly initializes all of them and miter limit after d1 and before construction/painting.",
+    "The d1 glyph has wx1000 matching Widths, wy0, accurate BBox[125 125 875 375], no color setter and no explicit glyph q/Q. FontMatrix.001 with Tf32 maps width250 and dash250/250 to8 points.",
+    "After the glyph completes, caller width4 and solid dash must govern the following page S. A reset control and separately filled rectangles independently specify the outcome."
+  ],
+  "legality": "Original bounded PDF1.7 with one owned geometric Type3 glyph, finite acyclic dictionaries and complete resources. No image, external font, clipping, transparency or malformed operands."
+}

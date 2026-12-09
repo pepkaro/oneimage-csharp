@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "batch": "ISO-TYPE3-STROKE-PARAMETER-SCOPE-01",
+  "status": "Frozen before captures; later qualification receipt records actual results",
+  "cases": [
+    {
+      "id": "type3-stroke-parameter-scope",
+      "file": "original.pdf",
+      "sha256": "b3a2c3cf2f67cce4e4e5400220a349aeaa2c776a5a8f01cfbafea95c427fc2d5",
+      "page": 0,
+      "page_count": 1,
+      "dpis": [
+        72,
+        144
+      ],
+      "width": 416,
+      "height": 160,
+      "user_unit": 1,
+      "license": "MIT",
+      "contract": "Glyph stroke width250 and dash250/250 map to8-point local strokes; after the glyph, caller width4 and solid dash still govern the page stroke.",
+      "scope": "Stroke-parameter isolation across Type3 invocation only; no generic glyph clip, q/Q, stroke math, font-design or upstream visual credit"
+    }
+  ]
+}

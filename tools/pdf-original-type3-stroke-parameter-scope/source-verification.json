@@ -1,0 +1,50 @@
+[
+  {
+    "repo": "pepkaro/oneimage-csharp",
+    "pin": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+    "path": "tests/OneImage.Pdf.Tests/SpecTruth/TextPositionTests.cs",
+    "blob": "7a8b3e5851d71005b137ad2571118b56c3d2abf3",
+    "source_sha256": "8c2b8e0217acb18e926683b9160074508a948194e7f598884e09cfa33f00efce",
+    "conclusion": "D1GlyphUsesTheCurrentFillColor and positioning assertions address glyph fill/metrics, not post-glyph page width/dash."
+  },
+  {
+    "repo": "pepkaro/oneimage-csharp",
+    "pin": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+    "path": "tests/OneImage.Pdf.Tests/SpecTruth/StrokeTests.cs",
+    "blob": "1e847f6bd7c18eabf10a73ae886e765e893d2718",
+    "source_sha256": "58cb3cb1983c70596076c5377509fc03169acda6bb97ea7b01d8d0727820b964",
+    "conclusion": "LineParametersRestoredByQ uses explicit page q/Q; no glyph-local w/d followed by caller S."
+  },
+  {
+    "repo": "pepkaro/onepdf-csharp",
+    "pin": "7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+    "path": "tests/OnePdf.Tests/Content/FontJoinTests.cs",
+    "blob": "e300de206563408f93e1b6ce727de1cafc9115ad",
+    "source_sha256": "84dd10dbc408a67c3288be0a7069f2b31b3642e08727db5c2c39238bbb5d2ac2",
+    "conclusion": "Type3GlyphsRunAsContentWithTheFontMatrixInTheCtm asserts invocation and CTMs, not following caller stroke pixels. Damaged/recursive rows not pursued."
+  },
+  {
+    "repo": "pepkaro/oneimage-csharp",
+    "pin": "d20d34d166b8b9acbf46bc03e9b6a347d5d42cbb",
+    "path": "tools/pdf-original-type3-charproc-clip-scope/author.py",
+    "blob": "ce411f38ee56c1cd0c5a0541a4f6296489b5a7fc",
+    "source_sha256": "ca5a2621b3c70f7c0a9ebeb27ee30902526f21d78923c23b4223dc59c5ae1b7b",
+    "conclusion": "Exact d1 glyph changes W* clip and fills rectangles; later filled marks check clip restoration. No glyph stroke parameters or following S; no generic clip credit."
+  },
+  {
+    "repo": "pepkaro/oneimage-csharp",
+    "pin": "437f10e504259e984e29073702d8340b6b9509c6",
+    "path": "tests/OneImage.Pdf.Tests/ReconstructedTextStrokeStateTests.cs",
+    "blob": "534cb525079492255e4f4f9b2ad731476a4b143f",
+    "source_sha256": "47bc312ec3bdc1c9731f973845d427c10c8a9bdf9ce371c78c78c8dd29b9937c",
+    "conclusion": "TextStrokeRestoresColourAndUserSpaceWidth uses a TrueType glyph with page q/Q, temporary blue width24 and restored red width8. No Type3 CharProc stroke parameters."
+  },
+  {
+    "repo": "pepkaro/oneimage-csharp",
+    "pin": "fc96ef968267bbdbcffc4d2ab638c4d20264ebdc",
+    "path": "tools/mit-pdf-corpus/generate.py",
+    "blob": "2bec22ea083ea4eb6a54f64335e581bf1f3b813f",
+    "source_sha256": "08d35a4dcfb8de6904a28b27acf39161236f4d29eaf72b489ea003c226919551",
+    "conclusion": "Type3 originals use d0/d1 filled rectangle/triangle glyphs and end with text; no glyph-local S and following caller stroke."
+  }
+]
