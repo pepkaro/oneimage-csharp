@@ -1,0 +1,15 @@
+# Tiling pattern stroke of TrueType glyph outlines
+
+Original MIT PDF1.7 for ISO32000-1:2008 §9.3.6/Table106 mode1, supported by §8.6.8/Table74 and §8.7.3.1/Table75. The current stroking colour is a coloured tiling pattern. Its black/white16point period must paint only the8point strokes of two original geometric TrueType glyphs. Nonstroking colour is white. Text and path control use the same page-anchored pattern; the third panel explicitly fills independently calculated intersections of black stripes with outer-minus-inner rectangular rings. Width and font metrics are ordinary finite values. Graphics-state operators occur outside path construction and BT uses only permitted text operators. No malformed, repair or security fixture.
+
+The owned840byte MIT font from #122 is reused byte-for-byte, with no new font-design credit. CID1 and CID2 paint40x60 and60x30 rectangles at(32,40),(152,40) with font size200 and advances120,160. Complete FontFile2/Identity-H and CIDFontType2 resources are embedded; no font substitution or CFF route is involved.
+
+All143 frozen guards are opaque black/white interiors. Antialiased edges, hinting contours and tile boundaries are excluded. Counterfactual solid stroke, omitted text, filled rather than stroked glyphs, and glyph-local pattern phase each fail predefined guards. These are analytic discrimination models, not product failures or altered reference oracles. Two clean author replays match every output byte.
+
+Six fresh PDFium153.0.7999.0, PDF.js6.5.438 build0a4153349/Canvas1.1.1 and native MuPDF1.26.11 reference views agree at72/144DPI:454200guarded visits,zero wrong. Two unique focused OneImage/OneImage.Pdf rows pass,151400independently rescored RGBA visits,zero wrong. Five pinned analyzers ran with warnings as errors and zero diagnostics. Only normal SDK CS1701/1702 assembly-unification defaults were retained; no analyzer suppression. Exact product/source/DLL identities are recorded. This is a focused result; normal-project and fullCI remain pending, and the separate build failure was not rerun.
+
+The narrow source association is PDF.js #20515, commit eccbcbe5eb69c7e3b84585cb460cc60ea3d69b61, whose change explicitly includes strokeColorSpace Pattern in glyph-path preparation. The pinned visual inventory row issue20513 is related only to this demonstrated second route. No upstream document, image or font was retrieved; no full-row, exact-scene or suite-parity credit is claimed. Exact earlier text fixtures in #95/#159/#180 have no Pattern resource; #213 has no Font resource. Existing generic text modes, tiling and glyph-decoding assertions are not re-credited. The colour-key-before-Decode and axial-Domain proposals were skipped as exact existing assertions.
+
+Replay `python author.py` in a scratch copy. With pinned dependencies and PDFJS_ROOT available, run `python references.py` then `python verify-captures.py`. The standalone xUnit PatternStrokeTextTests class contains both DPI rows and does not require reference engines. Optional product RGBA captures are independently scored by verify-product-captures.py.
+
+No production changes, merge or release.

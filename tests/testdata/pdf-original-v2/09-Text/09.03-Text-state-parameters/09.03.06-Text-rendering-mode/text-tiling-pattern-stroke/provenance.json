@@ -1,0 +1,129 @@
+{
+  "summary": {
+    "id": "ISO-TEXT-TILING-PATTERN-STROKE-01",
+    "unique_originals": 1,
+    "reference_captures": 6,
+    "reference_visits": 454200,
+    "reference_wrong": 0,
+    "focused_unique_rows": 2,
+    "focused_pass": 2,
+    "product_visits": 151400,
+    "product_wrong": 0,
+    "analyzers": 5,
+    "diagnostics": 0,
+    "normal_project_CI": "Pending; separate project-build hold not retried",
+    "scope": "Tr1 paints owned TrueType outlines through a coloured tiling pattern; explicit path and flat stripe/ring controls",
+    "new_font_design_credit": 0,
+    "upstream_credit": "Narrow visual-route association only; no full manifest row or suite parity"
+  },
+  "original": {
+    "bytes": 2741,
+    "sha256": "28ded886ff9413f2fefa2d2712f3157a5709ce4397578c20bf871425b7d0ba2e",
+    "license": "MIT",
+    "rights": "Independent original document, pattern, geometry, controls and oracle; own MIT geometric font reused exactly from #122; no upstream/private/borrowed font or image assets"
+  },
+  "font": {
+    "bytes": 840,
+    "sha256": "3b84fed754260e6ff2febebca17848ca39adc2840675cef8525e3a7f7b0ee3eb",
+    "origin_commit": "41e617bda4baa13851808163b0d9e5b89d5e5a88",
+    "license": "MIT",
+    "new_design_credit": 0
+  },
+  "oracle_sha256": "eec042066f724b1cfec5dbe45d85fb0be4461f75787593bffeeea257f92b7dc1",
+  "test_sha256": "4d9a78f42e5ea9423632a3d510fabb58ae334faee9d91c2997d53feb9f3c625e",
+  "primary": {
+    "edition": "ISO32000-1:2008",
+    "primary": "9.3.6/Table106 mode1",
+    "support": [
+      "8.6.8/Table74 SCN",
+      "8.7.3.1/Table75 coloured tiling patterns",
+      "8.4.3.2 user-space line width",
+      "8.2/Figure9 valid object ordering"
+    ],
+    "primary_pdf_sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+    "physical_pages_zero_based": [
+      253,
+      179,
+      182
+    ],
+    "page_text_hashes": {
+      "253": "ce04cde468ac4e704d080cef8a99355b3afa5a6475018881077ae15e19d90a64",
+      "179": "5dd5b631029dca4be1c6f58f4a838bec157606b4fb2fb6f84e3fb400cca999a1",
+      "182": "943d29ab01e752145f70d5993b788fe1a97dd6c3fd014420eccde8c1f9281d18"
+    },
+    "verified_before_capture": true,
+    "rule": "Mode1 strokes glyph outlines using current stroking colour, with same effect as path stroking and user-space line width. SCN selects the Pattern resource; coloured cells specify their own colours.",
+    "input_legality": "Ordinary bounded embedded TrueType CIDFontType2 andIdentity-H, valid nonzeroCID/GID1,2, consistent widths,8point line width, positive16point tiling steps, complete own glyph/pattern resources; graphics state selected outside BT and paths. No Type3 font, font repair, malformed operators or compatibility cases."
+  },
+  "expected": [
+    {
+      "dpi": 72,
+      "path": "expected-72.png",
+      "sha256": "8025f29600d68c5ae5cd9d6f21c0ce776002bbb4e8e550137ffcc8f8b4461800",
+      "dimensions": [
+        768,
+        144
+      ],
+      "engine": "PDFium"
+    },
+    {
+      "dpi": 144,
+      "path": "expected-144.png",
+      "sha256": "9bf6bb14209fcdd1b6ee34f2b2717115baaaabe6bba7460a007d3cfb99807adc",
+      "dimensions": [
+        1536,
+        288
+      ],
+      "engine": "PDFium"
+    }
+  ],
+  "pins": {
+    "versions": {
+      "pdfium": "153.0.7999.0",
+      "pypdfium": "5.13.0",
+      "mupdf": "1.26.11",
+      "pymupdf": "1.26.6",
+      "pdfjs": "6.5.438",
+      "build": "0a4153349",
+      "canvas": "1.1.1",
+      "node": "24.22.3"
+    },
+    "hashes": [
+      {
+        "name": "libpdfium.so",
+        "sha256": "224f8ece41f7e35891f11c10073b7b7062d7a18e9ef870586162a85c46130f7d"
+      },
+      {
+        "name": "libmupdf.so.26.11",
+        "sha256": "2802c2bfedc5b2f4381d93dc2367c9987fa307fabc45c7a041d819c950cc5791"
+      },
+      {
+        "name": "pdfjs-dist/legacy/build/pdf.mjs",
+        "sha256": "2792b7c390ad6d5f4245d326b70deebbc990fa4bcac691412f6df886abb9e867"
+      },
+      {
+        "name": "pdfjs-dist/legacy/build/pdf.worker.mjs",
+        "sha256": "8336aabf764cb08c818555a2fd2545e4fed10837146de927564875c93b3c4f83"
+      },
+      {
+        "name": "@napi-rs/canvas-linux-x64-gnu/skia.linux-x64-gnu.node",
+        "sha256": "ef8a8b0c32ad747561d52d1a5961601ed8587b62eff30f4790afe749fc47d625"
+      }
+    ]
+  },
+  "settings": {
+    "page": 0,
+    "dpi": [
+      72,
+      144
+    ],
+    "box": "CropBox",
+    "background": "opaque white",
+    "annotations": "off",
+    "intent": "display"
+  },
+  "regression": "tests/OneImage.Pdf.Tests/PatternStrokeTextTests.cs",
+  "reference_evidence": "tools/pdf-original-text-tiling-pattern-stroke/reference-grading.json",
+  "product_evidence": "tools/pdf-original-text-tiling-pattern-stroke/focused-accounting.json",
+  "limits": "Exact guarded interiors only; no full-image equality, complete upstream row, normal-project/CI pass, merge or release"
+}

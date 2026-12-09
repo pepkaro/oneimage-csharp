@@ -1,0 +1,24 @@
+{
+  "edition": "ISO32000-1:2008",
+  "primary": "9.3.6/Table106 mode1",
+  "support": [
+    "8.6.8/Table74 SCN",
+    "8.7.3.1/Table75 coloured tiling patterns",
+    "8.4.3.2 user-space line width",
+    "8.2/Figure9 valid object ordering"
+  ],
+  "primary_pdf_sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+  "physical_pages_zero_based": [
+    253,
+    179,
+    182
+  ],
+  "page_text_hashes": {
+    "253": "ce04cde468ac4e704d080cef8a99355b3afa5a6475018881077ae15e19d90a64",
+    "179": "5dd5b631029dca4be1c6f58f4a838bec157606b4fb2fb6f84e3fb400cca999a1",
+    "182": "943d29ab01e752145f70d5993b788fe1a97dd6c3fd014420eccde8c1f9281d18"
+  },
+  "verified_before_capture": true,
+  "rule": "Mode1 strokes glyph outlines using current stroking colour, with same effect as path stroking and user-space line width. SCN selects the Pattern resource; coloured cells specify their own colours.",
+  "input_legality": "Ordinary bounded embedded TrueType CIDFontType2 andIdentity-H, valid nonzeroCID/GID1,2, consistent widths,8point line width, positive16point tiling steps, complete own glyph/pattern resources; graphics state selected outside BT and paths. No Type3 font, font repair, malformed operators or compatibility cases."
+}
