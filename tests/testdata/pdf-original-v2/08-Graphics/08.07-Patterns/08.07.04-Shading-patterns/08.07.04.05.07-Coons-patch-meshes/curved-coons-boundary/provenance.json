@@ -1,0 +1,119 @@
+{
+  "summary": {
+    "id": "ISO-CURVED-COONS-BOUNDARY-01",
+    "unique_originals": 1,
+    "reference_captures": 6,
+    "reference_visits": 456720,
+    "reference_wrong": 0,
+    "focused_unique_rows": 2,
+    "focused_pass": 2,
+    "product_visits": 152240,
+    "product_wrong": 0,
+    "analyzers": 5,
+    "diagnostics": 0,
+    "normal_project_CI": "Pending; separate normal-project failure not retried",
+    "scope": "Single constant-black nonfolding Coons patch with curved outer boundary; independent cubic path and flat guarded controls",
+    "upstream_credit": "None; no exact upstream visual correspondence verified",
+    "new_parser_or_decoder_credit": 0
+  },
+  "original": {
+    "bytes": 847,
+    "sha256": "c0beff2b475a662e7bdc028a4b733794edca61c97027493d72b378aea8093dc8",
+    "license": "MIT",
+    "rights": "Independently authored document, constant-black patch, geometry, controls and oracle; no borrowed font, image or PDF assets"
+  },
+  "oracle_sha256": "1590e644c7ec60c64212c98cff0738ff8b8bd0df0e3a207742846b4682272ccb",
+  "test_sha256": "c22276c5995f6dd9e3e15e4935a3522d91e695627bb8dd08e9cba06f6aa8a093",
+  "primary": {
+    "primary_pdf_sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+    "primary": "ISO32000-1:2008 8.7.4.5.7/Table84",
+    "physical_pages_zero_based": [
+      200,
+      201,
+      202,
+      203,
+      204
+    ],
+    "text_hashes": {
+      "200": "2b596bb4be271d6635711ed961d000ff4eb63bed3e899e1104fd4b2d6364424a",
+      "201": "d7b7e346e0bc5be218255fc4bf87dd7a1acc2afe48ed6f7d82cbf5dad75779dc",
+      "202": "8087307c719f768c064441417a7c3f0867618cb500f6241282fb112196d29b2c",
+      "203": "471ce0f8dfaf85bd9689ded1f3b7d52399922eefaf2c95df05772094fd5777e9",
+      "204": "2aaa0f008c32ba5936b0fa9f963feb9a6e80fff3362252ffa2ccd9a96f377ace"
+    },
+    "rule": "A type6 patch is bounded by four cubic Bezier curves. A flag0 record supplies all12control points followed by4corner colors. The Coons surface is SC+SD-SB. This constant-black patch has positive Jacobian everywhere and a curved top boundary.",
+    "legality": "PDF1.7;5ordinary acyclic objects;single complete29byte flag0 stream;8bit coordinate/component/flag widths permitted byTable84;Decode0..255 coordinates and0..1gray;Function absent;finite nonfolding geometry;no compressed,malformed or security input.",
+    "verified_before_capture": true
+  },
+  "expected": [
+    {
+      "dpi": 72,
+      "path": "expected-72.png",
+      "sha256": "69e0d902dabf70c7c21a3c1d55d3f8db20bb8138b8a8d5978292358dd2565dd2",
+      "dimensions": [
+        480,
+        176
+      ],
+      "engine": "PDFium"
+    },
+    {
+      "dpi": 144,
+      "path": "expected-144.png",
+      "sha256": "99549a681e13d424317c22074101e68be9148aa59bb1546be874049044c4e1c1",
+      "dimensions": [
+        960,
+        352
+      ],
+      "engine": "PDFium"
+    }
+  ],
+  "pins": {
+    "versions": {
+      "pdfium": "153.0.7999.0",
+      "pypdfium": "5.13.0",
+      "mupdf": "1.26.11",
+      "pymupdf": "1.26.6",
+      "pdfjs": "6.5.438",
+      "build": "0a4153349",
+      "canvas": "1.1.1",
+      "node": "24.22.3"
+    },
+    "hashes": [
+      {
+        "name": "libpdfium.so",
+        "sha256": "224f8ece41f7e35891f11c10073b7b7062d7a18e9ef870586162a85c46130f7d"
+      },
+      {
+        "name": "libmupdf.so.26.11",
+        "sha256": "2802c2bfedc5b2f4381d93dc2367c9987fa307fabc45c7a041d819c950cc5791"
+      },
+      {
+        "name": "pdfjs-dist/legacy/build/pdf.mjs",
+        "sha256": "2792b7c390ad6d5f4245d326b70deebbc990fa4bcac691412f6df886abb9e867"
+      },
+      {
+        "name": "pdfjs-dist/legacy/build/pdf.worker.mjs",
+        "sha256": "8336aabf764cb08c818555a2fd2545e4fed10837146de927564875c93b3c4f83"
+      },
+      {
+        "name": "@napi-rs/canvas-linux-x64-gnu/skia.linux-x64-gnu.node",
+        "sha256": "ef8a8b0c32ad747561d52d1a5961601ed8587b62eff30f4790afe749fc47d625"
+      }
+    ]
+  },
+  "settings": {
+    "page": 0,
+    "dpi": [
+      72,
+      144
+    ],
+    "box": "CropBox",
+    "background": "opaque white",
+    "annotations": "off",
+    "intent": "display"
+  },
+  "regression": "tests/OneImage.Pdf.Tests/CurvedCoonsBoundaryTests.cs",
+  "reference_evidence": "tools/pdf-original-curved-coons-boundary/reference-grading.json",
+  "product_evidence": "tools/pdf-original-curved-coons-boundary/focused-accounting.json",
+  "limits": "Exact guarded interiors only; flat control matches declared guards, not whole curved image; no parser,decoder,upstream parity,normal-project CI,merge or release credit"
+}
