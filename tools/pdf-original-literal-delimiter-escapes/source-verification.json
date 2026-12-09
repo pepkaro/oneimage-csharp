@@ -1,0 +1,51 @@
+{
+  "scope": "Named delimiter/backslash escape to glyph-raster integration only.",
+  "exact_inspected_sources": [
+    {
+      "repo": "pepkaro/onepdf-csharp",
+      "pin": "7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "path": "tests/OnePdf.Tests/Content/ContentLexerTests.cs",
+      "blob": "b8b0303803fd64c8711e8eb3e6a793dba9a3ba24",
+      "finding": "StringsNamesAndOperators asserts raw balanced parentheses, named LF, octal and continuation. Existing parser decoding credit retained; no new lexer claim."
+    },
+    {
+      "repo": "pepkaro/oneimage-csharp",
+      "pin": "dd8e8684eb057faa8d155803388ccaa439b89a58",
+      "path": "tools/pdf-original-balanced-literal-parentheses-paint/author.mjs",
+      "blob": "292856d44c0c1f539c1cffa21ad2b266383b5004",
+      "finding": "Target is unescaped balanced parenthesis token, aliases and explicit positions. No named delimiter/backslash escape sequence. Basic delimiter glyph painting retained without new credit."
+    },
+    {
+      "repo": "pepkaro/oneimage-csharp",
+      "pin": "8e793908c7aeca7ac62e2f3f4527d2ae4f7c24f1",
+      "path": "tools/pdf-original-literal-string-line-continuation/author.py",
+      "blob": "39f5a5f7096a277321466017113745e55d711e97",
+      "finding": "LF,CR,CRLF continuation removal only, expected three65codes. Backslash92 mapped as negative witness only, not a decoded named escape."
+    },
+    {
+      "repo": "pepkaro/oneimage-csharp",
+      "pin": "c9fc30000be0944fdc7cfd4b8b13df45904fb1f5",
+      "path": "tools/pdf-original-literal-octal-digit-boundaries/author.py",
+      "blob": "324508dfea03853463dc38d1719fdd94a49e6f06",
+      "finding": "Octal7,41,101,102 digit-boundary sequence, no named parenthesis/backslash escape; not repeated."
+    },
+    {
+      "repo": "pepkaro/oneimage-csharp",
+      "pin": "fc96ef968267bbdbcffc4d2ab638c4d20264ebdc",
+      "path": "tools/mit-pdf-corpus/generate.py",
+      "blob": "2bec22ea083ea4eb6a54f64335e581bf1f3b813f",
+      "finding": "Owned ABBA text, no literal named delimiter escape witness."
+    },
+    {
+      "repo": "pepkaro/oneimage-csharp",
+      "pin": "e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd",
+      "path": "tools/pdf-original-corpus-v2/cases.json",
+      "blob": "a9a09eee2bb2ce8d9184cc6e5e3f9003d6f85811",
+      "finding": "102view records, ordinary text positioning/spacing/quotes/invisibility. No named delimiter/backslash escape assertion in case metadata; metadata absence is bounded evidence, not global history absence."
+    }
+  ],
+  "latest_reviewed_draft": 221,
+  "current_pr_metadata_entries": 151,
+  "novelty_limit": "Closest exact original source/assertions checked, not a proof about inaccessible histories or all parser tests. Existing lexer, raw balanced parentheses, continuation, octal, quote and font metrics retain their credit.",
+  "claim": "One coordinator, isolated syntax clause directory; no new upstream mapping claim."
+}
