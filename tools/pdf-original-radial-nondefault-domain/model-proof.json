@@ -1,0 +1,39 @@
+{
+  "guards": 44,
+  "visits72": 5344,
+  "visits144": 21376,
+  "wrong_models": {
+    "missing": {
+      "wrong72": 544,
+      "wrong144": 2176
+    },
+    "ignored-domain": {
+      "wrong72": 272,
+      "wrong144": 1088
+    },
+    "wrong-band-radius": {
+      "wrong72": 131,
+      "wrong144": 524
+    }
+  },
+  "xref_offsets": [
+    15,
+    64,
+    121,
+    289,
+    1121,
+    1448
+  ],
+  "startxref": 1777,
+  "streams": [
+    781
+  ],
+  "parameter": "s=(radius-16)/32;t=2+4s;bound t4 ->radius32",
+  "radii": [
+    16,
+    32,
+    48
+  ],
+  "circle_control": "Independent four-cubic circle approximations; analytic radius guards exclude all contour pixels; no whole-image equality claim",
+  "new_function_or_decoder_credit": 0
+}

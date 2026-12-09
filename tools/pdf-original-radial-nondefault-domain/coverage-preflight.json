@@ -1,0 +1,24 @@
+{
+  "id": "ISO-RADIAL-NONDEFAULT-DOMAIN-01",
+  "primary": "ISO32000-1:2008 8.7.4.5.4/Table81",
+  "support": "7.10.4 stitching functions",
+  "assertion": "Radial circle parameter s maps to t=2+4s before evaluating a Domain[2,6] function. A frozen black/white discontinuity at t4 is at radius32 between concentric radii16and48, equivalent to Domain[0,1] bound.5 and independent circles.",
+  "prior": [
+    {
+      "blob": "3d3d10cf27ae8c1e0270cfb7ba35d190b6464c8f",
+      "assertion": "ShadingDomainRescalesT is axial; radial assertions cover concentric/cone and Extend at default Domain."
+    },
+    {
+      "repo": "OnePDF",
+      "pin": "7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "blob": "656be8e4370c1ad0aa349fabf3175c235c03ca50",
+      "assertion": "AxialMapsThroughTheDomainAndRejectsADegenerateAxis checks Domain[2,4]. Exact radial tests use default Domain[0,1]; no radial nondefault Domain assertion."
+    }
+  ],
+  "mapping": {
+    "status": "Unverified; manifest entries issue7847_radial,radial_gradients,pdfspec-radial-gradient prove radial inventory presence only, not this Domain behavior. No upstream PDF or assets fetched; no mapping credit."
+  },
+  "coverage": "Radial nondefault parameter-domain raster integration only; no new function/decoder arithmetic or generic radial Extend credit.",
+  "legality": "Positive finite radii16,48; nondegenerate domain2..6; function Domain includes entire shading Domain; increasing stitching bound4; ordinary constant exponential subfunctions; no malformed/security input.",
+  "prior_holds": "Zero-radius,Type1,shading-opacity and other reference holds unchanged."
+}
