@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "id": "ISO-TYPE3-SHARED-IMAGE-RESOURCE-01",
+  "status": "analytic models only; measured capture evidence pending",
+  "models": [
+    {
+      "name": "second-page-font-image-omitted",
+      "affectedPage": 1,
+      "affectedRegions": [
+        "glyph-0-0",
+        "glyph-1-0",
+        "glyph-2-0",
+        "glyph-0-1",
+        "glyph-1-1",
+        "glyph-2-1"
+      ],
+      "expectedWrongVisits72": 216,
+      "expectedWrongVisits144": 864,
+      "wrongRGB": [
+        255,
+        0,
+        255
+      ],
+      "basis": "The unpainted glyph tile leaves magenta underpaint; none of the six literal image colors is magenta."
+    },
+    {
+      "name": "image-row-order-inverted",
+      "affectedPages": [
+        0,
+        1
+      ],
+      "basis": "All three top colors differ from their corresponding bottom colors. Each glyph panel has six6x6 guards.",
+      "expectedWrongVisitsPerPage72": 216,
+      "expectedWrongVisitsPerPage144": 864
+    },
+    {
+      "name": "second-page-uses-first-page-placement",
+      "affectedPage": 1,
+      "basis": "Second-page glyph origin changes from20,40 to32,56; the literal page1 grid guards and blue identity marker cannot be satisfied by page0 content."
+    }
+  ],
+  "noNegativePdfGenerated": true,
+  "scope": "Models are discriminators, not production outcomes."
+}

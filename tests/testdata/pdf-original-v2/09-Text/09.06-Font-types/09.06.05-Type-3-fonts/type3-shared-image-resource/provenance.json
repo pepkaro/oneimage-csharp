@@ -1,0 +1,34 @@
+{
+  "license": "MIT",
+  "id": "ISO-TYPE3-SHARED-IMAGE-RESOURCE-01",
+  "input_sha256": "979c626ae850557095b71df84086805fd66a449c066b1b7dde181a2c517123fc",
+  "oracle_sha256": "51f4d6e9dad5d267acda9bf4703708849cbfb7d9d19c548a87a5c2d898d92dd1",
+  "test_sha256": "a057d4adedb0989f7e721ea661899055a917c7af90ea49127b70e9645505de52",
+  "clause": "ISO32000-1:2008 9.6.5/Table112/Table113",
+  "page_sizes": [
+    [
+      292,
+      120
+    ],
+    [
+      292,
+      120
+    ]
+  ],
+  "render_settings": {
+    "background": "opaque white",
+    "annotations": "off",
+    "page_box": "explicit CropBox equals MediaBox",
+    "same_document_page_order": [
+      0,
+      1
+    ],
+    "dpis": [
+      72,
+      144
+    ]
+  },
+  "expected_source": "Four unchanged PDFium153.0.7999.0 captures selected after all twelve references pass every declared interior and dimension.",
+  "reference_evidence": "../../../../../../../tools/pdf-original-type3-shared-image-resource",
+  "scope": "Declared interiors/dimensions, not whole-raster equality or full upstream scene parity."
+}

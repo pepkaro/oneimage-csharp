@@ -1,0 +1,30 @@
+{
+  "standard": "ISO32000-1:2008",
+  "url": "https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf",
+  "bytes": 22491828,
+  "sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+  "physical_pages": [
+    267,
+    268
+  ],
+  "printed_pages": [
+    259,
+    260
+  ],
+  "clauses": [
+    "9.6.5/Table112",
+    "9.6.5/Table113"
+  ],
+  "basis": "CharProcs may describe image objects; font Resources lists named images used by glyphs. Each text-show invocation resolves and invokes the glyph description. This construction uses a colored d0 with horizontal width700, wy0 and exact FontBBox[0,0,600,400]; the font image is a complete3x2 RGB8 stream. Both pages refer to the same font and complete ordinary resources.",
+  "width_array": "Direct [700]; Table112 recommends indirect but does not require it.",
+  "tagging": "Not Tagged PDF; no mandatory Tagged-font descriptor condition applies.",
+  "not_exercised": [
+    "missing resources",
+    "d1 image restriction",
+    "recursion",
+    "damaged stream recovery",
+    "emoji/font asset reproduction"
+  ],
+  "scope": "Ordinary bounded writer-conforming static image painting; not a security or malformed/crash reproduction.",
+  "source_text_stored": false
+}
