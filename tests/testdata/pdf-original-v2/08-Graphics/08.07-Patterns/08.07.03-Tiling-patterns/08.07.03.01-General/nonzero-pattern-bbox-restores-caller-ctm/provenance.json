@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "id": "ISO-NONZERO-PATTERN-BBOX-CALLER-CTM-01",
+  "license": "MIT",
+  "origin": "Independently authored four-color tiling cells, bare post-paint markers, equivalent normalized pattern and flat controls; no fonts, upstream or private assets",
+  "standard": [
+    "ISO32000-1:2008 8.7.2",
+    "8.7.3.1/Table75 BBox and pattern-cell save/restore"
+  ],
+  "contract": "Pattern BBox[4 6 20 22] with identity Matrix paints the defined phase and restores caller coordinates without explicit page q/Q; normalized translated pattern and explicit flat quadrants/markers independently match.",
+  "fixture": {
+    "file": "original.pdf",
+    "bytes": 4609,
+    "sha256": "7c0363885067fa02bd0555b7e570dc04f58df11e6c96fbeb29bbb6c1b8e048c8",
+    "version": "1.7",
+    "page": 0,
+    "width": 256,
+    "height": 160
+  },
+  "oracle": {
+    "file": "oracle.json",
+    "sha256": "865e919d19ec737046fa667b04cc1d73be352968b7a5ce63c1ada74a2aeb236a",
+    "guards": 168,
+    "visits72": 10656,
+    "visits144": 42624,
+    "frozen_before_capture": true,
+    "edge_pixels_scored": false
+  },
+  "selected_expected_images": [
+    {
+      "dpi": 72,
+      "file": "expected-72.png",
+      "source_engine": "pdfium",
+      "sha256": "81b3926fcbca1f7cfa35ab8117d1d11d27e0a67a534a06716e3fcc4d637d5ccb",
+      "width": 256,
+      "height": 160
+    },
+    {
+      "dpi": 144,
+      "file": "expected-144.png",
+      "source_engine": "pdfium",
+      "sha256": "f3dab5af42472ed9758f7a4d894721e3257b396e3cbbeffb32e97e586f58c1ef",
+      "width": 512,
+      "height": 320
+    }
+  ],
+  "executable_assertion": {
+    "path": "tests/OneImage.Pdf.Tests/NonzeroPatternBBoxCallerStateTests.cs",
+    "method": "NonzeroBBoxPaintingRestoresCallerCoordinatesWithoutExplicitQ",
+    "source_sha256": "5224e6291a3d8f10aa24ee4c9938358fb8ad7017afd54441dd13fdf0a5c22e5e"
+  },
+  "evidence_directory": "tools/pdf-original-nonzero-pattern-bbox-restores-caller-ctm",
+  "upstream_correspondence": {
+    "case": "nonzero-pattern-bbox-restores-caller-ctm",
+    "upstream_id": "mozilla:tiling-pattern-box",
+    "pin": "d4da7f6542bfdf7f256db30f28fa7057c9006ca3",
+    "manifest_blob": "f78b1186f3da8dcd5bcfba2d00ce341e41084006",
+    "row_zero_based": 778,
+    "source_record": {
+      "id": "tiling-pattern-box",
+      "file": "pdfs/tiling-pattern-box.pdf",
+      "md5": "09100872824fc14012bd8f9bf4dbc632",
+      "rounds": 1,
+      "link": false,
+      "type": "eq"
+    },
+    "behavior_documentation": "https://github.com/mozilla/pdf.js/commit/d3dc8f16b5ded12298a4d72b4684489811d642a0",
+    "verified_narrow_association": "Painting a tiling pattern with nonzero BBox origin must reverse its internal translation so later page graphics remain at their original coordinates.",
+    "original_variation": "Independently authored four-color16-unit cell with BBox[4 6 20 22], an equivalent zero-origin translated-pattern control, explicit flat cells and bare post-paint markers. No source cube, dash or PDF bytes copied.",
+    "credit_limit": "Only nonzero-BBox pattern-painting state restoration. No full-row, unseen source scene, generic pattern phase/reflection/clip or suite credit.",
+    "upstream_assets_retrieved": 0,
+    "actual_upstream_executions": 0,
+    "full_row_credit": false,
+    "suite_parity": false
+  },
+  "reference_views": 6,
+  "reference_guarded_visits": 159840,
+  "reference_wrong": 0,
+  "product_unique_rows": 2,
+  "product_guarded_visits": 53280,
+  "product_wrong": 0,
+  "wrong_model_comparisons": 18,
+  "compilation": {
+    "standalone_focused": true,
+    "analyzers": 5,
+    "warnings_as_errors": true,
+    "diagnostics": 0
+  },
+  "normal_project_full_CI": "Not run; unverified",
+  "scope": "Declared opaque interiors and dimensions only, not full-image equality.",
+  "new_credit": "One nonzero-pattern-BBox caller-coordinate restoration raster integration, narrowly associated with tiling-pattern-box; no full-row, generic phase/reflection/clipping or suite credit."
+}

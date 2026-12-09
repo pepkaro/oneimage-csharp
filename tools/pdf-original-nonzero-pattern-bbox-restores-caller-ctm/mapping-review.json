@@ -1,0 +1,23 @@
+{
+  "case": "nonzero-pattern-bbox-restores-caller-ctm",
+  "upstream_id": "mozilla:tiling-pattern-box",
+  "pin": "d4da7f6542bfdf7f256db30f28fa7057c9006ca3",
+  "manifest_blob": "f78b1186f3da8dcd5bcfba2d00ce341e41084006",
+  "row_zero_based": 778,
+  "source_record": {
+    "id": "tiling-pattern-box",
+    "file": "pdfs/tiling-pattern-box.pdf",
+    "md5": "09100872824fc14012bd8f9bf4dbc632",
+    "rounds": 1,
+    "link": false,
+    "type": "eq"
+  },
+  "behavior_documentation": "https://github.com/mozilla/pdf.js/commit/d3dc8f16b5ded12298a4d72b4684489811d642a0",
+  "verified_narrow_association": "Painting a tiling pattern with nonzero BBox origin must reverse its internal translation so later page graphics remain at their original coordinates.",
+  "original_variation": "Independently authored four-color16-unit cell with BBox[4 6 20 22], an equivalent zero-origin translated-pattern control, explicit flat cells and bare post-paint markers. No source cube, dash or PDF bytes copied.",
+  "credit_limit": "Only nonzero-BBox pattern-painting state restoration. No full-row, unseen source scene, generic pattern phase/reflection/clip or suite credit.",
+  "upstream_assets_retrieved": 0,
+  "actual_upstream_executions": 0,
+  "full_row_credit": false,
+  "suite_parity": false
+}

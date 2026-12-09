@@ -1,0 +1,24 @@
+{
+  "edition": "ISO32000-1:2008",
+  "source": "https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf",
+  "sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+  "verified": true,
+  "physical_pages": {
+    "121": "a11f3c6cb7dec3c61a3a1f8af4f7676e0dde40202c6e36358f429f84dd505522",
+    "130": "596b810b3c811c6619b361018a8bcd25df76c709a80f604e4b553705294651cb",
+    "180": "5dd5b631029dca4be1c6f58f4a838bec157606b4fb2fb6f84e3fb400cca999a1",
+    "181": "49e8479e31b5ee65214610f5603d99f1ad4a42dcc9a5b6934c01c5595d9e4410",
+    "182": "f801eaa9ff8368356912884550b2c04148a4adff75a86b62abb29c286b2a973b",
+    "183": "943d29ab01e752145f70d5993b788fe1a97dd6c3fd014420eccde8c1f9281d18",
+    "184": "e6331f050f28edc8bd7c2578e0f81b34ffac64856be8d5569a5b01a410aaec34"
+  },
+  "rules": [
+    "8.7.3.1/Table75 BBox denotes left,bottom,right,top in pattern space and clips the pattern cell; nonzero origins are valid.",
+    "8.7.3.1 places the key cell at the pattern-space origin, replicates by XStep/YStep and controls phase with Matrix translation.",
+    "8.7.3.1 explicitly saves caller graphics state, installs the parent initial state with pattern Matrix, paints the cell, then restores saved state. Later bare caller graphics must retain their page coordinates.",
+    "A zero-origin cell with translated Matrix[1 0 0 1 4 6] is an independent equivalent control for source coordinates inside BBox[4 6 20 22] with identity Matrix. Flat quadrants and markers are independently enumerated."
+  ],
+  "legality": "PDF1.7; six finite acyclic objects, three streams; positive nonzero16-unit steps, complete empty resources, PaintType1/TilingType1; no explicit page q/Q/cm, fonts, images, alpha, masks, cycles or external assets",
+  "coverage": "Nonzero-BBox implicit state restoration only; phase/reflection/generic BBox clipping and backdrop blending are controls, not new coverage",
+  "status": "Exact retained primary rules verified before reference capture"
+}
