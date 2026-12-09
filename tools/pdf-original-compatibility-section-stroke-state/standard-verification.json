@@ -1,0 +1,22 @@
+{
+  "document": "PDF32000-1:2008",
+  "sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+  "url": "https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf",
+  "primary": [
+    "7.8.2/Table32"
+  ],
+  "support": [
+    "8.4.3.2 line width",
+    "8.4.4 q/Q"
+  ],
+  "inspected_physical_pages_zero_based": [
+    89
+  ],
+  "reasoning": [
+    "Compatibility delimiters bracket handling of unrecognized operators; they are not graphics objects or graphics state.",
+    "All operators in this original are recognized PDF1.7 operators. A stroke inside BX/EX executes normally, and its width12 update remains active after EX.",
+    "The original brackets one complete path painting inside a balanced compatibility section, inside a separately balanced q/Q; the second subject path is complete after EX. No improper nesting or open path at boundaries.",
+    "Direct width12 strokes and independently filled12-point rectangles provide two controls; width4 is an observable forbidden reset, not an invented reader requirement."
+  ],
+  "legality": "ASCII PDF1.7, four objects, one stream, empty complete resources, finite moderate coordinates. No unknown operators, fonts, images, decoder, transparency, private assets or external references."
+}

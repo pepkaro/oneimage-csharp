@@ -1,0 +1,82 @@
+[
+  {
+    "repository": "pepkaro/onepdf-csharp",
+    "pin": "7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+    "path": "tests/OnePdf.Tests/Content/InterpreterTests.cs",
+    "blob": "41a57b97a16c51637fa7cd34e8052bedd9fcc99a",
+    "source_sha256": "10d7f9071b81049992dca1411b3059c871c225eb2e5f7b52fc356a3a76c5069e",
+    "conclusion": "CompatibilitySectionsHideUnknownOperators only asserts absence of a zork diagnostic for BX zork EX; no known stroke or post-EX width pixels."
+  },
+  {
+    "repository": "pepkaro/onepdf-csharp",
+    "pin": "7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+    "path": "src/OnePdf/Content/ContentInterpreter.cs",
+    "blob": "faf1a60298437ae9508babe2a2e7552f9f000093",
+    "source_sha256": "9c5e884bc98ff01472f9efa0b20a8055deeb75f572f48b71b46dc80d7ece33fd",
+    "conclusion": "BeginCompat/EndCompat change only the compatibility nesting counter; LineWidth updates the graphics state. Save/Restore are distinct dispatch cases. Static route evidence, no runtime claim."
+  },
+  {
+    "repository": "pepkaro/onepdf-csharp",
+    "pin": "7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+    "path": "tests/OnePdf.Tests/Content/DisplayListTests.cs",
+    "blob": "c6a19b7ff355635f9ee64c028f42dc7876cc143c",
+    "source_sha256": "e5090dd421e56c81f93eacb909aa7c5e03fa50a989c950ebb114568c1673446b",
+    "conclusion": "Inspected display-list assertions do not contain this balanced-compatibility known-stroke/post-EX witness."
+  },
+  {
+    "repository": "pepkaro/oneimage-csharp",
+    "pin": "6273b2a6cfd734aca187b2ba65717cdee6640ecb",
+    "path": "tests/OneImage.Pdf.Tests/MarkedContentLineWidthPersistenceTests.cs",
+    "blob": "9cbbf7e833f1def35d1c27603000cdd5a9e41a70",
+    "source_sha256": "3f2f26345eee8eec80bf632a45e6b66e327da452d7909a99c2ca297b0a3ef928",
+    "conclusion": "Exact #201 original contains BMC/EMC and zero BX/EX; it retains marked-content and stroke-control credit. The preflight's mention of BDC was broader than this original and is corrected here."
+  },
+  {
+    "repository": "pepkaro/oneimage-csharp",
+    "pin": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+    "path": "tests/OneImage.Pdf.Tests/SpecTruth/StrokeTests.cs",
+    "blob": "1e847f6bd7c18eabf10a73ae886e765e893d2718",
+    "source_sha256": "58cb3cb1983c70596076c5377509fc03169acda6bb97ea7b01d8d0727820b964",
+    "conclusion": "LineParametersRestoredByQ concerns explicit q/Q. Line-width geometry remains existing credit."
+  },
+  {
+    "repository": "pepkaro/oneimage-csharp",
+    "pin": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+    "path": "tests/OneImage.Pdf.Tests/SpecTruth/StructureTests.cs",
+    "blob": "4358860e445cf8243fb6ea73543526075f7bf70d",
+    "source_sha256": "1005d99e4199c7727f6b0164a3959cc61535e4082d0b62bc07076d7a9f113a91",
+    "conclusion": "Inspected stock structure assertions contain no balanced BX/EX known-stroke/post-EX raster witness."
+  },
+  {
+    "repository": "pepkaro/oneimage-csharp",
+    "pin": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+    "path": "tests/OneImage.Pdf.Tests/SpecTruth/GeometryTests.cs",
+    "blob": "73db589cb4cbc4031e3fe81fc30a223e97ebe435",
+    "source_sha256": "80786ff5d3300aaf52fb2c9c68911f61cfe05754216e4fca18bb426eb57c7b0c",
+    "conclusion": "Inspected geometry assertions contain no compatibility delimiter operator sequence; lowercase bx in a coordinate formula is not an operator match."
+  },
+  {
+    "repository": "pepkaro/oneimage-csharp",
+    "pin": "e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd",
+    "path": "tools/pdf-original-corpus-v2/geometry/generate.py",
+    "blob": "dcdac41134ed99d4496132ff8128689e6242b30b",
+    "source_sha256": "b03df26f1accc273aee45c5eb9d8b65deff9d63969203d22db189f0781bb46cb",
+    "conclusion": "Exact geometry originals contain no BX or EX operator."
+  },
+  {
+    "repository": "pepkaro/oneimage-csharp",
+    "pin": "e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd",
+    "path": "tools/pdf-original-corpus-v2/stroke/generate.py",
+    "blob": "60a030321f8298fc75c28fad8119c031049afc13",
+    "source_sha256": "2d8fa4ee755731bd3dfed2725416f2e73ddf37198a65c2a025214e20c8851eba",
+    "conclusion": "Exact cap originals contain no BX or EX operator."
+  },
+  {
+    "repository": "pepkaro/oneimage-csharp",
+    "pin": "e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd",
+    "path": "tools/pdf-original-corpus-v2/text/generate.py",
+    "blob": "cb1b340506b522a74e38b86aa39f72d98c9d0669",
+    "source_sha256": "9cb0f62b4a86366de385a4f05014a7916f1596c0297f2ac1cad2d5c0f9832b11",
+    "conclusion": "Exact text originals contain no BX or EX operator."
+  }
+]
