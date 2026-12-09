@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "batch": "ISO-BALANCED-LITERAL-PARENTHESES-RASTER-01",
+  "status": "preflight only",
+  "fixture_version": "2.0",
+  "cases": [
+    {
+      "id": "balanced-literal-parentheses-paint",
+      "file": "original.pdf",
+      "sha256": "de52da5f05a389dec964e9c07f15465ab4b2c6c6e13ac1e2bfc3d1f0bcfc42ec",
+      "page": 0,
+      "page_count": 1,
+      "dpis": [
+        72,
+        144
+      ],
+      "width": 512,
+      "height": 192,
+      "user_unit": 1,
+      "license": "MIT",
+      "contract": "The inner balanced parentheses in literal ((X)) are codes28/29 and paint authored marks; ordinary L/R glyph aliases, explicit positioning and flat controls match.",
+      "scope": "Raster integration only; existing lexer unit coverage retained",
+      "upstream_association": {
+        "status": "not established",
+        "full_row_credit": false
+      }
+    }
+  ]
+}
