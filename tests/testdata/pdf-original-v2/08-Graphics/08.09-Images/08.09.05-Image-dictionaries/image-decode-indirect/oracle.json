@@ -1,0 +1,591 @@
+{
+  "schema": 1,
+  "id": "ISO-IMAGE-DECODE-INDIRECT-01",
+  "width": 336,
+  "height": 128,
+  "coordinate_system": "integer half-open PDF bottom-left rectangles; captures top-row-first",
+  "color": "exact opaque endpoint Gray RGB; no antialiasing boundary scoring",
+  "decoded_sample_bits": [
+    0,
+    1
+  ],
+  "decode": [
+    1,
+    0
+  ],
+  "expected_rgb": [
+    [
+      255,
+      255,
+      255
+    ],
+    [
+      0,
+      0,
+      0
+    ]
+  ],
+  "regions": [
+    {
+      "name": "direct/left",
+      "rect": [
+        20,
+        48,
+        24,
+        32
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "direct",
+      "role": "decode-left"
+    },
+    {
+      "name": "direct/right",
+      "rect": [
+        52,
+        48,
+        24,
+        32
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "panel": "direct",
+      "role": "decode-right"
+    },
+    {
+      "name": "direct/red-left",
+      "rect": [
+        13,
+        44,
+        2,
+        40
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ],
+      "panel": "direct",
+      "role": "guard"
+    },
+    {
+      "name": "direct/red-right",
+      "rect": [
+        81,
+        44,
+        2,
+        40
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ],
+      "panel": "direct",
+      "role": "guard"
+    },
+    {
+      "name": "direct/red-top",
+      "rect": [
+        20,
+        89,
+        56,
+        2
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ],
+      "panel": "direct",
+      "role": "guard"
+    },
+    {
+      "name": "direct/red-bottom",
+      "rect": [
+        20,
+        37,
+        56,
+        2
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ],
+      "panel": "direct",
+      "role": "guard"
+    },
+    {
+      "name": "direct/white-left",
+      "rect": [
+        8,
+        44,
+        2,
+        40
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "direct",
+      "role": "guard"
+    },
+    {
+      "name": "direct/white-right",
+      "rect": [
+        87,
+        44,
+        2,
+        40
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "direct",
+      "role": "guard"
+    },
+    {
+      "name": "whole-array/left",
+      "rect": [
+        100,
+        48,
+        24,
+        32
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "whole-array",
+      "role": "decode-left"
+    },
+    {
+      "name": "whole-array/right",
+      "rect": [
+        132,
+        48,
+        24,
+        32
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "panel": "whole-array",
+      "role": "decode-right"
+    },
+    {
+      "name": "whole-array/red-left",
+      "rect": [
+        93,
+        44,
+        2,
+        40
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ],
+      "panel": "whole-array",
+      "role": "guard"
+    },
+    {
+      "name": "whole-array/red-right",
+      "rect": [
+        161,
+        44,
+        2,
+        40
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ],
+      "panel": "whole-array",
+      "role": "guard"
+    },
+    {
+      "name": "whole-array/red-top",
+      "rect": [
+        100,
+        89,
+        56,
+        2
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ],
+      "panel": "whole-array",
+      "role": "guard"
+    },
+    {
+      "name": "whole-array/red-bottom",
+      "rect": [
+        100,
+        37,
+        56,
+        2
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ],
+      "panel": "whole-array",
+      "role": "guard"
+    },
+    {
+      "name": "whole-array/white-left",
+      "rect": [
+        88,
+        44,
+        2,
+        40
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "whole-array",
+      "role": "guard"
+    },
+    {
+      "name": "whole-array/white-right",
+      "rect": [
+        167,
+        44,
+        2,
+        40
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "whole-array",
+      "role": "guard"
+    },
+    {
+      "name": "element-array/left",
+      "rect": [
+        180,
+        48,
+        24,
+        32
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "element-array",
+      "role": "decode-left"
+    },
+    {
+      "name": "element-array/right",
+      "rect": [
+        212,
+        48,
+        24,
+        32
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "panel": "element-array",
+      "role": "decode-right"
+    },
+    {
+      "name": "element-array/red-left",
+      "rect": [
+        173,
+        44,
+        2,
+        40
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ],
+      "panel": "element-array",
+      "role": "guard"
+    },
+    {
+      "name": "element-array/red-right",
+      "rect": [
+        241,
+        44,
+        2,
+        40
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ],
+      "panel": "element-array",
+      "role": "guard"
+    },
+    {
+      "name": "element-array/red-top",
+      "rect": [
+        180,
+        89,
+        56,
+        2
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ],
+      "panel": "element-array",
+      "role": "guard"
+    },
+    {
+      "name": "element-array/red-bottom",
+      "rect": [
+        180,
+        37,
+        56,
+        2
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ],
+      "panel": "element-array",
+      "role": "guard"
+    },
+    {
+      "name": "element-array/white-left",
+      "rect": [
+        168,
+        44,
+        2,
+        40
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "element-array",
+      "role": "guard"
+    },
+    {
+      "name": "element-array/white-right",
+      "rect": [
+        247,
+        44,
+        2,
+        40
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "element-array",
+      "role": "guard"
+    },
+    {
+      "name": "flat/left",
+      "rect": [
+        260,
+        48,
+        24,
+        32
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "flat",
+      "role": "decode-left"
+    },
+    {
+      "name": "flat/right",
+      "rect": [
+        292,
+        48,
+        24,
+        32
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "panel": "flat",
+      "role": "decode-right"
+    },
+    {
+      "name": "flat/red-left",
+      "rect": [
+        253,
+        44,
+        2,
+        40
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ],
+      "panel": "flat",
+      "role": "guard"
+    },
+    {
+      "name": "flat/red-right",
+      "rect": [
+        321,
+        44,
+        2,
+        40
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ],
+      "panel": "flat",
+      "role": "guard"
+    },
+    {
+      "name": "flat/red-top",
+      "rect": [
+        260,
+        89,
+        56,
+        2
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ],
+      "panel": "flat",
+      "role": "guard"
+    },
+    {
+      "name": "flat/red-bottom",
+      "rect": [
+        260,
+        37,
+        56,
+        2
+      ],
+      "rgb": [
+        255,
+        0,
+        0
+      ],
+      "panel": "flat",
+      "role": "guard"
+    },
+    {
+      "name": "flat/white-left",
+      "rect": [
+        248,
+        44,
+        2,
+        40
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "flat",
+      "role": "guard"
+    },
+    {
+      "name": "flat/white-right",
+      "rect": [
+        327,
+        44,
+        2,
+        40
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "flat",
+      "role": "guard"
+    },
+    {
+      "name": "marker",
+      "rect": [
+        318,
+        114,
+        4,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "panel": "page",
+      "role": "guard"
+    },
+    {
+      "name": "paper",
+      "rect": [
+        4,
+        4,
+        8,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "panel": "page",
+      "role": "guard"
+    }
+  ],
+  "visits72": 8400,
+  "visits144": 33600,
+  "models": {
+    "ignore_all_decode": {
+      "wrong72": 4608,
+      "wrong144": 18432
+    },
+    "ignore_whole_array": {
+      "wrong72": 1536,
+      "wrong144": 6144
+    },
+    "ignore_element_references": {
+      "wrong72": 1536,
+      "wrong144": 6144
+    }
+  },
+  "scope": "Image Decode indirection only; direct inversion, bit unpacking and generic reference resolution already have tests and earn no duplicate credit"
+}
