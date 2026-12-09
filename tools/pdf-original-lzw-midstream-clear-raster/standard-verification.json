@@ -1,0 +1,21 @@
+{
+  "edition": "ISO32000-1:2008",
+  "primary": "7.4.4.2",
+  "support": [
+    "7.4.4.3/Table8 defaults",
+    "8.9.3",
+    "8.9.5.1"
+  ],
+  "primary_pdf_sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+  "physical_pages_zero_based": [
+    33,
+    34
+  ],
+  "page_text_hashes": {
+    "33": "286b3fbe3e37e665dd88eddacb00ecfa632fb5ee4b8022a82f1de813eab41980",
+    "34": "0341f7ed788b3483acd4e61e306d650889ca3c94b3cc847ee67c96fce60e58bb"
+  },
+  "verified_before_captures": true,
+  "rule": "The encoder may clear before table fullness. Both sides restart initial tables and9bit width while codes remain continuously high-order-bit packed. Final EOD padding is zero.",
+  "fixture_legality": "Complete small8sample image; two legal clear codes, complete EOD, zero7bit tail padding, only allocated dictionary references; no malformed stream, truncation, extreme expansion or recovery behavior."
+}

@@ -1,0 +1,191 @@
+{
+  "codewords": [
+    256,
+    0,
+    255,
+    258,
+    256,
+    255,
+    0,
+    258,
+    257
+  ],
+  "expected": [
+    0,
+    255,
+    0,
+    255,
+    255,
+    0,
+    255,
+    0
+  ],
+  "packed": {
+    "bytes": [
+      128,
+      0,
+      31,
+      240,
+      40,
+      3,
+      252,
+      1,
+      2,
+      128,
+      128
+    ],
+    "used_bits": 81,
+    "zero_pad_bits": 7
+  },
+  "decoded": {
+    "bytes": [
+      0,
+      255,
+      0,
+      255,
+      255,
+      0,
+      255,
+      0
+    ],
+    "trace": [
+      {
+        "code_index": 0,
+        "clear": true,
+        "table_next": 258
+      },
+      {
+        "code_index": 2,
+        "entry": 258,
+        "bytes": [
+          0,
+          255
+        ]
+      },
+      {
+        "code_index": 3,
+        "entry": 259,
+        "bytes": [
+          255,
+          0
+        ]
+      },
+      {
+        "code_index": 4,
+        "clear": true,
+        "table_next": 258
+      },
+      {
+        "code_index": 6,
+        "entry": 258,
+        "bytes": [
+          255,
+          0
+        ]
+      },
+      {
+        "code_index": 7,
+        "entry": 259,
+        "bytes": [
+          0,
+          255
+        ]
+      }
+    ]
+  },
+  "controlCodes": [
+    256,
+    0,
+    255,
+    0,
+    255,
+    255,
+    0,
+    255,
+    0,
+    257
+  ],
+  "controlPacked": {
+    "bytes": [
+      128,
+      0,
+      31,
+      224,
+      7,
+      251,
+      252,
+      0,
+      255,
+      0,
+      64,
+      64
+    ],
+    "used_bits": 90,
+    "zero_pad_bits": 6
+  },
+  "clear_bit_positions": [
+    0,
+    36
+  ],
+  "code_size": 9,
+  "second_clear_resumes_bit": 45,
+  "qualification": "Hosted JavaScript model only; native and primary-document verification pending",
+  "width": 640,
+  "height": 128,
+  "panel_bases": [
+    16,
+    176,
+    336,
+    496
+  ],
+  "y": 32,
+  "cell_width": 16,
+  "cell_height": 64,
+  "pdf_objects": 7,
+  "pdf_streams": 4,
+  "xref_offsets": [
+    15,
+    64,
+    121,
+    302,
+    551,
+    744,
+    938
+  ],
+  "startxref": 1108,
+  "regions": 51,
+  "visits72": 44864,
+  "visits144": 179456,
+  "models": {
+    "stale-code258": {
+      "decoded_samples": [
+        0,
+        255,
+        0,
+        255,
+        255,
+        0,
+        0,
+        255
+      ],
+      "wrong72": 1440,
+      "wrong144": 5760
+    },
+    "post-clear-output-omitted": {
+      "decoded_samples": [
+        0,
+        255,
+        0,
+        255,
+        255,
+        255,
+        255,
+        255
+      ],
+      "wrong72": 1440,
+      "wrong144": 5760
+    }
+  },
+  "hosted_model_only": true,
+  "native_qualification": false
+}

@@ -1,0 +1,52 @@
+{
+  "scope": "Supplemental image-raster assertion only. Raw LZW table reset is already covered; zero new raw-decoder, generic LZW, EarlyChange/code-width-growth, upstream-row or suite credit.",
+  "exact_sources": [
+    {
+      "repo": "pepkaro/oneimage-csharp",
+      "pin": "aab0b481ec5fe661c5a19b85f687123d6964e0ba",
+      "path": "tools/pdf-original-lzw-image-earlychange/author.py",
+      "blob": "70e63b82b3a47b04e08f573ffdb8378c6654e846",
+      "finding": "Only initial256 and final257; next_code asserted below4096, so no midstream table reset. Existing0/1/default EarlyChange,9to10-bit growth and reuse credit unchanged."
+    },
+    {
+      "repo": "pepkaro/oneimage-csharp",
+      "pin": "aab0b481ec5fe661c5a19b85f687123d6964e0ba",
+      "path": "tools/pdf-original-lzw-image-earlychange/source-audit.json",
+      "blob": "035d7cac522e761dbf0c54961a628949a40d730b",
+      "finding": "Explicitly declares no full-table reset; independently preserves raw decoder coverage. Stock ImageTests/canonical filter generator/original40 and exact Flate cases were source-audited there."
+    },
+    {
+      "repo": "pepkaro/onepdf-csharp",
+      "pin": "7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "path": "tests/OnePdf.Tests/Filters/FilterTests.cs",
+      "blob": "7a9a8adb5b3188add86d582171b3fc50d1e90512",
+      "assertion": "LzwTests.RoundTripsAcrossWidthChangesAndTableResets",
+      "finding": "Positive raw decoding assertion already covers table resets; it is not a missing decoder rule. Same blob rechecked at d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8. Excluded unrelated malformed/limit tests are not used."
+    },
+    {
+      "repo": "pepkaro/onepdf-csharp",
+      "pin": "7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "path": "src/OnePdf/Filters/Lzw.cs",
+      "blob": "57dcf799d957347672a6ee119fd7a73043e656bc",
+      "finding": "Clear branch calls ResetTable and continues, keeping the input bit accumulator; static implementation attribution only, not runtime result."
+    },
+    {
+      "repo": "pepkaro/oneimage-csharp",
+      "pin": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "path": "tests/OneImage.Pdf.Tests/SpecTruth/ImageTests.cs",
+      "blob": "376ebb255fbeb59940587774adf36e9031b7791b",
+      "finding": "Closest image rendering assertions cover samples,Decode,placement,masks and inline images; no LZW reset raster witness."
+    },
+    {
+      "repo": "pepkaro/oneimage-csharp",
+      "pin": "ec8d8cef34d8d763809cc1304b9eae71dc0fe254",
+      "path": "tools/pdf-original-literal-delimiter-escapes/author-template.cs.txt",
+      "blob": "c0b9d1aa19cc3c4d8ee4a4544f7bb1c1fcc2b7ea",
+      "finding": "Original owned MIT public-API xUnit harness reused; new fixture/oracle and identity; no new harness/API credit."
+    }
+  ],
+  "reconciled_through": 222,
+  "prior_lzw_rendering": "156 contains no midstream clear; initial-only clear with9to10bit growth remains separately credited",
+  "raw_decoder": "Positive raw table reset tests already covered; no new decoder-rule credit",
+  "mapping": "No verified pinned upstream visual association; no claim about inaccessible histories."
+}
