@@ -1,0 +1,90 @@
+{
+  "records": [
+    {
+      "repo": "pepkaro/oneimage-csharp",
+      "pin": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "path": "tests/OneImage.Pdf.Tests/SpecTruth/ShadingTests.cs",
+      "blob": "3d3d10cf27ae8c1e0270cfb7ba35d190b6464c8f",
+      "source_sha256": "f7ada1ea487887d84b80e0f64abbf8bd0f9af340afb80689f2d1d7f9b79b1485",
+      "disposition": "PatternAsStrokeColor uses identity CTM, no dash. PatternIgnoresTheCtmAtPaintTime is fill-only; ShUsesTheCtm is direct horizontal shading. None asserts transformed patterned dash/width."
+    },
+    {
+      "repo": "pepkaro/oneimage-csharp",
+      "pin": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "path": "tests/OneImage.Pdf.Tests/SpecTruth/StrokeTests.cs",
+      "blob": "1e847f6bd7c18eabf10a73ae886e765e893d2718",
+      "source_sha256": "58cb3cb1983c70596076c5377509fc03169acda6bb97ea7b01d8d0727820b964",
+      "disposition": "NonUniformScaleWidensTheStroke and DashScalesWithTheMatrix use solid current colors. Generic stroke geometry retains credit; unrelated edge/malformed behavior not pursued."
+    },
+    {
+      "repo": "pepkaro/oneimage-csharp",
+      "pin": "fc96ef968267bbdbcffc4d2ab638c4d20264ebdc",
+      "path": "tools/mit-pdf-corpus/generate.py",
+      "blob": "2bec22ea083ea4eb6a54f64335e581bf1f3b813f",
+      "source_sha256": "08d35a4dcfb8de6904a28b27acf39161236f4d29eaf72b489ea003c226919551",
+      "disposition": "Original40 corpus has direct sh gradient fills and filled Type1 cells, not transformed Type2-pattern dashed strokes."
+    },
+    {
+      "repo": "mozilla/pdf.js",
+      "pin": "d4da7f6542bfdf7f256db30f28fa7057c9006ca3",
+      "path": "src/display/pattern_helper.js",
+      "blob": "51d4874d503f0bad42427d8fb575b3b3d03b5820",
+      "source_sha256": "c4ff59df8c078a72508658f6e1c987bb74b9afe152a3ef8321d24e6b14c7b7e7",
+      "disposition": "Exact active Type2 pattern pathType.STROKE route inspected. No upstream artwork retrieved."
+    }
+  ],
+  "prior_related": [
+    {
+      "pr": 208,
+      "pin": "3c66499978ff2ff95cfcdcbaedef783a3e8f61fc",
+      "contract": "Type1 nonzero BBox reverses internal translation; identity-scale caller markers, not Type2 transformed stroke/dashes.",
+      "exact_source_hashes": {
+        "NonzeroPatternBBoxCallerStateTests.cs": "5224e6291a3d8f10aa24ee4c9938358fb8ad7017afd54441dd13fdf0a5c22e5e",
+        "author.py": "e5951fdaf0a8dfcc709ad6f8f2c88446ede22f550f03d176c9ac8f5aa69eeae0",
+        "oracle.json": "865e919d19ec737046fa667b04cc1d73be352968b7a5ce63c1ada74a2aeb236a",
+        "model-proof.json": "d8f2e6b9ac0e6d58941cbb50d3ff65e1dfaceef004198c790feaa09cf0998b26"
+      },
+      "assertion_source_verified": "Embedded exact original and oracle hashes, public raster API and literal oracle-driven RGBA assertions; generator/model distinguish the described earlier contract."
+    },
+    {
+      "pr": 209,
+      "contract": "Type1 cell initial width/dash independent of later caller changes, not caller geometry of a Type2 pattern stroke.",
+      "pin": "4baaa023d8ed159797e8d6b2b8aba7cebf612623",
+      "exact_source_hashes": {
+        "TilingCellInitialStrokeStateTests.cs": "8db06a3b800e799ebd6d6d040af751056792024d978e431ce786874bba67d7b8",
+        "author.py": "ca56fee8c8f574e1b57e1273ac29260f6a8731e515ecf14288c52a036b84fbbc",
+        "oracle.json": "c026a1b77f7f285031d4c4bf0e61e74ffa1d7609f755b6aaca471b5d603a7197",
+        "model-proof.json": "9a92efed2cce7ef575804bc406f11b6ebc52efdf049c174d205897bdafa08b25"
+      },
+      "assertion_source_verified": "Embedded exact original and oracle hashes, public raster API and literal oracle-driven RGBA assertions; generator/model distinguish the described earlier contract."
+    }
+  ],
+  "claim_metadata_count": 142,
+  "claims_through": 212,
+  "catalog": {
+    "entries": 102,
+    "related": []
+  },
+  "skipped_duplicates": [
+    {
+      "proposal": "LZW EarlyChange raster integration",
+      "duplicate": "#156",
+      "no_authoring": true
+    },
+    {
+      "proposal": "ASCII85 zero/partial group raster integration",
+      "duplicate": "#128",
+      "no_authoring": true
+    },
+    {
+      "proposal": "RunLength scanline-crossing repeats",
+      "duplicate": "#132",
+      "no_authoring": true
+    },
+    {
+      "proposal": "array of scalar shading functions",
+      "duplicate": "Stock FunctionArrayGivesOneComponentEach; no fixture authored"
+    }
+  ],
+  "limitations": "Narrow documented rendering integration only. No unseen-history absence, full-row parity or new generic dash/width/color credit. No copied/private/upstream fixture acquired."
+}
