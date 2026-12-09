@@ -1,0 +1,138 @@
+{
+  "original_pdf_sha256": "bdc961aad248293ec6e9d25539c6c37bfaf2c5766ad42699d6dc5dd6fde7d1a6",
+  "oracle_sha256": "6412348fc21fab054ef7e126b75da4de859f6a553d713964a242c7960cebdc34",
+  "test_source_sha256": "7788cd7353991aa50efc4168dba2d50b0d4113cab42b97d2f50f7a185be09ddf",
+  "source_records": [
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "ref": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "path": "tests/OneImage.Pdf.Tests/SpecTruth/ImageTests.cs",
+      "git_blob": "376ebb255fbeb59940587774adf36e9031b7791b",
+      "bytes": 19880,
+      "sha256": "611eb266f1ca5b95c764e1840970a28b9337c489cd1e84b265a2eeefe7231cff",
+      "assertion": "Exact ordinary image tests include depths, Decode, masks and packed samples; no explicit CCITT BlackIs1=true plus Decode[1 0] renderer assertion found."
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "ref": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "path": "tests/OneImage.Pdf.Tests/SpecTruth/StructureTests.cs",
+      "git_blob": "4358860e445cf8243fb6ea73543526075f7bf70d",
+      "bytes": 10200,
+      "sha256": "1005d99e4199c7727f6b0164a3959cc61535e4082d0b62bc07076d7a9f113a91",
+      "assertion": "Existing Flate predictor and ordinary image clipping/placement tests remain controls; no CCITT BlackIs1 image dictionary asserted."
+    },
+    {
+      "repository": "pepkaro/onepdf-csharp",
+      "ref": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+      "path": "tests/OnePdf.Tests/Images/ImageSemanticsTests.cs",
+      "git_blob": "761807bc6ca218d04cdd2c73837d57ae6890572b",
+      "bytes": 17427,
+      "sha256": "c066d11b8f110f8d78153d4055aac3c22242684ea9d39c17a0ce7f4250df7e17",
+      "assertion": "CcittImageIsDecodedLikeAnyOtherFilter tests unpacked samples. CcittBlackIs1AndDecodeCompose tests BlackIs1=true alone and Decode[1 0] alone, each on the first row; it does not test both values in one image or the OneImage paint path. No new image-sample polarity or standalone Decode credit.",
+      "exact_excerpt": "    public void CcittBlackIs1AndDecodeCompose()\n    {\n        using Result b1 = Make(\"/Width 16 /Height 4 /BitsPerComponent 1 /ColorSpace /DeviceGray /Filter /CCITTFaxDecode /DecodeParms << /K -1 /Columns 16 /Rows 4 /BlackIs1 true >>\", G4);\n        Assert.All(Samples(b1.Img)[..16], v => Assert.Equal(255, v));\n        using Result inv = Make(\"/Width 16 /Height 4 /BitsPerComponent 1 /ColorSpace /DeviceGray /Decode [1 0] /Filter /CCITTFaxDecode /DecodeParms << /K -1 /Columns 16 /Rows 4 >>\", G4);\n        Assert.All(Samples(inv.Img)[..16], v => Assert.Equal(255, v));\n    }"
+    },
+    {
+      "repository": "pepkaro/onepdf-csharp",
+      "ref": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+      "path": "tests/OnePdf.Tests/Images/ImageDecoderTests.cs",
+      "git_blob": "84e605cf73a833c783ee0fa1a416c00719b4379b",
+      "bytes": 11948,
+      "sha256": "b475f96be9f6ebc68b004e0e9051c825e304efff7fb8a634c5d862f057aaaadc",
+      "assertion": "No explicit CCITT/BlackIs1 assertion occurs in this inspected decoder-test source; ImageSemanticsTests and CcittTests supply the existing relevant coverage."
+    },
+    {
+      "repository": "pepkaro/onepdf-csharp",
+      "ref": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+      "path": "tests/OnePdf.Tests/Filters/CcittTests.cs",
+      "git_blob": "63bbcb16739dcaf8614238093bbad3a1a18e5bf9",
+      "bytes": 14419,
+      "sha256": "772f70d85e5f011be76bbc79da9003b1ed14065107742298112519ac7ce453fa",
+      "assertion": "Ordinary LibtiffFixturesDecodeExactly checks both raw bit polarities and modes; SpecWorkedGroup4Rows has a direct raw inverse-polarity assertion; StreamObjectDecodesWithDecodeParms covers parameter binding. No fixture binaries were retrieved and no decoder-arithmetic novelty is claimed."
+    },
+    {
+      "repository": "pepkaro/onepdf-csharp",
+      "ref": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+      "path": "src/OnePdf/Filters/CcittFax.cs",
+      "git_blob": "d984a2126442df8fa30fae7098d1929f9789c20b",
+      "bytes": 24058,
+      "sha256": "be8017ce3cf9a757c184b088d1c09168ed92f8ef1442a1e1d7cacec96f4a496b",
+      "assertion": "Ordinary white-byte initialization and Render use BlackIs1. The same source Git blob is recorded at product1.18 pin in draft185's exact audit. No inference of a production defect."
+    },
+    {
+      "repository": "mozilla/pdf.js",
+      "ref": "45a902c03843b5300dc799d535ad8f4fcdac0b30",
+      "path": "src/core/ccitt_stream.js",
+      "git_blob": "9ccba4c34d35c1b614767d77f842fc74cf952622",
+      "bytes": 2187,
+      "sha256": "40756a77c6d1d1983c612fee85e89a2b6622ea88ae4cc57462f4b2eceab0ccd6",
+      "assertion": "Params read BlackIs1 as a Boolean and pass the complete object to JBig2CCITTFaxImage."
+    },
+    {
+      "repository": "mozilla/pdf.js",
+      "ref": "45a902c03843b5300dc799d535ad8f4fcdac0b30",
+      "path": "src/core/jbig2_ccittFax.js",
+      "git_blob": "7c654228830fa57672902873ab58d390b7930e8c",
+      "bytes": 2433,
+      "sha256": "9bf07902c6ae4e7a58dcbef92c0d3bb4e2693014c72d0f6d12edfe4d3b373e9e",
+      "assertion": "The approved CCITT Wasm call forwards BlackIs1 as a0/1 argument. EndOfBlock is not forwarded, which is not a claimed new behavior; this fixture includes complete ordinary EOFB."
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "ref": "fc505021ba77914accbf8c5fd19ef7e48cb19930",
+      "path": "tools/pdf-original-ccitt-counted-final-row/author.mjs",
+      "git_blob": "7eda325e24c24775a6974b3e94324cf4d9f8323f",
+      "bytes": 10275,
+      "sha256": "6ebdc3dbe8fbe8e1f271c6f17324415079980840988ba10210164d0136246e9d",
+      "assertion": "Existing renderer fixture uses default BlackIs1 and normal Decode for counted-versus-terminated Group4 images. It has a wrong inversion model, but no explicit BlackIs1 lane or double-compensated image. Final-row, packed-bit order and ordinary Group4 controls retain prior credit. New input is24x4 with eight H pairs, not the older32x4 twelve-pair input."
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "ref": "fc505021ba77914accbf8c5fd19ef7e48cb19930",
+      "path": "tools/pdf-original-ccitt-counted-final-row/source-audit.json",
+      "git_blob": "892020c63eec40fb3de3da3e4eb80cc43c284f20",
+      "bytes": 10560,
+      "sha256": "c85e00ffab2dc2a0178a264d7b96ef022152bf08da58da013d6fc2be72c80fa7",
+      "assertion": "Prior source audit documents raw/image/filter controls and the previously credited EndOfBlock final-row correspondence; no new credit for that mapping."
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "ref": "fc505021ba77914accbf8c5fd19ef7e48cb19930",
+      "path": "tools/pdf-original-ccitt-counted-final-row/standard-verification.json",
+      "git_blob": "35a8dd1ec28134e35cf5e069161e212370e31459",
+      "bytes": 2316,
+      "sha256": "f9964c3037083da901b393cc5211c8959a7923c16d591673a8fa5b125938ab9a",
+      "assertion": "Provides exact primary ISO/T6 document identities and prior verification of ordinary H-mode,4/8 terminating codes and two-EOL EOFB. Recheck BlackIs1 and image Decode primary text before native qualification."
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "ref": "fc505021ba77914accbf8c5fd19ef7e48cb19930",
+      "path": "tools/pdf-original-ccitt-counted-final-row/reference-decoder-identity.json",
+      "git_blob": "efa1cb0ff48318f8cba94d0cc997765b3e7898ee",
+      "bytes": 1269,
+      "sha256": "efc86b4978d7d2bd752be736f10ddb421b5084ba9123e5be80823a5a1634a1c9",
+      "assertion": "Prior approved release CCITT Wasm was103671bytes, SHA466f45c2a61a698152fb5400c27e56ff2ceb73dcb71fde3fc366a502308eaab0. New runs must observe their own loaded identity, not reuse this result."
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "ref": "fc505021ba77914accbf8c5fd19ef7e48cb19930",
+      "path": "tools/pdf-original-ccitt-counted-final-row/runtime-public-pins.json",
+      "git_blob": "1cc9951a96262d111229e477bb7fcd0123ce3c34",
+      "bytes": 3441,
+      "sha256": "1f3e3c93fc2787105a3ad9f537534431aff554a45a19200bc9a67ce2a1e3f42f",
+      "assertion": "Records the approved main reference/product/analyzer versions and the separate CCITT Wasm identity prerequisite."
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "ref": "fc505021ba77914accbf8c5fd19ef7e48cb19930",
+      "path": "tools/pdf-original-ccitt-counted-final-row/reference-module-observer.mjs",
+      "git_blob": "c94cae0b7eff5090ddad9bfb1b40936e0f94cee8",
+      "bytes": 690,
+      "sha256": "317924ed1e1401e06d6d4d6cb0ff56a2039019719827087bb95d6f8373922363",
+      "assertion": "Passive identity observer forwards the same native WebAssembly calls and results. Reused unchanged only to record bytes; no alternate decoding, fallback or repair."
+    }
+  ],
+  "published_PR_claims_audited_through": 198,
+  "published_PR_metadata_records": 128,
+  "scope": "Explicit CCITT BlackIs1 and image Decode composition reaching OneImage image painting; source-scoped renderer integration only",
+  "limits": "Renderer integration only. Raw CCITT polarity and separate image-sample BlackIs1/Decode assertions already exist. No new decoder, image-sample, final-row or filter-alignment credit. No unseen-history absence, upstream visual mapping, JBIG2 or no-Wasm credit."
+}

@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "id": "ISO-CCITT-BLACKIS1-DECODE-RASTER-01",
+  "license": "MIT",
+  "origin": "Independently authored complete24x4 T6 bit grid,15-byte terminated payload and flat paths; no borrowed PDF, font, image or private input",
+  "standard": "ISO32000-1:2008",
+  "primary_clause": "7.4.6/Table11 BlackIs1",
+  "image_clause": "8.9.5.2/Table90 Decode",
+  "color_clause": "8.6.4.2 DeviceGray",
+  "contract": "BlackIs1=true plus Decode[1 0] compensates to normal DeviceGray painting; true plus Decode[0 1] remains inverse. False, raw and flat controls declare both appearances.",
+  "fixture": {
+    "file": "original.pdf",
+    "bytes": 3087,
+    "sha256": "bdc961aad248293ec6e9d25539c6c37bfaf2c5766ad42699d6dc5dd6fde7d1a6",
+    "version": "1.7",
+    "page": 0,
+    "width": 384,
+    "height": 208
+  },
+  "oracle": {
+    "file": "oracle.json",
+    "sha256": "6412348fc21fab054ef7e126b75da4de859f6a553d713964a242c7960cebdc34",
+    "guards": 108,
+    "run_guards": 96,
+    "unscored_guards": 0,
+    "visits72": 31968,
+    "visits144": 127872,
+    "frozen_before_capture": true,
+    "edge_pixels_scored": false
+  },
+  "selected_expected_images": [
+    {
+      "dpi": 72,
+      "file": "expected-72.png",
+      "source_engine": "pdfium",
+      "sha256": "daaf06de91731bc40c0c1f39be788a680b0bdeca3fb3d74c3a5a2df6a837f543",
+      "width": 384,
+      "height": 208
+    },
+    {
+      "dpi": 144,
+      "file": "expected-144.png",
+      "source_engine": "pdfium",
+      "sha256": "0994d174e8ed8e39f43426022985c2a9cd1b3d490a0da62ab97f93a16e69da1a",
+      "width": 768,
+      "height": 416
+    }
+  ],
+  "reference_views": 6,
+  "reference_guarded_visits": 479520,
+  "reference_wrong": 0,
+  "reference_agreement_scope": "Exact declared endpoint interiors and dimensions, not whole-image or encoded PNG equality",
+  "wrong_model_comparisons": 18,
+  "product_unique_rows": 2,
+  "product_guarded_visits": 159840,
+  "product_wrong": 0,
+  "executable_assertion": {
+    "path": "tests/OneImage.Pdf.Tests/CcittBlackIs1DecodeRasterTests.cs",
+    "class_name": "OneImage.Pdf.Tests.CcittBlackIs1DecodeRasterTests",
+    "method": "BlackIs1AndDecodeComposeBeforeImagePainting",
+    "source_sha256": "7788cd7353991aa50efc4168dba2d50b0d4113cab42b97d2f50f7a185be09ddf"
+  },
+  "evidence_directory": "tools/pdf-original-ccitt-blackis1-decode-raster",
+  "normal_project_full_CI": "not run; focused compiler with five analyzers only",
+  "upstream_visual_correspondence": null,
+  "limits": "No new decoder arithmetic, standalone image-sample semantics, final-row or alignment credit. No upstream visual, JBIG2, no-Wasm or suite credit. Test-only; no product changes."
+}
