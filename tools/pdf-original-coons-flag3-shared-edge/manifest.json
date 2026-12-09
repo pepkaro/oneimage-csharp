@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "batch": "ISO-COONS-FLAG3-SHARED-EDGE-01",
+  "status": "Frozen preflight; zero native captures or product executions",
+  "cases": [
+    {
+      "id": "coons-flag3-shared-edge",
+      "file": "original.pdf",
+      "sha256": "b2f7a3c9d93fb524805e209685803db59f118743845e6f19c104b5c9315ea31c",
+      "oracle_sha256": "2b25fe7e88597c5243ea55b2ef1d6fa833da15122bb493359d2ecc91f7be5a47",
+      "page": 0,
+      "page_count": 1,
+      "dpis": [
+        72,
+        144
+      ],
+      "width": 416,
+      "height": 160,
+      "user_unit": 1,
+      "license": "MIT",
+      "contract": "A complete initial Coons patch followed by legal flag3 reuses its bottom boundary in prescribed order. Constant-black second patch matches a fully explicit flag0 control and flat rectangle.",
+      "scope": "Flag3 geometry only. Existing flag1, parser tessellation, color interpolation and function assertions retain credit; narrow upstream source association only, no full visual-row credit."
+    }
+  ]
+}

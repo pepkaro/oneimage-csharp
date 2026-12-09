@@ -1,0 +1,24 @@
+{
+  "document": "PDF32000-1:2008",
+  "url": "https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf",
+  "sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+  "primary": [
+    "8.7.4.5.7/Table85"
+  ],
+  "support": [
+    "Table84",
+    "7.4.2 ASCIIHexDecode"
+  ],
+  "inspected_physical_pages_zero_based": [
+    204,
+    205
+  ],
+  "reasoning": [
+    "A complete first patch is required. For flag3 the first four boundary points are the previous patch points10,11,12,1 and the first two corner components come from previous corners4,1.",
+    "The continuation record supplies only points5 through12 and two colors. With all fields8bits, complete/continuation records consume29/19bytes.",
+    "This independently authored scene uses a rectangular constant-black complete patch followed by a rectangular flag3 patch, a full explicit flag0 control and an independent flat rectangle.",
+    "Its affine patch maps have constant nonzero Jacobians, no fold or overlap beyond the shared boundary. All coordinates and bit fields are finite, moderate and standard-permitted. The shared seam is unscored."
+  ],
+  "prior_transcription_concern": "Resolved by exact retained Table85: f3 has8new points and2colors; the inconsistent web table was not used as the record-length oracle.",
+  "legality": "PDF1.7, complete initial patches, flags0/3 only, exact record consumption, DeviceGray0, Function absent, complete resources, no external/private/copied assets."
+}
