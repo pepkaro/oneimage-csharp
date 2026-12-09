@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "batch": "ISO-HEX-STRING-WHITESPACE-RASTER-01",
+  "status": "Frozen before captures; qualification receipt records later results",
+  "cases": [
+    {
+      "id": "hex-string-whitespace-raster",
+      "file": "original.pdf",
+      "sha256": "7a23ccdf7e8afcbe937f8450b1e907b7cb27bacb4807fe77a01f5376f200b9aa",
+      "page": 0,
+      "page_count": 1,
+      "dpis": [
+        72,
+        144
+      ],
+      "width": 528,
+      "height": 192,
+      "user_unit": 1,
+      "license": "MIT",
+      "contract": "Space, HT/FF and CR/LF/CRLF between nibbles yield410A41, equal to compact hex and flat controls and distinct from410D41.",
+      "scope": "Even-length hexadecimal-string whitespace raster integration only; no odd-nibble, literal-EOL, font-metric, lexer-unit or upstream visual credit"
+    }
+  ]
+}

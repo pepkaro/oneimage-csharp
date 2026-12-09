@@ -1,0 +1,22 @@
+{
+  "primary": "ISO32000-1:2008 7.3.4.3 with 7.2.2/Table1",
+  "source_url": "https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf",
+  "source_sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+  "physical_pages": [
+    {
+      "zero_based_page": 19,
+      "text_sha256": "0710a385112bf94c8d4550b9dfabb844f5e74e8c6d80bd43e7ff92f2cc80b209"
+    },
+    {
+      "zero_based_page": 23,
+      "text_sha256": "c409990450792603ff64687138a7b27e805ff4ff62df1eed4f4177b891e6502c"
+    }
+  ],
+  "rules": [
+    "Inside a hexadecimal string white-space characters are ignored; each remaining pair of hex digits yields one byte.",
+    "Table1 includes SP32,HT9,LF10,FF12,CR13. Those are the only whitespace bytes authored here.",
+    "Each subject contains six non-whitespace digits410A41; no missing nibble or non-hex non-whitespace character is used.",
+    "Original Type3 glyphs10/13/65 and complete local font resources yield deterministic contrasting rectangles. Compact410A41, flat geometry and contrasting410D41 give independent controls."
+  ],
+  "scope": "Complete hexadecimal-string whitespace raster integration; no literal-EOL, odd-nibble, numeric-parser or font-metric re-credit."
+}

@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "id": "ISO-HEX-STRING-WHITESPACE-RASTER-01",
+  "license": "MIT",
+  "origin": "Independently authored geometric Type3 glyphs and flat geometry; no external fonts or upstream/private assets.",
+  "standard": [
+    "ISO32000-1:2008 7.3.4.3",
+    "7.2.2/Table1"
+  ],
+  "contract": "SP,HT,FF,CR,LF whitespace inside hex pairs is ignored; every six-digit subject yields410A41. Compact hex and flat geometry match; contrasting410D41 retains a different glyph.",
+  "fixture": {
+    "file": "original.pdf",
+    "bytes": 2094,
+    "sha256": "7a23ccdf7e8afcbe937f8450b1e907b7cb27bacb4807fe77a01f5376f200b9aa",
+    "version": "1.7",
+    "page": 0,
+    "width": 528,
+    "height": 192
+  },
+  "oracle": {
+    "file": "oracle.json",
+    "sha256": "831e87aeec84388fe09a8ce0431d2dcbf9ed81a34e3940360c6a488ade38335e",
+    "guards": 110,
+    "visits72": 32704,
+    "visits144": 130816,
+    "frozen_before_capture": true,
+    "edge_pixels_scored": false
+  },
+  "selected_expected_images": [
+    {
+      "dpi": 72,
+      "file": "expected-72.png",
+      "source_engine": "pdfium",
+      "sha256": "900566c135759dc217459cb861f188ee17b520f08112b54dbebd11984954dbd2",
+      "width": 528,
+      "height": 192
+    },
+    {
+      "dpi": 144,
+      "file": "expected-144.png",
+      "source_engine": "pdfium",
+      "sha256": "1b672270fbb0b4b00b65e4c3d6f9aa495ef5760c49972b173c8d24dc503f311f",
+      "width": 1056,
+      "height": 384
+    }
+  ],
+  "executable_assertion": {
+    "path": "tests/OneImage.Pdf.Tests/HexStringWhitespaceRasterTests.cs",
+    "method": "HexWhitespaceBetweenNibblesPreservesGlyphBytesAndOrigins",
+    "source_sha256": "84b5844aa333c802a0927fb4727af6a4e5c433f8e44e8516708522e555843930"
+  },
+  "evidence_directory": "tools/pdf-original-hex-string-whitespace-raster",
+  "upstream_correspondence": {
+    "status": "Pinned lexer-unit correspondence only; no verified upstream visual mapping",
+    "source_repository": "mozilla/pdf.js",
+    "pin": "d4da7f6542bfdf7f256db30f28fa7057c9006ca3",
+    "source_path": "test/unit/parser_spec.js",
+    "source_blob": "56720d41544a6702507654fb84e68a77c12daeb0",
+    "source_assertion": "Lexer/getHexString should handle an odd number of digits",
+    "demonstrated_subset": "Whitespace between hexadecimal nibbles is ignored before pairing; this original uses even digit counts only.",
+    "scope": "New raster integration, no odd-nibble, parser arithmetic, visual-manifest, full-row or suite credit",
+    "upstream_assets_acquired": false,
+    "upstream_tests_executed": false
+  },
+  "reference_views": 6,
+  "reference_guarded_visits": 490560,
+  "reference_wrong": 0,
+  "product_unique_rows": 2,
+  "product_guarded_visits": 163520,
+  "product_wrong": 0,
+  "wrong_model_comparisons": 18,
+  "compilation": {
+    "standalone_focused": true,
+    "analyzers": 5,
+    "warnings_as_errors": true,
+    "diagnostics": 0
+  },
+  "normal_project_full_CI": "Not run; unverified",
+  "scope": "Declared opaque interiors and dimensions only, not full-image equality.",
+  "new_credit": "One complete-byte hexadecimal-string whitespace raster integration. No lexer-unit, odd-nibble, font-metric, literal-EOL, upstream visual or suite credit."
+}

@@ -1,0 +1,15 @@
+# Complete hexadecimal-string whitespace reaches glyph painting
+
+Original MIT raster integration for ISO32000-1:2008 §7.3.4.3 and §7.2.2/Table1. White-space characters inside hexadecimal strings are ignored before pairing the remaining digits into bytes. This fixture uses six non-whitespace digits410A41 per subject. SP,HT,FF,CR,LF and CRLF appear between individual nibbles. It uses only complete byte pairs; no odd digit count, unexpected non-hex character, literal-string EOL or compatibility reproduction.
+
+Three original Type3 glyphs paint code65 as a full square,10 as a lower-half square and13 as an upper-half square. Three rows compare fragmented hexadecimal strings against compact410A41, independent flat rectangles and contrasting compact410D41. All glyphs advance24 page units at16-point size with8-unit character spacing. Glyph widths, encoding, bounds and local resources are explicit. One2094-byte PDF1.7,528x192, eight objects, four streams,110 disjoint inset guards. No external fonts, images, alpha, masks, recursion, borrowed PDF or private asset.
+
+Six pinned reference views at72/144 DPI passed490,560 literal interior checks, zero wrong. Eighteen saved-reference comparisons reject three pre-frozen wrong glyph-output models. Two focused OneImage rows passed163,520 independently scored saved-product pixels, zero wrong. Standalone compilation used SDK10.0.403/runtime10.0.14, five hash-verified analyzers and warnings as errors, with zero diagnostics. Normal project build and full CI remain unverified.
+
+References: PDFium153.0.7999.0/pypdfium2 5.13.0; PDF.js6.5.438 build0a4153349/Canvas1.1.1/Node24.22.3; native MuPDF1.26.11/PyMuPDF1.26.6. Loaded OneImage/OneImage.Pdf1.11.1 and OnePDF/Fonts1.18 identities are recorded. Visible CropBox, opaque white, annotations off, display intent. Agreement covers declared interiors and dimensions, not antialiased edges, encoded-PNG equality or extraction.
+
+Prior coverage: OnePDF ContentLexerTests already parses hexadecimal whitespace/odd-nibble examples; pinned PDF.js parser_spec.js getHexString has whitespace between nibbles. Their lexical assertions retain existing credit. The exact unit correspondence is whitespace-to-byte decoding only, not the full odd-nibble unit case. This new assertion observes those complete bytes reaching deterministic raster glyphs and origins. No upstream visual-manifest row or suite mapping is verified. No upstream PDF/image was acquired or executed. Stock text metrics, PR206 literal continuations and earlier literal syntax assertions retain their separate credit.
+
+Replay python author.py, python strict-structure.py and python self-test.py. Verify loaded pins before references.py with PDFJS_ROOT, then score verify-captures.py and verify-wrong-models.py. Run HexStringWhitespaceRasterTests and independently score saved RGBA with verify-product-captures.py. The numbered asset folder provides verify-assets.py. Frozen authoring manifest status and later qualification-summary.json deliberately record different stages.
+
+Test only; no production change, merge or release.
