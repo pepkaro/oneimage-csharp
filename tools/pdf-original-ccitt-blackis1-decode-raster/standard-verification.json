@@ -1,0 +1,46 @@
+{
+  "status": "Exact primary CCITT polarity, image Decode and complete bounded T6 coding confirmed before capture",
+  "standard": "ISO32000-1:2008",
+  "url": "https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf",
+  "bytes": 22491828,
+  "sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+  "physical_pages": [
+    37,
+    38,
+    39,
+    151,
+    217,
+    218
+  ],
+  "clauses": [
+    "7.4.6/Table11 BlackIs1",
+    "8.9.5.2/Table90 Decode",
+    "8.6.4.2 DeviceGray"
+  ],
+  "citation_correction": "Preflight Table14 label corrected to Table11 for ISO32000-1:2008; input bytes/oracle unchanged",
+  "rule": "BlackIs1 true emits black1/white0, opposite the default. Decode maps0 to its first entry and1 to its second; DeviceGray0 is black and1 white. Thus true+[1 0] compensates and true+[0 1] remains inverse.",
+  "t6": {
+    "url": "https://www.itu.int/rec/dologin_pub.asp?id=T-REC-T.6-198811-I!!PDF-E&lang=e&type=items",
+    "bytes": 112837,
+    "sha256": "8ccbe2d203e03ee2ac37478d50d2d946bab49dfb45376eb0f773009d183a7767",
+    "physical_pages": [
+      4,
+      5,
+      6,
+      7,
+      9,
+      10,
+      11
+    ],
+    "rule": "Initial reference is white. All eight pairs satisfy no-pass and displacement beyond3, selecting H001. White4=1011,white8=10011,black4=011,black8=000101. Complete96row bits plus24bit EOFB; no padding or missing codeword."
+  },
+  "fixture": {
+    "width": 24,
+    "height": 4,
+    "raw_bytes": 12,
+    "ccitt_bytes": 15,
+    "sha256": "bdc961aad248293ec6e9d25539c6c37bfaf2c5766ad42699d6dc5dd6fde7d1a6"
+  },
+  "writer_conforming": true,
+  "borrowed_fixture_assets": 0
+}

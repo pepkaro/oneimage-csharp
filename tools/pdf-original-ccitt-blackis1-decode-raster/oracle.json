@@ -1,0 +1,1919 @@
+{
+  "schema": 1,
+  "id": "ISO-CCITT-BLACKIS1-DECODE-RASTER-01",
+  "width": 384,
+  "height": 208,
+  "coordinate_system": "integer half-open PDF bottom-left rectangles; captures top-row-first",
+  "color": "Exact opaque black/white/blue interiors; no antialiased-edge scoring",
+  "annotations": false,
+  "literal_white1_rows": [
+    "111111110000000011110000",
+    "111100001111111100000000",
+    "111111110000000011110000",
+    "111100001111111100000000"
+  ],
+  "panels": [
+    {
+      "id": "false-normal",
+      "x": 16,
+      "y": 120,
+      "resource": "False",
+      "inverse": false
+    },
+    {
+      "id": "true-compensated",
+      "x": 144,
+      "y": 120,
+      "resource": "Comp",
+      "inverse": false
+    },
+    {
+      "id": "flat-normal",
+      "x": 272,
+      "y": 120,
+      "resource": null,
+      "inverse": false
+    },
+    {
+      "id": "true-uncompensated",
+      "x": 16,
+      "y": 24,
+      "resource": "Plain",
+      "inverse": true
+    },
+    {
+      "id": "raw-normal",
+      "x": 144,
+      "y": 24,
+      "resource": "Raw",
+      "inverse": false
+    },
+    {
+      "id": "flat-inverse",
+      "x": 272,
+      "y": 24,
+      "resource": null,
+      "inverse": true
+    }
+  ],
+  "regions": [
+    {
+      "name": "false-normal-r0-x0",
+      "rect": [
+        18,
+        170,
+        28,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "false-normal-r0-x8",
+      "rect": [
+        50,
+        170,
+        28,
+        12
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "false-normal-r0-x16",
+      "rect": [
+        82,
+        170,
+        12,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "false-normal-r0-x20",
+      "rect": [
+        98,
+        170,
+        12,
+        12
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "false-normal-r1-x0",
+      "rect": [
+        18,
+        154,
+        12,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "false-normal-r1-x4",
+      "rect": [
+        34,
+        154,
+        12,
+        12
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "false-normal-r1-x8",
+      "rect": [
+        50,
+        154,
+        28,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "false-normal-r1-x16",
+      "rect": [
+        82,
+        154,
+        28,
+        12
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "false-normal-r2-x0",
+      "rect": [
+        18,
+        138,
+        28,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "false-normal-r2-x8",
+      "rect": [
+        50,
+        138,
+        28,
+        12
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "false-normal-r2-x16",
+      "rect": [
+        82,
+        138,
+        12,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "false-normal-r2-x20",
+      "rect": [
+        98,
+        138,
+        12,
+        12
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "false-normal-r3-x0",
+      "rect": [
+        18,
+        122,
+        12,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "false-normal-r3-x4",
+      "rect": [
+        34,
+        122,
+        12,
+        12
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "false-normal-r3-x8",
+      "rect": [
+        50,
+        122,
+        28,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "false-normal-r3-x16",
+      "rect": [
+        82,
+        122,
+        28,
+        12
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "false-normal-frame",
+      "rect": [
+        10,
+        122,
+        2,
+        60
+      ],
+      "rgb": [
+        0,
+        0,
+        255
+      ]
+    },
+    {
+      "name": "true-compensated-r0-x0",
+      "rect": [
+        146,
+        170,
+        28,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "true-compensated-r0-x8",
+      "rect": [
+        178,
+        170,
+        28,
+        12
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "true-compensated-r0-x16",
+      "rect": [
+        210,
+        170,
+        12,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "true-compensated-r0-x20",
+      "rect": [
+        226,
+        170,
+        12,
+        12
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "true-compensated-r1-x0",
+      "rect": [
+        146,
+        154,
+        12,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "true-compensated-r1-x4",
+      "rect": [
+        162,
+        154,
+        12,
+        12
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "true-compensated-r1-x8",
+      "rect": [
+        178,
+        154,
+        28,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "true-compensated-r1-x16",
+      "rect": [
+        210,
+        154,
+        28,
+        12
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "true-compensated-r2-x0",
+      "rect": [
+        146,
+        138,
+        28,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "true-compensated-r2-x8",
+      "rect": [
+        178,
+        138,
+        28,
+        12
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "true-compensated-r2-x16",
+      "rect": [
+        210,
+        138,
+        12,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "true-compensated-r2-x20",
+      "rect": [
+        226,
+        138,
+        12,
+        12
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "true-compensated-r3-x0",
+      "rect": [
+        146,
+        122,
+        12,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "true-compensated-r3-x4",
+      "rect": [
+        162,
+        122,
+        12,
+        12
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "true-compensated-r3-x8",
+      "rect": [
+        178,
+        122,
+        28,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "true-compensated-r3-x16",
+      "rect": [
+        210,
+        122,
+        28,
+        12
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "true-compensated-frame",
+      "rect": [
+        138,
+        122,
+        2,
+        60
+      ],
+      "rgb": [
+        0,
+        0,
+        255
+      ]
+    },
+    {
+      "name": "flat-normal-r0-x0",
+      "rect": [
+        274,
+        170,
+        28,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "flat-normal-r0-x8",
+      "rect": [
+        306,
+        170,
+        28,
+        12
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "flat-normal-r0-x16",
+      "rect": [
+        338,
+        170,
+        12,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "flat-normal-r0-x20",
+      "rect": [
+        354,
+        170,
+        12,
+        12
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "flat-normal-r1-x0",
+      "rect": [
+        274,
+        154,
+        12,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "flat-normal-r1-x4",
+      "rect": [
+        290,
+        154,
+        12,
+        12
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "flat-normal-r1-x8",
+      "rect": [
+        306,
+        154,
+        28,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "flat-normal-r1-x16",
+      "rect": [
+        338,
+        154,
+        28,
+        12
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "flat-normal-r2-x0",
+      "rect": [
+        274,
+        138,
+        28,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "flat-normal-r2-x8",
+      "rect": [
+        306,
+        138,
+        28,
+        12
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "flat-normal-r2-x16",
+      "rect": [
+        338,
+        138,
+        12,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "flat-normal-r2-x20",
+      "rect": [
+        354,
+        138,
+        12,
+        12
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "flat-normal-r3-x0",
+      "rect": [
+        274,
+        122,
+        12,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "flat-normal-r3-x4",
+      "rect": [
+        290,
+        122,
+        12,
+        12
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "flat-normal-r3-x8",
+      "rect": [
+        306,
+        122,
+        28,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "flat-normal-r3-x16",
+      "rect": [
+        338,
+        122,
+        28,
+        12
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "flat-normal-frame",
+      "rect": [
+        266,
+        122,
+        2,
+        60
+      ],
+      "rgb": [
+        0,
+        0,
+        255
+      ]
+    },
+    {
+      "name": "true-uncompensated-r0-x0",
+      "rect": [
+        18,
+        74,
+        28,
+        12
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "true-uncompensated-r0-x8",
+      "rect": [
+        50,
+        74,
+        28,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "true-uncompensated-r0-x16",
+      "rect": [
+        82,
+        74,
+        12,
+        12
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "true-uncompensated-r0-x20",
+      "rect": [
+        98,
+        74,
+        12,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "true-uncompensated-r1-x0",
+      "rect": [
+        18,
+        58,
+        12,
+        12
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "true-uncompensated-r1-x4",
+      "rect": [
+        34,
+        58,
+        12,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "true-uncompensated-r1-x8",
+      "rect": [
+        50,
+        58,
+        28,
+        12
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "true-uncompensated-r1-x16",
+      "rect": [
+        82,
+        58,
+        28,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "true-uncompensated-r2-x0",
+      "rect": [
+        18,
+        42,
+        28,
+        12
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "true-uncompensated-r2-x8",
+      "rect": [
+        50,
+        42,
+        28,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "true-uncompensated-r2-x16",
+      "rect": [
+        82,
+        42,
+        12,
+        12
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "true-uncompensated-r2-x20",
+      "rect": [
+        98,
+        42,
+        12,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "true-uncompensated-r3-x0",
+      "rect": [
+        18,
+        26,
+        12,
+        12
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "true-uncompensated-r3-x4",
+      "rect": [
+        34,
+        26,
+        12,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "true-uncompensated-r3-x8",
+      "rect": [
+        50,
+        26,
+        28,
+        12
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "true-uncompensated-r3-x16",
+      "rect": [
+        82,
+        26,
+        28,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "true-uncompensated-frame",
+      "rect": [
+        10,
+        26,
+        2,
+        60
+      ],
+      "rgb": [
+        0,
+        0,
+        255
+      ]
+    },
+    {
+      "name": "raw-normal-r0-x0",
+      "rect": [
+        146,
+        74,
+        28,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "raw-normal-r0-x8",
+      "rect": [
+        178,
+        74,
+        28,
+        12
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "raw-normal-r0-x16",
+      "rect": [
+        210,
+        74,
+        12,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "raw-normal-r0-x20",
+      "rect": [
+        226,
+        74,
+        12,
+        12
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "raw-normal-r1-x0",
+      "rect": [
+        146,
+        58,
+        12,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "raw-normal-r1-x4",
+      "rect": [
+        162,
+        58,
+        12,
+        12
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "raw-normal-r1-x8",
+      "rect": [
+        178,
+        58,
+        28,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "raw-normal-r1-x16",
+      "rect": [
+        210,
+        58,
+        28,
+        12
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "raw-normal-r2-x0",
+      "rect": [
+        146,
+        42,
+        28,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "raw-normal-r2-x8",
+      "rect": [
+        178,
+        42,
+        28,
+        12
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "raw-normal-r2-x16",
+      "rect": [
+        210,
+        42,
+        12,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "raw-normal-r2-x20",
+      "rect": [
+        226,
+        42,
+        12,
+        12
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "raw-normal-r3-x0",
+      "rect": [
+        146,
+        26,
+        12,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "raw-normal-r3-x4",
+      "rect": [
+        162,
+        26,
+        12,
+        12
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "raw-normal-r3-x8",
+      "rect": [
+        178,
+        26,
+        28,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "raw-normal-r3-x16",
+      "rect": [
+        210,
+        26,
+        28,
+        12
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "raw-normal-frame",
+      "rect": [
+        138,
+        26,
+        2,
+        60
+      ],
+      "rgb": [
+        0,
+        0,
+        255
+      ]
+    },
+    {
+      "name": "flat-inverse-r0-x0",
+      "rect": [
+        274,
+        74,
+        28,
+        12
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "flat-inverse-r0-x8",
+      "rect": [
+        306,
+        74,
+        28,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "flat-inverse-r0-x16",
+      "rect": [
+        338,
+        74,
+        12,
+        12
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "flat-inverse-r0-x20",
+      "rect": [
+        354,
+        74,
+        12,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "flat-inverse-r1-x0",
+      "rect": [
+        274,
+        58,
+        12,
+        12
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "flat-inverse-r1-x4",
+      "rect": [
+        290,
+        58,
+        12,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "flat-inverse-r1-x8",
+      "rect": [
+        306,
+        58,
+        28,
+        12
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "flat-inverse-r1-x16",
+      "rect": [
+        338,
+        58,
+        28,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "flat-inverse-r2-x0",
+      "rect": [
+        274,
+        42,
+        28,
+        12
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "flat-inverse-r2-x8",
+      "rect": [
+        306,
+        42,
+        28,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "flat-inverse-r2-x16",
+      "rect": [
+        338,
+        42,
+        12,
+        12
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "flat-inverse-r2-x20",
+      "rect": [
+        354,
+        42,
+        12,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "flat-inverse-r3-x0",
+      "rect": [
+        274,
+        26,
+        12,
+        12
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "flat-inverse-r3-x4",
+      "rect": [
+        290,
+        26,
+        12,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "flat-inverse-r3-x8",
+      "rect": [
+        306,
+        26,
+        28,
+        12
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "flat-inverse-r3-x16",
+      "rect": [
+        338,
+        26,
+        28,
+        12
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "flat-inverse-frame",
+      "rect": [
+        266,
+        26,
+        2,
+        60
+      ],
+      "rgb": [
+        0,
+        0,
+        255
+      ]
+    },
+    {
+      "name": "gap-left",
+      "rect": [
+        124,
+        24,
+        8,
+        160
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "gap-right",
+      "rect": [
+        252,
+        24,
+        8,
+        160
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "middle-paper",
+      "rect": [
+        16,
+        100,
+        352,
+        8
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "upper-paper",
+      "rect": [
+        8,
+        196,
+        352,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "lower-paper",
+      "rect": [
+        8,
+        8,
+        352,
+        4
+      ],
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    },
+    {
+      "name": "orientation-witness",
+      "rect": [
+        376,
+        198,
+        4,
+        4
+      ],
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "models": {
+    "ignore_blackis1": {
+      "overrides": {
+        "true-compensated-r0-x0": [
+          0,
+          0,
+          0
+        ],
+        "true-compensated-r0-x8": [
+          255,
+          255,
+          255
+        ],
+        "true-compensated-r0-x16": [
+          0,
+          0,
+          0
+        ],
+        "true-compensated-r0-x20": [
+          255,
+          255,
+          255
+        ],
+        "true-compensated-r1-x0": [
+          0,
+          0,
+          0
+        ],
+        "true-compensated-r1-x4": [
+          255,
+          255,
+          255
+        ],
+        "true-compensated-r1-x8": [
+          0,
+          0,
+          0
+        ],
+        "true-compensated-r1-x16": [
+          255,
+          255,
+          255
+        ],
+        "true-compensated-r2-x0": [
+          0,
+          0,
+          0
+        ],
+        "true-compensated-r2-x8": [
+          255,
+          255,
+          255
+        ],
+        "true-compensated-r2-x16": [
+          0,
+          0,
+          0
+        ],
+        "true-compensated-r2-x20": [
+          255,
+          255,
+          255
+        ],
+        "true-compensated-r3-x0": [
+          0,
+          0,
+          0
+        ],
+        "true-compensated-r3-x4": [
+          255,
+          255,
+          255
+        ],
+        "true-compensated-r3-x8": [
+          0,
+          0,
+          0
+        ],
+        "true-compensated-r3-x16": [
+          255,
+          255,
+          255
+        ],
+        "true-uncompensated-r0-x0": [
+          255,
+          255,
+          255
+        ],
+        "true-uncompensated-r0-x8": [
+          0,
+          0,
+          0
+        ],
+        "true-uncompensated-r0-x16": [
+          255,
+          255,
+          255
+        ],
+        "true-uncompensated-r0-x20": [
+          0,
+          0,
+          0
+        ],
+        "true-uncompensated-r1-x0": [
+          255,
+          255,
+          255
+        ],
+        "true-uncompensated-r1-x4": [
+          0,
+          0,
+          0
+        ],
+        "true-uncompensated-r1-x8": [
+          255,
+          255,
+          255
+        ],
+        "true-uncompensated-r1-x16": [
+          0,
+          0,
+          0
+        ],
+        "true-uncompensated-r2-x0": [
+          255,
+          255,
+          255
+        ],
+        "true-uncompensated-r2-x8": [
+          0,
+          0,
+          0
+        ],
+        "true-uncompensated-r2-x16": [
+          255,
+          255,
+          255
+        ],
+        "true-uncompensated-r2-x20": [
+          0,
+          0,
+          0
+        ],
+        "true-uncompensated-r3-x0": [
+          255,
+          255,
+          255
+        ],
+        "true-uncompensated-r3-x4": [
+          0,
+          0,
+          0
+        ],
+        "true-uncompensated-r3-x8": [
+          255,
+          255,
+          255
+        ],
+        "true-uncompensated-r3-x16": [
+          0,
+          0,
+          0
+        ]
+      },
+      "wrong72": 7680,
+      "wrong144": 30720,
+      "wrongRunGuards": 32
+    },
+    "ignore_decode": {
+      "overrides": {
+        "true-compensated-r0-x0": [
+          0,
+          0,
+          0
+        ],
+        "true-compensated-r0-x8": [
+          255,
+          255,
+          255
+        ],
+        "true-compensated-r0-x16": [
+          0,
+          0,
+          0
+        ],
+        "true-compensated-r0-x20": [
+          255,
+          255,
+          255
+        ],
+        "true-compensated-r1-x0": [
+          0,
+          0,
+          0
+        ],
+        "true-compensated-r1-x4": [
+          255,
+          255,
+          255
+        ],
+        "true-compensated-r1-x8": [
+          0,
+          0,
+          0
+        ],
+        "true-compensated-r1-x16": [
+          255,
+          255,
+          255
+        ],
+        "true-compensated-r2-x0": [
+          0,
+          0,
+          0
+        ],
+        "true-compensated-r2-x8": [
+          255,
+          255,
+          255
+        ],
+        "true-compensated-r2-x16": [
+          0,
+          0,
+          0
+        ],
+        "true-compensated-r2-x20": [
+          255,
+          255,
+          255
+        ],
+        "true-compensated-r3-x0": [
+          0,
+          0,
+          0
+        ],
+        "true-compensated-r3-x4": [
+          255,
+          255,
+          255
+        ],
+        "true-compensated-r3-x8": [
+          0,
+          0,
+          0
+        ],
+        "true-compensated-r3-x16": [
+          255,
+          255,
+          255
+        ]
+      },
+      "wrong72": 3840,
+      "wrong144": 15360,
+      "wrongRunGuards": 16
+    },
+    "always_blackis1_true": {
+      "overrides": {
+        "false-normal-r0-x0": [
+          0,
+          0,
+          0
+        ],
+        "false-normal-r0-x8": [
+          255,
+          255,
+          255
+        ],
+        "false-normal-r0-x16": [
+          0,
+          0,
+          0
+        ],
+        "false-normal-r0-x20": [
+          255,
+          255,
+          255
+        ],
+        "false-normal-r1-x0": [
+          0,
+          0,
+          0
+        ],
+        "false-normal-r1-x4": [
+          255,
+          255,
+          255
+        ],
+        "false-normal-r1-x8": [
+          0,
+          0,
+          0
+        ],
+        "false-normal-r1-x16": [
+          255,
+          255,
+          255
+        ],
+        "false-normal-r2-x0": [
+          0,
+          0,
+          0
+        ],
+        "false-normal-r2-x8": [
+          255,
+          255,
+          255
+        ],
+        "false-normal-r2-x16": [
+          0,
+          0,
+          0
+        ],
+        "false-normal-r2-x20": [
+          255,
+          255,
+          255
+        ],
+        "false-normal-r3-x0": [
+          0,
+          0,
+          0
+        ],
+        "false-normal-r3-x4": [
+          255,
+          255,
+          255
+        ],
+        "false-normal-r3-x8": [
+          0,
+          0,
+          0
+        ],
+        "false-normal-r3-x16": [
+          255,
+          255,
+          255
+        ]
+      },
+      "wrong72": 3840,
+      "wrong144": 15360,
+      "wrongRunGuards": 16
+    }
+  },
+  "visits72": 31968,
+  "visits144": 127872,
+  "scope": "CCITT BlackIs1 plus image Decode reaching OneImage raster painting, including double compensation. Existing raw decoder, image-sample polarity, final-row behavior, filter alignment and general1bit painting keep prior credit. No upstream visual mapping."
+}
