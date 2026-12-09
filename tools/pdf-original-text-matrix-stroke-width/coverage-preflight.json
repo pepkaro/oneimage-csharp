@@ -1,0 +1,41 @@
+{
+  "id": "ISO-TEXT-MATRIX-STROKE-WIDTH-01",
+  "primary": "ISO32000-1:2008 9.3.6/Table106 mode1",
+  "assertion": "A uniform Tm scale2 changes the owned glyph geometry but not the user-space8point stroke. Tf100/Tm2 and Tf200/Tm1 yield the same outlined rectangle and literal flat stroke controls.",
+  "prior": [
+    {
+      "pr": 95,
+      "blob": "534cb525079492255e4f4f9b2ad731476a4b143f",
+      "assertion": "Decoded exact MIT PDF uses identity Tm on both glyphs; q/Q restores width24to8 and stroke colors."
+    },
+    {
+      "pr": 20,
+      "blob": "6cbc1055989bf63ec9a88185566464ddf41c93bd",
+      "assertion": "Source varies outer cm CTM, transparency, separation, overlap and glyph placement; its overlap behavior is explicitly a preserved limitation, not a new case. No isolated uniform Tm stroke-width assertion."
+    },
+    {
+      "blob": "7a8b3e5851d71005b137ad2571118b56c3d2abf3",
+      "assertion": "TextMatrixScalesWithFontSize and NonUniformFontMatrix use Type3 geometry/fills; no ordinary outline Tr1 stroke-width preservation."
+    },
+    {
+      "pr": 224,
+      "blob": "578f6524f9b15ce6d5b8809a2f98f40829934b6b",
+      "assertion": "Pattern stroke with identity Tm, distinct from solid stroke under scaled Tm."
+    },
+    {
+      "pr": 180,
+      "blob": "5d861a846b9687b75f994b07bc466ce37912a55f",
+      "assertion": "Single identity-Tm glyph Tr6 versus Tr2/clip controls."
+    }
+  ],
+  "mapping": {
+    "historical_source": "mozilla/pdf.js d9e30b3452a6383d24a05562c33f8a13818fc1d0;merge e41c4aece4eeba1f1ab94985eee1b94ac4aaffd4(PR10621)",
+    "scope": "SVG stroke width divided by textMatrixScale; no manifest/test added in that commit, and src/display/svg.js is absent at pinned inventory commit. Related rule only, no pinned visual-row credit."
+  },
+  "screened": {
+    "direct_sh_background": "Duplicate stock ShIgnoresBackground,blob3d3d10cf27ae8c1e0270cfb7ba35d190b6464c8f.",
+    "overlap_glyphs": "Already documented limitation in exact #20 source; not authored/regraded."
+  },
+  "coverage": "New solid ordinary-outline raster assertion for uniform text-matrix/user-space-width separation only. No generic font-size, font design, parser, dash hold or upstream credit.",
+  "prior_holds": "Unchanged; dashed glyph reference/calibration hold not rerun."
+}

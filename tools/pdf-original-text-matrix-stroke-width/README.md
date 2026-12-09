@@ -1,0 +1,17 @@
+# Text matrix scale and user space stroke width
+
+Original MIT PDF 1.7 for ISO 32000-1:2008 §9.3.6/Table106 mode1. The text matrix changes glyph geometry, while stroking graphics-state parameters are interpreted in user space. A glyph at Tf100 under Tm[2 0 0 2 32 40] has a40×60 outline and an8point stroke. The second panel uses Tf200 with identity text-matrix scale to obtain the same geometry. The third panel independently fills four literal rectangles for the8point mitered outline. Black stroke interiors, white width guards, hollow interiors, exterior and orientation guards exclude contour edges.
+
+The reused840byte original MIT TrueType font is embedded completely, with Identity-H/CIDFontType2 and identity CIDToGIDMap. Its upright glyph has UPEM1000 and bounds[0 0 200 300]. No new font-design, generic font-size, parser, dash or decoder credit is claimed. Inputs are finite, ordinary, conforming and independently authored; no upstream PDF, image or font was fetched.
+
+Exact prior #95 source blob534cb525079492255e4f4f9b2ad731476a4b143f embeds an identity-Tm width/color q/Q witness. Its original page stream was decoded and inspected. #224 uses pattern stroke with identity Tm. #180 uses a single identity-Tm glyph for fill/stroke clipping. Stock TextPositionTests blob7a8b3e5851d71005b137ad2571118b56c3d2abf3 tests size/position and Type3 geometry without an ordinary-outline Tr1 width guard. #20 blob6cbc1055989bf63ec9a88185566464ddf41c93bd varies outer CTM, transparency and glyph separation; its overlapping-glyph behavior is already documented as a legacy limitation and was not authored or regraded here. The new assertion is uniform text-matrix scale versus user-space solid stroke width.
+
+Historical PDF.js commit d9e30b3452a6383d24a05562c33f8a13818fc1d0, merged by PR10621, explicitly divides SVG stroke width by textMatrixScale. That commit adds no manifest case, and its SVG source is absent at the pinned inventory commit. This is related source evidence only: no pinned upstream visual-row or suite credit.
+
+Six fresh pinned PDFium153.0.7999.0/pypdfium2 5.13.0, PDF.js6.5.438 build0a4153349/Canvas1.1.1/Node24.22.3 and native MuPDF1.26.11/PyMuPDF1.26.6 captures agree at72/144DPI on41 frozen guards:153600 visits,zero wrong. The selected PDFium images are384×144 and768×288. Two focused OneImage rows pass with51200 independently rescored product RGBA visits,zero wrong. Five pinned analyzers ran with warnings as errors and zero diagnostics. Only normal SDK CS1701/1702 assembly-unification defaults were retained; no analyzer suppression was added. Exact controlled source and loaded binary hashes are recorded.
+
+Two clean generator replays and native structure checks pass. Counterfactual missing glyph, scaled stroke width and unscaled glyph geometry fail the frozen guards; these are analytic discrimination models, not observed defects. The focused result does not establish normal-project or full-CI success. The separately recorded framework-discovery build failure was not rerun.
+
+Replay `python author.py` in a scratch copy. With the pinned engines and PDFJS_ROOT set to the PDF.js package root, run `python references.py` then `python verify-captures.py`. TextMatrixStrokeWidthTests is a standalone xUnit regression with no reference-engine dependency. Optional product RGBA exports can be independently checked with verify-product-captures.py.
+
+Tests only. No production change, merge, release, settings change, borrowed assets, malformed/security input or vulnerability reproduction. All earlier holds remain unchanged.
