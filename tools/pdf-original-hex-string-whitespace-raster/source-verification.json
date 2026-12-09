@@ -1,0 +1,51 @@
+{
+  "scope": "Bounded exact-source audit, not absence in inaccessible history",
+  "records": [
+    {
+      "repository": "pepkaro/onepdf-csharp",
+      "ref": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+      "path": "tests/OnePdf.Tests/Content/ContentLexerTests.cs",
+      "assertion": "StringsNamesAndOperators includes hexadecimal<41 62 1> lexical parsing. Existing lexical/odd-nibble credit retained; new witness only complete-byte intra-pair whitespace reaching glyph rasterization.",
+      "git_blob": "b8b0303803fd64c8711e8eb3e6a793dba9a3ba24",
+      "bytes": 5727,
+      "sha256": "4b8d64a4425db6088e3c4e46c72f3db2bc63a9d674c4737c322f32ab312803ef"
+    },
+    {
+      "repository": "pepkaro/onepdf-csharp",
+      "ref": "7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "path": "tests/OnePdf.Tests/Content/ContentLexerTests.cs",
+      "assertion": "Same exact ordinary lexer test blob at shipping1.18; no new parser-unit credit.",
+      "git_blob": "b8b0303803fd64c8711e8eb3e6a793dba9a3ba24",
+      "bytes": 5727,
+      "sha256": "4b8d64a4425db6088e3c4e46c72f3db2bc63a9d674c4737c322f32ab312803ef"
+    },
+    {
+      "repository": "mozilla/pdf.js",
+      "ref": "d4da7f6542bfdf7f256db30f28fa7057c9006ca3",
+      "path": "test/unit/parser_spec.js",
+      "assertion": "getHexString should handle an odd number of digits includes whitespace between individual nibbles. Only whitespace-to-decoded-byte unit correspondence is acknowledged, not odd-nibble, visual-manifest or full-unit-case coverage.",
+      "git_blob": "56720d41544a6702507654fb84e68a77c12daeb0",
+      "bytes": 13934,
+      "sha256": "cb356be6d3434506f51438e65a1d713233e952262711359a80eba29627b0b972"
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "ref": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "path": "tests/OneImage.Pdf.Tests/SpecTruth/TextPositionTests.cs",
+      "assertion": "Plain/compact text strings assert glyph metrics/positioning; no raster contrast for whitespace distributed inside hexadecimal pairs.",
+      "git_blob": "7a8b3e5851d71005b137ad2571118b56c3d2abf3",
+      "bytes": 11089,
+      "sha256": "8c2b8e0217acb18e926683b9160074508a948194e7f598884e09cfa33f00efce"
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "ref": "8e793908c7aeca7ac62e2f3f4527d2ae4f7c24f1",
+      "path": "tools/pdf-original-literal-string-line-continuation/author.py",
+      "assertion": "PR206 uses escaped physical literal endings and compact hex controls, not hexadecimal whitespace inside byte pairs. Literal and font-metric assertions retain credit.",
+      "git_blob": "39f5a5f7096a277321466017113745e55d711e97",
+      "bytes": 5508,
+      "sha256": "c51cdf4b8f145ef9739a4a3742a24ea14b31f70382665b98280888f2a2e4c5b8"
+    }
+  ],
+  "claim_review": "Current published draft titles through209 and retained102-case catalog checked; new credit restricted to glyph-raster integration."
+}
