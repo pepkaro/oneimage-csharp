@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "batch": "ISO-INLINE-ASCII85-RASTER-01",
+  "status": "Frozen provisional preflight; zero native captures or product executions",
+  "cases": [
+    {
+      "id": "inline-ascii85-raster",
+      "file": "original.pdf",
+      "sha256": "6d7f1b9975498c96d4987021ad787ec0aae4ffe1b2679e4ebe17028a71ff73f1",
+      "oracle_sha256": "aa04c15db28f377b37f0660e2c6618218693c582e2e02eeccacd1c4a39cff8f5",
+      "page": 0,
+      "page_count": 1,
+      "dpis": [
+        72,
+        144
+      ],
+      "width": 544,
+      "height": 144,
+      "user_unit": 1,
+      "license": "MIT",
+      "contract": "A valid16-sample DeviceGray inline image filtered with ASCII85 through abbreviated and full keys matches an ordinary XObject and independent flat cells. Following painting resumes normally.",
+      "scope": "Serialized ASCII85 inline-image raster integration only; no new decoder arithmetic, generic inline behavior, scanner ambiguity, complete upstream issue/row or suite parity credit."
+    }
+  ]
+}

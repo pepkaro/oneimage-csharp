@@ -1,0 +1,142 @@
+{
+  "sources": [
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "pin": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "path": "tests/OneImage.Pdf.Tests/SpecTruth/ImageTests.cs",
+      "blob": "376ebb255fbeb59940587774adf36e9031b7791b",
+      "bytes": 19880,
+      "sha256": "611eb266f1ca5b95c764e1840970a28b9337c489cd1e84b265a2eeefe7231cff",
+      "assertion": "InlineImage()",
+      "line": 406,
+      "scope": "Raw unfiltered RGB inline raster; InlineImageMask also unfiltered. No ASCII85 inline assertion in this exact stock file.",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12/tests/OneImage.Pdf.Tests/SpecTruth/ImageTests.cs"
+    },
+    {
+      "repository": "pepkaro/onepdf-csharp",
+      "pin": "7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "path": "tests/OnePdf.Tests/Content/ContentLexerTests.cs",
+      "blob": "b8b0303803fd64c8711e8eb3e6a793dba9a3ba24",
+      "bytes": 5727,
+      "sha256": "4b8d64a4425db6088e3c4e46c72f3db2bc63a9d674c4737c322f32ab312803ef",
+      "assertion": "InlineImageEndIsFoundByLengthAndByScanning()",
+      "line": 99,
+      "scope": "Known-length unfiltered and AHx filtered scanning are already asserted. Their parsing credit is retained; this candidate has no ambiguous terminator or scanner robustness assertion.",
+      "url": "https://github.com/pepkaro/onepdf-csharp/blob/7dfb0e36ef830358c9d854328564e4e7cdd4a924/tests/OnePdf.Tests/Content/ContentLexerTests.cs"
+    },
+    {
+      "repository": "pepkaro/onepdf-csharp",
+      "pin": "7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "path": "tests/OnePdf.Tests/Images/ImageSemanticsTests.cs",
+      "blob": "761807bc6ca218d04cdd2c73837d57ae6890572b",
+      "bytes": 17427,
+      "sha256": "c066d11b8f110f8d78153d4055aac3c22242684ea9d39c17a0ce7f4250df7e17",
+      "assertion": "InlineImageWithAbbreviationsAndFilters()",
+      "line": 303,
+      "scope": "FromInline dictionary test uses F=AHx, RGB data and Decode. It does not serialize an ASCII85 BI/ID/EI page or score its rendered pixels.",
+      "url": "https://github.com/pepkaro/onepdf-csharp/blob/7dfb0e36ef830358c9d854328564e4e7cdd4a924/tests/OnePdf.Tests/Images/ImageSemanticsTests.cs"
+    },
+    {
+      "repository": "pepkaro/onepdf-csharp",
+      "pin": "7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "path": "tests/OnePdf.Tests/Filters/FilterTests.cs",
+      "blob": "7a9a8adb5b3188add86d582171b3fc50d1e90512",
+      "bytes": 24163,
+      "sha256": "877683bc1c8284c77b7e714353ac4661468820f51153f0adfc59bceeedfe792b",
+      "assertion": "Ascii85ZeroGroupsAndWhitespace()",
+      "line": 415,
+      "scope": "Byte API already covers zero groups, all tail lengths and known vectors. Candidate adds zero decoder arithmetic/alias API credit and uses only four complete nonzero groups.",
+      "url": "https://github.com/pepkaro/onepdf-csharp/blob/7dfb0e36ef830358c9d854328564e4e7cdd4a924/tests/OnePdf.Tests/Filters/FilterTests.cs"
+    },
+    {
+      "repository": "pepkaro/onepdf-csharp",
+      "pin": "7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "path": "tests/OnePdf.Tests/Images/ImageDecoderTests.cs",
+      "blob": "84e605cf73a833c783ee0fa1a416c00719b4379b",
+      "bytes": 11948,
+      "sha256": "b475f96be9f6ebc68b004e0e9051c825e304efff7fb8a634c5d862f057aaaadc",
+      "assertion": null,
+      "line": null,
+      "scope": "Inspected ordinary image assertions contain no ASCII85 inline raster fixture. Excluded input assertions are not pursued.",
+      "url": "https://github.com/pepkaro/onepdf-csharp/blob/7dfb0e36ef830358c9d854328564e4e7cdd4a924/tests/OnePdf.Tests/Images/ImageDecoderTests.cs"
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "pin": "5662452f2aa703155868fd0e38961d4ac9181a71",
+      "path": "tools/pdf-original-ascii85-partial-image/author.py",
+      "blob": "710aa1ade1bafb7bdd7c02f0773e8da696fc1bfa",
+      "bytes": 5729,
+      "sha256": "4302d2c29d65ec69e5bb9ae9bfc0b6badaad356b4a5e79e84a30dc95bb78281c",
+      "assertion": null,
+      "line": null,
+      "scope": "Exact #128 generator uses seven-sample Image XObjects with z plus a partial final group. It has no BI/ID/EI inline route. That existing raster-integration credit is not repeated.",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/5662452f2aa703155868fd0e38961d4ac9181a71/tools/pdf-original-ascii85-partial-image/author.py"
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "pin": "5662452f2aa703155868fd0e38961d4ac9181a71",
+      "path": "tests/OneImage.Pdf.Tests/Ascii85PartialImageTests.cs",
+      "blob": "c5038ac827ed68cbd9d72a4acbdc460d51275807",
+      "bytes": 21154,
+      "sha256": "648aece593c94f3353f2f44dd6895f52129caf09889d4796fa58039ebea8d1b3",
+      "assertion": null,
+      "line": null,
+      "scope": "Exact embedded executable source and generator inspected together; existing XObject partial-group behavior remains covered.",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/5662452f2aa703155868fd0e38961d4ac9181a71/tests/OneImage.Pdf.Tests/Ascii85PartialImageTests.cs"
+    },
+    {
+      "repository": "pepkaro/onepdf-csharp",
+      "pin": "7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "path": "src/OnePdf/Content/ContentLexer.cs",
+      "blob": "6cba9e697c65b6b805f4f220123b6707c6f6a377",
+      "bytes": 37155,
+      "sha256": "262476d4fd557aee9de7d6cb9968a6be989ea814a235d7122bbbbdf8668e2771",
+      "assertion": "ReadInlineImageDictionary()",
+      "line": 1051,
+      "scope": "Ordinary key and filter expansion routes include W/H/BPC/CS/F/I and A85. ReadInlineImageData consumes an ordinary standalone EI. Source support only, not a runtime grade.",
+      "url": "https://github.com/pepkaro/onepdf-csharp/blob/7dfb0e36ef830358c9d854328564e4e7cdd4a924/src/OnePdf/Content/ContentLexer.cs"
+    },
+    {
+      "repository": "pepkaro/onepdf-csharp",
+      "pin": "7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "path": "src/OnePdf/Images/PdfImage.cs",
+      "blob": "e2c62624914c95efb96013629b66b76da6f674a6",
+      "bytes": 18142,
+      "sha256": "11f1bc0e43579a652782c57374e15a6cc98a275630b5f2d155ed132ebd869f25",
+      "assertion": "FromInline(",
+      "line": 340,
+      "scope": "Existing public FromInline decoding route accepts the ordinary supplied dictionary/data; no implementation defect is claimed.",
+      "url": "https://github.com/pepkaro/onepdf-csharp/blob/7dfb0e36ef830358c9d854328564e4e7cdd4a924/src/OnePdf/Images/PdfImage.cs"
+    },
+    {
+      "repository": "mozilla/pdf.js",
+      "pin": "d4da7f6542bfdf7f256db30f28fa7057c9006ca3",
+      "path": "src/core/parser.js",
+      "blob": "1aeaf27813c13b41290377ab4853eb363e1e3423",
+      "bytes": 44554,
+      "sha256": "a3382231c164187ced3cf447946f9cb7464ba77dea5b6f1320972ebbf9d34257",
+      "assertion": "findASCII85DecodeInlineStreamEnd(stream)",
+      "line": 441,
+      "scope": "Pinned reference selects the ASCII85 inline branch for both A85 and ASCII85Decode. This candidate uses only normal unambiguous EOD/EI.",
+      "url": "https://github.com/mozilla/pdf.js/blob/d4da7f6542bfdf7f256db30f28fa7057c9006ca3/src/core/parser.js"
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "pin": "fc96ef968267bbdbcffc4d2ab638c4d20264ebdc",
+      "path": "tools/mit-pdf-corpus/generate.py",
+      "blob": "2bec22ea083ea4eb6a54f64335e581bf1f3b813f",
+      "sha256": "08d35a4dcfb8de6904a28b27acf39161236f4d29eaf72b489ea003c226919551",
+      "bytes": 11631,
+      "scope": "Original40 generator includes inline RGB and Gray with AHx, not ASCII85. This supports bounded prior-route distinction, not global absence."
+    }
+  ],
+  "catalog": {
+    "pin": "e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd",
+    "blob": "a9a09eee2bb2ce8d9184cc6e5e3f9003d6f85811",
+    "entries": 102,
+    "conclusion": "No equivalent inline-ASCII85 descriptor in the exact inspected catalog; metadata alone is not source absence proof."
+  },
+  "claim": "One locally reserved serialized inline-ASCII85 raster integration candidate; specific distinction is filtered BI/ID/EI versus prior raw/AHx inline or ASCII85 XObject routes. No global historical-absence assertion.",
+  "skipped": "Type3 FontMatrix advance lead overlaps recorded #153/#177 coverage; no authoring or credit for that lead.",
+  "holds": "Existing inline RGB resource-collision and inline JPEG holds remain unchanged. This original uses direct DeviceGray with no color-resource lookup, JPEG or ambiguous encoded terminators."
+}

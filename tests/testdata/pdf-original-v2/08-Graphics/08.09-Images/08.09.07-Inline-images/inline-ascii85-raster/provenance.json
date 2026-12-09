@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "id": "ISO-INLINE-ASCII85-RASTER-01",
+  "license": "MIT",
+  "origin": "Independently authored16sample DeviceGray inline images, full/abbreviated ASCII85 filters, ordinary Image XObjects and independent flat cells. No fonts, copied/private input or external assets.",
+  "standard": [
+    "ISO32000-1:2008 8.9.7/Tables92-94;7.4.3;8.9.3"
+  ],
+  "contract": "Ordinary valid ASCII85 inline images with abbreviated and full keys paint the authored16sample Gray endpoint pattern and preserve following path paint; compare XObject and independent flat controls.",
+  "fixture": {
+    "file": "original.pdf",
+    "bytes": 1606,
+    "sha256": "6d7f1b9975498c96d4987021ad787ec0aae4ffe1b2679e4ebe17028a71ff73f1",
+    "version": "1.7",
+    "page": 0,
+    "width": 544,
+    "height": 144
+  },
+  "oracle": {
+    "file": "oracle.json",
+    "sha256": "aa04c15db28f377b37f0660e2c6618218693c582e2e02eeccacd1c4a39cff8f5",
+    "guards": 107,
+    "visits72": 17920,
+    "visits144": 71680,
+    "frozen_before_capture": true,
+    "edge_pixels_scored": false
+  },
+  "selected_expected_images": [
+    {
+      "dpi": 72,
+      "file": "expected-72.png",
+      "source_engine": "pdfium",
+      "sha256": "a33131f95c19349103bcdaa49d1eafe54c6e23d8d87207858db8fabfc8d1d633",
+      "width": 544,
+      "height": 144
+    },
+    {
+      "dpi": 144,
+      "file": "expected-144.png",
+      "source_engine": "pdfium",
+      "sha256": "13643ac2df743a97c20dd784de7df41c60908fc97262fec20203f9bf347e6b82",
+      "width": 1088,
+      "height": 288
+    }
+  ],
+  "executable_assertion": {
+    "path": "tests/OneImage.Pdf.Tests/InlineAscii85RasterTests.cs",
+    "method": "Ascii85InlineImagesMatchIndependentCellsAndPreserveFollowingPaint",
+    "source_sha256": "05f1827875d9de78860c27451024f1ee1b04e567cec29dc27843364af75a7f84"
+  },
+  "evidence_directory": "tools/pdf-original-inline-ascii85-raster",
+  "upstream_correspondence": {
+    "repository": "mozilla/pdf.js",
+    "pin": "d4da7f6542bfdf7f256db30f28fa7057c9006ca3",
+    "manifest_blob": "f78b1186f3da8dcd5bcfba2d00ce341e41084006",
+    "one_based_position": 866,
+    "id": "bug1077808",
+    "type": "eq",
+    "descriptor": "Inline image with ASCII85Decode filter.",
+    "last_page": 1,
+    "registration_and_source_commit": "184880a751d0011f3df66b45d53bdd48e62aa696",
+    "relationship": "The exact commit registers this eq row and creates an ASCII85 inline-filter route that remains in the pinned parser. Proposed original covers only ordinary ASCII85 inline raster integration and following paint, through abbreviated/full names.",
+    "limits": [
+      "No upstream PDF, linked attachment, expected image or other test asset retrieved.",
+      "No ambiguous EI bytes, malformed/recovery/security fixture, stress input or scanner-evasion technique is authored.",
+      "This candidate does not reproduce the scanner defect, test ambiguous data termination, or establish full-row/page/scene equivalence.",
+      "No new arithmetic, basic ASCII85, generic inline parsing, full manifest-row or suite credit."
+    ],
+    "status": "Verified narrow ordinary inline ASCII85 descriptor/source relationship; six reference captures and two product rows qualified separately",
+    "qualification_limit": "Raster endpoint equivalence and normal following paint only; no scanner-defect reproduction, ambiguous terminator or broader row/page/suite coverage."
+  },
+  "reference_views": 6,
+  "reference_guarded_visits": 268800,
+  "reference_wrong": 0,
+  "product_unique_rows": 2,
+  "product_guarded_visits": 89600,
+  "product_wrong": 0,
+  "wrong_model_comparisons": 18,
+  "compilation": {
+    "standalone_focused": true,
+    "analyzers": 5,
+    "warnings_as_errors": true,
+    "diagnostics": 0
+  },
+  "normal_project_full_CI": "Not run; unverified",
+  "scope": "Declared opaque interiors, alpha and dimensions; no full-image equality.",
+  "new_credit": "Only ordinary serialized ASCII85 inline raster integration and following paint. Existing byte-decoder, unfiltered/AHx inline and ASCII85 XObject assertions retain credit. Narrow descriptor/source association only; no ambiguous-termination, full visual-row or suite credit."
+}
