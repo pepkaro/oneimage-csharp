@@ -1,0 +1,23 @@
+# Text rise through a rotated text matrix
+
+ISO 32000-1:2008 §9.3.7 and Table105 define text rise in unscaled text space. Section9.4.4 combines font scale/rise with Tm and CTM for painting and updates glyph advance independently. The exact retained primary PDF hash and physical pages250–251,254,259,265–268 were checked before qualification. Under Tm[0,1,-1,0,88,24], text-space +y maps to page-space -x, so Ts12 moves ink left12 page units.
+
+This original MIT PDF1.7 has one newly authored rectangular Type3 glyph: width600, ink400×200, FontMatrix.001, font size40. It advances24 and paints16×8 before rotation. d1 is the first glyph operator, its width matches Widths and its bounds enclose all marks. The glyph sets no color or named resource; the page supplies endpoint black. There is no external font, borrowed/private asset or extraction assertion.
+
+Subject Tj(AA) uses rise12 for both glyphs, then Ts0 paints one supporting control glyph. Expected ink rectangles are[68,24,8,16],[68,48,8,16],[80,72,8,16]. Another panel uses explicit zero-rise positions to match the subject; a third shows zero-rise text; a fourth uses independent filled rectangles. Only mapped rise supplies new rendering credit. Reset, advance, rotation and font metrics are controls.
+
+Page512×128 has66 disjoint inset guards with12,960/51,840visits at72/144DPI. Six fresh pinned reference captures pass194,400 opaque RGB/alpha checks with zero mismatch. Dimensions512×128/1024×256 also match. Boundaries and unlisted pixels are unscored; encoded PNG or full-image equality is not claimed. Two selected expected PNGs are PDFium captures chosen after all three engines agreed on every frozen guard.
+
+Two unique focused OneImage rows pass64,800 independently rescored saved-RGBA visits with zero mismatch. SDK10.0.403/runtime10.0.14 standalone focused compilation runs five hash-verified analyzers with warnings as errors and zero diagnostics. Loaded OneImage/OneImage.Pdf1.11.1 and bundled OnePDF/Fonts1.18 identities are recorded. Normal project/full CI remains unverified. No standalone OnePDF1.22 grade is claimed.
+
+Reference pins: PDFium153.0.7999.0/pypdfium2 5.13.0; PDF.js6.5.438 build0a4153349/Canvas1.1.1/Node24.22.3; native MuPDF1.26.11/PyMuPDF1.26.6. Native/module bytes were verified. Page0, visible CropBox, opaque white, annotations off and display intent are used.
+
+The exact recovered1,237-byte original,11,734-byte oracle and21,128-byte C# source remain unchanged. Actual Node replay matches all five frozen outputs. Strict native parsing verifies six objects, two streams, font dictionaries, glyph metrics and ordinary text operators. Analytic checks reject incorrect rise models, origin/scale, altered interior, wrong dimensions and incomplete engine sets. Eighteen comparisons of the saved correct reference captures against literal ignored-rise, page-y-rise and cumulative-rise models reject those alternatives. These verifier comparisons are not extra native renders.
+
+Exact overlap was audited against pinned source and reverified before publication. Stock TextPositionTests.TextRise uses unrotated axes; its rotated baseline assertion has no Ts. Canonical textscale rise cases use identity linear matrices, while canonical rotated text has no Ts. Draft130 covers vertical rise/advance with identity Tm; draft179 rotates text with Ts0 and varies word spacing. OnePDF's identity-matrix rise metadata assertion is not a pixel grade. Existing rise/reset/advance/rotation/font assertions retain credit. Source pins, blob identities and SHA256 hashes are recorded; no blanket absence claim is made for unseen history.
+
+Narrow upstream visual association: PDF.js manifest issue19532, one-based row772 at d4da7f6542bfdf7f256db30f28fa7057c9006ca3, blobf78b1186f3da8dcd5bcfba2d00ce341e41084006. Maintainer fix b4e26dc4257fb31cfff8d00df1b530e81552baff adds Type3 textRise translation after textMatrix and registers the eq entry. No upstream PDF, font, attachment or expected image was fetched. This independently rotated scene verifies only Type3 text-rise painting integration, not full-row, scene or suite equivalence.
+
+Replay node author.mjs and node analytic-self-test.mjs, then python strict-structure.py. Verify loaded identities before references.py with PDFJS_ROOT; score verify-captures.py and verify-wrong-models.py. Run RotatedTextRiseTests and independently check saved RGBA with verify-product-captures.py. The numbered fixture directory includes verify-assets.py. Frozen provisional metadata remains separate from measured qualification-summary.json.
+
+Test-only addition. No production change, merge, release or upstream publication.

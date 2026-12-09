@@ -1,0 +1,30 @@
+{
+  "document": "ISO32000-1:2008",
+  "url": "https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf",
+  "sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+  "primary": [
+    "9.3.7 Text Rise",
+    "9.3.1 Table105",
+    "9.4.4 Text Space Details"
+  ],
+  "support": [
+    "9.6.5/Tables112-113 Type3 fonts"
+  ],
+  "inspected_physical_pages_zero_based": [
+    250,
+    251,
+    254,
+    259,
+    265,
+    266,
+    267,
+    268
+  ],
+  "primary_verified": true,
+  "reasoning": [
+    "Text rise applies to the vertical coordinate in unscaled text space regardless of writing mode; Tm defines that coordinate system and font size does not scale rise.",
+    "The temporary text-rendering matrix applies text-state font scale/rise before Tm and CTM. Glyph advance updates Tm separately, without rise. At quarter-turn Tm, text-space +y maps to page-space -x.",
+    "The complete one-code Type3 font maps A through Differences and CharProcs. FontMatrix.001 and font size40 map its400x200 glyph rectangle to16x8; width600 advances24. d1 width agrees with Widths and bbox exactly encloses all marks. Glyph sets no color; page supplies black. No named resources in the glyph."
+  ],
+  "legality": "Ordinary PDF1.7, finite acyclic references, one shape-only Type3 glyph with complete required entries and correct bounds. Allowed text-state and showing operators inside nonnested BT/ET; no repair or compatibility route."
+}
