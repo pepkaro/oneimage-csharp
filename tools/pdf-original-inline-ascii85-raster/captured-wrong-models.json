@@ -1,0 +1,131 @@
+{
+  "scope": "Qualified correct saved captures versus literal omission/reversed-row models; no extra native renders",
+  "comparisons": [
+    {
+      "engine": "pdfium",
+      "dpi": 72,
+      "model": "omit-inline",
+      "visits": 2048,
+      "wrong_against_forbidden_model": 1024
+    },
+    {
+      "engine": "pdfium",
+      "dpi": 72,
+      "model": "omit-following",
+      "visits": 448,
+      "wrong_against_forbidden_model": 448
+    },
+    {
+      "engine": "pdfium",
+      "dpi": 72,
+      "model": "reverse-inline-rows",
+      "visits": 2048,
+      "wrong_against_forbidden_model": 1024
+    },
+    {
+      "engine": "mupdf",
+      "dpi": 72,
+      "model": "omit-inline",
+      "visits": 2048,
+      "wrong_against_forbidden_model": 1024
+    },
+    {
+      "engine": "mupdf",
+      "dpi": 72,
+      "model": "omit-following",
+      "visits": 448,
+      "wrong_against_forbidden_model": 448
+    },
+    {
+      "engine": "mupdf",
+      "dpi": 72,
+      "model": "reverse-inline-rows",
+      "visits": 2048,
+      "wrong_against_forbidden_model": 1024
+    },
+    {
+      "engine": "pdfjs",
+      "dpi": 72,
+      "model": "omit-inline",
+      "visits": 2048,
+      "wrong_against_forbidden_model": 1024
+    },
+    {
+      "engine": "pdfjs",
+      "dpi": 72,
+      "model": "omit-following",
+      "visits": 448,
+      "wrong_against_forbidden_model": 448
+    },
+    {
+      "engine": "pdfjs",
+      "dpi": 72,
+      "model": "reverse-inline-rows",
+      "visits": 2048,
+      "wrong_against_forbidden_model": 1024
+    },
+    {
+      "engine": "pdfium",
+      "dpi": 144,
+      "model": "omit-inline",
+      "visits": 8192,
+      "wrong_against_forbidden_model": 4096
+    },
+    {
+      "engine": "pdfium",
+      "dpi": 144,
+      "model": "omit-following",
+      "visits": 1792,
+      "wrong_against_forbidden_model": 1792
+    },
+    {
+      "engine": "pdfium",
+      "dpi": 144,
+      "model": "reverse-inline-rows",
+      "visits": 8192,
+      "wrong_against_forbidden_model": 4096
+    },
+    {
+      "engine": "mupdf",
+      "dpi": 144,
+      "model": "omit-inline",
+      "visits": 8192,
+      "wrong_against_forbidden_model": 4096
+    },
+    {
+      "engine": "mupdf",
+      "dpi": 144,
+      "model": "omit-following",
+      "visits": 1792,
+      "wrong_against_forbidden_model": 1792
+    },
+    {
+      "engine": "mupdf",
+      "dpi": 144,
+      "model": "reverse-inline-rows",
+      "visits": 8192,
+      "wrong_against_forbidden_model": 4096
+    },
+    {
+      "engine": "pdfjs",
+      "dpi": 144,
+      "model": "omit-inline",
+      "visits": 8192,
+      "wrong_against_forbidden_model": 4096
+    },
+    {
+      "engine": "pdfjs",
+      "dpi": 144,
+      "model": "omit-following",
+      "visits": 1792,
+      "wrong_against_forbidden_model": 1792
+    },
+    {
+      "engine": "pdfjs",
+      "dpi": 144,
+      "model": "reverse-inline-rows",
+      "visits": 8192,
+      "wrong_against_forbidden_model": 4096
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "stage": "native strict structure verifier",
+  "initial_error": "Python bool(BooleanObject(False)) was true; the stored PDF value was correctly false.",
+  "correction": "Assert BooleanObject.value is False for Interpolate in inline and XObject dictionaries.",
+  "original_fixture_oracle_test_unchanged": true,
+  "reference_captures_before_correction": 0,
+  "product_rows_before_correction": 0,
+  "final_strict_verifier_pass": true,
+  "scope": "Verifier API correction only; no product/input or oracle change."
+}

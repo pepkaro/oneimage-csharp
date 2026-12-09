@@ -1,0 +1,20 @@
+{
+  "repository": "mozilla/pdf.js",
+  "pin": "d4da7f6542bfdf7f256db30f28fa7057c9006ca3",
+  "manifest_blob": "f78b1186f3da8dcd5bcfba2d00ce341e41084006",
+  "one_based_position": 866,
+  "id": "bug1077808",
+  "type": "eq",
+  "descriptor": "Inline image with ASCII85Decode filter.",
+  "last_page": 1,
+  "registration_and_source_commit": "184880a751d0011f3df66b45d53bdd48e62aa696",
+  "relationship": "The exact commit registers this eq row and creates an ASCII85 inline-filter route that remains in the pinned parser. Proposed original covers only ordinary ASCII85 inline raster integration and following paint, through abbreviated/full names.",
+  "limits": [
+    "No upstream PDF, linked attachment, expected image or other test asset retrieved.",
+    "No ambiguous EI bytes, malformed/recovery/security fixture, stress input or scanner-evasion technique is authored.",
+    "This candidate does not reproduce the scanner defect, test ambiguous data termination, or establish full-row/page/scene equivalence.",
+    "No new arithmetic, basic ASCII85, generic inline parsing, full manifest-row or suite credit."
+  ],
+  "status": "Verified narrow ordinary inline ASCII85 descriptor/source relationship; six reference captures and two product rows qualified separately",
+  "qualification_limit": "Raster endpoint equivalence and normal following paint only; no scanner-defect reproduction, ambiguous terminator or broader row/page/suite coverage."
+}

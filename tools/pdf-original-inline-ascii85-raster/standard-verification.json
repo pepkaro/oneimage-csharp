@@ -1,0 +1,25 @@
+{
+  "document": "PDF32000-1:2008",
+  "url": "https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf",
+  "sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+  "primary": [
+    "8.9.7/Tables92-94"
+  ],
+  "support": [
+    "7.4.3 ASCII85Decode",
+    "8.9.3 sample representation"
+  ],
+  "inspected_physical_pages_zero_based": [
+    32,
+    221,
+    222,
+    223
+  ],
+  "primary_verified": true,
+  "reasoning": [
+    "Small inline images use BI/ID/EI and allowed keys with full or abbreviated spellings. G and A85 are authorized inline abbreviations for DeviceGray and ASCII85Decode.",
+    "ASCII85 encodes each four authored sample bytes into five printable characters and ends with~>. All four groups here are complete and ordinary, each resolves within32bits.",
+    "Two separate16sample inline images have unambiguous normal EOD/EI and following content. Each is well below4KiB, with no indirect inline attributes, masks, private data or external resources."
+  ],
+  "legality": "Original ordinary PDF1.7; two nonnested4x4Gray8 images, valid complete encoding, allowed key/filter spellings, finite affine placement and ordinary following path paint."
+}
