@@ -1,0 +1,55 @@
+{
+  "primary": "ISO32000-1:2008 8.7.4.1/Table76 and8.7.2, with8.4.3.2/8.4.3.6 stroke semantics",
+  "source_url": "https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf",
+  "source_sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+  "physical_pages": [
+    {
+      "zero_based_page": 46,
+      "text_sha256": "93fa3f8d1c8075e120de376c4057833f6c284f4828a777371264b65643e3e1dd"
+    },
+    {
+      "zero_based_page": 47,
+      "text_sha256": "0e2b555ae0b28f0e820232d070931afa7b0a878435d9596dd61e4917d0e3927d"
+    },
+    {
+      "zero_based_page": 120,
+      "text_sha256": "a11f3c6cb7dec3c61a3a1f8af4f7676e0dde40202c6e36358f429f84dd505522"
+    },
+    {
+      "zero_based_page": 128,
+      "text_sha256": "7fde2e1a9137b049bc0d770cf01d6ac9374cedf735dc0f1d1d4dee3deb221237"
+    },
+    {
+      "zero_based_page": 129,
+      "text_sha256": "596b810b3c811c6619b361018a8bcd25df76c709a80f604e4b553705294651cb"
+    },
+    {
+      "zero_based_page": 132,
+      "text_sha256": "e1da21b3e36d00f12bf39f75bc0a4526ecf051854095f3fcf734b4d84091f7e4"
+    },
+    {
+      "zero_based_page": 133,
+      "text_sha256": "936f5c85a26bad4cd1752c2fdbe269ae5f28a0da580a51168925a9d8e553cf2b"
+    },
+    {
+      "zero_based_page": 134,
+      "text_sha256": "4b7ecbf6e8f7092468ecbe5b07f0199742428ae821de6a2534906bf9e55bda41"
+    },
+    {
+      "zero_based_page": 181,
+      "text_sha256": "f801eaa9ff8368356912884550b2c04148a4adff75a86b62abb29c286b2a973b"
+    },
+    {
+      "zero_based_page": 188,
+      "text_sha256": "0eae886f84e5bed9686c7d7edf8fdee30d485b735bed6392ff4b2ad4e3199eb8"
+    }
+  ],
+  "rules": [
+    "8.7.4.1: a shading pattern supplies the paint forS; gradient geometry is independent of the object painted.",
+    "8.4.3.2: width6 in user space is transformed by the callerCTM; yscale3 makes a horizontal18-unit stroke.",
+    "8.4.3.6: dash lengths and phase are in user units; xscale2 makes on/off distances12/8 with phase4, so first on segment8 units long.",
+    "All matrix,color,width,cap,dash setters occur before path construction or after S/f. The pattern has no ExtGState, transparency,BBox or background; oracle does not depend on color conversion.",
+    "The ordinary later marker has no intervening q/Q or cm, and retains caller coordinates."
+  ],
+  "oracle": "Independent flat black rectangles at x[8,16],[24,36],[44,56],[64,76],[84,96],[104,116] plus each panelbase, y37..55; marker[base+8,73,12,18]."
+}

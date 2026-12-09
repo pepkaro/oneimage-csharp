@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "id": "ISO-SHADING-PATTERN-TRANSFORMED-DASHES-01",
+  "license": "MIT",
+  "origin": "Independently authored Type2 black shading, dashed stroke and flat device rectangles; no external/copied/private assets.",
+  "standard": [
+    "ISO32000-1:2008 8.7.4.1/Table76",
+    "8.7.2 General Properties of Patterns",
+    "8.4.3.2 Line Width",
+    "8.4.3.6 Line Dash Pattern"
+  ],
+  "contract": "PatternType2 black stroke retains callerCTM2x3, width6,dash[6 4] phase2, plus a later bare transformed marker; direct stroke and independent flat rectangles agree.",
+  "fixture": {
+    "file": "original.pdf",
+    "bytes": 1137,
+    "sha256": "c428052668f2114ee5fc3d3311fd1a784e947a66ebb696a3ecb75e1a0b3696c8",
+    "version": "1.7",
+    "page": 0,
+    "width": 448,
+    "height": 128
+  },
+  "oracle": {
+    "file": "oracle.json",
+    "sha256": "242509f9ad2953b598cc0e356f610e749f68fa2de95ab4cf52bb5db0511db872",
+    "guards": 143,
+    "visits72": 14520,
+    "visits144": 58080,
+    "frozen_before_capture": true,
+    "edge_pixels_scored": false
+  },
+  "selected_expected_images": [
+    {
+      "dpi": 72,
+      "file": "expected-72.png",
+      "source_engine": "pdfium",
+      "sha256": "622a2bfa34883288681d66da916d08c2a23a1d0bb3b30c3be0eebecb75312538",
+      "width": 448,
+      "height": 128
+    },
+    {
+      "dpi": 144,
+      "file": "expected-144.png",
+      "source_engine": "pdfium",
+      "sha256": "fb87a37c2f6eb9e2c0a82eabc811cea8ba12f1b097763cb69fe24b7dccda15db",
+      "width": 896,
+      "height": 256
+    }
+  ],
+  "executable_assertion": {
+    "path": "tests/OneImage.Pdf.Tests/ShadingPatternTransformedDashTests.cs",
+    "method": "ShadingPaintRetainsTransformedDashWidthAndCallerCoordinates",
+    "source_sha256": "76be4cd2ba251b29a4ad215019349bc26029a30760891e8e476282674d54259c"
+  },
+  "evidence_directory": "tools/pdf-original-shading-pattern-transformed-dashes",
+  "upstream_correspondence": {
+    "source_repository": "mozilla/pdf.js",
+    "pin": "d4da7f6542bfdf7f256db30f28fa7057c9006ca3",
+    "manifest_blob": "f78b1186f3da8dcd5bcfba2d00ce341e41084006",
+    "row_zero_based": 927,
+    "source_case": {
+      "id": "issue13325_reduced",
+      "file": "pdfs/issue13325_reduced.pdf",
+      "md5": "a9311230d2e3388070711be8748a1aa0",
+      "rounds": 1,
+      "type": "eq"
+    },
+    "documented_commit": "ac44afa70e06d103633727a3249cf049c00d3fd0",
+    "commit_message": "Fix several issues with radial/axial shadings and tiling patterns.\n\nPreviously, we set the base transformation and pattern matrix\ndirectly to the main rendering ctx of the page, however doing this\ncaused the current transform to be lost. This would cause issues\nwith things like shear missing so the pattern was misaligned or when\nstroke was used the scale of the line width or dash would be wrong.\nInstead we should leave the current transform and use setTransfrom\non the pattern so it is applied correctly. For axial and radial shadings I had\nto create a temporary canvas to draw the shading so I could in turn\nuse setTransform.\n\nFixes: #13325, #6769, #7847, #11018, #11597, #11473\n\nThe following already in the corpus are improved:\nissue8078-page1\nissue1877-page1",
+    "issue": "https://github.com/mozilla/pdf.js/issues/13325",
+    "issue_summary": "Maintainer-linked report of dotted lines missing from ordinary graphics; no attached PDF/image acquired",
+    "verified_narrow_association": "Pattern rendering must not lose the current transform and thereby alter stroke line width or dash distances. The fix introduced issue13325_reduced as an eq visual row, retained at the pin.",
+    "originality": "New bounded constant-black Type2 shading, callerCTM2x3, positive dash lengths6/4 phase2, direct stroke and independently filled rectangles; no upstream geometry/assets copied.",
+    "credit_limit": "Only transformed shading-pattern dash/width and subsequent caller-coordinate behavior. No exact upstream pixels, complete row, unseen scene or suite parity. The newer diagonal-gradient fix22673 is outside the pinned manifest and is not pursued.",
+    "upstream_assets_retrieved": 0,
+    "actual_upstream_executions": 0,
+    "full_row_credit": false,
+    "suite_parity": false
+  },
+  "reference_views": 6,
+  "reference_guarded_visits": 217800,
+  "reference_wrong": 0,
+  "product_unique_rows": 2,
+  "product_guarded_visits": 72600,
+  "product_wrong": 0,
+  "wrong_model_comparisons": 18,
+  "compilation": {
+    "standalone_focused": true,
+    "analyzers": 5,
+    "warnings_as_errors": true,
+    "diagnostics": 0
+  },
+  "normal_project_full_CI": "Not run; unverified",
+  "scope": "Declared opaque interiors and dimensions only, not full-image equality.",
+  "new_credit": "One transformed shading-pattern stroke/dash integration; narrow documented13325 relationship only. No generic dash,width,Type1 state,full-row,upstream pixel or suite credit."
+}
