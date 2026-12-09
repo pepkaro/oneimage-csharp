@@ -1,0 +1,114 @@
+{
+  "comparisons": 18,
+  "all_fail_as_intended": true,
+  "records": [
+    {
+      "engine": "pdfium",
+      "dpi": 72,
+      "model": "keep_preclose_endpoint",
+      "wrong": 40
+    },
+    {
+      "engine": "pdfium",
+      "dpi": 72,
+      "model": "drop_continuation",
+      "wrong": 32
+    },
+    {
+      "engine": "pdfium",
+      "dpi": 72,
+      "model": "lose_closed_contour",
+      "wrong": 224
+    },
+    {
+      "engine": "mupdf",
+      "dpi": 72,
+      "model": "keep_preclose_endpoint",
+      "wrong": 40
+    },
+    {
+      "engine": "mupdf",
+      "dpi": 72,
+      "model": "drop_continuation",
+      "wrong": 32
+    },
+    {
+      "engine": "mupdf",
+      "dpi": 72,
+      "model": "lose_closed_contour",
+      "wrong": 224
+    },
+    {
+      "engine": "pdfjs",
+      "dpi": 72,
+      "model": "keep_preclose_endpoint",
+      "wrong": 40
+    },
+    {
+      "engine": "pdfjs",
+      "dpi": 72,
+      "model": "drop_continuation",
+      "wrong": 32
+    },
+    {
+      "engine": "pdfjs",
+      "dpi": 72,
+      "model": "lose_closed_contour",
+      "wrong": 224
+    },
+    {
+      "engine": "pdfium",
+      "dpi": 144,
+      "model": "keep_preclose_endpoint",
+      "wrong": 160
+    },
+    {
+      "engine": "pdfium",
+      "dpi": 144,
+      "model": "drop_continuation",
+      "wrong": 128
+    },
+    {
+      "engine": "pdfium",
+      "dpi": 144,
+      "model": "lose_closed_contour",
+      "wrong": 896
+    },
+    {
+      "engine": "mupdf",
+      "dpi": 144,
+      "model": "keep_preclose_endpoint",
+      "wrong": 160
+    },
+    {
+      "engine": "mupdf",
+      "dpi": 144,
+      "model": "drop_continuation",
+      "wrong": 128
+    },
+    {
+      "engine": "mupdf",
+      "dpi": 144,
+      "model": "lose_closed_contour",
+      "wrong": 896
+    },
+    {
+      "engine": "pdfjs",
+      "dpi": 144,
+      "model": "keep_preclose_endpoint",
+      "wrong": 160
+    },
+    {
+      "engine": "pdfjs",
+      "dpi": 144,
+      "model": "drop_continuation",
+      "wrong": 128
+    },
+    {
+      "engine": "pdfjs",
+      "dpi": 144,
+      "model": "lose_closed_contour",
+      "wrong": 896
+    }
+  ]
+}
