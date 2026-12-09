@@ -1,0 +1,21 @@
+{
+  "parser": {
+    "pin": "7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+    "path": "tests/OnePdf.Tests/PdfFonts/PdfFontTests.cs",
+    "blob": "65e0e73ed933bdef643369b845b39227e4db3a26",
+    "assertion": "IdentityHMapsCidsThroughCidToGidMapAndUsesTheFontCmapForUnicode expects GIDs[2,1,3,0], CIDs[1,2,3,9], two-byte codes and advances0.5,0.4,1; existing semantic assertions retained, not re-credited."
+  },
+  "rendering": {
+    "pr226": "c33e43d5bf5f32969d70b364210c4c7cc1e77013",
+    "pr224": "17385e603b0d76ba6935acedc2fd0ef61fe801f9",
+    "assertion": "Owned TrueType outline witnesses use Identity-H/CIDToGIDMap Identity. Complete current PR metadata audit found no CIDToGIDMap assertion claim; baseline generic text/field tests do not enumerate swapped glyph shapes with consistent CID widths."
+  },
+  "fallback": {
+    "candidate": "Zero-length/odd dash state",
+    "status": "Already covered; excluded without authoring",
+    "source": "tests/OneImage.Pdf.Tests/SpecTruth/StrokeTests.cs",
+    "blob": "1e847f6bd7c18eabf10a73ae886e765e893d2718",
+    "assertion": "DashPattern enumerates odd pattern [5 3 2], [3], phase equivalence; ZeroLengthDashWithSquareCapMakesASquare and ZeroLengthDashWithRoundCapMakesADisc already exist."
+  },
+  "new_credit": "Supplemental raster integration assertion only. No new parser mapping, generic font metric, font design, upstream row or suite credit."
+}
