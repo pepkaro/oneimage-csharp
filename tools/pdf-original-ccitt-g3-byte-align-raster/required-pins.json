@@ -1,0 +1,64 @@
+{
+  "status": "Verified reference identities and measured product source-build identities",
+  "references": {
+    "pdfium": {
+      "version": "153.0.7999.0",
+      "binding": "pypdfium2 5.13.0",
+      "native_sha256": "224f8ece41f7e35891f11c10073b7b7062d7a18e9ef870586162a85c46130f7d"
+    },
+    "mupdf": {
+      "version": "1.26.11",
+      "binding": "PyMuPDF 1.26.6",
+      "native_sha256": "2802c2bfedc5b2f4381d93dc2367c9987fa307fabc45c7a041d819c950cc5791"
+    },
+    "pdfjs": {
+      "version": "6.5.438",
+      "build": "0a4153349",
+      "node": "24.22.3",
+      "canvas": "1.1.1",
+      "module_sha256": "2792b7c390ad6d5f4245d326b70deebbc990fa4bcac691412f6df886abb9e867",
+      "worker_sha256": "8336aabf764cb08c818555a2fd2545e4fed10837146de927564875c93b3c4f83",
+      "canvas_native_sha256": "ef8a8b0c32ad747561d52d1a5961601ed8587b62eff30f4790afe749fc47d625",
+      "ccitt_wasm": {
+        "file": "jbig2.wasm",
+        "bytes": 103671,
+        "sha256": "466f45c2a61a698152fb5400c27e56ff2ceb73dcb71fde3fc366a502308eaab0",
+        "required_runtime_observation": "Verify normal default CCITT route uses these approved bytes; no forced fallback or decoder change."
+      }
+    }
+  },
+  "product": {
+    "OneImage": "1.11.1",
+    "OneImage_sha256": "966ede9f069cf57b4556b00490de1bbe04e896f92d20f428541b58658b714538",
+    "OneImage_Pdf": "1.11.1",
+    "OneImage_Pdf_sha256": "df63bcef84a185cb28dab6a12da3088485d637ecf9fae02a72ec8292b3a63f9d",
+    "OnePDF": "1.18",
+    "OnePDF_sha256": "f5a18b3a3b16fa3e1d39f4ab1fdba9454b449c675e54fbd411362d9165693fce",
+    "Fonts": "1.18",
+    "Fonts_sha256": "7938dd1607de5866aa17791902a8764ab56be576640890eb25c0c6662bf32c17",
+    "OneImage_source_pin": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+    "OnePDF_source_pin": "7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+    "build_mode": "Controlled Roslyn source compilation; measured DLL hashes apply to this cohort"
+  },
+  "sdk": {
+    "version": "10.0.403",
+    "runtime": "10.0.14",
+    "tar_bytes": 240199984,
+    "tar_sha512": "b7b3d8461cf98b07d2552ce9199702fa3ad010ac2671a5f8cd5136f7534e50f6855ba7bbb02b11494563f1d04156276a31cda1103b900e5eecd0d9473dc7b9c5"
+  },
+  "settings": {
+    "dpi": [
+      72,
+      144
+    ],
+    "page": 0,
+    "background": "opaque white",
+    "page_box": "CropBox",
+    "annotations": "off",
+    "intent": "display",
+    "pdfjs_eval": false,
+    "pdfjs_system_fonts": false,
+    "pdfjs_xfa": false
+  },
+  "verification_gate": "Verify loaded native/module/product bytes before capture or focused execution. Package versions alone do not prove binary identity. Normal project/analyzer CI remains separate from focused compile/analyzer result."
+}

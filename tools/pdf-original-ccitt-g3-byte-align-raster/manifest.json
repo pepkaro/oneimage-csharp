@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "batch": "ISO-CCITT-G3-BYTE-ALIGN-RASTER-01",
+  "status": "Frozen provisional preflight; zero native or product execution",
+  "cases": [
+    {
+      "id": "ccitt-g3-byte-align-raster",
+      "file": "original.pdf",
+      "sha256": "1748e816fb116052ea544a13566347928c7f43bc72c6bd78c220ae7a625ca019",
+      "oracle_sha256": "8fbcb13fec104e80c0ea6f3329326d0ee486cd68aa5adaea7f5115ff7e097dc7",
+      "page": 0,
+      "page_count": 1,
+      "dpis": [
+        72,
+        144
+      ],
+      "width": 640,
+      "height": 160,
+      "user_unit": 1,
+      "license": "MIT",
+      "contract": "Ordinary valid K0 Group3 1D rows without EOL, padded with zero bits so each begins on a byte boundary, must match independent continuous-bit, raw-sample and flat controls.",
+      "scope": "Serialized CCITT byte-alignment raster integration only. No new raw decoder arithmetic, EndOfBlock, polarity, filter-array alignment or full upstream visual-row credit."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "repository": "mozilla/pdf.js",
+  "pin": "d4da7f6542bfdf7f256db30f28fa7057c9006ca3",
+  "manifest_blob": "f78b1186f3da8dcd5bcfba2d00ce341e41084006",
+  "row_one_based": 964,
+  "row_zero_based": 963,
+  "entry": {
+    "id": "issue5592",
+    "file": "pdfs/issue5592.pdf",
+    "md5": "a0750f95afa80c880f7966df7062616c",
+    "rounds": 1,
+    "link": true,
+    "type": "eq"
+  },
+  "fix": "https://github.com/mozilla/pdf.js/commit/b835ef425e8035c282fc4465ad71f282502a0698",
+  "fix_diff_sha256": "587283402968bb5c2a041296f5cb7bd1c353e817cf5f0a7f11f15cbcec891037",
+  "association": "The maintainer fix names EncodedByteAlign true with EndOfLine false and registers eq entry issue5592. This establishes a narrow ordinary visual behavior association.",
+  "limits": "No upstream PDF, attachment, font or image fetched. Current pinned PDF.js uses its WASM CCITT route, not the old fixed JS implementation; no old code-path, complete scene, full-row or suite equivalence claim."
+}

@@ -1,0 +1,117 @@
+{
+  "scope": "Serialized PDF Image XObject integration of Group3 byte alignment with absent EOL markers.",
+  "existing_raw_decoder_coverage": true,
+  "exact_inspected_sources": [
+    {
+      "role": "OneImage stock image assertions",
+      "pin": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12/tests/OneImage.Pdf.Tests/SpecTruth/ImageTests.cs",
+      "blob": "376ebb255fbeb59940587774adf36e9031b7791b",
+      "utf8_bytes": 19880,
+      "sha256": "611eb266f1ca5b95c764e1840970a28b9337c489cd1e84b265a2eeefe7231cff",
+      "finding": "Exact file contains image-depth, Decode, masks, placement and raw inline assertions; no CCITT/Fax/EncodedByteAlign route."
+    },
+    {
+      "role": "Shipping OnePDF normal CCITT assertions",
+      "pin": "7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "url": "https://github.com/pepkaro/onepdf-csharp/blob/7dfb0e36ef830358c9d854328564e4e7cdd4a924/tests/OnePdf.Tests/Filters/CcittTests.cs",
+      "blob": "63bbcb16739dcaf8614238093bbad3a1a18e5bf9",
+      "utf8_bytes": 14419,
+      "sha256": "772f70d85e5f011be76bbc79da9003b1ed14065107742298112519ac7ce453fa",
+      "finding": "GroupThreeLayoutOptions already includes false,true,false and false,true,true EOL/alignment/RTC combinations. It compares raw StreamFilters output and gets no new credit. StreamObjectDecodesWithDecodeParms uses Group4 K-1; it is not a PDF image raster assertion. Only the ordinary positive methods were pursued; unrelated malformed/security methods and assets were excluded."
+    },
+    {
+      "role": "Later OnePDF normal CCITT assertions",
+      "pin": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+      "url": "https://github.com/pepkaro/onepdf-csharp/blob/d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8/tests/OnePdf.Tests/Filters/CcittTests.cs",
+      "blob": "63bbcb16739dcaf8614238093bbad3a1a18e5bf9",
+      "utf8_bytes": 14419,
+      "sha256": "772f70d85e5f011be76bbc79da9003b1ed14065107742298112519ac7ce453fa",
+      "finding": "Identical CcittTests blob to shipping pin; preserve existing raw layout credit."
+    },
+    {
+      "role": "Canonical filter-rendering originals",
+      "pin": "e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd/tools/pdf-original-corpus-v2/filters/generate.py",
+      "blob": "4d6123548d735165868b11674d97f8a8c7c3e643",
+      "utf8_bytes": 4451,
+      "sha256": "22f9e36c30cdba435c2d575171cf76794ceabe660259398687da6db7132dbd8d",
+      "finding": "One54byte RGB grid through raw/Flate/RunLength; no CCITT."
+    },
+    {
+      "role": "Canonical image originals",
+      "pin": "e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd/tools/pdf-original-corpus-v2/images/generate.py",
+      "blob": "0a8770744cc94eeb489ece96cfd6b75d02390371",
+      "utf8_bytes": 6781,
+      "sha256": "f223fe8654bd5285bb5900b02431093035109476b2bc8556322338ed4ed8a14b",
+      "finding": "Eight Flate image cases for samples, Decode, Indexed lookup and placement; no CCITT."
+    },
+    {
+      "role": "Original40 generator",
+      "pin": "fc96ef968267bbdbcffc4d2ab638c4d20264ebdc",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/fc96ef968267bbdbcffc4d2ab638c4d20264ebdc/tools/mit-pdf-corpus/generate.py",
+      "blob": "2bec22ea083ea4eb6a54f64335e581bf1f3b813f",
+      "utf8_bytes": 11631,
+      "sha256": "08d35a4dcfb8de6904a28b27acf39161236f4d29eaf72b489ea003c226919551",
+      "finding": "Exact generator has ordinary AHx inline images and no CCITT/Fax/EncodedByteAlign route."
+    },
+    {
+      "role": "Draft185 rendering original",
+      "pin": "fc505021ba77914accbf8c5fd19ef7e48cb19930",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/fc505021ba77914accbf8c5fd19ef7e48cb19930/tools/pdf-original-ccitt-counted-final-row/author.mjs",
+      "blob": "7eda325e24c24775a6974b3e94324cf4d9f8323f",
+      "utf8_bytes": 10275,
+      "sha256": "6ebdc3dbe8fbe8e1f271c6f17324415079980840988ba10210164d0136246e9d",
+      "finding": "K-1 Group4 counted-final-row and terminated controls, not Group3 byte-aligned rows. Counted termination retains prior credit."
+    },
+    {
+      "role": "Draft199 rendering original",
+      "pin": "80cbcd0b2df436a7fab446425710e114432c6c47",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/80cbcd0b2df436a7fab446425710e114432c6c47/tools/pdf-original-ccitt-blackis1-decode-raster/author.mjs",
+      "blob": "4c15974fb3588eb9e82d813a6db72d04eb2a4303",
+      "utf8_bytes": 9999,
+      "sha256": "5d3dfc92cbf633fc4992ea3064e61ae9e4942d8d0b7798df917b786b40f9dad9",
+      "finding": "K-1 Group4 BlackIs1/Decode composition, not Group3 row alignment. Polarity/Decode retain prior credit."
+    },
+    {
+      "role": "Pinned PDF.js CCITT stream route",
+      "pin": "d4da7f6542bfdf7f256db30f28fa7057c9006ca3",
+      "url": "https://github.com/mozilla/pdf.js/blob/d4da7f6542bfdf7f256db30f28fa7057c9006ca3/src/core/ccitt_stream.js",
+      "blob": "9ccba4c34d35c1b614767d77f842fc74cf952622",
+      "utf8_bytes": 2187,
+      "sha256": "40756a77c6d1d1983c612fee85e89a2b6622ea88ae4cc57462f4b2eceab0ccd6",
+      "finding": "Reads K, EndOfLine, EncodedByteAlign, Columns, Rows, EndOfBlock and BlackIs1; calls JBig2CCITTFaxImage with image dimensions and parameters."
+    },
+    {
+      "role": "Pinned PDF.js default CCITT decoder wrapper",
+      "pin": "d4da7f6542bfdf7f256db30f28fa7057c9006ca3",
+      "url": "https://github.com/mozilla/pdf.js/blob/d4da7f6542bfdf7f256db30f28fa7057c9006ca3/src/core/jbig2_ccittFax.js",
+      "blob": "7c654228830fa57672902873ab58d390b7930e8c",
+      "utf8_bytes": 2433,
+      "sha256": "9bf07902c6ae4e7a58dcbef92c0d3bb4e2693014c72d0f6d12edfe4d3b373e9e",
+      "finding": "Default JBig2CCITTFaxImage uses jbig2.wasm or its supported fallback. The CCITT call receives K, EndOfLine, EncodedByteAlign, BlackIs1, Columns and Rows. EndOfBlock is not a forwarded argument here; this case makes no new forwarding/termination assertion and must not force a different decoder route."
+    },
+    {
+      "role": "Skipped FontMatrix-offset generator",
+      "pin": "e4d1483bf552ad9d19c5e1be995c270e0bf3d8d9",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/e4d1483bf552ad9d19c5e1be995c270e0bf3d8d9/tools/pdf-original-type3-fontmatrix-offset-advance/author.py",
+      "blob": "5dec6aecc3087f41b6733cd97e619cf817e30dbe",
+      "utf8_bytes": 4766,
+      "sha256": "830ea20700973e7328b04f72d28294eb0ee90e33a76730cf39f1b90008b7e303",
+      "finding": "Already specifies FontMatrix translation and unchanged advance; candidate excluded as covered by153."
+    },
+    {
+      "role": "Skipped FontMatrix-offset executable assertion",
+      "pin": "e4d1483bf552ad9d19c5e1be995c270e0bf3d8d9",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/e4d1483bf552ad9d19c5e1be995c270e0bf3d8d9/tests/OneImage.Pdf.Tests/Type3FontMatrixOffsetAdvanceTests.cs",
+      "blob": "eec889ac629a5bbcbc4a1be5770e54eb0e88cb3a",
+      "utf8_bytes": 28961,
+      "sha256": "eaf84de5dd44c2b7d699047123f3ba46712456bb4cbe6506bb08be0456936393",
+      "finding": "FontMatrixTranslationMovesInkWithoutChangingGlyphAdvance checks embedded PDF/oracle at72/144DPI. No authoring or new credit for this duplicate candidate."
+    }
+  ],
+  "claim_limit": "No new CCITT arithmetic, basic Group3 layout, filter-array alignment, counted termination, row polarity or full upstream-row credit. No blanket historical absence claim; reconcile newly accessible exact overlap before qualification.",
+  "closest_existing": "OnePDF GroupThreeLayoutOptions(false,true,false/true) is already covered semantic byte output. This original adds only a page raster witness with raw and flat controls.",
+  "discarded_candidate": "Type3 FontMatrix origin offset versus advance is already covered exactly by153 and was not authored again."
+}
