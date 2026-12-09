@@ -1,0 +1,103 @@
+{
+  "synthetic_only": true,
+  "not_native_PDF_evidence": true,
+  "independent_literal_samples_and_flat_controls": true,
+  "disjoint_guards": 82,
+  "aligned_prefix_decode": {
+    "rows": [
+      "1111000011110000",
+      "1111111100000000",
+      "1111111111110000",
+      "1111000000001111"
+    ],
+    "starts": [
+      0,
+      16,
+      32,
+      48
+    ],
+    "ends": [
+      14,
+      27,
+      41,
+      62
+    ],
+    "padding": [
+      0,
+      2,
+      5,
+      7
+    ],
+    "consumed_bits": 62,
+    "final_zero_fill": 2
+  },
+  "continuous_prefix_decode": {
+    "rows": [
+      "1111000011110000",
+      "1111111100000000",
+      "1111111111110000",
+      "1111000000001111"
+    ],
+    "starts": [
+      0,
+      14,
+      25,
+      34
+    ],
+    "ends": [
+      14,
+      25,
+      34,
+      48
+    ],
+    "padding": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "consumed_bits": 48,
+    "final_zero_fill": 0
+  },
+  "rows": [
+    {
+      "dpi": 72,
+      "width": 640,
+      "height": 160,
+      "visits": 39968,
+      "wrong": 0,
+      "missing_later_rows": 2000,
+      "repeat_first_row": 2000,
+      "reverse_rows": 2400,
+      "inverse_polarity": 6400,
+      "wrong_origin": 9696,
+      "wrong_scale": 11264,
+      "altered_interior": 1
+    },
+    {
+      "dpi": 144,
+      "width": 1280,
+      "height": 320,
+      "visits": 159872,
+      "wrong": 0,
+      "missing_later_rows": 8000,
+      "repeat_first_row": 8000,
+      "reverse_rows": 9600,
+      "inverse_polarity": 25600,
+      "wrong_origin": 38784,
+      "wrong_scale": 45056,
+      "altered_interior": 1
+    }
+  ],
+  "missing_engine_rejected": true,
+  "duplicate_engine_rejected": true,
+  "wrong_dimensions_rejected": true,
+  "ascii_structure": {
+    "objects": 7,
+    "streams": 4,
+    "all_offsets_and_lengths_match": true
+  },
+  "native_reference_captures": 0,
+  "product_runs": 0,
+  "analyzer_builds": 0
+}

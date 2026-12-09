@@ -1,0 +1,42 @@
+{
+  "document": "ISO32000-1:2008",
+  "sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+  "primary": [
+    "7.4.6/Table11"
+  ],
+  "support": [
+    "7.4.1 filter arrays",
+    "7.4.2 ASCIIHexDecode",
+    "8.9.3/8.9.5 image samples"
+  ],
+  "physical_pages_zero_based": [
+    37,
+    38
+  ],
+  "primary_verified": true,
+  "t4": {
+    "edition": "ITU-T T.4 (07/2003)",
+    "section": "4.1.1/Table2",
+    "url": "https://www.itu.int/rec/dologin_pub.asp?id=T-REC-T.4-200307-I!!PDF-E&lang=e&type=items",
+    "physical_pages_zero_based": [
+      10,
+      11,
+      12,
+      13
+    ],
+    "inspected": true,
+    "selected_facts": {
+      "white4": "1011",
+      "white8": "10011",
+      "white12": "001000",
+      "black4": "011",
+      "black8": "000101"
+    },
+    "scope": "Ordinary short terminating runs only; no fax transmission protocol, damaged data, make-up runs or error recovery."
+  },
+  "reasoning": [
+    "K0 selects pure Group3 1D. EndOfLine false allows no EOL pattern. EncodedByteAlign true skips zero fill before each row to start at a byte boundary.",
+    "Rows4 with EndOfBlock false permits complete counted rows with no RTC. Both original streams contain exactly four complete16pixel rows; each terminating code is permitted by T4. No damaged rows, truncation or error recovery.",
+    "The aligned stream has14,11,9,14coded bits and2,5,7,2zero fill bits. Continuous control contains the same48coded bits without inter-row fill. Matching boolean parameters and ordinary ASCIIHex filter chains are explicit."
+  ]
+}

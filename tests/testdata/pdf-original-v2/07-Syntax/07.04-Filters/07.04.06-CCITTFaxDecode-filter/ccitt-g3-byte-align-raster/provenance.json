@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "id": "ISO-CCITT-G3-BYTE-ALIGN-RASTER-01",
+  "license": "MIT",
+  "origin": "Independently authored64pixel bitmap, complete short Group3 codewords, continuous-bit and raw image controls, independent flat geometry. No copied/private image, font or upstream PDF.",
+  "standard": [
+    "ISO32000-1:2008 7.4.6/Table11",
+    "7.4.2",
+    "8.9.3/8.9.5",
+    "ITU-T T4(07/2003)4.1.1/Table2"
+  ],
+  "contract": "Each complete K0 encoded image row starts at a byte boundary after ordinary zero fill when EncodedByteAlign true and EndOfLine false. Match independently literal samples and controls.",
+  "fixture": {
+    "file": "original.pdf",
+    "bytes": 1739,
+    "sha256": "1748e816fb116052ea544a13566347928c7f43bc72c6bd78c220ae7a625ca019",
+    "version": "1.7",
+    "page": 0,
+    "width": 640,
+    "height": 160
+  },
+  "oracle": {
+    "file": "oracle.json",
+    "sha256": "8fbcb13fec104e80c0ea6f3329326d0ee486cd68aa5adaea7f5115ff7e097dc7",
+    "guards": 82,
+    "visits72": 39968,
+    "visits144": 159872,
+    "frozen_before_capture": true,
+    "edge_pixels_scored": false
+  },
+  "selected_expected_images": [
+    {
+      "dpi": 72,
+      "file": "expected-72.png",
+      "source_engine": "pdfium",
+      "sha256": "1cd5f3598e18eb7ce89eac30bf397a2f5b00a62d2dbc530fc4971ed64d439314",
+      "width": 640,
+      "height": 160
+    },
+    {
+      "dpi": 144,
+      "file": "expected-144.png",
+      "source_engine": "pdfium",
+      "sha256": "90afbe307f7e3c14edb70a60b1a2f9ab501d8c9e4be45c0fee1763b49aca65b5",
+      "width": 1280,
+      "height": 320
+    }
+  ],
+  "executable_assertion": {
+    "path": "tests/OneImage.Pdf.Tests/CcittGroupThreeByteAlignRasterTests.cs",
+    "method": "ByteAlignedGroupThreeRowsMatchIndependentRasterControls",
+    "source_sha256": "088bcbd7659c75d6b0091db6471c8ee3fdcb94d94cbf86cc115d29351545b691"
+  },
+  "evidence_directory": "tools/pdf-original-ccitt-g3-byte-align-raster",
+  "upstream_correspondence": {
+    "repository": "mozilla/pdf.js",
+    "pin": "d4da7f6542bfdf7f256db30f28fa7057c9006ca3",
+    "manifest_blob": "f78b1186f3da8dcd5bcfba2d00ce341e41084006",
+    "row_one_based": 964,
+    "row_zero_based": 963,
+    "entry": {
+      "id": "issue5592",
+      "file": "pdfs/issue5592.pdf",
+      "md5": "a0750f95afa80c880f7966df7062616c",
+      "rounds": 1,
+      "link": true,
+      "type": "eq"
+    },
+    "fix": "https://github.com/mozilla/pdf.js/commit/b835ef425e8035c282fc4465ad71f282502a0698",
+    "fix_diff_sha256": "587283402968bb5c2a041296f5cb7bd1c353e817cf5f0a7f11f15cbcec891037",
+    "association": "The maintainer fix names EncodedByteAlign true with EndOfLine false and registers eq entry issue5592. This establishes a narrow ordinary visual behavior association.",
+    "limits": "No upstream PDF, attachment, font or image fetched. Current pinned PDF.js uses its WASM CCITT route, not the old fixed JS implementation; no old code-path, complete scene, full-row or suite equivalence claim."
+  },
+  "reference_views": 6,
+  "reference_guarded_visits": 599520,
+  "reference_wrong": 0,
+  "product_unique_rows": 2,
+  "product_guarded_visits": 199840,
+  "product_wrong": 0,
+  "wrong_model_comparisons": 24,
+  "compilation": {
+    "standalone_focused": true,
+    "analyzers": 5,
+    "warnings_as_errors": true,
+    "diagnostics": 0,
+    "standard_SDK_unification_defaults": [
+      "CS1701",
+      "CS1702"
+    ]
+  },
+  "product_build": "Controlled source compilation of eb47d5a with measured new DLL identities; not a normal project build",
+  "normal_project_full_CI": "Not run; unverified",
+  "scope": "Declared opaque interiors, alpha and dimensions; no full-image equality.",
+  "new_credit": "Only serialized PDF image raster integration of byte-aligned Group3 rows without EOL. Existing raw decoder, filter-array alignment, counted termination and polarity assertions retain credit. Narrow ordinary PDF.js visual behavior association; no upstream full-row or suite equivalence."
+}

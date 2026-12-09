@@ -1,0 +1,35 @@
+{
+  "status": "Exact approved decoder bytes observed in both PDF.js processes",
+  "decoder_bytes": 103671,
+  "decoder_sha256": "466f45c2a61a698152fb5400c27e56ff2ceb73dcb71fde3fc366a502308eaab0",
+  "observer_sha256": "317924ed1e1401e06d6d4d6cb0ff56a2039019719827087bb95d6f8373922363",
+  "records": [
+    {
+      "dpi": 72,
+      "decoder_wasm_observed": true,
+      "events": [
+        {
+          "kind": "wasm-input-identity",
+          "api": "instantiate",
+          "bytes": 103671,
+          "sha256": "466f45c2a61a698152fb5400c27e56ff2ceb73dcb71fde3fc366a502308eaab0"
+        }
+      ],
+      "stderr_sha256": "e4312386175b8a4e6ca5a2cad781a905cc58534373b791dce326ca847e18a343"
+    },
+    {
+      "dpi": 144,
+      "decoder_wasm_observed": true,
+      "events": [
+        {
+          "kind": "wasm-input-identity",
+          "api": "instantiate",
+          "bytes": 103671,
+          "sha256": "466f45c2a61a698152fb5400c27e56ff2ceb73dcb71fde3fc366a502308eaab0"
+        }
+      ],
+      "stderr_sha256": "e4312386175b8a4e6ca5a2cad781a905cc58534373b791dce326ca847e18a343"
+    }
+  ],
+  "no_fallback_or_jbig2_coverage_claim": true
+}
