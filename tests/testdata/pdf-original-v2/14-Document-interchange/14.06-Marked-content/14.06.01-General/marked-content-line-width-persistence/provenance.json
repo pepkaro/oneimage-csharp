@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "id": "ISO-MARKED-CONTENT-LINE-WIDTH-PERSISTENCE-01",
+  "license": "MIT",
+  "origin": "Independently authored finite strokes and filled rectangles; no borrowed font, image, upstream or private PDF assets",
+  "standard": "ISO32000-1:2008 14.6.1/Table320 and 8.4.2/Table57",
+  "contract": "Line width changed inside Artifact BMC/EMC persists for a following stroke. Unmarked strokes, q/Q restoration and independent flat rectangles control the result.",
+  "fixture": {
+    "file": "original.pdf",
+    "bytes": 801,
+    "sha256": "5f85dd2d68e6943cf757743b01f8c21a4c44761318c47640b0c1069d0689c2bf",
+    "version": "1.7",
+    "page": 0,
+    "width": 640,
+    "height": 160
+  },
+  "oracle": {
+    "file": "oracle.json",
+    "sha256": "33a9cf865957a29693c846e29ab11c53bf2e60dcbab2e80e6aa98bd42f611e1c",
+    "guards": 70,
+    "visits72": 49888,
+    "visits144": 199552,
+    "frozen_before_capture": true,
+    "edge_pixels_scored": false
+  },
+  "selected_expected_images": [
+    {
+      "dpi": 72,
+      "file": "expected-72.png",
+      "source_engine": "pdfium",
+      "sha256": "5bfa0da1cf1bb01e580257e5b117490565b915f5ee1a16c710d39d37787df1e3",
+      "width": 640,
+      "height": 160
+    },
+    {
+      "dpi": 144,
+      "file": "expected-144.png",
+      "source_engine": "pdfium",
+      "sha256": "41eba74626a7526e3521c01973086e4786846046084bdef1d4848537d26890df",
+      "width": 1280,
+      "height": 320
+    }
+  ],
+  "executable_assertion": {
+    "path": "tests/OneImage.Pdf.Tests/MarkedContentLineWidthPersistenceTests.cs",
+    "method": "MarkedContentEndPreservesTheChangedLineWidth",
+    "source_sha256": "3f2f26345eee8eec80bf632a45e6b66e327da452d7909a99c2ca297b0a3ef928"
+  },
+  "evidence_directory": "tools/pdf-original-marked-content-line-width-persistence",
+  "upstream_correspondence": null,
+  "reference_views": 6,
+  "reference_guarded_visits": 748320,
+  "reference_wrong": 0,
+  "product_unique_rows": 2,
+  "product_guarded_visits": 249440,
+  "product_wrong": 0,
+  "wrong_model_comparisons": 12,
+  "compilation": {
+    "standalone_focused": true,
+    "analyzers": 5,
+    "warnings_as_errors": true,
+    "diagnostics": 0
+  },
+  "normal_project_full_CI": "Not run; unverified",
+  "scope": "Exact declared opaque interiors and dimensions, not whole-image byte equality.",
+  "new_credit": "One raster integration fixture only; no marked-content parser or upstream suite re-credit."
+}

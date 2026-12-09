@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "batch": "ISO-MARKED-CONTENT-LINE-WIDTH-PERSISTENCE-01",
+  "status": "frozen preflight, execution receipts separate",
+  "cases": [
+    {
+      "id": "marked-content-line-width-persistence",
+      "file": "original.pdf",
+      "sha256": "5f85dd2d68e6943cf757743b01f8c21a4c44761318c47640b0c1069d0689c2bf",
+      "page": 0,
+      "page_count": 1,
+      "dpis": [
+        72,
+        144
+      ],
+      "width": 640,
+      "height": 160,
+      "user_unit": 1,
+      "license": "MIT",
+      "contract": "A line width changed inside an ordinary Artifact BMC/EMC persists for the following stroke. A q/Q scope restores width; unmarked strokes and independent flat rectangles are controls.",
+      "scope": "Narrow raster line-width persistence; no new marked-content parser, ActualText or q/Q coverage; no upstream visual mapping"
+    }
+  ]
+}

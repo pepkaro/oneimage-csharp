@@ -1,0 +1,44 @@
+{
+  "original_pdf_sha256": "5f85dd2d68e6943cf757743b01f8c21a4c44761318c47640b0c1069d0689c2bf",
+  "oracle_sha256": "33a9cf865957a29693c846e29ab11c53bf2e60dcbab2e80e6aa98bd42f611e1c",
+  "test_source_sha256": "3f2f26345eee8eec80bf632a45e6b66e327da452d7909a99c2ca297b0a3ef928",
+  "source_records": [
+    {
+      "repository": "pepkaro/onepdf-csharp",
+      "pin": "7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "path": "tests/OnePdf.Tests/Content/TextFormsAndLayersTests.cs",
+      "blob": "1d67cb21287d450d2b1d9314c83bdfa1edb510b8",
+      "sha256": "4c4c8078ad7368111692267385370a036107931459b53b5832a2ce0471e7e38b",
+      "scope": "Existing marked-content properties/balancing, q/Q straddling, and optional-content color/clip state assertions; no new parser/state rule credit.",
+      "url": "https://github.com/pepkaro/onepdf-csharp/blob/7dfb0e36ef830358c9d854328564e4e7cdd4a924/tests/OnePdf.Tests/Content/TextFormsAndLayersTests.cs"
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "pin": "58d2305fcb36ce9264fac76dd8cec6786bd7d0ac",
+      "path": "tests/OneImage.Pdf.Tests/MarkedActualTextPaintTests.cs",
+      "blob": "e70e788fe335405f3f3f1a97e5135a18def0d82e",
+      "sha256": "ffeb556c9d4ab1a6902ece5d715d44dba2febf6d45805bf24b0374a651c91062",
+      "scope": "Existing ActualText glyph-paint invariance; text state is explicitly set again after EMC. No line-width after-EMC stroke assertion.",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/58d2305fcb36ce9264fac76dd8cec6786bd7d0ac/tests/OneImage.Pdf.Tests/MarkedActualTextPaintTests.cs"
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "pin": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "path": "tests/OneImage.Pdf.Tests/SpecTruth/StrokeTests.cs",
+      "blob": "1e847f6bd7c18eabf10a73ae886e765e893d2718",
+      "sha256": "58cb3cb1983c70596076c5377509fc03169acda6bb97ea7b01d8d0727820b964",
+      "scope": "Existing line width and q/Q parameter restore; controls only, no marked-content subject.",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12/tests/OneImage.Pdf.Tests/SpecTruth/StrokeTests.cs"
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "pin": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "path": "tests/OneImage.Pdf.Tests/SpecTruth/StructureTests.cs",
+      "blob": "4358860e445cf8243fb6ea73543526075f7bf70d",
+      "sha256": "1005d99e4199c7727f6b0164a3959cc61535e4082d0b62bc07076d7a9f113a91",
+      "scope": "Existing content stream, annotation and text knockout controls; no Artifact line-width after-EMC raster assertion.",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12/tests/OneImage.Pdf.Tests/SpecTruth/StructureTests.cs"
+    }
+  ],
+  "scope": "Bounded exact marked-content parser, ActualText painting and line-width/qQ sources. No new parser rule, global history absence or upstream visual credit. No borrowed assets."
+}
