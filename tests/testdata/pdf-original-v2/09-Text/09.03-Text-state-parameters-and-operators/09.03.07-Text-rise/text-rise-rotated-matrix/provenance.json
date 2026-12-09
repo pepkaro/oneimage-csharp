@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "id": "ISO-TEXT-RISE-ROTATED-MATRIX-01",
+  "license": "MIT",
+  "origin": "Independently authored shape-only rectangular Type3 glyph, horizontal text with a quarter-turned matrix, explicit zero-rise positions and independent filled path controls. No copied font, private input or external asset.",
+  "standard": [
+    "ISO32000-1:2008 9.3.7",
+    "9.3.1/Table105",
+    "9.4.4",
+    "9.6.5/Tables112-113"
+  ],
+  "contract": "Ts12 is an unscaled text-space y painting offset. Under Tm[0,1,-1,0,88,24] it moves ink left12 page units, with no cumulative offset on the second glyph. Ts0 and explicit controls support the mapped-rise assertion.",
+  "fixture": {
+    "file": "original.pdf",
+    "bytes": 1237,
+    "sha256": "184d9a3d427ecc32529c90ba91a9454e53a191972c9807e83f54d34a11deea49",
+    "version": "1.7",
+    "page": 0,
+    "width": 512,
+    "height": 128
+  },
+  "oracle": {
+    "file": "oracle.json",
+    "sha256": "59b3008b61b892091b27ef58b86ae24ed496eff63a6f108bc3c420aa121dbfc8",
+    "guards": 66,
+    "visits72": 12960,
+    "visits144": 51840,
+    "frozen_before_capture": true,
+    "edge_pixels_scored": false
+  },
+  "selected_expected_images": [
+    {
+      "dpi": 72,
+      "file": "expected-72.png",
+      "source_engine": "pdfium",
+      "sha256": "4afb9f2b4ed7436476775f0bbca98071647201ea62658d964583c98b7246284b",
+      "width": 512,
+      "height": 128
+    },
+    {
+      "dpi": 144,
+      "file": "expected-144.png",
+      "source_engine": "pdfium",
+      "sha256": "fd63450b135d1da80128c5b7f5c95cff96c2fdacd473c49669c74dd78c9d6059",
+      "width": 1024,
+      "height": 256
+    }
+  ],
+  "executable_assertion": {
+    "path": "tests/OneImage.Pdf.Tests/RotatedTextRiseTests.cs",
+    "method": "TextRiseFollowsTheRotatedTextMatrix",
+    "source_sha256": "50b7ed471a01d524f440b143d57293c76099c5a32630db7f02783142b435d9dc"
+  },
+  "evidence_directory": "tools/pdf-original-text-rise-rotated-matrix",
+  "upstream_correspondence": {
+    "repository": "mozilla/pdf.js",
+    "inventory_pin": "d4da7f6542bfdf7f256db30f28fa7057c9006ca3",
+    "manifest_path": "test/test_manifest.json",
+    "manifest_blob": "f78b1186f3da8dcd5bcfba2d00ce341e41084006",
+    "row_one_based": 772,
+    "row_zero_based": 771,
+    "entry": {
+      "id": "issue19532",
+      "file": "pdfs/issue19532.pdf",
+      "md5": "87bf39acbb306479fa8994f441a5cb1e",
+      "rounds": 1,
+      "type": "eq"
+    },
+    "issue": "https://github.com/mozilla/pdf.js/issues/19532",
+    "fix": "https://github.com/mozilla/pdf.js/commit/b4e26dc4257fb31cfff8d00df1b530e81552baff",
+    "fix_diff_sha256": "6ad41752d0c8455dd38d3b7cc21d58cad8ddb44e69599d99c9ea142ffff8eb78",
+    "demonstrated_association": "Normal nonzero Ts painting with Type3 fonts. Maintainer fix adds textRise to the translation after textMatrix and registers the eq row.",
+    "limits": "No upstream PDF, image or font fetched. No reproduction of its scene; rotated geometry is independent. No full-row, screenshot, suite or parity credit."
+  },
+  "reference_views": 6,
+  "reference_guarded_visits": 194400,
+  "reference_wrong": 0,
+  "product_unique_rows": 2,
+  "product_guarded_visits": 64800,
+  "product_wrong": 0,
+  "wrong_model_comparisons": 18,
+  "compilation": {
+    "standalone_focused": true,
+    "analyzers": 5,
+    "warnings_as_errors": true,
+    "diagnostics": 0
+  },
+  "normal_project_full_CI": "Not run; unverified",
+  "scope": "Declared opaque interiors, alpha and dimensions; no full-image equality.",
+  "new_credit": "Only mapping of the text-rise painting offset through a rotated horizontal text matrix. Existing unrotated and vertical rise, reset, advance, rotation and Type3 font metric assertions retain credit. Narrow PDF.js visual behavior association only; no full-row or suite equivalence."
+}

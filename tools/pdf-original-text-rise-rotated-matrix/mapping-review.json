@@ -1,0 +1,20 @@
+{
+  "repository": "mozilla/pdf.js",
+  "inventory_pin": "d4da7f6542bfdf7f256db30f28fa7057c9006ca3",
+  "manifest_path": "test/test_manifest.json",
+  "manifest_blob": "f78b1186f3da8dcd5bcfba2d00ce341e41084006",
+  "row_one_based": 772,
+  "row_zero_based": 771,
+  "entry": {
+    "id": "issue19532",
+    "file": "pdfs/issue19532.pdf",
+    "md5": "87bf39acbb306479fa8994f441a5cb1e",
+    "rounds": 1,
+    "type": "eq"
+  },
+  "issue": "https://github.com/mozilla/pdf.js/issues/19532",
+  "fix": "https://github.com/mozilla/pdf.js/commit/b4e26dc4257fb31cfff8d00df1b530e81552baff",
+  "fix_diff_sha256": "6ad41752d0c8455dd38d3b7cc21d58cad8ddb44e69599d99c9ea142ffff8eb78",
+  "demonstrated_association": "Normal nonzero Ts painting with Type3 fonts. Maintainer fix adds textRise to the translation after textMatrix and registers the eq row.",
+  "limits": "No upstream PDF, image or font fetched. No reproduction of its scene; rotated geometry is independent. No full-row, screenshot, suite or parity credit."
+}
