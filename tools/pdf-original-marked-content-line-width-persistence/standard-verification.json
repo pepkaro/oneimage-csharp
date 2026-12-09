@@ -1,0 +1,34 @@
+{
+  "standard": "ISO32000-1:2008",
+  "primary_url": "https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf",
+  "bytes": 22491828,
+  "sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+  "primary_clauses": [
+    "14.6.1/Table320",
+    "8.4.2",
+    "8.4.4/Table57"
+  ],
+  "pages": [
+    {
+      "physical": 560,
+      "printed": 553,
+      "text_sha256": "cdf5a8b9817417bbeaf8dc2aee7f2005ff5e32e0c7c6477b8df4399ffc6d809b"
+    },
+    {
+      "physical": 131,
+      "printed": 124,
+      "text_sha256": "76a2a948d0b4e153ff4f047693c7724230028422399b63157f5bf6f252b2250f"
+    },
+    {
+      "physical": 134,
+      "printed": 127,
+      "text_sha256": "4b7ecbf6e8f7092468ecbe5b07f0199742428ae821de6a2534906bf9e55bda41"
+    }
+  ],
+  "rule_summary": "BMC/EMC bracket a sequence and EMC ends that sequence. Markers occur between complete graphics objects. Graphics-state parameter setters retain values for subsequent painting; q saves and Q restores the graphics state. EMC does not perform Q. Therefore a valid width change inside the Artifact scope persists for later stroking.",
+  "conforming_sequence": true,
+  "registered_tag": "Artifact",
+  "no_optional_content_or_tagged_PDF_conformance_claim": true,
+  "raw_primary_pdf_or_copyright_text_in_packet": false,
+  "status": "Exact retained primary document and relevant pages verified before capture; bounded conforming original"
+}
