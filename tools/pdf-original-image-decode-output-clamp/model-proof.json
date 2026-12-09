@@ -1,0 +1,39 @@
+{
+  "id": "ISO-IMAGE-DECODE-OUTPUT-CLAMP-01",
+  "status": "prepared analytic predictions; no renderer execution",
+  "input_hex": "2163",
+  "ascending_exact": [
+    "-19/85",
+    "113/85"
+  ],
+  "descending_exact": [
+    "104/85",
+    "-28/85"
+  ],
+  "predecoded_one_bit_hex": "40",
+  "predecoded_bits": [
+    0,
+    1
+  ],
+  "padding_bits": 6,
+  "models": {
+    "ignore_decode": [
+      1920,
+      7680
+    ],
+    "clamp_decode_endpoints_before_mapping": [
+      1920,
+      7680
+    ],
+    "force_subject_black": [
+      960,
+      3840
+    ],
+    "force_subject_white": [
+      960,
+      3840
+    ]
+  },
+  "independent_flat_controls": true,
+  "upstream_visual_credit": 0
+}

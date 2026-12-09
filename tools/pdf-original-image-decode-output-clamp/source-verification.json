@@ -1,0 +1,120 @@
+{
+  "exact_sources": [
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "ref": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "path": "tests/OneImage.Pdf.Tests/SpecTruth/ImageTests.cs",
+      "git_blob": "376ebb255fbeb59940587774adf36e9031b7791b",
+      "bytes": 19880,
+      "sha256": "611eb266f1ca5b95c764e1840970a28b9337c489cd1e84b265a2eeefe7231cff",
+      "assertion": "GrayDepths, DecodeInvertsGray, DecodeRestrictsRange and DecodeSwapsRgbChannelsIndependently retain their coverage. Restricted [0,0.5] and reversal stay within allowed device ranges; no image output excursion asserted.",
+      "verified": true
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "ref": "e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd",
+      "path": "tools/pdf-original-corpus-v2/cases.json",
+      "git_blob": "a9a09eee2bb2ce8d9184cc6e5e3f9003d6f85811",
+      "bytes": 345339,
+      "sha256": "829a5a678990516c22d48fe2374fcdf93395b6c3f2819183eb73538ffa0f4074",
+      "assertion": "The102 retained catalog page-view records were inspected for related Decode obligations. Exact related Gray/RGB Decode entries are inversions/restricted mappings; no declared DeviceGray out-of-range output clipping case.",
+      "verified": true
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "ref": "e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd",
+      "path": "tools/pdf-original-corpus-v2/images/generate.py",
+      "git_blob": "0a8770744cc94eeb489ece96cfd6b75d02390371",
+      "bytes": 6781,
+      "sha256": "f223fe8654bd5285bb5900b02431093035109476b2bc8556322338ed4ed8a14b",
+      "assertion": "Canonical image author lines45-55 has [1,0], [0.2,0.8], [1,0,0,1,1,0], and Indexed[3,0]; all device outputs remain inside their component ranges.",
+      "verified": true
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "ref": "fc96ef968267bbdbcffc4d2ab638c4d20264ebdc",
+      "path": "tools/mit-pdf-corpus/generate.py",
+      "git_blob": "2bec22ea083ea4eb6a54f64335e581bf1f3b813f",
+      "bytes": 11631,
+      "sha256": "08d35a4dcfb8de6904a28b27acf39161236f4d29eaf72b489ea003c226919551",
+      "assertion": "Initial40-case generator image section tests Gray Decode[1,0], nearest/smoothed RGB, palette and stencil. No device output excursion.",
+      "verified": true
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "ref": "406bf6d8149fa4877a9c183ddaad540fbfc5eb0c",
+      "path": "tools/pdf-original-image-decode-indirect/author.mjs",
+      "git_blob": "939c6ce69423a696cf079ec64ca813d9bd1e225e",
+      "bytes": 5297,
+      "sha256": "8e968f00ad711a93295744af4a7e28a07591afbeafeec7450cc3d9061ca69806",
+      "assertion": "Draft190 uses BPC1 [1,0] direct/whole-array/element indirection only; does not cover output excursions.",
+      "verified": true
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "ref": "736273e10af7f9c68878d7050ad66c598dda5066",
+      "path": "tools/pdf-original-smask-matte-decode/author.py",
+      "git_blob": "ade69f19966a75152ef5c7b5a557f5e04ebd30dc",
+      "bytes": 5563,
+      "sha256": "ea68667ef890ef51da23721ba1adfa67837ddad3913fa9bb475c58b46d3f5a8a",
+      "assertion": "Soft mask Decode[0,0.5] before Matte; no decoded output outside [0,1].",
+      "verified": true
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "ref": "6ba6bc145b16ef7ba500ad6027173ba222b92633",
+      "path": "tools/pdf-original-component-decode-calibrated/author.py",
+      "git_blob": "2b5827daf2761731830fafd7b1fda93b7e6e3bcd",
+      "bytes": 6132,
+      "sha256": "c53c776dc3c80c8c4b2dbc96a47c3e40b7a470fa5b56c620e7491c375273dde4",
+      "assertion": "Parent RGB Decode[1,0] before Matte; clamping in alternate wrong-model rational controls is not an asserted raw DeviceGray Decode output excursion.",
+      "verified": true
+    },
+    {
+      "repository": "pepkaro/onepdf-csharp",
+      "ref": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+      "path": "tests/OnePdf.Tests/Images/ImageSemanticsTests.cs",
+      "git_blob": "761807bc6ca218d04cdd2c73837d57ae6890572b",
+      "bytes": 17427,
+      "sha256": "c066d11b8f110f8d78153d4055aac3c22242684ea9d39c17a0ce7f4250df7e17",
+      "assertion": "Gray8PassesThroughAndDecodeInverts and SixteenBitSamples[... inversion] retain semantic byte coverage; IndexedExpandsThroughThePaletteAndClipsToHival is distinct and does not resolve the held Indexed renderer scenes.",
+      "verified": true
+    },
+    {
+      "repository": "pepkaro/onepdf-csharp",
+      "ref": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+      "path": "src/OnePdf/Images/ImageLoader.cs",
+      "git_blob": "def4b904766b3b8d52c5863a0641408c0d175cfd",
+      "bytes": 32250,
+      "sha256": "9a3e1786d6e3024a259d12ceab3e17af64ac95d25816fa050902139d52b3e99e",
+      "assertion": "Encode lines654-655 clamps rounded normalized components to [0,255]; LUT lines716-720 applies Decode then Encode. Source route support, not runtime result.",
+      "verified": true
+    },
+    {
+      "repository": "mozilla/pdf.js",
+      "ref": "45a902c03843b5300dc799d535ad8f4fcdac0b30",
+      "path": "src/core/image.js",
+      "git_blob": "632cd177391ff879449fc5a10f2809b2501d429e",
+      "bytes": 44079,
+      "sha256": "2b58ee797cb787306cf02cb0686587ca2007f21e124b35edf7128aea5cfc1c8e",
+      "assertion": "Constructor329-350 sets non-indexed Decode coefficient/addend; decodeBuffer575-581 maps then clamps to [0,max]. Proposed BPC8 avoids BPC1 specialized inversion. Source route support only.",
+      "verified": true
+    },
+    {
+      "repository": "mozilla/pdf.js",
+      "ref": "45a902c03843b5300dc799d535ad8f4fcdac0b30",
+      "path": "test/unit/image_spec.js",
+      "git_blob": "91ad58c0e7e43430bf62d296db117234abcf3fc7",
+      "bytes": 7360,
+      "sha256": "dca63af2f236aa767e2775968b43246e948bf35271cfa36697b75bb3c61a96c4",
+      "assertion": "Inspected unit source covers image downsampling/mask/Matte and BPC1 inversion; no demonstrated exact output-clamp scene or manifest association.",
+      "verified": true
+    }
+  ],
+  "current_claims_through": 191,
+  "main": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+  "new_assertion": "Raw DeviceGray image Decode outputs below0 and above1 clip to legal endpoint colors before painting, with predecoded-image and independent flat controls.",
+  "retained_credit": "Existing inversion, restricted Decode, bit packing, positioning, Matte sequencing and indirect-array assertions retain their coverage. No numeric unit or upstream visual credit.",
+  "upstream_visual_mapping": null,
+  "scope": "Exact inspected reachable sources and current published claims; no unseen-history absence or suite-parity claim."
+}

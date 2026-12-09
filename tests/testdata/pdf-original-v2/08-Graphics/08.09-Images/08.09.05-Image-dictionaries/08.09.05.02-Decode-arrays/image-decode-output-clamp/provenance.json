@@ -1,0 +1,47 @@
+{
+  "id": "ISO-IMAGE-DECODE-OUTPUT-CLAMP-01",
+  "license": "MIT",
+  "origin": "Independently authored ordinary bounded PDF, raw ASCII image samples and flat paths; no third-party assets",
+  "clauses_2008": [
+    "8.6.4.2",
+    "8.9.5.1/Table89",
+    "8.9.5.2"
+  ],
+  "pdf": {
+    "bytes": 1737,
+    "sha256": "37baf2fafc408e61b6a03738488a10e3c4b4a8b70d49a15385c3481075d56c8b"
+  },
+  "oracle_sha256": "44580a5e313046220e04cda46ec638b3c5dc0f3c20135accedc6e6e0d295e054",
+  "test": "tests/OneImage.Pdf.Tests/ImageDecodeOutputClampTests.cs",
+  "evidence": "tools/pdf-original-image-decode-output-clamp/reference-grading.json",
+  "settings": {
+    "page": 0,
+    "annotations": "off",
+    "background": "opaque white",
+    "intent": "display",
+    "box": "explicit CropBox=MediaBox"
+  },
+  "expected": [
+    {
+      "file": "expected-72.png",
+      "dpi": 72,
+      "width": 280,
+      "height": 176,
+      "sha256": "1be62c280873861ef0b05b32df092ca5dbc48c523cb764624722cd36759186dc",
+      "engine": "PDFium 153.0.7999.0"
+    },
+    {
+      "file": "expected-144.png",
+      "dpi": 144,
+      "width": 560,
+      "height": 352,
+      "sha256": "57bf17d9f58e645f7c5fb24fef33270f6fb2e66d2b5b4ca5619b8541ca61e9e8",
+      "engine": "PDFium 153.0.7999.0"
+    }
+  ],
+  "reference_captures": 6,
+  "focused_product_rows": 2,
+  "full_project_CI": "pending",
+  "upstream_visual_credit": 0,
+  "new_unit_credit": 0
+}
