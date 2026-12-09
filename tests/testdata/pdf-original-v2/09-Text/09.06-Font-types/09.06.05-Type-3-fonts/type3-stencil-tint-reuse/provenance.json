@@ -5,13 +5,14 @@
   "origin": "Independently authored2x2 stencil, d1 glyph and flat quadrants; no external fonts, private or upstream assets.",
   "standard": [
     "ISO32000-1:2008 9.6.5/Table113",
-    "8.9.6.2 Stencil masking"
+    "8.9.6.2 Stencil masking",
+    "7.5.2 File Header"
   ],
   "contract": "One font-owned d1 image-mask glyph paints red,blue,red on successive Tj invocations, matching direct-mask and independent flat controls.",
   "fixture": {
     "file": "original.pdf",
-    "bytes": 1558,
-    "sha256": "cbb1a5d06843ec651b34ccbe5ab0739f4ae7ffcf20dbec80d31fc8d30d439f17",
+    "bytes": 1564,
+    "sha256": "b8ba3dace8ecc7fc608ddecb83531f42b55e64e3eb8fe1d500df60577011f4a5",
     "version": "1.7",
     "page": 0,
     "width": 400,
@@ -47,7 +48,7 @@
   "executable_assertion": {
     "path": "tests/OneImage.Pdf.Tests/Type3StencilTintReuseTests.cs",
     "method": "FontOwnedMaskRecolorsAtEveryD1GlyphInvocation",
-    "source_sha256": "a4225f3c751762ea09f0fa78c9b90cfebcdf68a5f699a91598d1daa06c3313be"
+    "source_sha256": "eebeaee5d6f10b861b0b0afe5bb39c2004f5404991712d756663c03440e5660d"
   },
   "evidence_directory": "tools/pdf-original-type3-stencil-tint-reuse",
   "upstream_correspondence": {

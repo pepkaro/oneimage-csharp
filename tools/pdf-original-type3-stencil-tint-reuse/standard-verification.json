@@ -22,14 +22,24 @@
     {
       "zero_based_page": 268,
       "text_sha256": "d9e02d771b0b6109f4dd8d9267d09bc919545dcfa7827903deeb50dcabaa0b2f"
+    },
+    {
+      "zero_based_page": 46,
+      "text_sha256": "93fa3f8d1c8075e120de376c4057833f6c284f4828a777371264b65643e3e1dd"
+    },
+    {
+      "zero_based_page": 47,
+      "text_sha256": "0e2b555ae0b28f0e820232d070931afa7b0a878435d9596dd61e4917d0e3927d"
     }
   ],
   "rules": [
     "A d1 glyph specifies shape only, and its color comes from graphics state at each text-showing invocation.",
     "Images carrying their own colors are not allowed in d1 glyphs, but image masks are expressly acceptable. This glyph uses only a legal ImageMask.",
     "Stencil BPC1 has no ColorSpace; Decode0,1 means bit0 paints current nonstroking color and bit1 leaves backdrop untouched.",
-    "The original two source rows40/80 paint top-left and bottom-right. Text font32 with1000-unit advance and Tc8 gives glyph origins16,56,96. Every glyph bound encloses all marks."
+    "The original two source rows40/80 paint top-left and bottom-right. Text font32 with1000-unit advance and Tc8 gives glyph origins16,56,96. Every glyph bound encloses all marks.",
+    "7.5.2: a PDF containing binary data shall immediately follow its header with a comment containing at least four binary bytes with decimal values128 or greater. Corrected revision uses E2 E3 CF D3; all non-stream lines are at most255 bytes."
   ],
   "conformance": "Finite bounded opaque inputs, complete font and page resources, no glyph color operators, no font repair, security case, external or copied asset.",
-  "oracle": "Endpoint RGB red-blue-red on the same glyph, direct-mask and independently filled flat quadrant controls."
+  "oracle": "Endpoint RGB red-blue-red on the same glyph, direct-mask and independently filled flat quadrant controls.",
+  "format_revision": "R1 corrects the binary header comment and lays out dictionaries on short lines; original mask, graphics, geometry, oracle and assertion intent are unchanged. R0 measurements retained separately."
 }

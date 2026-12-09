@@ -16,7 +16,8 @@ def build():
  glyph=b"1000 0 0 0 1000 1000 d1\nq 1000 0 0 1000 0 0 cm /Stencil Do Q\n";mask=bytes([0x40,0x80])
  def stream(b,extra=""):return f"<< {extra} /Length {len(b)} >>\nstream\n".encode()+b+b"\nendstream"
  objects=[b"<< /Type /Catalog /Pages 2 0 R >>",b"<< /Type /Pages /Count 1 /Kids [3 0 R] >>",b"<< /Type /Page /Parent 2 0 R /MediaBox [0 0 400 160] /CropBox [0 0 400 160] /Resources << /Font << /F 5 0 R >> /XObject << /DirectMask 7 0 R >> >> /Contents 4 0 R >>",stream(content),b"<< /Type /Font /Subtype /Type3 /FontBBox [0 0 1000 1000] /FontMatrix [.001 0 0 .001 0 0] /CharProcs << /stencilGlyph 6 0 R >> /Encoding << /Type /Encoding /Differences [65 /stencilGlyph] >> /FirstChar 65 /LastChar 65 /Widths [1000] /Resources << /XObject << /Stencil 7 0 R >> >> >>",stream(glyph),stream(mask,"/Type /XObject /Subtype /Image /Width 2 /Height 2 /ImageMask true /BitsPerComponent 1 /Decode [0 1] /Interpolate false")]
- pdf=b"%PDF-1.7\n";offsets=[]
+ objects=[obj.replace(b" /",b"\n/") if b"stream\n" not in obj else obj for obj in objects]
+ pdf=b"%PDF-1.7\n%\xe2\xe3\xcf\xd3\n";offsets=[]
  for i,obj in enumerate(objects,1):offsets.append(len(pdf));pdf+=f"{i} 0 obj\n".encode()+obj+b"\nendobj\n"
  xref=len(pdf);pdf+=b"xref\n0 8\n0000000000 65535 f \n"+b"".join(f"{i:010d} 00000 n \n".encode() for i in offsets)+b"trailer\n<< /Size 8 /Root 1 0 R >>\nstartxref\n"+str(xref).encode()+b"\n%%EOF\n"
  regions=[]
