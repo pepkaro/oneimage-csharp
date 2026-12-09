@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "status": "Verified narrow source/registration association; six agreed reference views and two focused product rows qualified separately",
+  "upstream": "mozilla/pdf.js",
+  "pin": "d4da7f6542bfdf7f256db30f28fa7057c9006ca3",
+  "manifest": {
+    "path": "test/test_manifest.json",
+    "blob": "f78b1186f3da8dcd5bcfba2d00ce341e41084006",
+    "position_one_based": 955,
+    "id": "issue6305-part-1",
+    "type": "eq",
+    "file_descriptor": "pdfs/tensor-allflags-withfunction.pdf",
+    "md5_descriptor": "b47260d50f6a0f26aaccbfa3b7176ae8"
+  },
+  "source_fix": {
+    "commit": "6d1e0f7e8d1f220a602ad4ec05769a7f0223078d",
+    "pr": 6310,
+    "method": "Type7 decoding flag2 branch",
+    "registration_commit": "14f1ea00feb71dce497147e76fa8e5c7c4d26c3e",
+    "registration_title": "Test case for tensor shading PR 6310"
+  },
+  "association": "The exact registration commit introduces this eq ID and descriptor explicitly as a test for PR6310. That PR changes Type7 shared-edge flags1-3; the proposed independently authored fixture observes flag2 geometry and record consumption only.",
+  "limits": [
+    "No upstream PDF, expected image or linked asset fetched, opened, decoded, rendered or reproduced.",
+    "No assertion about the upstream scene, function result, corner-color permutation, all flags, full manifest row, or suite parity.",
+    "Credit limited to Type7 flag2 geometry and continuation record integration; no broader upstream visual passing credit."
+  ]
+}

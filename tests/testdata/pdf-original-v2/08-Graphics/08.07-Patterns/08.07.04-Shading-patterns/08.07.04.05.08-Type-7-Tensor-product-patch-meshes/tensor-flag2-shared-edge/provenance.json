@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "id": "ISO-TENSOR-FLAG2-SHARED-EDGE-01",
+  "license": "MIT",
+  "origin": "Independently authored rectangular Type7 tensor patches with flag2, fully explicit flag0 controls and an independent flat rectangle. No fonts, images, copied or private assets.",
+  "standard": [
+    "ISO32000-1:2008 8.7.4.5.8/Table86; Table84"
+  ],
+  "contract": "After a complete Type7 patch, flag2 reuses previous p33,p32,p31,p30 and supplies12new points plus2colors; the rectangular constant-black patch matches fully explicit flag0 and flat controls.",
+  "fixture": {
+    "file": "original.pdf",
+    "bytes": 1327,
+    "sha256": "5a6a69677104119fc9d40ec1dac3638614460496b85d396335c9b8db92a14807",
+    "version": "1.7",
+    "page": 0,
+    "width": 560,
+    "height": 136
+  },
+  "oracle": {
+    "file": "oracle.json",
+    "sha256": "c76e357f0ce1ec87021585476763a7ed0dee12d54b854140ceb90479b3687e74",
+    "guards": 20,
+    "visits72": 31360,
+    "visits144": 125440,
+    "frozen_before_capture": true,
+    "edge_pixels_scored": false
+  },
+  "selected_expected_images": [
+    {
+      "dpi": 72,
+      "file": "expected-72.png",
+      "source_engine": "pdfium",
+      "sha256": "538c45de75724e7320547793e672d366185ad15709cd768ba62c99fb28a16adc",
+      "width": 560,
+      "height": 136
+    },
+    {
+      "dpi": 144,
+      "file": "expected-144.png",
+      "source_engine": "pdfium",
+      "sha256": "823a560036eddb9fa189afdde049aac7dbcdf3d18c440a51b8d9f12912cb1b6e",
+      "width": 1120,
+      "height": 272
+    }
+  ],
+  "executable_assertion": {
+    "path": "tests/OneImage.Pdf.Tests/TensorFlagTwoContinuationTests.cs",
+    "method": "TensorFlagTwoReusesThePreviousRightEdge",
+    "source_sha256": "8c80bae7224a17c6479f4bafd21c1ec467b571a5a8bfaea66abe9022e7081ab6"
+  },
+  "evidence_directory": "tools/pdf-original-tensor-flag2-shared-edge",
+  "upstream_correspondence": {
+    "schema_version": 1,
+    "status": "Verified narrow source/registration association; six agreed reference views and two focused product rows qualified separately",
+    "upstream": "mozilla/pdf.js",
+    "pin": "d4da7f6542bfdf7f256db30f28fa7057c9006ca3",
+    "manifest": {
+      "path": "test/test_manifest.json",
+      "blob": "f78b1186f3da8dcd5bcfba2d00ce341e41084006",
+      "position_one_based": 955,
+      "id": "issue6305-part-1",
+      "type": "eq",
+      "file_descriptor": "pdfs/tensor-allflags-withfunction.pdf",
+      "md5_descriptor": "b47260d50f6a0f26aaccbfa3b7176ae8"
+    },
+    "source_fix": {
+      "commit": "6d1e0f7e8d1f220a602ad4ec05769a7f0223078d",
+      "pr": 6310,
+      "method": "Type7 decoding flag2 branch",
+      "registration_commit": "14f1ea00feb71dce497147e76fa8e5c7c4d26c3e",
+      "registration_title": "Test case for tensor shading PR 6310"
+    },
+    "association": "The exact registration commit introduces this eq ID and descriptor explicitly as a test for PR6310. That PR changes Type7 shared-edge flags1-3; the proposed independently authored fixture observes flag2 geometry and record consumption only.",
+    "limits": [
+      "No upstream PDF, expected image or linked asset fetched, opened, decoded, rendered or reproduced.",
+      "No assertion about the upstream scene, function result, corner-color permutation, all flags, full manifest row, or suite parity.",
+      "Credit limited to Type7 flag2 geometry and continuation record integration; no broader upstream visual passing credit."
+    ]
+  },
+  "reference_views": 6,
+  "reference_guarded_visits": 470400,
+  "reference_wrong": 0,
+  "product_unique_rows": 2,
+  "product_guarded_visits": 156800,
+  "product_wrong": 0,
+  "wrong_model_comparisons": 18,
+  "compilation": {
+    "standalone_focused": true,
+    "analyzers": 5,
+    "warnings_as_errors": true,
+    "diagnostics": 0
+  },
+  "normal_project_full_CI": "Not run; unverified",
+  "scope": "Declared opaque interiors, alpha and dimensions; no full-image equality.",
+  "new_credit": "Only Type7 flag2 shared-edge geometry and twelve-point continuation record raster integration. Existing flag0/flag1, parser tessellation, corner-color and Function assertions retain credit. Narrow upstream source correspondence only; no full visual-row, all-flags or suite credit."
+}

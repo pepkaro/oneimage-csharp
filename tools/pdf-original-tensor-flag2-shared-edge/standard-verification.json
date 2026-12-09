@@ -1,0 +1,25 @@
+{
+  "document": "PDF32000-1:2008",
+  "url": "https://opensource.adobe.com/dc-acrobat-sdk-docs/pdfstandards/PDF32000_2008.pdf",
+  "sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+  "primary": [
+    "8.7.4.5.8/Table86"
+  ],
+  "support": [
+    "8.7.4.5.7/Table84",
+    "7.4.2 ASCIIHexDecode"
+  ],
+  "inspected_physical_pages_zero_based": [
+    205,
+    206,
+    207,
+    208
+  ],
+  "primary_verified": true,
+  "reasoning": [
+    "Type7 includes16control points in prescribed stream order. Flag2 omits newp00..p03, which reuse previousp33,p32,p31,p30 in order. Newcornerc00/c03 use previousc33/c30. Twelveotherpoints and2cornercolors follow.",
+    "With8-bit coordinates,flag andgray components, complete/continuation records have37/27bytes. A complete initial record precedes continuation.",
+    "All sixteen control points of each authored patch form an affine rectangle; maps have constant nonzero Jacobians4320,-4320. No folds. All fields finite and bounded. Constantgray0 and Function absent; sharededge andantialiased boundaries unscored."
+  ],
+  "legality": "Original ordinary PDF1.7, flags0/2, exact complete record consumption, allowed8-bit fields, complete local resources. No fonts/images/external assets."
+}

@@ -1,0 +1,133 @@
+{
+  "sources": [
+    {
+      "repository": "pepkaro/onepdf-csharp",
+      "ref": "7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "path": "tests/OnePdf.Tests/Shading/MeshShadingTests.cs",
+      "blob": "a8b91a686aeca1825d34ec7511aa7e6fbedad1aa",
+      "sha256": "7d262577b1736e1b0f023fe35d99a9a3b76fcc1f26c27eb3e87502983f1bb40b",
+      "bytes": 13512,
+      "assertion": "TensorPatchInteriorPointsMoveTheSurface",
+      "line": 207,
+      "scope": "Only complete flag0 Type7, displaces one internal point and checks center geometry; no Type7 flag2 continuation.",
+      "url": "https://github.com/pepkaro/onepdf-csharp/blob/7dfb0e36ef830358c9d854328564e4e7cdd4a924/tests/OnePdf.Tests/Shading/MeshShadingTests.cs"
+    },
+    {
+      "repository": "pepkaro/onepdf-csharp",
+      "ref": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+      "path": "tests/OnePdf.Tests/Shading/MeshShadingTests.cs",
+      "blob": "a8b91a686aeca1825d34ec7511aa7e6fbedad1aa",
+      "sha256": "7d262577b1736e1b0f023fe35d99a9a3b76fcc1f26c27eb3e87502983f1bb40b",
+      "bytes": 13512,
+      "assertion": "TensorPatchInteriorPointsMoveTheSurface",
+      "line": 207,
+      "scope": "Same exact blob at the later semantic source pin. No additional Type7 continuation assertion in this file.",
+      "url": "https://github.com/pepkaro/onepdf-csharp/blob/d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8/tests/OnePdf.Tests/Shading/MeshShadingTests.cs"
+    },
+    {
+      "repository": "pepkaro/onepdf-csharp",
+      "ref": "7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "path": "tests/OnePdf.Tests/Shading/ShadingSnapshotTests.cs",
+      "blob": "874a1a247d58ad39096ed7e78ee8356fc2ab1f8e",
+      "sha256": "550cb67631db1163e5add5921a4d377fbf2491bdab033272e541cf621967aa42",
+      "bytes": 6984,
+      "assertion": "Coons(bool tensor)",
+      "line": 17,
+      "scope": "Tensor snapshot has a complete patch followed by flag1, not flag2. Text geometry snapshot is existing semantic coverage, not recovered reference pixels.",
+      "url": "https://github.com/pepkaro/onepdf-csharp/blob/7dfb0e36ef830358c9d854328564e4e7cdd4a924/tests/OnePdf.Tests/Shading/ShadingSnapshotTests.cs"
+    },
+    {
+      "repository": "pepkaro/onepdf-csharp",
+      "ref": "7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "path": "src/OnePdf/Shading/MeshDecoder.cs",
+      "blob": "e91b28393cf69903b3107035347e6cd4c3c3a3e1",
+      "sha256": "d86903a7dafeb4ad02a610355dac4cada1d13eec26d00ef13eb75e867b33145e",
+      "bytes": 22516,
+      "assertion": "DecodePatches",
+      "line": 215,
+      "scope": "Production route uses16/12 points for a complete/shared Type7 patch; flag2 reuses p33,p32,p31,p30. Source route only, no runtime grade.",
+      "url": "https://github.com/pepkaro/onepdf-csharp/blob/7dfb0e36ef830358c9d854328564e4e7cdd4a924/src/OnePdf/Shading/MeshDecoder.cs"
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "ref": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "path": "src/OneImage.Pdf/Render/ShadingBrush.cs",
+      "blob": "a7e36431e6694d68378c28460402b00bad2a4ed2",
+      "sha256": "8142e899240efcbb038c9cf576b0d6d174bd252d1f1f9f6cd5918384754fdc36",
+      "bytes": 11671,
+      "assertion": "MeshRaster.Render",
+      "line": 88,
+      "scope": "Shipping raster source routes mesh shadings to MeshRaster; no newly executed product result.",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12/src/OneImage.Pdf/Render/ShadingBrush.cs"
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "ref": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "path": "tests/OneImage.Pdf.Tests/SpecTruth/ShadingTests.cs",
+      "blob": "3d3d10cf27ae8c1e0270cfb7ba35d190b6464c8f",
+      "sha256": "f7ada1ea487887d84b80e0f64abbf8bd0f9af340afb80689f2d1d7f9b79b1485",
+      "bytes": 20926,
+      "assertion": "ShIgnoresBackground",
+      "line": 221,
+      "scope": "Inspected stock tests cover functional/axial/radial and patterns; no Type7 flag2 assertion.",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12/tests/OneImage.Pdf.Tests/SpecTruth/ShadingTests.cs"
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "ref": "e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd",
+      "path": "tools/pdf-original-corpus-v2/cases.json",
+      "blob": "a9a09eee2bb2ce8d9184cc6e5e3f9003d6f85811",
+      "sha256": "829a5a678990516c22d48fe2374fcdf93395b6c3f2819183eb73538ffa0f4074",
+      "bytes": 345339,
+      "assertion": null,
+      "line": null,
+      "scope": "All102 catalog descriptors screened; no recorded Type7 continuation claim. Metadata is bounded ledger evidence, not global source absence proof.",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd/tools/pdf-original-corpus-v2/cases.json"
+    },
+    {
+      "repository": "pepkaro/oneimage-csharp",
+      "ref": "fc96ef968267bbdbcffc4d2ab638c4d20264ebdc",
+      "path": "tools/mit-pdf-corpus/generate.py",
+      "blob": "2bec22ea083ea4eb6a54f64335e581bf1f3b813f",
+      "sha256": "08d35a4dcfb8de6904a28b27acf39161236f4d29eaf72b489ea003c226919551",
+      "bytes": 11631,
+      "assertion": null,
+      "line": null,
+      "scope": "Exact original40 generator inspected; no tensor/Coons mesh construction. Missing guessed historical test path was not retried.",
+      "url": "https://github.com/pepkaro/oneimage-csharp/blob/fc96ef968267bbdbcffc4d2ab638c4d20264ebdc/tools/mit-pdf-corpus/generate.py"
+    },
+    {
+      "repository": "mozilla/pdf.js",
+      "ref": "d4da7f6542bfdf7f256db30f28fa7057c9006ca3",
+      "path": "src/core/pattern.js",
+      "blob": "ef8467cb68b6c3fab207b1a45c6f7fd6c1a94968",
+      "sha256": "bc6742705b644d3f6eaba5bb47832edc3fff880aaaafe410247cebf0172aff70",
+      "bytes": 39617,
+      "assertion": "_decodeType7Shading(reader) {",
+      "line": 1006,
+      "scope": "Pinned visual renderer has a specific Type7 flag2 shared-edge branch and12new-point/2new-color read route.",
+      "url": "https://github.com/mozilla/pdf.js/blob/d4da7f6542bfdf7f256db30f28fa7057c9006ca3/src/core/pattern.js"
+    },
+    {
+      "repository": "mozilla/pdf.js",
+      "ref": "6d1e0f7e8d1f220a602ad4ec05769a7f0223078d",
+      "path": "src/core/pattern.js",
+      "blob": "a922ae7e8c7e31fb7d0008f81af0d86f81a07ee4",
+      "sha256": "ea1e730d7e321823f12048c8cea16b5b5aa5d6869962ed57e37a78611de3e477",
+      "bytes": 28574,
+      "assertion": null,
+      "line": null,
+      "scope": "Exact upstream repair changes Type7 flags1-3 shared-edge and new-data placement; use flag2 geometry only.",
+      "url": "https://github.com/mozilla/pdf.js/blob/6d1e0f7e8d1f220a602ad4ec05769a7f0223078d/src/core/pattern.js"
+    }
+  ],
+  "prior_draft": {
+    "number": 217,
+    "head": "3c9bb5e8a33fa677fba5a3dcabc373d4a49047af",
+    "status": "open draft freshly read; unchanged",
+    "scope": "Type6 flag3 boundary reuse with8newpoints; not Type7 flag2 with12newpoints."
+  },
+  "other_retained": "Gouraud topology checkpoint already marks Type4 flag2 and Type5 row layout covered by exact stock assertions. They are not re-credited. Its Type6/7 BBox/Background holds remain separate.",
+  "claim": "One locally reserved Type7 flag2 geometry/record-layout candidate, distinct in inspected exact assertion sources; no global claim about inaccessible historical archives.",
+  "search_limits": "One bounded Page semantic search was partial and is not used as absence proof. Existing145PR metadata records, fresh tensor PR search and tracker body/comments supply supporting inventory only."
+}
