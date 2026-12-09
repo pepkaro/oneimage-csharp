@@ -1,0 +1,86 @@
+{
+  "records": [
+    {
+      "repo": "pepkaro/oneimage-csharp",
+      "pin": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "path": "tests/OneImage.Pdf.Tests/SpecTruth/TextPositionTests.cs",
+      "blob": "7a8b3e5851d71005b137ad2571118b56c3d2abf3",
+      "source_sha256": "8c2b8e0217acb18e926683b9160074508a948194e7f598884e09cfa33f00efce",
+      "disposition": "Ordinary Tj,d1 metrics and glyph raster baseline; no octal-boundary raster witness."
+    },
+    {
+      "repo": "pepkaro/onepdf-csharp",
+      "pin": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+      "path": "tests/OnePdf.Tests/Content/ContentLexerTests.cs",
+      "blob": "b8b0303803fd64c8711e8eb3e6a793dba9a3ba24",
+      "source_sha256": "4b8d64a4425db6088e3c4e46c72f3db2bc63a9d674c4737c322f32ab312803ef",
+      "disposition": "StringsNamesAndOperators already covers octal001 semantically; no new generic lexer credit. Unrelated nonconforming tests not pursued/executed."
+    },
+    {
+      "repo": "pepkaro/onepdf-csharp",
+      "pin": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+      "path": "src/OnePdf/Content/ContentLexer.cs",
+      "blob": "6cba9e697c65b6b805f4f220123b6707c6f6a377",
+      "source_sha256": "262476d4fd557aee9de7d6cb9968a6be989ea814a235d7122bbbbdf8668e2771",
+      "disposition": "Ordinary0..7 route consumes at most two more octal digits and outputs v&255; implementation evidence only."
+    },
+    {
+      "repo": "mozilla/pdf.js",
+      "pin": "d4da7f6542bfdf7f256db30f28fa7057c9006ca3",
+      "path": "test/unit/parser_spec.js",
+      "blob": "56720d41544a6702507654fb84e68a77c12daeb0",
+      "source_sha256": "cb356be6d3434506f51438e65a1d713233e952262711359a80eba29627b0b972",
+      "disposition": "Ordinary escaped-EOL assertion uses three-digit octals; no exact visual correspondence established."
+    },
+    {
+      "repo": "pepkaro/oneimage-csharp",
+      "pin": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "path": "tests/OneImage.Pdf.Tests/RenderTests.cs",
+      "blob": "4725ffde58e29ac66392f74aa25c63daf3976aa8",
+      "source_sha256": "694490c008ffc280db6fd815fed004389b5f979cca68d0a6775e10e481072b09",
+      "disposition": "General baseline source, no octal-boundary raster assertion."
+    },
+    {
+      "repo": "pepkaro/oneimage-csharp",
+      "pin": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+      "path": "tests/OneImage.Pdf.Tests/TestPdf.cs",
+      "blob": "ca62971ec87e09a987e0b882bd9a65e22c432ade",
+      "source_sha256": "a85e6ab6cfc718026ddbe434719090ed424b90957be28162f0bfce833c335083",
+      "disposition": "General baseline source, no octal-boundary raster assertion."
+    }
+  ],
+  "published_pr_metadata": {
+    "cases": 102,
+    "octal": [],
+    "claimPRs": 141,
+    "claimMax": 211
+  },
+  "skipped_duplicate": {
+    "candidate": "signed rectangle winding",
+    "blob": "73db589cb4cbc4031e3fe81fc30a223e97ebe435",
+    "assertions": [
+      "NegativeRectangleExtent",
+      "NonZeroOppositeDirectionsCancel",
+      "NonZeroInnerOppositeDirectionIsAHole"
+    ],
+    "disposition": "exact duplicate; no fixture authored"
+  },
+  "prior_cases": [
+    {
+      "n": 200,
+      "scope": "balanced parentheses raster"
+    },
+    {
+      "n": 206,
+      "scope": "escaped line continuation raster"
+    },
+    {
+      "n": 210,
+      "scope": "hex whitespace raster"
+    },
+    {
+      "scope": "literal-EOL hold unchanged"
+    }
+  ],
+  "limitations": "Exact audited sources and current PR claims support only this narrow raster integration. No absence of unseen history or visual-manifest mapping inferred. No upstream PDF/font or unrelated malformed test executed."
+}

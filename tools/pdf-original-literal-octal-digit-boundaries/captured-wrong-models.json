@@ -1,0 +1,131 @@
+{
+  "scope": "Captured references reject three pre-frozen forbidden octal escape digit-boundary models, no new rendering",
+  "comparisons": [
+    {
+      "engine": "pdfium",
+      "dpi": 72,
+      "model": "short-escapes-dropped",
+      "visits": 15168,
+      "wrong_against_forbidden_model": 184
+    },
+    {
+      "engine": "pdfium",
+      "dpi": 72,
+      "model": "greedy-fourth-octal-digit",
+      "visits": 15168,
+      "wrong_against_forbidden_model": 200
+    },
+    {
+      "engine": "pdfium",
+      "dpi": 72,
+      "model": "decimal-three-digit-escape",
+      "visits": 15168,
+      "wrong_against_forbidden_model": 104
+    },
+    {
+      "engine": "mupdf",
+      "dpi": 72,
+      "model": "short-escapes-dropped",
+      "visits": 15168,
+      "wrong_against_forbidden_model": 184
+    },
+    {
+      "engine": "mupdf",
+      "dpi": 72,
+      "model": "greedy-fourth-octal-digit",
+      "visits": 15168,
+      "wrong_against_forbidden_model": 200
+    },
+    {
+      "engine": "mupdf",
+      "dpi": 72,
+      "model": "decimal-three-digit-escape",
+      "visits": 15168,
+      "wrong_against_forbidden_model": 104
+    },
+    {
+      "engine": "pdfjs",
+      "dpi": 72,
+      "model": "short-escapes-dropped",
+      "visits": 15168,
+      "wrong_against_forbidden_model": 184
+    },
+    {
+      "engine": "pdfjs",
+      "dpi": 72,
+      "model": "greedy-fourth-octal-digit",
+      "visits": 15168,
+      "wrong_against_forbidden_model": 200
+    },
+    {
+      "engine": "pdfjs",
+      "dpi": 72,
+      "model": "decimal-three-digit-escape",
+      "visits": 15168,
+      "wrong_against_forbidden_model": 104
+    },
+    {
+      "engine": "pdfium",
+      "dpi": 144,
+      "model": "short-escapes-dropped",
+      "visits": 60672,
+      "wrong_against_forbidden_model": 736
+    },
+    {
+      "engine": "pdfium",
+      "dpi": 144,
+      "model": "greedy-fourth-octal-digit",
+      "visits": 60672,
+      "wrong_against_forbidden_model": 800
+    },
+    {
+      "engine": "pdfium",
+      "dpi": 144,
+      "model": "decimal-three-digit-escape",
+      "visits": 60672,
+      "wrong_against_forbidden_model": 416
+    },
+    {
+      "engine": "mupdf",
+      "dpi": 144,
+      "model": "short-escapes-dropped",
+      "visits": 60672,
+      "wrong_against_forbidden_model": 736
+    },
+    {
+      "engine": "mupdf",
+      "dpi": 144,
+      "model": "greedy-fourth-octal-digit",
+      "visits": 60672,
+      "wrong_against_forbidden_model": 800
+    },
+    {
+      "engine": "mupdf",
+      "dpi": 144,
+      "model": "decimal-three-digit-escape",
+      "visits": 60672,
+      "wrong_against_forbidden_model": 416
+    },
+    {
+      "engine": "pdfjs",
+      "dpi": 144,
+      "model": "short-escapes-dropped",
+      "visits": 60672,
+      "wrong_against_forbidden_model": 736
+    },
+    {
+      "engine": "pdfjs",
+      "dpi": 144,
+      "model": "greedy-fourth-octal-digit",
+      "visits": 60672,
+      "wrong_against_forbidden_model": 800
+    },
+    {
+      "engine": "pdfjs",
+      "dpi": 144,
+      "model": "decimal-three-digit-escape",
+      "visits": 60672,
+      "wrong_against_forbidden_model": 416
+    }
+  ]
+}
