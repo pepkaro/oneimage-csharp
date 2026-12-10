@@ -1,0 +1,115 @@
+{
+  "summary": {
+    "id": "ISO-HIDDEN-OC-STATE-RASTER-01",
+    "unique_originals": 1,
+    "reference_captures": 6,
+    "reference_visits": 296880,
+    "reference_wrong": 0,
+    "focused_unique_rows": 2,
+    "focused_pass": 2,
+    "product_visits": 98960,
+    "product_wrong": 0,
+    "analyzers": 5,
+    "diagnostics": 0,
+    "normal_project_CI": "Pending; separate normal-project failure not retried",
+    "scope": "Supplemental raster integration: hidden marked content still updates fill and clip; existing semantic optional-content coverage retained.",
+    "upstream_credit": "None; no exact pinned visual correspondence verified",
+    "new_font_or_decoder_credit": 0,
+    "classification": "supplemental-raster-integration",
+    "new_parser_or_generic_ISO_credit": 0
+  },
+  "original": {
+    "bytes": 1099,
+    "sha256": "a395d60179d6e3027e37529a6f2071048b0c3a8d58bb62555c17027202afa301",
+    "license": "MIT",
+    "rights": "Independently authored original MIT PDF, literal RGB guards and independent flat paths. No copied/private/upstream assets. Supplemental raster integration only."
+  },
+  "oracle_sha256": "28bfaf94d1b7dc851b56b7ce35ff0747cf217b2905c90939238beb9db3b6e3e8",
+  "test_sha256": "93d4511665318d6c59761f82860aa1a205f2db6f529373380380665e8cb71715",
+  "primary": {
+    "primary_pdf_sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+    "primary": "ISO32000-1:2008 8.11.3.1;support8.11.3.2Note2",
+    "physical_pages_zero_based": [
+      232,
+      233
+    ],
+    "text_hashes": {
+      "232": "79fab3fa2e901d39f5308b0bd3739e950639bd1882c7a5f55d53b8b26099618c",
+      "233": "229a312e2167d0c11d3c138bae60701ddbb8c177599338712d84b1df2cc002e0"
+    },
+    "rule": "An OFF marked-content section suppresses painting but applies red fill and clipping state. Nested ON cannot re-enable paint within OFF. The later visible fill intersects[0 76 160 68] with clip[20 36 80 88],painting red[20 76 80 48]. Explicit-state and independent flat controls match; blue post-Qpatch[112 28 28 24] checks ordinary restoration. Existing semantic/parser assertions are not re-credited.",
+    "legality": "PDF1.7;6finiteacyclicobjects;oneexact-lengthpagecontentstream;complete OCG dictionaries listed in OCProperties;defaultBaseStateON, explicitONandOFF,matchingViewintents. BalancedBDC/EMCandq/Q; allpathsendbeforestatechanges; no OCMD/VE/AS/Usage,interactiveoverride,fonts,images,annotations,external/private/copiedasset,malformed/security/crashinput.",
+    "verified_before_capture": true
+  },
+  "expected": [
+    {
+      "dpi": 72,
+      "path": "expected-72.png",
+      "sha256": "78ffc639694d01d6f5eeacbe4df8e59d4884d0aa4c87d51de3bbf82afb273ff0",
+      "dimensions": [
+        480,
+        160
+      ],
+      "engine": "PDFium"
+    },
+    {
+      "dpi": 144,
+      "path": "expected-144.png",
+      "sha256": "932cb200a0b4fe374c8f2528cce01504d9a804cade84886a4c2ca3934b976d12",
+      "dimensions": [
+        960,
+        320
+      ],
+      "engine": "PDFium"
+    }
+  ],
+  "pins": {
+    "versions": {
+      "pdfium": "153.0.7999.0",
+      "pypdfium": "5.13.0",
+      "mupdf": "1.26.11",
+      "pymupdf": "1.26.6",
+      "pdfjs": "6.5.438",
+      "build": "0a4153349",
+      "canvas": "1.1.1",
+      "node": "24.22.3"
+    },
+    "hashes": [
+      {
+        "name": "libpdfium.so",
+        "sha256": "224f8ece41f7e35891f11c10073b7b7062d7a18e9ef870586162a85c46130f7d"
+      },
+      {
+        "name": "libmupdf.so.26.11",
+        "sha256": "2802c2bfedc5b2f4381d93dc2367c9987fa307fabc45c7a041d819c950cc5791"
+      },
+      {
+        "name": "pdfjs-dist/legacy/build/pdf.mjs",
+        "sha256": "2792b7c390ad6d5f4245d326b70deebbc990fa4bcac691412f6df886abb9e867"
+      },
+      {
+        "name": "pdfjs-dist/legacy/build/pdf.worker.mjs",
+        "sha256": "8336aabf764cb08c818555a2fd2545e4fed10837146de927564875c93b3c4f83"
+      },
+      {
+        "name": "@napi-rs/canvas-linux-x64-gnu/skia.linux-x64-gnu.node",
+        "sha256": "ef8a8b0c32ad747561d52d1a5961601ed8587b62eff30f4790afe749fc47d625"
+      }
+    ]
+  },
+  "settings": {
+    "page": 0,
+    "dpi": [
+      72,
+      144
+    ],
+    "box": "CropBox",
+    "background": "opaque white",
+    "annotations": "off",
+    "intent": "display"
+  },
+  "regression": "tests/OneImage.Pdf.Tests/HiddenOptionalContentStateTests.cs",
+  "reference_evidence": "tools/pdf-original-hidden-optional-state/reference-grading.json",
+  "product_evidence": "tools/pdf-original-hidden-optional-state/focused-accounting.json",
+  "limits": "Exact guarded interiors only; no whole-image equality, full upstream row, normal-project/CI pass, merge or release"
+}
