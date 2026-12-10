@@ -1,0 +1,117 @@
+{
+  "summary": {
+    "id": "ISO-PNG-MIXED-ROW-RASTER-01",
+    "unique_originals": 1,
+    "reference_captures": 6,
+    "reference_visits": 92880,
+    "reference_wrong": 0,
+    "focused_unique_rows": 2,
+    "focused_pass": 2,
+    "product_visits": 30960,
+    "product_wrong": 0,
+    "analyzers": 5,
+    "diagnostics": 0,
+    "normal_project_CI": "Pending; separate normal-project failure not retried",
+    "scope": "Mixed PNG row-filter tags preserve the authored RGB grid through image painting.",
+    "upstream_credit": "None; no exact pinned visual correspondence verified",
+    "new_font_or_decoder_credit": 0,
+    "new_standards_or_upstream_coverage_credit": 0,
+    "classification": "Supplemental raster integration"
+  },
+  "original": {
+    "bytes": 1921,
+    "sha256": "5807076a9d69a1110de907add6b1a1fb6387861cd28351f8f8e5931b2b352652",
+    "license": "MIT",
+    "rights": "Independently authored original MIT PDF,75-byte RGB grid,PNG row encoding,rational pixel guard model,unfiltered image and flat controls;no borrowed/private font,image orPDFassets."
+  },
+  "oracle_sha256": "34450baa6aaf95a87ffcd5129a57dcaacb9e3db2e42467f284cfddc23f9c7ffb",
+  "test_sha256": "dfdede641a6dbf1a26b4d7a8c4cc7ea129f9ca64c5bce0d66d66910eebab2ebb",
+  "primary": {
+    "primary_pdf_sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+    "primary": "ISO32000-1:2008 7.4.4.3/Table8 and7.4.4.4/Tables9-10;support8.9.3",
+    "physical_pages_zero_based": [
+      34,
+      35,
+      36
+    ],
+    "text_hashes": {
+      "34": "0341f7ed788b3483acd4e61e306d650889ca3c94b3cc847ee67c96fce60e58bb",
+      "35": "8c461e6fff656166333dc8a6fd53f8d58ab714337830f63a541167e9d476dbb3",
+      "36": "4ce9355c82c1be74e2111f7fe540d47766d9b53d7ba1b704c7b64429202b3cc1"
+    },
+    "rule": "PNG prediction carries an explicit tag per row. Predictor15 allows independent row selections0/1/2/3/4; decoding uses corresponding bytes from the reconstructed left sample and decoded prior row, with zero neighbors outside the image and modulo256 residual addition. The5x5 RGB8 image uses15bytes per row and3bytes per pixel; five row tags dispatch None/Sub/Up/Average/Paeth. The independently listed raw grid and flat rectangles determine output, not the decoder model.",
+    "legality": "PDF1.7;6finiteacyclicobjects;3exact-lengthstreams;one complete zlib-wrapped Flate stream with valid checksum. Predictor15,Colors3,BitsPerComponent8,Columns5 match5x5RGB8 image. Five valid PNG filter bytes0..4 each precede15residualbytes; decoded75bytes match literalrawimage; finite nonsingular axis-aligned placement. No fonts,externalassets,mask,transparency,malformed/security/crash input.",
+    "verified_before_capture": true
+  },
+  "expected": [
+    {
+      "dpi": 72,
+      "path": "expected-72.png",
+      "sha256": "e0f263e2c926866d4485d8001e1b2de8ff919c2a3640df8effa8641e3bee690d",
+      "dimensions": [
+        272,
+        96
+      ],
+      "engine": "PDFium"
+    },
+    {
+      "dpi": 144,
+      "path": "expected-144.png",
+      "sha256": "afef5a668cdf73a38ffcd3aa84cf3a43f8d7c98711250c00b19d4adde8586bdd",
+      "dimensions": [
+        544,
+        192
+      ],
+      "engine": "PDFium"
+    }
+  ],
+  "pins": {
+    "versions": {
+      "pdfium": "153.0.7999.0",
+      "pypdfium": "5.13.0",
+      "mupdf": "1.26.11",
+      "pymupdf": "1.26.6",
+      "pdfjs": "6.5.438",
+      "build": "0a4153349",
+      "canvas": "1.1.1",
+      "node": "24.22.3"
+    },
+    "hashes": [
+      {
+        "name": "libpdfium.so",
+        "sha256": "224f8ece41f7e35891f11c10073b7b7062d7a18e9ef870586162a85c46130f7d"
+      },
+      {
+        "name": "libmupdf.so.26.11",
+        "sha256": "2802c2bfedc5b2f4381d93dc2367c9987fa307fabc45c7a041d819c950cc5791"
+      },
+      {
+        "name": "pdfjs-dist/legacy/build/pdf.mjs",
+        "sha256": "2792b7c390ad6d5f4245d326b70deebbc990fa4bcac691412f6df886abb9e867"
+      },
+      {
+        "name": "pdfjs-dist/legacy/build/pdf.worker.mjs",
+        "sha256": "8336aabf764cb08c818555a2fd2545e4fed10837146de927564875c93b3c4f83"
+      },
+      {
+        "name": "@napi-rs/canvas-linux-x64-gnu/skia.linux-x64-gnu.node",
+        "sha256": "ef8a8b0c32ad747561d52d1a5961601ed8587b62eff30f4790afe749fc47d625"
+      }
+    ]
+  },
+  "settings": {
+    "page": 0,
+    "dpi": [
+      72,
+      144
+    ],
+    "box": "CropBox",
+    "background": "opaque white",
+    "annotations": "off",
+    "intent": "display"
+  },
+  "regression": "tests/OneImage.Pdf.Tests/PngMixedRowRasterTests.cs",
+  "reference_evidence": "tools/pdf-original-png-mixed-row-raster/reference-grading.json",
+  "product_evidence": "tools/pdf-original-png-mixed-row-raster/focused-accounting.json",
+  "limits": "Exact guarded interiors only; no whole-image equality, full upstream row, normal-project/CI pass, merge or release"
+}

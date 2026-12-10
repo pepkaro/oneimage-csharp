@@ -1,0 +1,30 @@
+{
+  "pdf_bytes": 1921,
+  "pdf_sha256": "5807076a9d69a1110de907add6b1a1fb6387861cd28351f8f8e5931b2b352652",
+  "oracle_sha256": "34450baa6aaf95a87ffcd5129a57dcaacb9e3db2e42467f284cfddc23f9c7ffb",
+  "test_sha256": "dfdede641a6dbf1a26b4d7a8c4cc7ea129f9ca64c5bce0d66d66910eebab2ebb",
+  "guards": 86,
+  "visits72": 6192,
+  "wrong_models": {
+    "always-none": {
+      "wrong72": 1024,
+      "wrong144": 4096
+    },
+    "always-up": {
+      "wrong72": 1280,
+      "wrong144": 5120
+    },
+    "prior-residual": {
+      "wrong72": 832,
+      "wrong144": 3328
+    },
+    "bpp-one": {
+      "wrong72": 1088,
+      "wrong144": 4352
+    },
+    "skip-paint": {
+      "wrong72": 1600,
+      "wrong144": 6400
+    }
+  }
+}

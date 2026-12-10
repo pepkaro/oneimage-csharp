@@ -1,0 +1,17 @@
+{
+  "primary_pdf_sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+  "primary": "ISO32000-1:2008 7.4.4.3/Table8 and7.4.4.4/Tables9-10;support8.9.3",
+  "physical_pages_zero_based": [
+    34,
+    35,
+    36
+  ],
+  "text_hashes": {
+    "34": "0341f7ed788b3483acd4e61e306d650889ca3c94b3cc847ee67c96fce60e58bb",
+    "35": "8c461e6fff656166333dc8a6fd53f8d58ab714337830f63a541167e9d476dbb3",
+    "36": "4ce9355c82c1be74e2111f7fe540d47766d9b53d7ba1b704c7b64429202b3cc1"
+  },
+  "rule": "PNG prediction carries an explicit tag per row. Predictor15 allows independent row selections0/1/2/3/4; decoding uses corresponding bytes from the reconstructed left sample and decoded prior row, with zero neighbors outside the image and modulo256 residual addition. The5x5 RGB8 image uses15bytes per row and3bytes per pixel; five row tags dispatch None/Sub/Up/Average/Paeth. The independently listed raw grid and flat rectangles determine output, not the decoder model.",
+  "legality": "PDF1.7;6finiteacyclicobjects;3exact-lengthstreams;one complete zlib-wrapped Flate stream with valid checksum. Predictor15,Colors3,BitsPerComponent8,Columns5 match5x5RGB8 image. Five valid PNG filter bytes0..4 each precede15residualbytes; decoded75bytes match literalrawimage; finite nonsingular axis-aligned placement. No fonts,externalassets,mask,transparency,malformed/security/crash input.",
+  "verified_before_capture": true
+}
