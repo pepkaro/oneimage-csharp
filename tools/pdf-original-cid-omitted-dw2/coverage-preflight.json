@@ -1,0 +1,58 @@
+{
+  "id": "ISO-CID-OMITTED-DW2-RASTER-01",
+  "primary": "ISO32000-1:2008 9.7.4.3 andTable117",
+  "oneimage_pin": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+  "onepdf_pin": "7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+  "status": "selected-before-authoring",
+  "gap": "Omission of optional DW2 andW2 uses exact default[880 -1000] and per-CID horizontal width/2 for origin-x through the shipping raster route. Explicit default, horizontal-Tm and independent flat controls distinguish vy800, advance800 and global-width fallback.",
+  "prior": [
+    {
+      "pr": 122,
+      "path": "tests/OneImage.Pdf.Tests/VerticalCidMetricsTests.cs",
+      "sha": "ebc72bb7ae66752630bbd93650079d84fe5e2085",
+      "assertion": "Original 2522-byte PDF has explicit DW2[800 -1000], W2 overrideforCID2; omitted DW2default880 is not asserted."
+    },
+    {
+      "pr": 123,
+      "path": "tests/OneImage.Pdf.Tests/VerticalTjAdvanceTests.cs",
+      "sha": "b9a5fb18d1c3e36ab801447250588431102fd251",
+      "assertion": "Explicit DW2[800 -1000]; signedTJ."
+    },
+    {
+      "pr": 129,
+      "path": "tests/OneImage.Pdf.Tests/VerticalCharacterSpacingTests.cs",
+      "sha": "b07176d4abe63dd60fff7412c72a79a7b0d5d486",
+      "assertion": "Explicit DW2[800 -1000];signedTc."
+    },
+    {
+      "pr": 130,
+      "path": "tests/OneImage.Pdf.Tests/VerticalRiseAdvanceTests.cs",
+      "sha": "bc430cbb30e6026d09107a705370aa0d281ab0b1",
+      "assertion": "Explicit DW2[800 -1000];signedrise."
+    },
+    {
+      "repo": "pepkaro/onepdf-csharp",
+      "path": "tests/OnePdf.Tests/Content/FontJoinTests.cs",
+      "sha": "e300de206563408f93e1b6ce727de1cafc9115ad",
+      "assertion": "VerticalWritingUsesW2AndPlacesGlyphsByThePositionVector explicitly sets DW2[900 -500]."
+    },
+    {
+      "repo": "pepkaro/onepdf-csharp",
+      "path": "tests/OnePdf.Tests/PdfFonts/PdfFontTests.cs",
+      "sha": "65e0e73ed933bdef643369b845b39227e4db3a26",
+      "assertion": "VerticalWritingModeCarriesW2AndDw2 explicitly sets DW2[900 -800]."
+    },
+    {
+      "repo": "pepkaro/onepdf-csharp",
+      "path": "src/OnePdf/Text/Fonts/CompositeFont.cs",
+      "sha": "b9236abaca5d2dd0cbfddeff43402c7c4bb22e4b",
+      "assertion": "Production source initializes default _dw2Y=880 and_dw2W=-1000. This is a black-box regression for the existing contract, not a missing implementation claim."
+    }
+  ],
+  "upstream_mapping": {
+    "verified": false,
+    "credit": 0,
+    "reason": "No exact pinned visual association established; no upstream fixture used."
+  },
+  "scope": "Omitted vertical-metrics raster branch only. General vertical layout, W2 overrides, Tf/Tj, per-CID metric arithmetic and font outline decode retain their existing credit."
+}
