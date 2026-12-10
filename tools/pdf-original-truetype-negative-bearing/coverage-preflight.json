@@ -1,0 +1,45 @@
+{
+  "id": "ISO-TRUETYPE-NEGATIVE-BEARING-01",
+  "primary": "ISO32000-1:2008 9.2.4;supportOpenTypehmtx/FWORD",
+  "assertion": "An ordinary embeddedTrueType glyph withnegativeleftsidebearing(-200) paints10userspaceunitsbeforeits textoriginatfontsize50;matchedpositivebearingcontrol(+200)paints10afterorigin. Bothadvance50becausePDF/programwidths1000match. A/B/A/Binklocations34,64,134,164underorigins24,74,124,174matchindependentexplicitTm andflatrectangles.",
+  "prior": [
+    {
+      "pr": 153,
+      "head": "e4d1483bf552ad9d19c5e1be995c270e0bf3d8d9",
+      "scope": "GenericinkoffsetvsadvancealreadycoveredwithType3FontMatrixpositivecommontranslation(.2,.1);no newgenericmetriccredit. NewcaseusesTrueTypeperglyphsignedcoordinatesandhmtxwithidentitytextmatrix."
+    },
+    {
+      "pr": 227,
+      "head": "bb9c01bbadb4361e9fe89dbacf7b0392353fa410",
+      "font": "OriginalVerticalCID",
+      "scope": "TTFupright/wideglyphsxMin0,lsb0;CIDToGIDmappingvariedwidthrasterintegrationalreadycovered."
+    },
+    {
+      "pr": 233,
+      "head": "c8bcb4030c842ae19b9f68ffb1016c52d8b8d0f7",
+      "font_sha256": "3035fa4af6eeb612cdc6e1a46b9605dcebe13f3f1303d432c4bb3e95790588ef",
+      "scope": "ClockwisetriangleglyphxMin0/lsb0,Tr1joinselection;notnegativebearingTr0layout."
+    },
+    {
+      "blob": "7a8b3e5851d71005b137ad2571118b56c3d2abf3",
+      "scope": "Type3width/matrix/spacing andapproximateHelveticaIclip;no deterministicnegativeTrueTypebearingguard."
+    },
+    {
+      "blob": "e300de206563408f93e1b6ce727de1cafc9115ad",
+      "scope": "FontJoinTests Type3zeroFontMatrixoffsetsplusgenericoutlines;no negativeTrueTypeprogrambearingrasterassertion."
+    }
+  ],
+  "primary_font_docs": [
+    {
+      "url": "https://learn.microsoft.com/en-us/typography/opentype/spec/hmtx",
+      "rule": "hmtxprovidesadvanceandleftsidebearing;TrueTypeglyfprovidesxMin/xMax"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/typography/opentype/spec/otff",
+      "rule": "FWORD is signed16bit;UFWORDisunsigned16bit. Negativebearing-200withpositiveadvance1000isordinaryvalidboundeddata."
+    }
+  ],
+  "legal": "OwnMITTrueTypeunhintedfont;closedclockwiserectangles,code65positive/code66negativecmap,UPM1000,fsType0,matchingPDF/programadvance1000,lsb=xMinforbothglyphs,globalBBoxincludesallglyphink;PDF1.7,finiteordinarycoordinates,7acyclicobjects,completeResources;no external/copiedfont,repair,malformed/security/crash input.",
+  "oracle": "Literalorigins24,74,124,174 andinkstarts34,64,134,164;three rowsordinaryTj/explicitTm/flatrectangles;glyphwidth20height30;insetblackpatchesbefore/afternegativeoriginandwhitebearinggaps;noenginerastersource.",
+  "coverage": "OnlynegativeTrueTypebearingPDF-rasterintegration;genericglyphorigin/advance,Type3offset,decodeandfontmetricsparserretainpriorcredit. No exactpinnedupstreamvisualmapping."
+}
