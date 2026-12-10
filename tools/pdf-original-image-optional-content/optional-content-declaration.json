@@ -1,0 +1,47 @@
+{
+  "default_view": true,
+  "BaseState": "ON",
+  "Intent": "View",
+  "ON": [
+    8
+  ],
+  "OFF": [
+    9
+  ],
+  "image_OC": {
+    "5": 8,
+    "6": 9,
+    "7": null
+  },
+  "overrides": false,
+  "OCMD": false,
+  "AS": false,
+  "MuPDF_get_ocgs": {
+    "8": {
+      "name": "Original ON image",
+      "intent": [
+        "View"
+      ],
+      "on": true,
+      "usage": null
+    },
+    "9": {
+      "name": "Original OFF image",
+      "intent": [
+        "View"
+      ],
+      "on": true,
+      "usage": null
+    }
+  },
+  "MuPDF_get_layer": {
+    "on": [
+      8
+    ],
+    "off": [
+      9
+    ],
+    "basestate": "ON"
+  },
+  "note": "Native query values are retained observations;the literal PDF default View declaration supplies the frozen visual oracle. No state-setting APIs are invoked."
+}
