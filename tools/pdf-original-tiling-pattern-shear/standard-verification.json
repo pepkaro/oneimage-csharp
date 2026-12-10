@@ -1,0 +1,15 @@
+{
+  "primary_pdf_sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+  "primary": "ISO32000-1:2008 8.7.2;8.7.3.1/Table75",
+  "physical_pages_zero_based": [
+    181,
+    182
+  ],
+  "text_hashes": {
+    "181": "f801eaa9ff8368356912884550b2c04148a4adff75a86b62abb29c286b2a973b",
+    "182": "943d29ab01e752145f70d5993b788fe1a97dd6c3fd014420eccde8c1f9281d18"
+  },
+  "rule": "Matrix [1 0 0.5 1 0 0] maps cell coordinates by x=u+v/2,y=v. XStep=YStep=16 therefore gives lattice basis (16,0),(8,16). The black 8-by-8 cell becomes a parallelogram. Literal guards use u=x-y/2 modulo16 and v=y modulo16, independent flat quadrilaterals and an identity-pattern negative control. Integer-aligned lattice basis at both DPIs avoids necessary grid-spacing rounding; inset guards avoid edges and permitted subpixel spacing effects.",
+  "legality": "PDF1.7;6finiteacyclicobjects;ordinary PatternType1 PaintType1 TilingType2 with required BBox[0 0 16 16],positive nonzero steps16,complete empty Resources and nonsingular determinant1 matrix; disjoint filled cell interiors; ordinary page Pattern cs/scn/re/f; flat control q/re/W/n/filled polygons/Q; no transparency,fonts,images,borrowed assets,malformed/security/crash input.",
+  "verified_before_capture": true
+}
