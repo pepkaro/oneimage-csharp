@@ -1,0 +1,36 @@
+{
+  "id": "ISO-INLINE-NAMED-COLORSPACE-SCOPE-01",
+  "primary": "ISO32000-1:2008 8.9.7/Table92;8.10.2/Table95",
+  "assertion": "Inline image /CS /Palette resolves in the current complete Form resource dictionary; repeated A/B/A invocations use separate black/white Indexed palettes and subsequent page inline use restores page binding.",
+  "prior": [
+    {
+      "repository": "OnePDF",
+      "pin": "7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "blob": "1d67cb21287d450d2b1d9314c83bdfa1edb510b8",
+      "test": "InlineImageUsesNamedColorSpaceFromResources",
+      "scope": "Named page ICC resource reaches inline semantic image bytes;no Form-local palette or raster-color assertion. Existing parser recognition receives no new credit."
+    },
+    {
+      "pr": 219,
+      "blob": "ab1405eba979fe5b8b39a036fdc8b41b5b322aaf",
+      "scope": "Inline ASCII85 uses DeviceGray directly,not named resource colorspace."
+    },
+    {
+      "pr": 204,
+      "blob": "2e43ea0eba85c47ce6d41890a62c818a2398bd8b",
+      "scope": "Form-local Pattern names;not inline image ColorSpace resource."
+    },
+    {
+      "pr": 203,
+      "blob": "47a532be937dc6a0140ee0cea6c1922afc9424d3",
+      "scope": "Escaped XObject resource spellings;no inline images."
+    },
+    {
+      "blob": "4358860e445cf8243fb6ea73543526075f7bf70d",
+      "scope": "Inline AHx directly specifies /CS /G,with no resource-name lookup."
+    }
+  ],
+  "legality": "PDF1.7 expressly permits inline /CS resource names from PDF1.2;Indexed baseDeviceRGB and two-entry byte-string palette;1bit3x2 images;AHx complete byte pairs;complete Form resources;bounded acyclic6objects;no font,profile,damaged/security/crash input.",
+  "coverage": "New inline named Indexed palette Form-scope raster assertions only;no new decoder arithmetic,resource-category rule or generic named-color-space parser credit. This is distinct from held nonconforming named ColorSpace on an Image XObject:only inline image dictionaries name a resource.",
+  "mapping": "No verified exact pinned upstream visual correspondence;no upstream PDF/image accessed."
+}

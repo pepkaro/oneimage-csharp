@@ -1,0 +1,115 @@
+{
+  "summary": {
+    "id": "ISO-INLINE-NAMED-COLORSPACE-SCOPE-01",
+    "unique_originals": 1,
+    "reference_captures": 6,
+    "reference_visits": 254400,
+    "reference_wrong": 0,
+    "focused_unique_rows": 2,
+    "focused_pass": 2,
+    "product_visits": 84800,
+    "product_wrong": 0,
+    "analyzers": 5,
+    "diagnostics": 0,
+    "normal_project_CI": "Pending; separate normal-project failure not retried",
+    "scope": "Inline image named color space resolves in each complete Form resource dictionary.",
+    "upstream_credit": "None; no exact pinned visual correspondence verified",
+    "new_font_or_decoder_credit": 0
+  },
+  "original": {
+    "bytes": 2096,
+    "sha256": "66383a25927302bf20de5b89a16dbb4709ba4fac4ada3b07b5543fde92b2e65f",
+    "license": "MIT",
+    "rights": "Independently authored original PDF,samples,palettes,geometry,controls and oracle;no borrowed font/image/PDF assets"
+  },
+  "oracle_sha256": "dd9e53f88760e9da9ea201862978bf82e90682908c95c743c317260dd22bb31a",
+  "test_sha256": "27dc468af864bd98afa77b7bc59a7f066bd09d1020402e21e8b32e064e52f0ba",
+  "primary": {
+    "primary_pdf_sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+    "primary": "ISO32000-1:2008 8.9.7;8.10.2/Table95",
+    "physical_pages_zero_based": [
+      222,
+      223,
+      225
+    ],
+    "text_hashes": {
+      "222": "14688c40e8b918eff75299be26cb87d9de52ea23ec74e51fb50c8c1c56b51e08",
+      "223": "a2c735128fe1f44ae72a32306a0a3bcd41cd1834ff6595cb2b2bbebec72bca4b",
+      "225": "6895ffd465bdc1fef60e31ffb2af1b7ede1687e4fa190b5ea20950bb4357f165"
+    },
+    "rule": "Inline image /CS /Palette may name a color space in the current resource dictionary. Each independent Form supplies complete local named resources. Page-before,FormA,FormB,FormA-repeat,page-after use black/white Indexed palettes scoped to their invocation,with independent literal flat controls.",
+    "legality": "PDF1.7;6acyclicobjects;three inline AHx occurrences acrosspage/two Forms;3x2BPC1samples;AHxcompletebytepairs40A0;DeviceRGBtwoentryIndexedbytepalettes;completeFormResources;finiteBBox/CTMs;noImageXObjectresource-nameColorSpace,noexternalasset.",
+    "verified_before_capture": true
+  },
+  "expected": [
+    {
+      "dpi": 72,
+      "path": "expected-72.png",
+      "sha256": "66a42e41b52ebec8fe793146b13ab8974a453ff926e4d4249e3ca2e2d80bbfb2",
+      "dimensions": [
+        600,
+        176
+      ],
+      "engine": "PDFium"
+    },
+    {
+      "dpi": 144,
+      "path": "expected-144.png",
+      "sha256": "f8a41e8d341866326d3876d1864401b9713988db63289cce904d6c6d9839634b",
+      "dimensions": [
+        1200,
+        352
+      ],
+      "engine": "PDFium"
+    }
+  ],
+  "pins": {
+    "versions": {
+      "pdfium": "153.0.7999.0",
+      "pypdfium": "5.13.0",
+      "mupdf": "1.26.11",
+      "pymupdf": "1.26.6",
+      "pdfjs": "6.5.438",
+      "build": "0a4153349",
+      "canvas": "1.1.1",
+      "node": "24.22.3"
+    },
+    "hashes": [
+      {
+        "name": "libpdfium.so",
+        "sha256": "224f8ece41f7e35891f11c10073b7b7062d7a18e9ef870586162a85c46130f7d"
+      },
+      {
+        "name": "libmupdf.so.26.11",
+        "sha256": "2802c2bfedc5b2f4381d93dc2367c9987fa307fabc45c7a041d819c950cc5791"
+      },
+      {
+        "name": "pdfjs-dist/legacy/build/pdf.mjs",
+        "sha256": "2792b7c390ad6d5f4245d326b70deebbc990fa4bcac691412f6df886abb9e867"
+      },
+      {
+        "name": "pdfjs-dist/legacy/build/pdf.worker.mjs",
+        "sha256": "8336aabf764cb08c818555a2fd2545e4fed10837146de927564875c93b3c4f83"
+      },
+      {
+        "name": "@napi-rs/canvas-linux-x64-gnu/skia.linux-x64-gnu.node",
+        "sha256": "ef8a8b0c32ad747561d52d1a5961601ed8587b62eff30f4790afe749fc47d625"
+      }
+    ]
+  },
+  "settings": {
+    "page": 0,
+    "dpi": [
+      72,
+      144
+    ],
+    "box": "CropBox",
+    "background": "opaque white",
+    "annotations": "off",
+    "intent": "display"
+  },
+  "regression": "tests/OneImage.Pdf.Tests/InlineNamedColorSpaceScopeTests.cs",
+  "reference_evidence": "tools/pdf-original-inline-named-colorspace-scope/reference-grading.json",
+  "product_evidence": "tools/pdf-original-inline-named-colorspace-scope/focused-accounting.json",
+  "limits": "Exact guarded interiors only; no whole-image equality, full upstream row, normal-project/CI pass, merge or release"
+}
