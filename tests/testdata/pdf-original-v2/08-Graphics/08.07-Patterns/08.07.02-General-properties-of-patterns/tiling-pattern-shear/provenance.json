@@ -1,0 +1,113 @@
+{
+  "summary": {
+    "id": "ISO-TILING-PATTERN-SHEAR-01",
+    "unique_originals": 1,
+    "reference_captures": 6,
+    "reference_visits": 51720,
+    "reference_wrong": 0,
+    "focused_unique_rows": 2,
+    "focused_pass": 2,
+    "product_visits": 17240,
+    "product_wrong": 0,
+    "analyzers": 5,
+    "diagnostics": 0,
+    "normal_project_CI": "Pending; separate normal-project failure not retried",
+    "scope": "The sheared pattern Matrix transforms cell artwork and both lattice directions.",
+    "upstream_credit": "None; no exact pinned visual correspondence verified",
+    "new_font_or_decoder_credit": 0
+  },
+  "original": {
+    "bytes": 5660,
+    "sha256": "c711c2a57583b2dcf5989102ec5af688b4e9389dfa985964dca47b58004f7c1b",
+    "license": "MIT",
+    "rights": "Independently authored original MIT PDF, mathematical lattice oracle, flat polygon controls and executable assertion; no borrowed/private fonts,images or PDF assets."
+  },
+  "oracle_sha256": "bed1e78455b121c767e3b096614d5ac6591bb31c2270cfabedf4b463dd546eb9",
+  "test_sha256": "90e5ea83259daa6b60d830579c38f8163b48020f6c8a38f732359c8db14078db",
+  "primary": {
+    "primary_pdf_sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+    "primary": "ISO32000-1:2008 8.7.2;8.7.3.1/Table75",
+    "physical_pages_zero_based": [
+      181,
+      182
+    ],
+    "text_hashes": {
+      "181": "f801eaa9ff8368356912884550b2c04148a4adff75a86b62abb29c286b2a973b",
+      "182": "943d29ab01e752145f70d5993b788fe1a97dd6c3fd014420eccde8c1f9281d18"
+    },
+    "rule": "Matrix [1 0 0.5 1 0 0] maps cell coordinates by x=u+v/2,y=v. XStep=YStep=16 therefore gives lattice basis (16,0),(8,16). The black 8-by-8 cell becomes a parallelogram. Literal guards use u=x-y/2 modulo16 and v=y modulo16, independent flat quadrilaterals and an identity-pattern negative control. Integer-aligned lattice basis at both DPIs avoids necessary grid-spacing rounding; inset guards avoid edges and permitted subpixel spacing effects.",
+    "legality": "PDF1.7;6finiteacyclicobjects;ordinary PatternType1 PaintType1 TilingType2 with required BBox[0 0 16 16],positive nonzero steps16,complete empty Resources and nonsingular determinant1 matrix; disjoint filled cell interiors; ordinary page Pattern cs/scn/re/f; flat control q/re/W/n/filled polygons/Q; no transparency,fonts,images,borrowed assets,malformed/security/crash input.",
+    "verified_before_capture": true
+  },
+  "expected": [
+    {
+      "dpi": 72,
+      "path": "expected-72.png",
+      "sha256": "164607c343862ef030282722523a0710a9f0f4a1f319ae68624151b6ebcda856",
+      "dimensions": [
+        480,
+        184
+      ],
+      "engine": "PDFium"
+    },
+    {
+      "dpi": 144,
+      "path": "expected-144.png",
+      "sha256": "82f85c06ce08d48ee0da00c02072624dccbe2807fa47455078125c565b3eb27f",
+      "dimensions": [
+        960,
+        368
+      ],
+      "engine": "PDFium"
+    }
+  ],
+  "pins": {
+    "versions": {
+      "pdfium": "153.0.7999.0",
+      "pypdfium": "5.13.0",
+      "mupdf": "1.26.11",
+      "pymupdf": "1.26.6",
+      "pdfjs": "6.5.438",
+      "build": "0a4153349",
+      "canvas": "1.1.1",
+      "node": "24.22.3"
+    },
+    "hashes": [
+      {
+        "name": "libpdfium.so",
+        "sha256": "224f8ece41f7e35891f11c10073b7b7062d7a18e9ef870586162a85c46130f7d"
+      },
+      {
+        "name": "libmupdf.so.26.11",
+        "sha256": "2802c2bfedc5b2f4381d93dc2367c9987fa307fabc45c7a041d819c950cc5791"
+      },
+      {
+        "name": "pdfjs-dist/legacy/build/pdf.mjs",
+        "sha256": "2792b7c390ad6d5f4245d326b70deebbc990fa4bcac691412f6df886abb9e867"
+      },
+      {
+        "name": "pdfjs-dist/legacy/build/pdf.worker.mjs",
+        "sha256": "8336aabf764cb08c818555a2fd2545e4fed10837146de927564875c93b3c4f83"
+      },
+      {
+        "name": "@napi-rs/canvas-linux-x64-gnu/skia.linux-x64-gnu.node",
+        "sha256": "ef8a8b0c32ad747561d52d1a5961601ed8587b62eff30f4790afe749fc47d625"
+      }
+    ]
+  },
+  "settings": {
+    "page": 0,
+    "dpi": [
+      72,
+      144
+    ],
+    "box": "CropBox",
+    "background": "opaque white",
+    "annotations": "off",
+    "intent": "display"
+  },
+  "regression": "tests/OneImage.Pdf.Tests/TilingPatternShearTests.cs",
+  "reference_evidence": "tools/pdf-original-tiling-pattern-shear/reference-grading.json",
+  "product_evidence": "tools/pdf-original-tiling-pattern-shear/focused-accounting.json",
+  "limits": "Exact guarded interiors only; no whole-image equality, full upstream row, normal-project/CI pass, merge or release"
+}
