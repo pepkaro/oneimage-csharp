@@ -1,0 +1,57 @@
+{
+  "id": "ISO-TEXT-OUTLINE-JOIN-SELECTION-01",
+  "primary": "ISO32000-1:2008 9.3.6/Table106;8.4.3.4/Table55;8.5.3.2",
+  "assertion": "Stroke-only ordinary TrueType glyph uses explicit current linejoin: miter and bevel produce different apex interiors,matching independent flat closed-triangle path controls. Miterlimit10 is far above the analytic2.236 ratio;no threshold case.",
+  "prior": [
+    {
+      "pr": 95,
+      "blob": "534cb525079492255e4f4f9b2ad731476a4b143f",
+      "test": "TextStrokeRestoresColourAndUserSpaceWidth",
+      "scope": "Stroke color/user-space width restoration;no explicit miter-vs-bevel glyphselection."
+    },
+    {
+      "pr": 229,
+      "head": "0893d3120ac77a01c720e1303a274db7615c56da",
+      "scope": "ScaledTm width withj0rectangle glyph;notselectionofj0vsj2."
+    },
+    {
+      "pr": 20,
+      "blob": "6cbc1055989bf63ec9a88185566464ddf41c93bd",
+      "scope": "Fill/stroke knockout,translucency,dashes and near-limit legacy-compositing comparisons. No j0/j2 selector comparison;newcase usesopaqueTr1,oneglyph,ordinarysmallcoordinates,M10farfromthreshold. No existing numeric miter or compositingcredit."
+    },
+    {
+      "blob": "1e847f6bd7c18eabf10a73ae886e765e893d2718",
+      "scope": "Path miter/bevel/round geometry alreadycovered;flatpath controls getno newcredit."
+    },
+    {
+      "blob": "7a8b3e5851d71005b137ad2571118b56c3d2abf3",
+      "scope": "Type3Trbehaviorandstandardfontclip;not TrueTypeTr1explicitjoinselection."
+    }
+  ],
+  "screens": [
+    {
+      "candidate": "trailingmove-onlysubpath",
+      "result": "duplicate;notauthored",
+      "pr": 24,
+      "blob": "89fc84e0f7b88f7cc2548548157b5fcc597d6fae",
+      "test": "MixedSubpathsAndTrailingMoveAreUnaffected"
+    },
+    {
+      "candidate": "nonzeroannotationAPBBoxorigin",
+      "result": "duplicate;notauthored",
+      "pr": 186,
+      "blob": "545c4432009fc32531f71f9ea8ec2d728b66d6be",
+      "exact": "Original APBBox[-4 6 24 26],two fittedRectviewsandflatcontrols"
+    },
+    {
+      "candidate": "mixedCIDW/DWmetrics",
+      "result": "notauthored;existing exactsemanticassertion and width-consistency requirement limit additional claim",
+      "blob": "1d67cb21287d450d2b1d9314c83bdfa1edb510b8",
+      "test": "CompositeFontUsesTwoByteCodesAndWArray"
+    }
+  ],
+  "legal": "New ownMITunhintedTrueTypegeometricfont;oneclockwiseclosedtrianglecontourandordinarynotdef;UPM1000,hmtx1000consistentwithPDFWidths[1000];fsType0;code65WinAnsiwithmatchingcmap;positivefontsize50,width12,M10,finitecoordinates,allstatecommandsbeforepathconstruction;completeResources;noType3,CFFrepair,malformed/security/crashinput.",
+  "oracle": "Independentlycomputedconvexpolygonoffsetstrokeregions:miterouterintersectionsvsbevelouteredgeendpoints,sharedinneroffsetpolygon. Analyticthinapexguard128..131isinsideMiterbutaboveBevel;interiorwhiteandedgeblackguardsdetectfill/missingstroke. Nofontorenginerasteroutputsuppliesexpectedvalues.",
+  "coverage": "OnlyopaqueTrueTypeTr1miter-vs-bevelselectionrasterintegration. No newgenericjoin,miterthreshold,fontdecoder,Trparser,compositingorupstreamcoverage.",
+  "mapping": "No verified exact pinned upstream visual correspondence;no upstreamassetsused."
+}
