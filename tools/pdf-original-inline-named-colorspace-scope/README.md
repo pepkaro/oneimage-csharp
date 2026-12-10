@@ -1,0 +1,17 @@
+# Inline image named colour space scope
+
+Original MIT PDF 1.7 for ISO 32000-1:2008 §8.9.7 and §8.10.2/Table 95. Starting with PDF 1.2, an inline image's ColorSpace or CS entry may name a colour space in the current resource dictionary. Complete independent Form dictionaries own their named resources.
+
+The original paints page-before, Form A, Form B, Form A again and page-after. All inline dictionaries use /CS /Palette. The page and B bind a two-entry black/white Indexed DeviceRGB palette; A binds its reverse. Every 3×2 one-bit image uses complete ASCIIHex byte pairs 40 A0. Separate flat cells enumerate the expected colours. Sixty-seven predefined inset guards cover all samples, flat controls, gaps and an orientation marker. Missing-image, wrong-resource-scope and reversed-row models fail the frozen guards. This checks observable invocation scope, without claiming an internal caching or session route.
+
+This is valid inline-image syntax, distinct from a named resource in an Image XObject's ColorSpace entry. The previous nonconforming Image XObject proposal is not reused. All six objects and references are bounded and acyclic; Forms have complete resources, finite BBoxes and CTMs. No fonts, profiles, borrowed/private assets or malformed/security/crash inputs.
+
+Exact overlap: OnePDF TextFormsAndLayersTests blob 1d67cb21287d450d2b1d9314c83bdfa1edb510b8 already checks that a page's named colour-space resource reaches inline semantic image bytes. Stock OneImage StructureTests blob 4358860e445cf8243fb6ea73543526075f7bf70d uses direct /CS /G. #219 uses direct DeviceGray inline ASCII85; #204 scopes Pattern names; #203 resolves XObject name spellings. The canonical 102-case catalog and published draft inventory through #231 were checked. This adds only Form-local named inline Indexed palette raster assertions. Existing decoder arithmetic, general resource scope, named-colour-space parser recognition and basic inline painting receive no new credit. No exact pinned upstream visual correspondence was verified; no upstream assets or full-row/suite credit.
+
+Validation: six fresh reference views at 72/144 DPI agree on 254,400 guarded pixel visits, zero wrong. PDFium 153.0.7999.0/pypdfium2 5.13.0; PDF.js 6.5.438 build 0a4153349/Canvas 1.1.1/Node 24.22.3; native MuPDF 1.26.11/PyMuPDF 1.26.6. Page 0, visible CropBox, opaque white background, annotations off, display. Selected PDFium PNGs are 600×176 and 1200×352. Guarded interiors agree; full-image byte equality is not claimed.
+
+Two focused OneImage rows pass, with 84,800 independently rescored exported RGBA visits and zero wrong. Five pinned analyzers ran with warnings as errors and zero diagnostics. Only SDK CS1701/1702 assembly-unification defaults remain; no analyzer suppression. Source and loaded DLL hashes are recorded. Two clean generator replays and native structure checks passed. Focused compilation/execution is separate from normal-project/full CI, which remains pending with the separately documented framework-discovery failure.
+
+Replay in a scratch copy: run `python author.py`, then `python references.py` with PDFJS_ROOT pointing to the pinned package, then `python verify-captures.py`. InlineNamedColorSpaceScopeTests has two standalone xUnit rows and no reference-engine dependency. Optional captured product RGBA files can be checked using verify-product-captures.py.
+
+Tests only. The PDF, samples, palettes, geometry, oracle and test are independently authored MIT originals. No production change, merge, release, settings change or upstream publication.
