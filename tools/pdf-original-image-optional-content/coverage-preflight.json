@@ -1,0 +1,45 @@
+{
+  "id": "ISO-IMAGE-OPTIONAL-CONTENT-01",
+  "primary": "ISO32000-1:2008 8.11.3.3;8.9.5/Table89 OC",
+  "support": "8.11.4.3/Table101 default viewing configuration",
+  "assertion": "An image XObject's own OC entry controls entire image visibility under the document default View configuration. ON image paints,OFF image is skipped,unassociated image and following path remain visible.",
+  "prior": [
+    {
+      "repo": "OnePDF",
+      "pin": "7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+      "blob": "1d67cb21287d450d2b1d9314c83bdfa1edb510b8",
+      "assertion": "HiddenOptionalContentIsNeverEmitted checks BDC,Form OC and OCMD;HiddenOptionalContentHidesAnnotations checks annotation OC. ImageXObjectAndInlineImagesReachTheDevice has no OC image."
+    },
+    {
+      "repo": "OnePDF",
+      "blob": "761807bc6ca218d04cdd2c73837d57ae6890572b",
+      "assertion": "ImageSemanticsTests has decoder/metadata assertions,none for optional image invocation visibility."
+    },
+    {
+      "repo": "OneImage",
+      "blob": "4358860e445cf8243fb6ea73543526075f7bf70d",
+      "assertion": "Stock StructureTests checks forms,annotation states,text knockout;no image OC entry."
+    },
+    {
+      "blob": "2bec22ea083ea4eb6a54f64335e581bf1f3b813f",
+      "assertion": "Initial40author has Type3shapes,forms,images,annotations and no OCProperties/OCG image witness."
+    }
+  ],
+  "mapping": {
+    "repository": "mozilla/pdf.js",
+    "maintainer_commit": "853b1172a1dc8e3cef10b39587aa0db68a4463c6",
+    "merge": "306119b12adabad244aeb9c7ff3db8b1ff4ea03c",
+    "description": "Support Optional Content in Image-/XObjects (issue13931);ordinary display visibility,not malformed/security.",
+    "manifest_pin": "d4da7f6542bfdf7f256db30f28fa7057c9006ca3",
+    "manifest_blob": "f78b1186f3da8dcd5bcfba2d00ce341e41084006",
+    "row_one_based": 929,
+    "id": "issue13931-default",
+    "type": "eq",
+    "scope": "Narrow image-owned OC visibility behavior only. Related hidden row930 usesinteractiveoverride,notreproduced. No upstream PDF/scene/asset fetched and no full-row coverage.",
+    "active_source_blob": "7c97d21416b4e28289a3d962b311efc25dc23c24",
+    "active_source": "src/core/evaluator.js lines578ff parses image OC and passes it to addImageOps."
+  },
+  "legality": "PDF1.7;default BaseStateON and IntentView;OCGs all listed,explicit ON/OFF;ordinary uncompressed1x1gray images;no OCMD,AS,alternateconfig or external override.",
+  "coverage": "New static image-owned OC raster assertion only;no new generic optional-content/parser/decoder/cache/session credit.",
+  "holds": "Prior OCMD,B104ordered-session and all other holds unchanged."
+}
