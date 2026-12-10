@@ -1,0 +1,57 @@
+{
+  "id": "ISO-PNG-MIXED-ROW-RASTER-01",
+  "primary": "ISO32000-1:2008 7.4.4.4/Tables9-10;support7.4.4.3 and8.9.3",
+  "oneimage_pin": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+  "onepdf_pin": "7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+  "status": "selected-before-authoring",
+  "gap": "Per-row PNG tag changes within one RGB image reach raster painting while retaining the decoded prior row. Separate raw image and literal flat geometry check the original grid. Supplemental raster integration, no new decoder arithmetic credit.",
+  "prior": [
+    {
+      "path": "tests/OneImage.Pdf.Tests/SpecTruth/StructureTests.cs",
+      "sha": "4358860e445cf8243fb6ea73543526075f7bf70d",
+      "assertion": "FlateImageWithAndWithoutPredictor uses only tag2/Up on each of four gray rows."
+    },
+    {
+      "pr": 94,
+      "path": "tools/pdf-original-corpus-v2/predictors/generate.py",
+      "sha": "80ced4a678e65a9d5affc7145fd12a5714ab2658",
+      "assertion": "One grid, four Predictor1/2/11/12 variants; PNG routes repeat tag1 or tag2 on all rows."
+    },
+    {
+      "pr": 100,
+      "path": "tests/OneImage.Pdf.Tests/IndirectFlateUpDecodeParmsSupplementTests.cs",
+      "sha": "764101cb88e14bb4f8ba1af3d8ce57072945e4e1",
+      "assertion": "Indirect Up dictionary against direct/raw/flat; fixed Up."
+    },
+    {
+      "pr": 100,
+      "path": "tests/OneImage.Pdf.Tests/PngSubPredictorBpcGroupingSupplementTests.cs",
+      "sha": "d60e57ffeec95125d7d5e531107870c3eb9f57b1",
+      "assertion": "Sub filter grouping independent of image BPC; fixed Sub."
+    },
+    {
+      "pr": 197,
+      "path": "tests/OneImage.Pdf.Tests/PngPaethRgb8RasterTests.cs",
+      "sha": "050fb46882bf2d9e195cd7f662da41cc1ebd7d42",
+      "assertion": "Fixed Predictor14/Paeth RGB image with raw/flat controls."
+    },
+    {
+      "pr": 198,
+      "path": "tests/OneImage.Pdf.Tests/PngAverageRgb8RasterTests.cs",
+      "sha": "6476a522f07bd75d5f29f19bd0bf959288f23557",
+      "assertion": "Fixed Predictor13/Average RGB image with raw/flat controls."
+    },
+    {
+      "repo": "pepkaro/onepdf-csharp",
+      "path": "tests/OnePdf.Tests/Filters/FilterTests.cs",
+      "sha": "7a9a8adb5b3188add86d582171b3fc50d1e90512",
+      "assertion": "Ordinary PredictorTests.PngPredictorsRoundTripThroughFlateAndLzw and Predictor10To15AllBehaveTheSame already test tags r%5 and numeric decode. No new filter/arithmetic/parameter credit."
+    }
+  ],
+  "upstream_mapping": {
+    "verified": false,
+    "credit": 0,
+    "reason": "No exact pinned upstream visual correspondence verified; original raster integration only."
+  },
+  "scope": "Supplemental mixed PNG row-filter raster integration only, not a new decoder rule, full-clause or upstream pass."
+}
