@@ -1,0 +1,117 @@
+{
+  "summary": {
+    "id": "ISO-RADIAL-SHRINKING-CIRCLES-01",
+    "unique_originals": 1,
+    "reference_captures": 6,
+    "reference_visits": 80160,
+    "reference_wrong": 0,
+    "focused_unique_rows": 2,
+    "focused_pass": 2,
+    "product_visits": 26720,
+    "product_wrong": 0,
+    "analyzers": 5,
+    "diagnostics": 0,
+    "normal_project_CI": "Pending; separate normal-project failure not retried",
+    "scope": "Positive shrinking concentric radial circles preserve band order and unpainted bounds.",
+    "upstream_credit": "None; no exact pinned visual correspondence verified",
+    "new_font_or_decoder_credit": 0
+  },
+  "original": {
+    "bytes": 1983,
+    "sha256": "7ec1800b56552c8eab7833ef8e9ae759563020e71d77244f433041145309e14d",
+    "license": "MIT",
+    "rights": "Independently authored original PDF,circle geometry,constant functions,controls and oracle;no borrowed font/image/PDF assets"
+  },
+  "oracle_sha256": "e2216b26d5378f3f7983af696d15b597964594614f3530196c531a7b646e794c",
+  "test_sha256": "0e4481b9ce1a769e55dddf83ef7a8954baeb11eedb98d9556e7ebcf627f4503a",
+  "primary": {
+    "primary_pdf_sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+    "primary": "ISO32000-1:2008 8.7.4.5.4/Table81 and Note1",
+    "physical_pages_zero_based": [
+      103,
+      104,
+      194,
+      195
+    ],
+    "text_hashes": {
+      "103": "4e9263ed3dc62bd1fabf1c93151a775fd60d86d54486f03e4859831e10dd6d74",
+      "104": "c9c6482160f446e61ebaf6b64245e2b0c7ef55f45215debeabf774e0744b9782",
+      "194": "8bdf6ac08950ed9c48bbfd09fa6d47f09558d49d4ed9d569e7e6817964e922e2",
+      "195": "268266ac2998034e5dc2e05bb4d9787482367d7abe7b8b72a9be41dcf8ba1317"
+    },
+    "rule": "Either radial circle may be larger. For shrinking positive concentric radii48to16,the valid circle fraction is s=(48-radius)/32. A bound at.5 places white on16..32and black on32..48;nonextended hole and exterior remain unpainted. Ascending radii with reversed color function and independent circles are controls.",
+    "legality": "PDF1.7;6acyclic objects;positive finite radii48and16;default Domain0..1;increasing stitching bound.5;ordinary constant subfunctions;Extendfalsefalse;no zero/negative radius,malformed/security input or compressed streams.",
+    "verified_before_capture": true
+  },
+  "expected": [
+    {
+      "dpi": 72,
+      "path": "expected-72.png",
+      "sha256": "3b96141f99ea4778b404bfab24db79cfedf0d9cef8d1b2effa7739110bd0f5e8",
+      "dimensions": [
+        480,
+        160
+      ],
+      "engine": "PDFium"
+    },
+    {
+      "dpi": 144,
+      "path": "expected-144.png",
+      "sha256": "8410dd69972f73f7f2d9cf4b3e84eaa04ece6ac3e7ce2e2d777485fe0785f142",
+      "dimensions": [
+        960,
+        320
+      ],
+      "engine": "PDFium"
+    }
+  ],
+  "pins": {
+    "versions": {
+      "pdfium": "153.0.7999.0",
+      "pypdfium": "5.13.0",
+      "mupdf": "1.26.11",
+      "pymupdf": "1.26.6",
+      "pdfjs": "6.5.438",
+      "build": "0a4153349",
+      "canvas": "1.1.1",
+      "node": "24.22.3"
+    },
+    "hashes": [
+      {
+        "name": "libpdfium.so",
+        "sha256": "224f8ece41f7e35891f11c10073b7b7062d7a18e9ef870586162a85c46130f7d"
+      },
+      {
+        "name": "libmupdf.so.26.11",
+        "sha256": "2802c2bfedc5b2f4381d93dc2367c9987fa307fabc45c7a041d819c950cc5791"
+      },
+      {
+        "name": "pdfjs-dist/legacy/build/pdf.mjs",
+        "sha256": "2792b7c390ad6d5f4245d326b70deebbc990fa4bcac691412f6df886abb9e867"
+      },
+      {
+        "name": "pdfjs-dist/legacy/build/pdf.worker.mjs",
+        "sha256": "8336aabf764cb08c818555a2fd2545e4fed10837146de927564875c93b3c4f83"
+      },
+      {
+        "name": "@napi-rs/canvas-linux-x64-gnu/skia.linux-x64-gnu.node",
+        "sha256": "ef8a8b0c32ad747561d52d1a5961601ed8587b62eff30f4790afe749fc47d625"
+      }
+    ]
+  },
+  "settings": {
+    "page": 0,
+    "dpi": [
+      72,
+      144
+    ],
+    "box": "CropBox",
+    "background": "opaque white",
+    "annotations": "off",
+    "intent": "display"
+  },
+  "regression": "tests/OneImage.Pdf.Tests/ShrinkingRadialShadingTests.cs",
+  "reference_evidence": "tools/pdf-original-radial-shrinking-circles/reference-grading.json",
+  "product_evidence": "tools/pdf-original-radial-shrinking-circles/focused-accounting.json",
+  "limits": "Exact guarded interiors only; no whole-image equality, full upstream row, normal-project/CI pass, merge or release"
+}
