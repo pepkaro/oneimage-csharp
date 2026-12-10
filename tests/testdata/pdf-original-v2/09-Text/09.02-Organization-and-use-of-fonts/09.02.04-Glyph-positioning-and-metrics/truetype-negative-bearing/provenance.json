@@ -1,0 +1,111 @@
+{
+  "summary": {
+    "id": "ISO-TRUETYPE-NEGATIVE-BEARING-01",
+    "unique_originals": 1,
+    "reference_captures": 6,
+    "reference_visits": 74160,
+    "reference_wrong": 0,
+    "focused_unique_rows": 2,
+    "focused_pass": 2,
+    "product_visits": 24720,
+    "product_wrong": 0,
+    "analyzers": 5,
+    "diagnostics": 0,
+    "normal_project_CI": "Pending; separate normal-project failure not retried",
+    "scope": "Signed TrueType bearings position ink relative to each text origin without altering consistent advances.",
+    "upstream_credit": "None; no exact pinned visual correspondence verified",
+    "new_font_or_decoder_credit": 0
+  },
+  "original": {
+    "bytes": 2367,
+    "sha256": "e0a553f717f7f32a3b588cfa8679bd9bda2c221ffbd6332c976204574daf3d72",
+    "license": "MIT",
+    "rights": "Independently authored original MIT PDF,unhinted TrueTypefont,signedrectangularcontours/tables,literaloraclesandcontrols;no borrowed/private font,image orPDFassets"
+  },
+  "oracle_sha256": "0da2fbe79920a59c057b24ce6bf873ab1adce7fda7a82bd58abacfd26e9f611d",
+  "test_sha256": "6ab90ce64910192e3a76bed97c177bcbc287a65c94498ec57b2fe82fd928df54",
+  "primary": {
+    "primary_pdf_sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+    "primary": "ISO32000-1:2008 9.2.4;OpenTypehmtx/FWORDsignedmetrics",
+    "physical_pages_zero_based": [
+      248
+    ],
+    "text_hashes": {
+      "248": "972fc44262d4d19e40e8384c80778a8ac893b75832dd9d7082b1c4889b623eae"
+    },
+    "rule": "Glyphoutlinecoordinatesareinglyphspaceandthefirstglyphoriginisattextspaceorigin. Widthdisplacementisindependentofinkextentandmatchesfontprogram. Atfontsize50/UPM1000,positiveglyphx200..600givesinkorigin+10..30;negativeglyphx-200..200givesorigin-10..10. Bothadvance50. LiteralABABorigins24/74/124/174giveink34/64/134/164;independentTm/flatcontrols.",
+    "legality": "PDF1.7;7acyclicobjects;newMITTrueTypeclosedclockwiserectangles;UPM1000;hmtxpositive(1000,200)/negative(1000,-200),lsb=xMin,matchingPDFWidths1000andaccurateglobalBBox[-200,0,600,600];fsType0;ordinarycode65/66cmapandWinAnsi;no borrowedfont,repair,malformed/security/crashinput.",
+    "verified_before_capture": true
+  },
+  "expected": [
+    {
+      "dpi": 72,
+      "path": "expected-72.png",
+      "sha256": "4f46329a5e73cfb01b2eae5cdfcaeb12f22dd25a95da8e1e86cbc25095b08377",
+      "dimensions": [
+        240,
+        184
+      ],
+      "engine": "PDFium"
+    },
+    {
+      "dpi": 144,
+      "path": "expected-144.png",
+      "sha256": "6dee5cce362f4692341167f04ce73ca61f540d426860d715470d2ceb55d81d9c",
+      "dimensions": [
+        480,
+        368
+      ],
+      "engine": "PDFium"
+    }
+  ],
+  "pins": {
+    "versions": {
+      "pdfium": "153.0.7999.0",
+      "pypdfium": "5.13.0",
+      "mupdf": "1.26.11",
+      "pymupdf": "1.26.6",
+      "pdfjs": "6.5.438",
+      "build": "0a4153349",
+      "canvas": "1.1.1",
+      "node": "24.22.3"
+    },
+    "hashes": [
+      {
+        "name": "libpdfium.so",
+        "sha256": "224f8ece41f7e35891f11c10073b7b7062d7a18e9ef870586162a85c46130f7d"
+      },
+      {
+        "name": "libmupdf.so.26.11",
+        "sha256": "2802c2bfedc5b2f4381d93dc2367c9987fa307fabc45c7a041d819c950cc5791"
+      },
+      {
+        "name": "pdfjs-dist/legacy/build/pdf.mjs",
+        "sha256": "2792b7c390ad6d5f4245d326b70deebbc990fa4bcac691412f6df886abb9e867"
+      },
+      {
+        "name": "pdfjs-dist/legacy/build/pdf.worker.mjs",
+        "sha256": "8336aabf764cb08c818555a2fd2545e4fed10837146de927564875c93b3c4f83"
+      },
+      {
+        "name": "@napi-rs/canvas-linux-x64-gnu/skia.linux-x64-gnu.node",
+        "sha256": "ef8a8b0c32ad747561d52d1a5961601ed8587b62eff30f4790afe749fc47d625"
+      }
+    ]
+  },
+  "settings": {
+    "page": 0,
+    "dpi": [
+      72,
+      144
+    ],
+    "box": "CropBox",
+    "background": "opaque white",
+    "annotations": "off",
+    "intent": "display"
+  },
+  "regression": "tests/OneImage.Pdf.Tests/TrueTypeNegativeBearingTests.cs",
+  "reference_evidence": "tools/pdf-original-truetype-negative-bearing/reference-grading.json",
+  "product_evidence": "tools/pdf-original-truetype-negative-bearing/focused-accounting.json",
+  "limits": "Exact guarded interiors only; no whole-image equality, full upstream row, normal-project/CI pass, merge or release"
+}
