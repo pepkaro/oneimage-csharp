@@ -1,0 +1,52 @@
+{
+  "id": "ISO-HIDDEN-OC-STATE-RASTER-01",
+  "primary": "ISO32000-1:2008 8.11.3.1;support8.11.3.2Note2",
+  "oneimage_pin": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+  "onepdf_pin": "7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+  "status": "selected-before-authoring",
+  "gap": "Shipping raster follows red fill and clipped region installed inside an OFF marked-content span, while direct hidden and nested-ON paint remain suppressed. Explicit-state and flat controls make state carry-over observable.",
+  "scope": "Supplemental OneImage raster integration only. OnePDF HiddenContentStillUpdatesStateAndClip and HiddenOptionalContentIsNeverEmitted already assert semantic side effects and nesting. No new parser/numeric/Boolean policy, generic ISO optional-content or upstream coverage credit.",
+  "prior": [
+    {
+      "repo": "pepkaro/onepdf-csharp",
+      "path": "tests/OnePdf.Tests/Content/TextFormsAndLayersTests.cs",
+      "sha": "1d67cb21287d450d2b1d9314c83bdfa1edb510b8",
+      "assertion": "HiddenContentStillUpdatesStateAndClip asserts clip and red fill after OFF BDC; HiddenOptionalContentIsNeverEmitted suppresses nested ON inside OFF. Existing semantic coverage retained, not re-credited."
+    },
+    {
+      "repo": "pepkaro/oneimage-csharp",
+      "path": "tests/OneImage.Pdf.Tests/SpecTruth/StructureTests.cs",
+      "sha": "4358860e445cf8243fb6ea73543526075f7bf70d",
+      "assertion": "Stock Forms/annotation-state/text-knockout assertions; no OCG hidden-state raster."
+    },
+    {
+      "pr": 231,
+      "path": "tests/OneImage.Pdf.Tests/ImageOptionalContentTests.cs",
+      "assertion": "Image-owned OC visibility; no hidden marked-content graphics-state changes."
+    },
+    {
+      "pr": 201,
+      "assertion": "Ordinary marked-content stroke width; no OCProperties or OFF selection."
+    },
+    {
+      "pr": 94,
+      "path": "tools/pdf-original-corpus-v2/cases.json",
+      "sha": "a9a09eee2bb2ce8d9184cc6e5e3f9003d6f85811",
+      "assertion": "Exact index contains no optional-content/OCG/layer/marked behavior."
+    },
+    {
+      "pr": 13,
+      "path": "tools/mit-pdf-corpus/generate.py",
+      "sha": "2bec22ea083ea4eb6a54f64335e581bf1f3b813f",
+      "assertion": "Previously retained exact source audit in image-ownedOC packet records no OCProperties/OCG fixture."
+    }
+  ],
+  "reference_route": {
+    "pdfjs": "Pinned display fill/stroke condition painting on contentVisible but consumePath still runs outside that condition; begin/end marked content recompute full enclosing visibility.",
+    "mode": "ordinary matching View intents, BaseStateON, explicit ON/OFF; no OCMD,VE,AS,Usage,alternateconfiguration or override"
+  },
+  "upstream_mapping": {
+    "verified": false,
+    "credit": 0
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "primary_pdf_sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+  "primary": "ISO32000-1:2008 8.11.3.1;support8.11.3.2Note2",
+  "physical_pages_zero_based": [
+    232,
+    233
+  ],
+  "text_hashes": {
+    "232": "79fab3fa2e901d39f5308b0bd3739e950639bd1882c7a5f55d53b8b26099618c",
+    "233": "229a312e2167d0c11d3c138bae60701ddbb8c177599338712d84b1df2cc002e0"
+  },
+  "rule": "An OFF marked-content section suppresses painting but applies red fill and clipping state. Nested ON cannot re-enable paint within OFF. The later visible fill intersects[0 76 160 68] with clip[20 36 80 88],painting red[20 76 80 48]. Explicit-state and independent flat controls match; blue post-Qpatch[112 28 28 24] checks ordinary restoration. Existing semantic/parser assertions are not re-credited.",
+  "legality": "PDF1.7;6finiteacyclicobjects;oneexact-lengthpagecontentstream;complete OCG dictionaries listed in OCProperties;defaultBaseStateON, explicitONandOFF,matchingViewintents. BalancedBDC/EMCandq/Q; allpathsendbeforestatechanges; no OCMD/VE/AS/Usage,interactiveoverride,fonts,images,annotations,external/private/copiedasset,malformed/security/crashinput.",
+  "verified_before_capture": true
+}
