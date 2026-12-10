@@ -1,0 +1,54 @@
+{
+  "id": "ISO-CID-OMITTED-DW-RASTER-01",
+  "primary": "ISO32000-1:2008 9.7.4.3 and Table117",
+  "oneimage_pin": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+  "onepdf_pin": "7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+  "status": "selected-before-authoring",
+  "gap": "Omitted horizontal DW uses1000 for CIDs absent from W, while W CID1=600 overrides the default. Explicit default, fully enumerated W and literal flat controls. All embedded font widths match the PDF metrics.",
+  "scope": "Narrow omitted-DW raster branch. No new CID mapping, numeric width arithmetic, font design/decoder or upstream visual credit.",
+  "prior": [
+    {
+      "pr": 237,
+      "path": "tests/OneImage.Pdf.Tests/VerticalDefaultMetricsTests.cs",
+      "assertion": "Explicit DW800 and W[1[600800]]; omitted DW2/W2 vertical defaults only."
+    },
+    {
+      "pr": 227,
+      "path": "tests/OneImage.Pdf.Tests/CidToGidRasterTests.cs",
+      "assertion": "DW600 plus fully enumerated W for used CIDs; nonidentity glyph selection, supplemental only."
+    },
+    {
+      "repo": "pepkaro/onepdf-csharp",
+      "path": "tests/OnePdf.Tests/PdfFonts/PdfFontTests.cs",
+      "sha": "65e0e73ed933bdef643369b845b39227e4db3a26",
+      "assertion": "IdentityHMapsCidsThroughCidToGidMapAndUsesTheFontCmapForUnicode uses explicit DW1000, W[1[500400]], parser advance1 for unlistedCID3. Numeric width fallback already covered; not re-credited."
+    },
+    {
+      "repo": "pepkaro/onepdf-csharp",
+      "path": "src/OnePdf/Text/Fonts/CompositeFont.cs",
+      "sha": "b9236abaca5d2dd0cbfddeff43402c7c4bb22e4b",
+      "assertion": "Line225 sets DW to1000 if omitted; regression of existing behavior, not implementation-gap claim."
+    },
+    {
+      "path": "tests/OneImage.Pdf.Tests/SpecTruth/TextPositionTests.cs",
+      "sha": "7a8b3e5851d71005b137ad2571118b56c3d2abf3",
+      "assertion": "Rectangular Type3 tests explicit Widths; no CID descendant DW omission."
+    },
+    {
+      "pr": 94,
+      "path": "tools/pdf-original-corpus-v2/text/generate.py",
+      "sha": "cb1b340506b522a74e38b86aa39f72d98c9d0669",
+      "assertion": "Own Type3 line/spacing/TJ/Tm cases; no CIDFont/Identity-H/DW."
+    },
+    {
+      "pr": 13,
+      "path": "tools/mit-pdf-corpus/generate.py",
+      "sha": "2bec22ea083ea4eb6a54f64335e581bf1f3b813f",
+      "assertion": "No CIDFont/Identity-H/DW construct in exact source."
+    }
+  ],
+  "upstream_mapping": {
+    "verified": false,
+    "credit": 0
+  }
+}

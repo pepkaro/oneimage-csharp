@@ -1,0 +1,113 @@
+{
+  "summary": {
+    "id": "ISO-CID-OMITTED-DW-RASTER-01",
+    "unique_originals": 1,
+    "reference_captures": 6,
+    "reference_visits": 185400,
+    "reference_wrong": 0,
+    "focused_unique_rows": 2,
+    "focused_pass": 2,
+    "product_visits": 61800,
+    "product_wrong": 0,
+    "analyzers": 5,
+    "diagnostics": 0,
+    "normal_project_CI": "Pending; separate normal-project failure not retried",
+    "scope": "Omitted CID horizontal metrics use the specified default origin and displacement.",
+    "upstream_credit": "None; no exact pinned visual correspondence verified",
+    "new_font_or_decoder_credit": 0
+  },
+  "original": {
+    "bytes": 3565,
+    "sha256": "77a5ac66ea8d8ab8a26673636a155599a8ffd7ee97c9e6cfa2c26ae7c3322f76",
+    "license": "MIT",
+    "rights": "Independently authored original MIT PDF, valid unhinted geometric TrueType font, literal position oracle and flat controls; no copied/private/upstream assets; no new font decoder feature credit."
+  },
+  "oracle_sha256": "a35357fb0ad891786bd4922b2e013e46e1f0ac215e12da7c57a8ff33f4361266",
+  "test_sha256": "2e829ee70105c2529d44ce7a45aaa5542361a078244e9566d74a9e03247f4d3f",
+  "primary": {
+    "primary_pdf_sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+    "primary": "ISO32000-1:2008 Table117 and9.7.4.3;support9.4.4",
+    "physical_pages_zero_based": [
+      276,
+      278
+    ],
+    "text_hashes": {
+      "276": "4c9b57516e2573094b671eee420ac9c7cf55fc71f0ca6d936e6e13fafb938a74",
+      "278": "022e4ba581610cda720d33a08f7445e87761a1906487c8efd900fe28479967fd"
+    },
+    "rule": "If horizontal DW is omitted its default is1000. W[1[600]] overrides CID1; CID2 uses1000. At size50, CIDs1,2,1,2 start at x20,50,100,130,y40. Explicit default, fully enumerated W and literal flat geometry are independent controls.",
+    "legality": "PDF1.7;12finiteacyclicobjects;complete Identity-H Type0/CIDFontType2 resources;CIDToGIDMapIdentity maps used CIDs1/2 toexisting glyphs;omittedDW uses1000 matchingnotdefandCID2hmtx, W[1[600]] matchesCID1hmtx. OwnvalidMITTrueType with ordinary tables,cmap,name,OS2,fsType0; correctFontBBox; finiteBT/Tf/Tm/Tj/ET. No copied,private,malformed,crash or security input.",
+    "verified_before_capture": true
+  },
+  "expected": [
+    {
+      "dpi": 72,
+      "path": "expected-72.png",
+      "sha256": "f780f188b0e15a6afeaed5e9bf485e6c41ee0774030f82214670aef98e08d817",
+      "dimensions": [
+        832,
+        128
+      ],
+      "engine": "PDFium"
+    },
+    {
+      "dpi": 144,
+      "path": "expected-144.png",
+      "sha256": "a13adc866f5860b12dc874bb7953a2c124b7e24df0e28a25f65d4244297898ff",
+      "dimensions": [
+        1664,
+        256
+      ],
+      "engine": "PDFium"
+    }
+  ],
+  "pins": {
+    "versions": {
+      "pdfium": "153.0.7999.0",
+      "pypdfium": "5.13.0",
+      "mupdf": "1.26.11",
+      "pymupdf": "1.26.6",
+      "pdfjs": "6.5.438",
+      "build": "0a4153349",
+      "canvas": "1.1.1",
+      "node": "24.22.3"
+    },
+    "hashes": [
+      {
+        "name": "libpdfium.so",
+        "sha256": "224f8ece41f7e35891f11c10073b7b7062d7a18e9ef870586162a85c46130f7d"
+      },
+      {
+        "name": "libmupdf.so.26.11",
+        "sha256": "2802c2bfedc5b2f4381d93dc2367c9987fa307fabc45c7a041d819c950cc5791"
+      },
+      {
+        "name": "pdfjs-dist/legacy/build/pdf.mjs",
+        "sha256": "2792b7c390ad6d5f4245d326b70deebbc990fa4bcac691412f6df886abb9e867"
+      },
+      {
+        "name": "pdfjs-dist/legacy/build/pdf.worker.mjs",
+        "sha256": "8336aabf764cb08c818555a2fd2545e4fed10837146de927564875c93b3c4f83"
+      },
+      {
+        "name": "@napi-rs/canvas-linux-x64-gnu/skia.linux-x64-gnu.node",
+        "sha256": "ef8a8b0c32ad747561d52d1a5961601ed8587b62eff30f4790afe749fc47d625"
+      }
+    ]
+  },
+  "settings": {
+    "page": 0,
+    "dpi": [
+      72,
+      144
+    ],
+    "box": "CropBox",
+    "background": "opaque white",
+    "annotations": "off",
+    "intent": "display"
+  },
+  "regression": "tests/OneImage.Pdf.Tests/HorizontalDefaultCidWidthTests.cs",
+  "reference_evidence": "tools/pdf-original-cid-omitted-dw/reference-grading.json",
+  "product_evidence": "tools/pdf-original-cid-omitted-dw/focused-accounting.json",
+  "limits": "Exact guarded interiors only; no whole-image equality, full upstream row, normal-project/CI pass, merge or release"
+}

@@ -1,0 +1,7 @@
+# Omitted horizontal CID default width
+
+This original MIT PDF checks ISO32000-1:2008 Table117 and section9.7.4.3. An omitted DW means1000. The W entry overrides it for CID1, whose width is600. CID2 is unlisted and therefore advances1000; all metrics match the embedded original geometric TrueType font. At size50, the shown CIDs1,2,1,2 have origins x20,50,100,130 at y40. The four panels use omitted DW, explicit DW1000, fully enumerated W and independent flat rectangles. All guards avoid outline edges.
+
+The existing parser test already measures an unlisted CID with explicit DW1000. Earlier raster cases use explicit horizontal widths or test vertical DW2 defaults. This case adds only the omitted horizontal-DW raster assertion; no new numeric width, CID map, font design/decoder or upstream visual coverage is claimed. No exact upstream correspondence is established. Independently authored font tables, valid finite acyclic PDF resources and ordinary text operators are used; no copied/private, malformed, crash or security assets.
+
+Pinned independent reference captures and focused analyzer-enabled product measurements are scoped to the frozen guards, not whole-image equality. Focused controlled-source execution is separate from normal-project MSBuild/MTP/full CI, whose previously documented failure remains unchanged. This is a test-only review addition, with no production change, merge or release.
