@@ -1,0 +1,44 @@
+{
+  "id": "ISO-VISIBLE-ZERO-ADVANCE-GLYPH-01",
+  "primary": "ISO32000-1:2008 9.2.4;support9.4.4,9.6.3,9.6.6.4",
+  "status": "claimed-before-authoring",
+  "oneimage_pin": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+  "onepdf_pin": "7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+  "gap": "A visible defined TrueType glyph A(GID1) has Widths/hmtx advance0; its nonempty upper rectangle still paints, and the following B(GID2,width700) starts at the same origin. At50Tf ABA origins are0,0,35. Positive-width font, explicit per-glyph Tm and literal filled rectangles are independent controls.",
+  "prior": [
+    {
+      "path": "tests/OneImage.Pdf.Tests/SpecTruth/TextPositionTests.cs",
+      "sha": "7a8b3e5851d71005b137ad2571118b56c3d2abf3",
+      "assertion": "Authored Type3 width10 and ordinary positive advances; no visible glyph with declared zero advance used in the exact calls."
+    },
+    {
+      "repository": "OnePDF",
+      "path": "tests/OnePdf.Tests/PdfFonts/PdfFontTests.cs",
+      "sha": "65e0e73ed933bdef643369b845b39227e4db3a26",
+      "assertion": "Only explicit Advance0 assertion in inspected source is missing code67 with Existsfalse/GID0. Defined visible positive-GID zero-width painting is a distinct witness."
+    },
+    {
+      "repository": "OnePDF",
+      "path": "tests/OnePdf.Tests/Content/FontJoinTests.cs",
+      "sha": "e300de206563408f93e1b6ce727de1cafc9115ad",
+      "assertion": "Missing Type3 glyph has no procedure; positive-width mapped glyphs and Core14 width arithmetic already covered."
+    },
+    {
+      "pr": 244,
+      "head": "b1299e1c555bffdf53cd38c576eb2ae1876f7590",
+      "assertion": "Exact owned TrueType fonts have hmtx.notdef500,A600,B700; no zero-width defined glyph. Legacy kerning interaction not re-credited."
+    },
+    {
+      "pr": 234,
+      "font_sha256": "1fcf278bb38b522a6229777903ddf91bda36dc28e2d59cc401171fdb5aeea824",
+      "assertion": "All three hmtx advances1000; signed bearing assertion separate."
+    }
+  ],
+  "font_conformance": "PDF1.5 simple TrueType FontFile2,WinAnsiEncoding,flags32,matching names/cmap/Widths/hmtx/FontBBox;UPM1000,fsType0;GID1 nonempty rectangle with advance0,normal signed right sidebearing allowed;only codes65/66 shown;complete original fonts and ordinary finite positions.",
+  "scope": "Visible defined zero-advance glyph painting and same-origin following placement only. No new generic advance arithmetic, glyph decoder/design, extraction or upstream credit.",
+  "mapping": {
+    "verified": false,
+    "credit": 0
+  },
+  "rights": "Original MIT PDF and original geometric legacy TrueType fonts, no borrowed/private font or PDF assets."
+}
