@@ -1,0 +1,115 @@
+{
+  "summary": {
+    "id": "ISO-TILING-CELL-INITIAL-TEXT-STATE-01",
+    "unique_originals": 1,
+    "reference_captures": 6,
+    "reference_visits": 190440,
+    "reference_wrong": 0,
+    "focused_unique_rows": 2,
+    "focused_pass": 2,
+    "product_visits": 63480,
+    "product_wrong": 0,
+    "analyzers": 5,
+    "diagnostics": 0,
+    "normal_project_CI": "Pending; separate normal-project failure not retried",
+    "scope": "Text inside tiling cells uses initial parent-stream Tc and Tz rather than painting-site values.",
+    "upstream_credit": "None; no exact pinned visual correspondence verified",
+    "new_font_or_decoder_credit": 0
+  },
+  "original": {
+    "bytes": 3310,
+    "sha256": "4af76d2d8dc5243a01d2bec1cee634bc0edca706c4ff1446a2f83c207fd6c4f8",
+    "license": "MIT",
+    "rights": "Independently authored original MIT PDF,mathematical oracle,explicit text-state and flat geometry controls;exact previously authored MIT geometric TrueType font reused,no borrowed/private assets."
+  },
+  "oracle_sha256": "230e10567260e1daefc04a8df8bce13165209ec5f306e8d61434804cc5178199",
+  "test_sha256": "c942dd16135e771a72be8dc2728b96ce90268c1a36cc7445422bc30b88ae6742",
+  "primary": {
+    "primary_pdf_sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+    "primary": "ISO32000-1:2008 8.7.3.1;support8.7.3.2 and9.3.1/Table105",
+    "physical_pages_zero_based": [
+      182,
+      183,
+      250
+    ],
+    "text_hashes": {
+      "182": "943d29ab01e752145f70d5993b788fe1a97dd6c3fd014420eccde8c1f9281d18",
+      "183": "e6331f050f28edc8bd7c2578e0f81b34ffac64856be8d5569a5b01a410aaec34",
+      "250": "ea505dde38cb0452d78b9c85d72f149b89e66c6ff29fc4e28c0a818f62ed7831"
+    },
+    "rule": "A tiling cell starts with the graphics state present at entry to its parent content stream. On this page initial Tc0/Tz100 apply inside the cell, even after page text-state changes Tc6/Tz50 orTc10/Tz150. Each cell explicitly sets black, selects its complete local embedded TrueType font20 and Tm(4,4),then paintsAA. Width1000 gives20-point advance; owned glyphbbox[200 0 600 600] gives8x12ink atx8/28,y4. Explicit-default cell and independent flat rectangles match those fixed locations. No generic spacing/scaling or stroke initialization re-credit.",
+    "legality": "PDF1.7;9finiteacyclicobjects;4exact-lengthstreams;complete patternResources;two coloredPaintType1 cells explicitly set0g before painting text;positive64/32steps andBBox[0 0 64 32],identity-scale translatedPatternMatrix. CellfontTf20,Tmexplicit;subject omitsTc/Tztoexercise requiredinitialstate. PageTc/Tzoperators outsideBT are permitted by9.3.1. Exact ownedunhintedTrueType1108bytes,UPM1000,hmtxadvance1000,lsb200;PDFWidth1000matchesfont,no fontassetfallback. NoForm,annotation,synthesis,transparency,malformed/security/crashinput.",
+    "verified_before_capture": true
+  },
+  "expected": [
+    {
+      "dpi": 72,
+      "path": "expected-72.png",
+      "sha256": "27fd0bf0640c7e5bb17ec39da64b132c5194148c4db8b98e94b95fb4020b53c9",
+      "dimensions": [
+        576,
+        208
+      ],
+      "engine": "PDFium"
+    },
+    {
+      "dpi": 144,
+      "path": "expected-144.png",
+      "sha256": "f48847ff86144749aa901aa94e4848f62687c1830f885999d8c017cd6c47fec7",
+      "dimensions": [
+        1152,
+        416
+      ],
+      "engine": "PDFium"
+    }
+  ],
+  "pins": {
+    "versions": {
+      "pdfium": "153.0.7999.0",
+      "pypdfium": "5.13.0",
+      "mupdf": "1.26.11",
+      "pymupdf": "1.26.6",
+      "pdfjs": "6.5.438",
+      "build": "0a4153349",
+      "canvas": "1.1.1",
+      "node": "24.22.3"
+    },
+    "hashes": [
+      {
+        "name": "libpdfium.so",
+        "sha256": "224f8ece41f7e35891f11c10073b7b7062d7a18e9ef870586162a85c46130f7d"
+      },
+      {
+        "name": "libmupdf.so.26.11",
+        "sha256": "2802c2bfedc5b2f4381d93dc2367c9987fa307fabc45c7a041d819c950cc5791"
+      },
+      {
+        "name": "pdfjs-dist/legacy/build/pdf.mjs",
+        "sha256": "2792b7c390ad6d5f4245d326b70deebbc990fa4bcac691412f6df886abb9e867"
+      },
+      {
+        "name": "pdfjs-dist/legacy/build/pdf.worker.mjs",
+        "sha256": "8336aabf764cb08c818555a2fd2545e4fed10837146de927564875c93b3c4f83"
+      },
+      {
+        "name": "@napi-rs/canvas-linux-x64-gnu/skia.linux-x64-gnu.node",
+        "sha256": "ef8a8b0c32ad747561d52d1a5961601ed8587b62eff30f4790afe749fc47d625"
+      }
+    ]
+  },
+  "settings": {
+    "page": 0,
+    "dpi": [
+      72,
+      144
+    ],
+    "box": "CropBox",
+    "background": "opaque white",
+    "annotations": "off",
+    "intent": "display"
+  },
+  "regression": "tests/OneImage.Pdf.Tests/TilingCellInitialTextStateTests.cs",
+  "reference_evidence": "tools/pdf-original-tiling-cell-initial-text-state/reference-grading.json",
+  "product_evidence": "tools/pdf-original-tiling-cell-initial-text-state/focused-accounting.json",
+  "limits": "Exact guarded interiors only; no whole-image equality, full upstream row, normal-project/CI pass, merge or release"
+}

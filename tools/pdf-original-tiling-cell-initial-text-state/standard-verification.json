@@ -1,0 +1,17 @@
+{
+  "primary_pdf_sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+  "primary": "ISO32000-1:2008 8.7.3.1;support8.7.3.2 and9.3.1/Table105",
+  "physical_pages_zero_based": [
+    182,
+    183,
+    250
+  ],
+  "text_hashes": {
+    "182": "943d29ab01e752145f70d5993b788fe1a97dd6c3fd014420eccde8c1f9281d18",
+    "183": "e6331f050f28edc8bd7c2578e0f81b34ffac64856be8d5569a5b01a410aaec34",
+    "250": "ea505dde38cb0452d78b9c85d72f149b89e66c6ff29fc4e28c0a818f62ed7831"
+  },
+  "rule": "A tiling cell starts with the graphics state present at entry to its parent content stream. On this page initial Tc0/Tz100 apply inside the cell, even after page text-state changes Tc6/Tz50 orTc10/Tz150. Each cell explicitly sets black, selects its complete local embedded TrueType font20 and Tm(4,4),then paintsAA. Width1000 gives20-point advance; owned glyphbbox[200 0 600 600] gives8x12ink atx8/28,y4. Explicit-default cell and independent flat rectangles match those fixed locations. No generic spacing/scaling or stroke initialization re-credit.",
+  "legality": "PDF1.7;9finiteacyclicobjects;4exact-lengthstreams;complete patternResources;two coloredPaintType1 cells explicitly set0g before painting text;positive64/32steps andBBox[0 0 64 32],identity-scale translatedPatternMatrix. CellfontTf20,Tmexplicit;subject omitsTc/Tztoexercise requiredinitialstate. PageTc/Tzoperators outsideBT are permitted by9.3.1. Exact ownedunhintedTrueType1108bytes,UPM1000,hmtxadvance1000,lsb200;PDFWidth1000matchesfont,no fontassetfallback. NoForm,annotation,synthesis,transparency,malformed/security/crashinput.",
+  "verified_before_capture": true
+}
