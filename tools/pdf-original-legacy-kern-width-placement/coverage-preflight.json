@@ -1,0 +1,50 @@
+{
+  "id": "ISO-TRUETYPE-KERN-WIDTH-PLACEMENT-01",
+  "primary": "ISO32000-1:2008 9.4.4;support9.2.4,9.6.3,9.6.6.4,9.8",
+  "status": "claimed-before-authoring",
+  "oneimage_pin": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+  "onepdf_pin": "7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+  "gap": "For a PDF1.5 simple embedded legacy TrueType font with WinAnsiEncoding and Widths600, Tj ABA positions use the PDF width-driven 30pt displacement at50Tf; bounded font kern pairs A/B=-200 and B/A=100 must not add automatic adjustments. Compare otherwise identical no-kern font, explicit per-glyph Tm positions and independently filled rectangles.",
+  "prior": [
+    {
+      "path": "tests/OneImage.Pdf.Tests/SpecTruth/TextPositionTests.cs",
+      "sha": "7a8b3e5851d71005b137ad2571118b56c3d2abf3",
+      "assertion": "TjAdvancesByTheGlyphWidth uses authored Type3 rectangles; generic advance formula already covered, no embedded TrueType kern-table witness."
+    },
+    {
+      "repository": "OnePDF",
+      "path": "tests/OnePdf.Tests/Content/FontJoinTests.cs",
+      "sha": "e300de206563408f93e1b6ce727de1cafc9115ad",
+      "assertion": "HorizontalScalingCharacterAndWordSpacingFollowTheFontWidths uses Core14 Helvetica and asserts advance9.61; OutlinesComeFromTheFontAndCanBeSwitchedOff has no kern-table assertion."
+    },
+    {
+      "repository": "OnePDF",
+      "path": "tests/OnePdf.Tests/PdfFonts/TinyTrueType.cs",
+      "sha": "961c30f8bc6fc5e59b7038f7cbac0bb01f073e7b",
+      "assertion": "Exact original synthetic font builder has no kern table."
+    },
+    {
+      "repository": "OnePDF",
+      "path": "tests/OnePdf.Tests/PdfFonts/GeneratedTruthTests.cs",
+      "sha": "d5d27fdf0f707c023d0c2881c75058296086aace",
+      "assertion": "Extraction truth words; no kern or glyph-placement witness."
+    },
+    {
+      "pr": 234,
+      "font_sha256": "1fcf278bb38b522a6229777903ddf91bda36dc28e2d59cc401171fdb5aeea824",
+      "assertion": "Owned negative-bearing TrueType font table list verified: no kern table. Bearing and advance assertions remain separate."
+    },
+    {
+      "path": "tools/mit-pdf-corpus/generate.py",
+      "sha": "2bec22ea083ea4eb6a54f64335e581bf1f3b813f",
+      "assertion": "Original40 owns Type3 fonts only, no kerning program."
+    }
+  ],
+  "font_conformance": "New complete legacy TrueType sfnt programs in FontFile2, PDF1.5 simple TrueType dictionaries, flags32 nonsymbolic, WinAnsiEncoding without Differences, matching post/name/cmap and Widths/hmtx. No FontFile3/OpenType layout feature or CID font route. Only defined codes65/66 are shown; .notdef is present but unused.",
+  "scope": "Width-driven rendered placement despite legacy pair metadata only. No new generic advance/kerning arithmetic, font-decoder, glyph design, extraction or upstream credit.",
+  "mapping": {
+    "verified": false,
+    "credit": 0
+  },
+  "rights": "Independently authored MIT PDF and two original geometric TrueType programs; no external, copied or private font/PDF assets."
+}
