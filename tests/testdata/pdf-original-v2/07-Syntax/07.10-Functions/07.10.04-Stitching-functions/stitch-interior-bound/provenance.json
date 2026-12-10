@@ -1,0 +1,111 @@
+{
+  "summary": {
+    "id": "ISO-STITCH-INTERIOR-BOUND-RASTER-01",
+    "unique_originals": 1,
+    "reference_captures": 6,
+    "reference_visits": 278280,
+    "reference_wrong": 0,
+    "focused_unique_rows": 2,
+    "focused_pass": 2,
+    "product_visits": 92760,
+    "product_wrong": 0,
+    "analyzers": 5,
+    "diagnostics": 0,
+    "normal_project_CI": "Pending; separate normal-project failure not retried",
+    "scope": "An interior stitching boundary selects the upper child for flat tint painting.",
+    "upstream_credit": "None; no exact pinned visual correspondence verified",
+    "new_font_or_decoder_credit": 0
+  },
+  "original": {
+    "bytes": 1546,
+    "sha256": "37cd8d205c6d0865967928aa8bacdf999e74f984a84b211d5a288b6343d01756",
+    "license": "MIT",
+    "rights": "Independently authored original MIT PDF,mathematical oracle,direct constant and flat controls;no borrowed/private font,image orPDFassets."
+  },
+  "oracle_sha256": "205046bfd4cfbb04f2da991c7ac961669db5df71fabf76f4eed96f8b799f091e",
+  "test_sha256": "d04ecc69fbe1cfcce1a4d8e7861fd20c81f493c9fd053afcde8fd449aa2e1c37",
+  "primary": {
+    "primary_pdf_sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+    "primary": "ISO32000-1:2008 7.10.4/Table41;support8.6.6.4",
+    "physical_pages_zero_based": [
+      104
+    ],
+    "text_hashes": {
+      "104": "c9c6482160f446e61ebaf6b64245e2b0c7ef55f45215debeabf774e0744b9782"
+    },
+    "rule": "For two child functions with Domain[0 1] and Bounds[0.5], x<0.5 selects the first child and x=0.5 selects the second. First child is constant DeviceGray1,second0. Exact tints0.25,0.5,0.75 therefore paint white,black,black. Direct constant Separation and independent flat controls plus opposite-color underpaint prevent skipped-paint false passes.",
+    "legality": "PDF1.7;7finiteacyclicobjects;Type3dictionary Domain0<1,one strictly interior increasing bound0.5,two valid same-dimensional Type2children,4Encodevalues,Range[0 1]. Original named Separation with ordinary alternate DeviceGray and valid 1-input/1-output tint transform. No images,fonts,externalassets,malformed/security/crashinput.",
+    "verified_before_capture": true
+  },
+  "expected": [
+    {
+      "dpi": 72,
+      "path": "expected-72.png",
+      "sha256": "d39db02802dca36eb5a37ce4033357b6258550574c9e7b659fcacd3007b63073",
+      "dimensions": [
+        432,
+        192
+      ],
+      "engine": "PDFium"
+    },
+    {
+      "dpi": 144,
+      "path": "expected-144.png",
+      "sha256": "590aec9075464bf0968409ca49a1c0f4cc3eab91b0a36e80419268ad52353afe",
+      "dimensions": [
+        864,
+        384
+      ],
+      "engine": "PDFium"
+    }
+  ],
+  "pins": {
+    "versions": {
+      "pdfium": "153.0.7999.0",
+      "pypdfium": "5.13.0",
+      "mupdf": "1.26.11",
+      "pymupdf": "1.26.6",
+      "pdfjs": "6.5.438",
+      "build": "0a4153349",
+      "canvas": "1.1.1",
+      "node": "24.22.3"
+    },
+    "hashes": [
+      {
+        "name": "libpdfium.so",
+        "sha256": "224f8ece41f7e35891f11c10073b7b7062d7a18e9ef870586162a85c46130f7d"
+      },
+      {
+        "name": "libmupdf.so.26.11",
+        "sha256": "2802c2bfedc5b2f4381d93dc2367c9987fa307fabc45c7a041d819c950cc5791"
+      },
+      {
+        "name": "pdfjs-dist/legacy/build/pdf.mjs",
+        "sha256": "2792b7c390ad6d5f4245d326b70deebbc990fa4bcac691412f6df886abb9e867"
+      },
+      {
+        "name": "pdfjs-dist/legacy/build/pdf.worker.mjs",
+        "sha256": "8336aabf764cb08c818555a2fd2545e4fed10837146de927564875c93b3c4f83"
+      },
+      {
+        "name": "@napi-rs/canvas-linux-x64-gnu/skia.linux-x64-gnu.node",
+        "sha256": "ef8a8b0c32ad747561d52d1a5961601ed8587b62eff30f4790afe749fc47d625"
+      }
+    ]
+  },
+  "settings": {
+    "page": 0,
+    "dpi": [
+      72,
+      144
+    ],
+    "box": "CropBox",
+    "background": "opaque white",
+    "annotations": "off",
+    "intent": "display"
+  },
+  "regression": "tests/OneImage.Pdf.Tests/StitchInteriorBoundaryRasterTests.cs",
+  "reference_evidence": "tools/pdf-original-stitch-interior-bound/reference-grading.json",
+  "product_evidence": "tools/pdf-original-stitch-interior-bound/focused-accounting.json",
+  "limits": "Exact guarded interiors only; no whole-image equality, full upstream row, normal-project/CI pass, merge or release"
+}

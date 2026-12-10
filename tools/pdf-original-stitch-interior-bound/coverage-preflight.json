@@ -1,0 +1,37 @@
+{
+  "oneimage_pin": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+  "onepdf_pin": "7dfb0e36ef830358c9d854328564e4e7cdd4a924",
+  "upstream_mapping": {
+    "verified": false,
+    "credit": 0,
+    "reason": "No exact visual mapping established; no upstream assets used."
+  },
+  "id": "ISO-STITCH-INTERIOR-BOUND-RASTER-01",
+  "gap": "Serialized Separation tint at an interior Bounds value paints the upper child through the shipping raster route, not a shading-pixel interpolation across the discontinuity.",
+  "prior": [
+    {
+      "repo": "pepkaro/onepdf-csharp",
+      "path": "tests/OnePdf.Tests/Functions/FunctionTests.cs",
+      "sha": "98d33b87f2bfaa39486fbdb03a08db03874eaa3c",
+      "assertion": "StitchingPicksTheSubFunctionAndMapsWithEncode already asserts Eval(f,0.5)==200. Numeric tie selection is covered; zero new arithmetic credit."
+    },
+    {
+      "path": "tests/OneImage.Pdf.Tests/SpecTruth/ShadingTests.cs",
+      "sha": "3d3d10cf27ae8c1e0270cfb7ba35d190b6464c8f",
+      "assertion": "StitchingFunction axial [0 0 20 0], Bounds0.25, pixel-center guard evaluates t=(x+0.5)/20, never exactly0.25 at native20x20. It tests surrounding shading and reversed Encode, not an exact-bound flat tint."
+    },
+    {
+      "pr": 136,
+      "path": "tests/OneImage.Pdf.Tests/SingleFunctionStitchTests.cs",
+      "sha": "65d02cec27e156518a330009b777eea513b97c11",
+      "assertion": "k=1,Bounds[],no interior bound."
+    },
+    {
+      "pr": 137,
+      "path": "tests/OneImage.Pdf.Tests/ZeroWidthFinalIntervalTests.cs",
+      "sha": "3316393b80df964ab83604edf62c66969a24aec2",
+      "assertion": "Bounds[1],final zero-width interval at Domain1; not an interior half-open tie."
+    }
+  ],
+  "scope": "Only new flat tint raster integration at the interior bound; no new OnePDF numeric rule or verified upstream credit."
+}
