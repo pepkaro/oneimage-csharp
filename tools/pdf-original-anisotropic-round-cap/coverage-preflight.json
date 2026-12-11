@@ -1,0 +1,51 @@
+{
+  "id": "ISO-FINITE-ROUND-CAP-AFFINE-01",
+  "primary": "ISO32000-1:2008 8.4.3.2,8.4.3.3/Table54;support8.3.4",
+  "status": "claimed-before-authoring",
+  "pin": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+  "gap": "A positive width32 horizontal stroke under CTMdiag(3,1) has round caps transformed to ellipses rx48,ry16,not device circles radius16. Complete explicit cubic capsule and valid direct circle-cap stroke are independent controls.",
+  "prior": [
+    {
+      "file": "tests/OneImage.Pdf.Tests/SpecTruth/StrokeTests.cs",
+      "sha": "1e847f6bd7c18eabf10a73ae886e765e893d2718",
+      "assertion": "RoundCapsAddHalfDiscs identityCTM,width6; NonUniformScaleWidensTheStroke and DashScalesWithTheMatrix have butt caps,not affine round ends."
+    },
+    {
+      "file": "tools/pdf-original-corpus-v2/stroke/generate.py",
+      "sha": "60a030321f8298fc75c28fad8119c031049afc13",
+      "pin": "e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd",
+      "assertion": "Ordinary butt/round/square all identityCTM,width20,line30,50to90,50."
+    },
+    {
+      "file": "tools/mit-pdf-corpus/generate.py",
+      "sha": "2bec22ea083ea4eb6a54f64335e581bf1f3b813f",
+      "pin": "fc96ef968267bbdbcffc4d2ab638c4d20264ebdc",
+      "assertion": "dash-round-cap is identityCTM,width14,diagonalstraightpath; noaffineellipse."
+    },
+    {
+      "pr": 171,
+      "head": "ce4c46788535b52ee9afff47ca740188747294b8",
+      "author_blob": "95bf22cde0d5ed982b0f58e17f14306717486615",
+      "test_blob": "be057db5d79b744ffdcd6b881bd83360ccd55ab5",
+      "assertion": "Finite32width sheared butt cap; 0J has no semicircular end."
+    },
+    {
+      "pr": 19,
+      "assertion": "Explicit zero-width device-space hairlines; positive finite stroke is separate. No hairline credit."
+    }
+  ],
+  "reference_routes": {
+    "pins_verified_before_authoring": true,
+    "pdfium": "153.0.7999.0/pypdfium2 5.13.0",
+    "mupdf": "1.26.11/PyMuPDF1.26.6",
+    "pdfjs": "6.5.438/build0a4153349/Canvas1.1.1",
+    "synthetic_Canvas_prerequisite": "CTMdiag(3,1),width32,roundcap majoraxisinterior is opaque black; minoraxisexterior is opaque white. No PDF/testcredit.",
+    "source": "Ordinary page-path stroking,not text/font transform; existing pinned cap and affine-path routes independently established."
+  },
+  "mapping": {
+    "verified": false,
+    "credit": 0
+  },
+  "scope": "Finite round-cap affine ellipse geometry only; no new ordinary cap,CTM,width,dash,hairline,decoder or upstreamvisual credit.",
+  "rights": "Original MIT finite paths/cubics/analytic geometry; no fonts/images/private/copied assets."
+}
