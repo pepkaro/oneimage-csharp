@@ -1,0 +1,15 @@
+# Positive finite round caps under nonuniform scaling
+
+ISO 32000-1:2008 sections8.4.3.2 and8.4.3.3/Table54 define a finite stroke and its semicircular caps in user space. The CTM at stroking maps the complete outline. A width32 horizontal line under CTMdiag(3,1) has a120point body and caps with radii48x16, rather than device-space circles of radius16.
+
+This original MIT fixture compares that transformed stroke, a valid page-space circle-cap stroke and an independent filled cubic capsule in direct page coordinates. The literal oracle uses the analytic ellipse equation. Ninety-eight frozen guards have a conservative3point constant neighbourhood and exclude all curve boundaries. The standard cubic approximation uses kappa4(sqrt2-1)/3; its error bound is below.015point at these radii,far outside the guard clearance. Counterfactual device-circle,omitted-cap and uniform-max-radius models fail the frozen subject guards; those arrays are not additional PDF cases.
+
+One original819byte PDF1.7 contains four finite acyclic objects,one exact-length stream,positive width32,nondegenerate open straight paths,balanced q/Q and finite invertible CTMs. No dashes,hairlines,fonts,images,annotations,external/private/copied assets,malformed/security/crash/exploit inputs or repair. Two clean author replays reproduce the exact original,oracle and completed self-contained C# test.
+
+Six fresh references agree on143,100 guarded pixel visits at72/144DPI,zero wrong:PDFium153.0.7999.0/pypdfium2 5.13.0,PDF.js6.5.438 build0a4153349/Canvas1.1.1,nativeMuPDF1.26.11/PyMuPDF1.26.6. Page0,visibleCropBox,display,opaque white output,annotationsoff. Actual pinned hashes and a synthetic ordinary Canvas affine-cap prerequisite were checked before authoring; the synthetic check receives no PDF/reference credit. Two selected expected PNGs are actual PDFium outputs after agreement. One reference image was visually inspected. Full-image and antialiased-edge parity are unscored.
+
+Two unique focused product rows executed once each and passed47,700 independently rescored saved-RGBA visits,zero wrong. Five pinned analyzers with warnings as errors report zero diagnostics. Product uses controlled main-base OneImage/bridge builds and bundledOnePDF/Fonts1.18.0. This is not a separate current-OnePDF-fork semantic result or a normal-project/MSBuild/Microsoft.Testing.Platform/full CI pass. The earlier normal-project failure remains unverified and was not retried.
+
+Exact overlap:stock RoundCapsAddHalfDiscs and canonical v2 cap generator have identity CTMs; stock nonuniform straight-stroke assertions use butt caps. The original40 dash-round-cap is an untransformed diagonal dashed path. Draft171 tests sheared finite butt caps; draft19 is explicitly zero-width device hairlines. These existing cap,CTM,width,dash and hairline assertions retain their credit. New coverage is only finite round-cap affine ellipse geometry. No exact upstream visual mapping,decoder or suite coverage claim.
+
+Original MIT assets,regression and measured evidence only; no production,settings,CI,merge or release change.
