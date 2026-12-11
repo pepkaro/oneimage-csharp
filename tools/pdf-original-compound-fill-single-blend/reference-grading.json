@@ -1,0 +1,1700 @@
+{
+  "scope": "A compound nonzero fill blends the combined inside region once; separate fills invert the overlap twice.",
+  "records": [
+    {
+      "id": "compound-fill-single-blend",
+      "engine": "pdfium",
+      "dpi": 72,
+      "page": 0,
+      "settings": {
+        "background": "white",
+        "annotations": "off",
+        "intent": "display",
+        "page_box": "CropBox falling back to MediaBox",
+        "physical_scale": "dpi/72 with declared page transform"
+      },
+      "input_sha256": "ae1d4b9f71394cc67ff8e591a5b3a9a15b47e966e998664fe4bdd53d954accd7",
+      "output": "references/compound-fill-single-blend-72-pdfium.png",
+      "sha256": "21864cbd833ceece6754174a62864ec14ad2ed41b09d1efb75973dacba41e8c9",
+      "metadata": {
+        "engine": "PDFium",
+        "version": "153.0.7999.0",
+        "binding": "5.13.0",
+        "width": 584,
+        "height": 136,
+        "rotation": "page-declared",
+        "pixels_per_canvas_unit": 1.0,
+        "authored_user_unit": 1
+      },
+      "visits": 12776,
+      "wrong": 0,
+      "regions": [
+        {
+          "id": "compound-Difference/A-only",
+          "wrong": 0,
+          "visits": 320
+        },
+        {
+          "id": "compound-Difference/B-only",
+          "wrong": 0,
+          "visits": 192
+        },
+        {
+          "id": "compound-Difference/shared-overlap",
+          "wrong": 0,
+          "visits": 256
+        },
+        {
+          "id": "compound-Difference/A-upper-left",
+          "wrong": 0,
+          "visits": 240
+        },
+        {
+          "id": "compound-Difference/B-lower-right",
+          "wrong": 0,
+          "visits": 256
+        },
+        {
+          "id": "compound-Difference/black-upper-left",
+          "wrong": 0,
+          "visits": 240
+        },
+        {
+          "id": "compound-Difference/black-lower-right",
+          "wrong": 0,
+          "visits": 160
+        },
+        {
+          "id": "compound-Difference/black-below",
+          "wrong": 0,
+          "visits": 252
+        },
+        {
+          "id": "compound-Difference/black-above",
+          "wrong": 0,
+          "visits": 168
+        },
+        {
+          "id": "compound-Difference/left-paper",
+          "wrong": 0,
+          "visits": 288
+        },
+        {
+          "id": "compound-Difference/right-paper",
+          "wrong": 0,
+          "visits": 288
+        },
+        {
+          "id": "compound-Difference/top-paper",
+          "wrong": 0,
+          "visits": 528
+        },
+        {
+          "id": "separate-Difference/A-only",
+          "wrong": 0,
+          "visits": 320
+        },
+        {
+          "id": "separate-Difference/B-only",
+          "wrong": 0,
+          "visits": 192
+        },
+        {
+          "id": "separate-Difference/shared-overlap",
+          "wrong": 0,
+          "visits": 256
+        },
+        {
+          "id": "separate-Difference/A-upper-left",
+          "wrong": 0,
+          "visits": 240
+        },
+        {
+          "id": "separate-Difference/B-lower-right",
+          "wrong": 0,
+          "visits": 256
+        },
+        {
+          "id": "separate-Difference/black-upper-left",
+          "wrong": 0,
+          "visits": 240
+        },
+        {
+          "id": "separate-Difference/black-lower-right",
+          "wrong": 0,
+          "visits": 160
+        },
+        {
+          "id": "separate-Difference/black-below",
+          "wrong": 0,
+          "visits": 252
+        },
+        {
+          "id": "separate-Difference/black-above",
+          "wrong": 0,
+          "visits": 168
+        },
+        {
+          "id": "separate-Difference/left-paper",
+          "wrong": 0,
+          "visits": 288
+        },
+        {
+          "id": "separate-Difference/right-paper",
+          "wrong": 0,
+          "visits": 288
+        },
+        {
+          "id": "separate-Difference/top-paper",
+          "wrong": 0,
+          "visits": 528
+        },
+        {
+          "id": "flat-union/A-only",
+          "wrong": 0,
+          "visits": 320
+        },
+        {
+          "id": "flat-union/B-only",
+          "wrong": 0,
+          "visits": 192
+        },
+        {
+          "id": "flat-union/shared-overlap",
+          "wrong": 0,
+          "visits": 256
+        },
+        {
+          "id": "flat-union/A-upper-left",
+          "wrong": 0,
+          "visits": 240
+        },
+        {
+          "id": "flat-union/B-lower-right",
+          "wrong": 0,
+          "visits": 256
+        },
+        {
+          "id": "flat-union/black-upper-left",
+          "wrong": 0,
+          "visits": 240
+        },
+        {
+          "id": "flat-union/black-lower-right",
+          "wrong": 0,
+          "visits": 160
+        },
+        {
+          "id": "flat-union/black-below",
+          "wrong": 0,
+          "visits": 252
+        },
+        {
+          "id": "flat-union/black-above",
+          "wrong": 0,
+          "visits": 168
+        },
+        {
+          "id": "flat-union/left-paper",
+          "wrong": 0,
+          "visits": 288
+        },
+        {
+          "id": "flat-union/right-paper",
+          "wrong": 0,
+          "visits": 288
+        },
+        {
+          "id": "flat-union/top-paper",
+          "wrong": 0,
+          "visits": 528
+        },
+        {
+          "id": "flat-XOR/A-only",
+          "wrong": 0,
+          "visits": 320
+        },
+        {
+          "id": "flat-XOR/B-only",
+          "wrong": 0,
+          "visits": 192
+        },
+        {
+          "id": "flat-XOR/shared-overlap",
+          "wrong": 0,
+          "visits": 256
+        },
+        {
+          "id": "flat-XOR/A-upper-left",
+          "wrong": 0,
+          "visits": 240
+        },
+        {
+          "id": "flat-XOR/B-lower-right",
+          "wrong": 0,
+          "visits": 256
+        },
+        {
+          "id": "flat-XOR/black-upper-left",
+          "wrong": 0,
+          "visits": 240
+        },
+        {
+          "id": "flat-XOR/black-lower-right",
+          "wrong": 0,
+          "visits": 160
+        },
+        {
+          "id": "flat-XOR/black-below",
+          "wrong": 0,
+          "visits": 252
+        },
+        {
+          "id": "flat-XOR/black-above",
+          "wrong": 0,
+          "visits": 168
+        },
+        {
+          "id": "flat-XOR/left-paper",
+          "wrong": 0,
+          "visits": 288
+        },
+        {
+          "id": "flat-XOR/right-paper",
+          "wrong": 0,
+          "visits": 288
+        },
+        {
+          "id": "flat-XOR/top-paper",
+          "wrong": 0,
+          "visits": 528
+        },
+        {
+          "id": "orientation",
+          "wrong": 0,
+          "visits": 8
+        },
+        {
+          "id": "marker-paper",
+          "wrong": 0,
+          "visits": 16
+        }
+      ]
+    },
+    {
+      "id": "compound-fill-single-blend",
+      "engine": "mupdf",
+      "dpi": 72,
+      "page": 0,
+      "settings": {
+        "background": "white",
+        "annotations": "off",
+        "intent": "display",
+        "page_box": "CropBox falling back to MediaBox",
+        "physical_scale": "dpi/72 with declared page transform"
+      },
+      "input_sha256": "ae1d4b9f71394cc67ff8e591a5b3a9a15b47e966e998664fe4bdd53d954accd7",
+      "output": "references/compound-fill-single-blend-72-mupdf.png",
+      "sha256": "87242213fdcec8cf250ded2d540d908290a045cfc19ef1b2e975d3079537dca3",
+      "metadata": {
+        "engine": "MuPDF",
+        "version": "1.26.11",
+        "binding": "1.26.6",
+        "width": 584,
+        "height": 136,
+        "rotation": "page-declared"
+      },
+      "visits": 12776,
+      "wrong": 0,
+      "regions": [
+        {
+          "id": "compound-Difference/A-only",
+          "wrong": 0,
+          "visits": 320
+        },
+        {
+          "id": "compound-Difference/B-only",
+          "wrong": 0,
+          "visits": 192
+        },
+        {
+          "id": "compound-Difference/shared-overlap",
+          "wrong": 0,
+          "visits": 256
+        },
+        {
+          "id": "compound-Difference/A-upper-left",
+          "wrong": 0,
+          "visits": 240
+        },
+        {
+          "id": "compound-Difference/B-lower-right",
+          "wrong": 0,
+          "visits": 256
+        },
+        {
+          "id": "compound-Difference/black-upper-left",
+          "wrong": 0,
+          "visits": 240
+        },
+        {
+          "id": "compound-Difference/black-lower-right",
+          "wrong": 0,
+          "visits": 160
+        },
+        {
+          "id": "compound-Difference/black-below",
+          "wrong": 0,
+          "visits": 252
+        },
+        {
+          "id": "compound-Difference/black-above",
+          "wrong": 0,
+          "visits": 168
+        },
+        {
+          "id": "compound-Difference/left-paper",
+          "wrong": 0,
+          "visits": 288
+        },
+        {
+          "id": "compound-Difference/right-paper",
+          "wrong": 0,
+          "visits": 288
+        },
+        {
+          "id": "compound-Difference/top-paper",
+          "wrong": 0,
+          "visits": 528
+        },
+        {
+          "id": "separate-Difference/A-only",
+          "wrong": 0,
+          "visits": 320
+        },
+        {
+          "id": "separate-Difference/B-only",
+          "wrong": 0,
+          "visits": 192
+        },
+        {
+          "id": "separate-Difference/shared-overlap",
+          "wrong": 0,
+          "visits": 256
+        },
+        {
+          "id": "separate-Difference/A-upper-left",
+          "wrong": 0,
+          "visits": 240
+        },
+        {
+          "id": "separate-Difference/B-lower-right",
+          "wrong": 0,
+          "visits": 256
+        },
+        {
+          "id": "separate-Difference/black-upper-left",
+          "wrong": 0,
+          "visits": 240
+        },
+        {
+          "id": "separate-Difference/black-lower-right",
+          "wrong": 0,
+          "visits": 160
+        },
+        {
+          "id": "separate-Difference/black-below",
+          "wrong": 0,
+          "visits": 252
+        },
+        {
+          "id": "separate-Difference/black-above",
+          "wrong": 0,
+          "visits": 168
+        },
+        {
+          "id": "separate-Difference/left-paper",
+          "wrong": 0,
+          "visits": 288
+        },
+        {
+          "id": "separate-Difference/right-paper",
+          "wrong": 0,
+          "visits": 288
+        },
+        {
+          "id": "separate-Difference/top-paper",
+          "wrong": 0,
+          "visits": 528
+        },
+        {
+          "id": "flat-union/A-only",
+          "wrong": 0,
+          "visits": 320
+        },
+        {
+          "id": "flat-union/B-only",
+          "wrong": 0,
+          "visits": 192
+        },
+        {
+          "id": "flat-union/shared-overlap",
+          "wrong": 0,
+          "visits": 256
+        },
+        {
+          "id": "flat-union/A-upper-left",
+          "wrong": 0,
+          "visits": 240
+        },
+        {
+          "id": "flat-union/B-lower-right",
+          "wrong": 0,
+          "visits": 256
+        },
+        {
+          "id": "flat-union/black-upper-left",
+          "wrong": 0,
+          "visits": 240
+        },
+        {
+          "id": "flat-union/black-lower-right",
+          "wrong": 0,
+          "visits": 160
+        },
+        {
+          "id": "flat-union/black-below",
+          "wrong": 0,
+          "visits": 252
+        },
+        {
+          "id": "flat-union/black-above",
+          "wrong": 0,
+          "visits": 168
+        },
+        {
+          "id": "flat-union/left-paper",
+          "wrong": 0,
+          "visits": 288
+        },
+        {
+          "id": "flat-union/right-paper",
+          "wrong": 0,
+          "visits": 288
+        },
+        {
+          "id": "flat-union/top-paper",
+          "wrong": 0,
+          "visits": 528
+        },
+        {
+          "id": "flat-XOR/A-only",
+          "wrong": 0,
+          "visits": 320
+        },
+        {
+          "id": "flat-XOR/B-only",
+          "wrong": 0,
+          "visits": 192
+        },
+        {
+          "id": "flat-XOR/shared-overlap",
+          "wrong": 0,
+          "visits": 256
+        },
+        {
+          "id": "flat-XOR/A-upper-left",
+          "wrong": 0,
+          "visits": 240
+        },
+        {
+          "id": "flat-XOR/B-lower-right",
+          "wrong": 0,
+          "visits": 256
+        },
+        {
+          "id": "flat-XOR/black-upper-left",
+          "wrong": 0,
+          "visits": 240
+        },
+        {
+          "id": "flat-XOR/black-lower-right",
+          "wrong": 0,
+          "visits": 160
+        },
+        {
+          "id": "flat-XOR/black-below",
+          "wrong": 0,
+          "visits": 252
+        },
+        {
+          "id": "flat-XOR/black-above",
+          "wrong": 0,
+          "visits": 168
+        },
+        {
+          "id": "flat-XOR/left-paper",
+          "wrong": 0,
+          "visits": 288
+        },
+        {
+          "id": "flat-XOR/right-paper",
+          "wrong": 0,
+          "visits": 288
+        },
+        {
+          "id": "flat-XOR/top-paper",
+          "wrong": 0,
+          "visits": 528
+        },
+        {
+          "id": "orientation",
+          "wrong": 0,
+          "visits": 8
+        },
+        {
+          "id": "marker-paper",
+          "wrong": 0,
+          "visits": 16
+        }
+      ]
+    },
+    {
+      "id": "compound-fill-single-blend",
+      "engine": "pdfjs",
+      "dpi": 72,
+      "page": 0,
+      "settings": {
+        "background": "white",
+        "annotations": "off",
+        "intent": "display",
+        "page_box": "CropBox falling back to MediaBox",
+        "physical_scale": "dpi/72 with declared page transform"
+      },
+      "input_sha256": "ae1d4b9f71394cc67ff8e591a5b3a9a15b47e966e998664fe4bdd53d954accd7",
+      "output": "references/compound-fill-single-blend-72-pdfjs.png",
+      "sha256": "1e73bb09a171fd216370690f7f79cd1d670de2d814dafe83e75e8e24a73df9da",
+      "metadata": {
+        "engine": "PDF.js",
+        "version": "6.5.438",
+        "build": "0a4153349",
+        "canvas": "@napi-rs/canvas1.1.1",
+        "runtime": "v24.22.3",
+        "backend": "Node Canvas, not native browser",
+        "width": 584,
+        "height": 136,
+        "dpi": 72,
+        "page": 0,
+        "annotations": "off",
+        "intent": "display",
+        "background": "white",
+        "rotation": "page-declared",
+        "systemFonts": false,
+        "xfa": false,
+        "eval": false
+      },
+      "visits": 12776,
+      "wrong": 0,
+      "regions": [
+        {
+          "id": "compound-Difference/A-only",
+          "wrong": 0,
+          "visits": 320
+        },
+        {
+          "id": "compound-Difference/B-only",
+          "wrong": 0,
+          "visits": 192
+        },
+        {
+          "id": "compound-Difference/shared-overlap",
+          "wrong": 0,
+          "visits": 256
+        },
+        {
+          "id": "compound-Difference/A-upper-left",
+          "wrong": 0,
+          "visits": 240
+        },
+        {
+          "id": "compound-Difference/B-lower-right",
+          "wrong": 0,
+          "visits": 256
+        },
+        {
+          "id": "compound-Difference/black-upper-left",
+          "wrong": 0,
+          "visits": 240
+        },
+        {
+          "id": "compound-Difference/black-lower-right",
+          "wrong": 0,
+          "visits": 160
+        },
+        {
+          "id": "compound-Difference/black-below",
+          "wrong": 0,
+          "visits": 252
+        },
+        {
+          "id": "compound-Difference/black-above",
+          "wrong": 0,
+          "visits": 168
+        },
+        {
+          "id": "compound-Difference/left-paper",
+          "wrong": 0,
+          "visits": 288
+        },
+        {
+          "id": "compound-Difference/right-paper",
+          "wrong": 0,
+          "visits": 288
+        },
+        {
+          "id": "compound-Difference/top-paper",
+          "wrong": 0,
+          "visits": 528
+        },
+        {
+          "id": "separate-Difference/A-only",
+          "wrong": 0,
+          "visits": 320
+        },
+        {
+          "id": "separate-Difference/B-only",
+          "wrong": 0,
+          "visits": 192
+        },
+        {
+          "id": "separate-Difference/shared-overlap",
+          "wrong": 0,
+          "visits": 256
+        },
+        {
+          "id": "separate-Difference/A-upper-left",
+          "wrong": 0,
+          "visits": 240
+        },
+        {
+          "id": "separate-Difference/B-lower-right",
+          "wrong": 0,
+          "visits": 256
+        },
+        {
+          "id": "separate-Difference/black-upper-left",
+          "wrong": 0,
+          "visits": 240
+        },
+        {
+          "id": "separate-Difference/black-lower-right",
+          "wrong": 0,
+          "visits": 160
+        },
+        {
+          "id": "separate-Difference/black-below",
+          "wrong": 0,
+          "visits": 252
+        },
+        {
+          "id": "separate-Difference/black-above",
+          "wrong": 0,
+          "visits": 168
+        },
+        {
+          "id": "separate-Difference/left-paper",
+          "wrong": 0,
+          "visits": 288
+        },
+        {
+          "id": "separate-Difference/right-paper",
+          "wrong": 0,
+          "visits": 288
+        },
+        {
+          "id": "separate-Difference/top-paper",
+          "wrong": 0,
+          "visits": 528
+        },
+        {
+          "id": "flat-union/A-only",
+          "wrong": 0,
+          "visits": 320
+        },
+        {
+          "id": "flat-union/B-only",
+          "wrong": 0,
+          "visits": 192
+        },
+        {
+          "id": "flat-union/shared-overlap",
+          "wrong": 0,
+          "visits": 256
+        },
+        {
+          "id": "flat-union/A-upper-left",
+          "wrong": 0,
+          "visits": 240
+        },
+        {
+          "id": "flat-union/B-lower-right",
+          "wrong": 0,
+          "visits": 256
+        },
+        {
+          "id": "flat-union/black-upper-left",
+          "wrong": 0,
+          "visits": 240
+        },
+        {
+          "id": "flat-union/black-lower-right",
+          "wrong": 0,
+          "visits": 160
+        },
+        {
+          "id": "flat-union/black-below",
+          "wrong": 0,
+          "visits": 252
+        },
+        {
+          "id": "flat-union/black-above",
+          "wrong": 0,
+          "visits": 168
+        },
+        {
+          "id": "flat-union/left-paper",
+          "wrong": 0,
+          "visits": 288
+        },
+        {
+          "id": "flat-union/right-paper",
+          "wrong": 0,
+          "visits": 288
+        },
+        {
+          "id": "flat-union/top-paper",
+          "wrong": 0,
+          "visits": 528
+        },
+        {
+          "id": "flat-XOR/A-only",
+          "wrong": 0,
+          "visits": 320
+        },
+        {
+          "id": "flat-XOR/B-only",
+          "wrong": 0,
+          "visits": 192
+        },
+        {
+          "id": "flat-XOR/shared-overlap",
+          "wrong": 0,
+          "visits": 256
+        },
+        {
+          "id": "flat-XOR/A-upper-left",
+          "wrong": 0,
+          "visits": 240
+        },
+        {
+          "id": "flat-XOR/B-lower-right",
+          "wrong": 0,
+          "visits": 256
+        },
+        {
+          "id": "flat-XOR/black-upper-left",
+          "wrong": 0,
+          "visits": 240
+        },
+        {
+          "id": "flat-XOR/black-lower-right",
+          "wrong": 0,
+          "visits": 160
+        },
+        {
+          "id": "flat-XOR/black-below",
+          "wrong": 0,
+          "visits": 252
+        },
+        {
+          "id": "flat-XOR/black-above",
+          "wrong": 0,
+          "visits": 168
+        },
+        {
+          "id": "flat-XOR/left-paper",
+          "wrong": 0,
+          "visits": 288
+        },
+        {
+          "id": "flat-XOR/right-paper",
+          "wrong": 0,
+          "visits": 288
+        },
+        {
+          "id": "flat-XOR/top-paper",
+          "wrong": 0,
+          "visits": 528
+        },
+        {
+          "id": "orientation",
+          "wrong": 0,
+          "visits": 8
+        },
+        {
+          "id": "marker-paper",
+          "wrong": 0,
+          "visits": 16
+        }
+      ]
+    },
+    {
+      "id": "compound-fill-single-blend",
+      "engine": "pdfium",
+      "dpi": 144,
+      "page": 0,
+      "settings": {
+        "background": "white",
+        "annotations": "off",
+        "intent": "display",
+        "page_box": "CropBox falling back to MediaBox",
+        "physical_scale": "dpi/72 with declared page transform"
+      },
+      "input_sha256": "ae1d4b9f71394cc67ff8e591a5b3a9a15b47e966e998664fe4bdd53d954accd7",
+      "output": "references/compound-fill-single-blend-144-pdfium.png",
+      "sha256": "85d966a4040d239b63b2bea321c1927e6ee4dda17837d18369e04af87f6e6275",
+      "metadata": {
+        "engine": "PDFium",
+        "version": "153.0.7999.0",
+        "binding": "5.13.0",
+        "width": 1168,
+        "height": 272,
+        "rotation": "page-declared",
+        "pixels_per_canvas_unit": 2.0,
+        "authored_user_unit": 1
+      },
+      "visits": 51104,
+      "wrong": 0,
+      "regions": [
+        {
+          "id": "compound-Difference/A-only",
+          "wrong": 0,
+          "visits": 1280
+        },
+        {
+          "id": "compound-Difference/B-only",
+          "wrong": 0,
+          "visits": 768
+        },
+        {
+          "id": "compound-Difference/shared-overlap",
+          "wrong": 0,
+          "visits": 1024
+        },
+        {
+          "id": "compound-Difference/A-upper-left",
+          "wrong": 0,
+          "visits": 960
+        },
+        {
+          "id": "compound-Difference/B-lower-right",
+          "wrong": 0,
+          "visits": 1024
+        },
+        {
+          "id": "compound-Difference/black-upper-left",
+          "wrong": 0,
+          "visits": 960
+        },
+        {
+          "id": "compound-Difference/black-lower-right",
+          "wrong": 0,
+          "visits": 640
+        },
+        {
+          "id": "compound-Difference/black-below",
+          "wrong": 0,
+          "visits": 1008
+        },
+        {
+          "id": "compound-Difference/black-above",
+          "wrong": 0,
+          "visits": 672
+        },
+        {
+          "id": "compound-Difference/left-paper",
+          "wrong": 0,
+          "visits": 1152
+        },
+        {
+          "id": "compound-Difference/right-paper",
+          "wrong": 0,
+          "visits": 1152
+        },
+        {
+          "id": "compound-Difference/top-paper",
+          "wrong": 0,
+          "visits": 2112
+        },
+        {
+          "id": "separate-Difference/A-only",
+          "wrong": 0,
+          "visits": 1280
+        },
+        {
+          "id": "separate-Difference/B-only",
+          "wrong": 0,
+          "visits": 768
+        },
+        {
+          "id": "separate-Difference/shared-overlap",
+          "wrong": 0,
+          "visits": 1024
+        },
+        {
+          "id": "separate-Difference/A-upper-left",
+          "wrong": 0,
+          "visits": 960
+        },
+        {
+          "id": "separate-Difference/B-lower-right",
+          "wrong": 0,
+          "visits": 1024
+        },
+        {
+          "id": "separate-Difference/black-upper-left",
+          "wrong": 0,
+          "visits": 960
+        },
+        {
+          "id": "separate-Difference/black-lower-right",
+          "wrong": 0,
+          "visits": 640
+        },
+        {
+          "id": "separate-Difference/black-below",
+          "wrong": 0,
+          "visits": 1008
+        },
+        {
+          "id": "separate-Difference/black-above",
+          "wrong": 0,
+          "visits": 672
+        },
+        {
+          "id": "separate-Difference/left-paper",
+          "wrong": 0,
+          "visits": 1152
+        },
+        {
+          "id": "separate-Difference/right-paper",
+          "wrong": 0,
+          "visits": 1152
+        },
+        {
+          "id": "separate-Difference/top-paper",
+          "wrong": 0,
+          "visits": 2112
+        },
+        {
+          "id": "flat-union/A-only",
+          "wrong": 0,
+          "visits": 1280
+        },
+        {
+          "id": "flat-union/B-only",
+          "wrong": 0,
+          "visits": 768
+        },
+        {
+          "id": "flat-union/shared-overlap",
+          "wrong": 0,
+          "visits": 1024
+        },
+        {
+          "id": "flat-union/A-upper-left",
+          "wrong": 0,
+          "visits": 960
+        },
+        {
+          "id": "flat-union/B-lower-right",
+          "wrong": 0,
+          "visits": 1024
+        },
+        {
+          "id": "flat-union/black-upper-left",
+          "wrong": 0,
+          "visits": 960
+        },
+        {
+          "id": "flat-union/black-lower-right",
+          "wrong": 0,
+          "visits": 640
+        },
+        {
+          "id": "flat-union/black-below",
+          "wrong": 0,
+          "visits": 1008
+        },
+        {
+          "id": "flat-union/black-above",
+          "wrong": 0,
+          "visits": 672
+        },
+        {
+          "id": "flat-union/left-paper",
+          "wrong": 0,
+          "visits": 1152
+        },
+        {
+          "id": "flat-union/right-paper",
+          "wrong": 0,
+          "visits": 1152
+        },
+        {
+          "id": "flat-union/top-paper",
+          "wrong": 0,
+          "visits": 2112
+        },
+        {
+          "id": "flat-XOR/A-only",
+          "wrong": 0,
+          "visits": 1280
+        },
+        {
+          "id": "flat-XOR/B-only",
+          "wrong": 0,
+          "visits": 768
+        },
+        {
+          "id": "flat-XOR/shared-overlap",
+          "wrong": 0,
+          "visits": 1024
+        },
+        {
+          "id": "flat-XOR/A-upper-left",
+          "wrong": 0,
+          "visits": 960
+        },
+        {
+          "id": "flat-XOR/B-lower-right",
+          "wrong": 0,
+          "visits": 1024
+        },
+        {
+          "id": "flat-XOR/black-upper-left",
+          "wrong": 0,
+          "visits": 960
+        },
+        {
+          "id": "flat-XOR/black-lower-right",
+          "wrong": 0,
+          "visits": 640
+        },
+        {
+          "id": "flat-XOR/black-below",
+          "wrong": 0,
+          "visits": 1008
+        },
+        {
+          "id": "flat-XOR/black-above",
+          "wrong": 0,
+          "visits": 672
+        },
+        {
+          "id": "flat-XOR/left-paper",
+          "wrong": 0,
+          "visits": 1152
+        },
+        {
+          "id": "flat-XOR/right-paper",
+          "wrong": 0,
+          "visits": 1152
+        },
+        {
+          "id": "flat-XOR/top-paper",
+          "wrong": 0,
+          "visits": 2112
+        },
+        {
+          "id": "orientation",
+          "wrong": 0,
+          "visits": 32
+        },
+        {
+          "id": "marker-paper",
+          "wrong": 0,
+          "visits": 64
+        }
+      ]
+    },
+    {
+      "id": "compound-fill-single-blend",
+      "engine": "mupdf",
+      "dpi": 144,
+      "page": 0,
+      "settings": {
+        "background": "white",
+        "annotations": "off",
+        "intent": "display",
+        "page_box": "CropBox falling back to MediaBox",
+        "physical_scale": "dpi/72 with declared page transform"
+      },
+      "input_sha256": "ae1d4b9f71394cc67ff8e591a5b3a9a15b47e966e998664fe4bdd53d954accd7",
+      "output": "references/compound-fill-single-blend-144-mupdf.png",
+      "sha256": "48c8ba6df539417f27247a5272f103bbf23885de21db559e4394c2852c698f52",
+      "metadata": {
+        "engine": "MuPDF",
+        "version": "1.26.11",
+        "binding": "1.26.6",
+        "width": 1168,
+        "height": 272,
+        "rotation": "page-declared"
+      },
+      "visits": 51104,
+      "wrong": 0,
+      "regions": [
+        {
+          "id": "compound-Difference/A-only",
+          "wrong": 0,
+          "visits": 1280
+        },
+        {
+          "id": "compound-Difference/B-only",
+          "wrong": 0,
+          "visits": 768
+        },
+        {
+          "id": "compound-Difference/shared-overlap",
+          "wrong": 0,
+          "visits": 1024
+        },
+        {
+          "id": "compound-Difference/A-upper-left",
+          "wrong": 0,
+          "visits": 960
+        },
+        {
+          "id": "compound-Difference/B-lower-right",
+          "wrong": 0,
+          "visits": 1024
+        },
+        {
+          "id": "compound-Difference/black-upper-left",
+          "wrong": 0,
+          "visits": 960
+        },
+        {
+          "id": "compound-Difference/black-lower-right",
+          "wrong": 0,
+          "visits": 640
+        },
+        {
+          "id": "compound-Difference/black-below",
+          "wrong": 0,
+          "visits": 1008
+        },
+        {
+          "id": "compound-Difference/black-above",
+          "wrong": 0,
+          "visits": 672
+        },
+        {
+          "id": "compound-Difference/left-paper",
+          "wrong": 0,
+          "visits": 1152
+        },
+        {
+          "id": "compound-Difference/right-paper",
+          "wrong": 0,
+          "visits": 1152
+        },
+        {
+          "id": "compound-Difference/top-paper",
+          "wrong": 0,
+          "visits": 2112
+        },
+        {
+          "id": "separate-Difference/A-only",
+          "wrong": 0,
+          "visits": 1280
+        },
+        {
+          "id": "separate-Difference/B-only",
+          "wrong": 0,
+          "visits": 768
+        },
+        {
+          "id": "separate-Difference/shared-overlap",
+          "wrong": 0,
+          "visits": 1024
+        },
+        {
+          "id": "separate-Difference/A-upper-left",
+          "wrong": 0,
+          "visits": 960
+        },
+        {
+          "id": "separate-Difference/B-lower-right",
+          "wrong": 0,
+          "visits": 1024
+        },
+        {
+          "id": "separate-Difference/black-upper-left",
+          "wrong": 0,
+          "visits": 960
+        },
+        {
+          "id": "separate-Difference/black-lower-right",
+          "wrong": 0,
+          "visits": 640
+        },
+        {
+          "id": "separate-Difference/black-below",
+          "wrong": 0,
+          "visits": 1008
+        },
+        {
+          "id": "separate-Difference/black-above",
+          "wrong": 0,
+          "visits": 672
+        },
+        {
+          "id": "separate-Difference/left-paper",
+          "wrong": 0,
+          "visits": 1152
+        },
+        {
+          "id": "separate-Difference/right-paper",
+          "wrong": 0,
+          "visits": 1152
+        },
+        {
+          "id": "separate-Difference/top-paper",
+          "wrong": 0,
+          "visits": 2112
+        },
+        {
+          "id": "flat-union/A-only",
+          "wrong": 0,
+          "visits": 1280
+        },
+        {
+          "id": "flat-union/B-only",
+          "wrong": 0,
+          "visits": 768
+        },
+        {
+          "id": "flat-union/shared-overlap",
+          "wrong": 0,
+          "visits": 1024
+        },
+        {
+          "id": "flat-union/A-upper-left",
+          "wrong": 0,
+          "visits": 960
+        },
+        {
+          "id": "flat-union/B-lower-right",
+          "wrong": 0,
+          "visits": 1024
+        },
+        {
+          "id": "flat-union/black-upper-left",
+          "wrong": 0,
+          "visits": 960
+        },
+        {
+          "id": "flat-union/black-lower-right",
+          "wrong": 0,
+          "visits": 640
+        },
+        {
+          "id": "flat-union/black-below",
+          "wrong": 0,
+          "visits": 1008
+        },
+        {
+          "id": "flat-union/black-above",
+          "wrong": 0,
+          "visits": 672
+        },
+        {
+          "id": "flat-union/left-paper",
+          "wrong": 0,
+          "visits": 1152
+        },
+        {
+          "id": "flat-union/right-paper",
+          "wrong": 0,
+          "visits": 1152
+        },
+        {
+          "id": "flat-union/top-paper",
+          "wrong": 0,
+          "visits": 2112
+        },
+        {
+          "id": "flat-XOR/A-only",
+          "wrong": 0,
+          "visits": 1280
+        },
+        {
+          "id": "flat-XOR/B-only",
+          "wrong": 0,
+          "visits": 768
+        },
+        {
+          "id": "flat-XOR/shared-overlap",
+          "wrong": 0,
+          "visits": 1024
+        },
+        {
+          "id": "flat-XOR/A-upper-left",
+          "wrong": 0,
+          "visits": 960
+        },
+        {
+          "id": "flat-XOR/B-lower-right",
+          "wrong": 0,
+          "visits": 1024
+        },
+        {
+          "id": "flat-XOR/black-upper-left",
+          "wrong": 0,
+          "visits": 960
+        },
+        {
+          "id": "flat-XOR/black-lower-right",
+          "wrong": 0,
+          "visits": 640
+        },
+        {
+          "id": "flat-XOR/black-below",
+          "wrong": 0,
+          "visits": 1008
+        },
+        {
+          "id": "flat-XOR/black-above",
+          "wrong": 0,
+          "visits": 672
+        },
+        {
+          "id": "flat-XOR/left-paper",
+          "wrong": 0,
+          "visits": 1152
+        },
+        {
+          "id": "flat-XOR/right-paper",
+          "wrong": 0,
+          "visits": 1152
+        },
+        {
+          "id": "flat-XOR/top-paper",
+          "wrong": 0,
+          "visits": 2112
+        },
+        {
+          "id": "orientation",
+          "wrong": 0,
+          "visits": 32
+        },
+        {
+          "id": "marker-paper",
+          "wrong": 0,
+          "visits": 64
+        }
+      ]
+    },
+    {
+      "id": "compound-fill-single-blend",
+      "engine": "pdfjs",
+      "dpi": 144,
+      "page": 0,
+      "settings": {
+        "background": "white",
+        "annotations": "off",
+        "intent": "display",
+        "page_box": "CropBox falling back to MediaBox",
+        "physical_scale": "dpi/72 with declared page transform"
+      },
+      "input_sha256": "ae1d4b9f71394cc67ff8e591a5b3a9a15b47e966e998664fe4bdd53d954accd7",
+      "output": "references/compound-fill-single-blend-144-pdfjs.png",
+      "sha256": "dd579d76d2bfeeccf65153d463e12f178fe23aa4f239c6954d8ffd26bbbff040",
+      "metadata": {
+        "engine": "PDF.js",
+        "version": "6.5.438",
+        "build": "0a4153349",
+        "canvas": "@napi-rs/canvas1.1.1",
+        "runtime": "v24.22.3",
+        "backend": "Node Canvas, not native browser",
+        "width": 1168,
+        "height": 272,
+        "dpi": 144,
+        "page": 0,
+        "annotations": "off",
+        "intent": "display",
+        "background": "white",
+        "rotation": "page-declared",
+        "systemFonts": false,
+        "xfa": false,
+        "eval": false
+      },
+      "visits": 51104,
+      "wrong": 0,
+      "regions": [
+        {
+          "id": "compound-Difference/A-only",
+          "wrong": 0,
+          "visits": 1280
+        },
+        {
+          "id": "compound-Difference/B-only",
+          "wrong": 0,
+          "visits": 768
+        },
+        {
+          "id": "compound-Difference/shared-overlap",
+          "wrong": 0,
+          "visits": 1024
+        },
+        {
+          "id": "compound-Difference/A-upper-left",
+          "wrong": 0,
+          "visits": 960
+        },
+        {
+          "id": "compound-Difference/B-lower-right",
+          "wrong": 0,
+          "visits": 1024
+        },
+        {
+          "id": "compound-Difference/black-upper-left",
+          "wrong": 0,
+          "visits": 960
+        },
+        {
+          "id": "compound-Difference/black-lower-right",
+          "wrong": 0,
+          "visits": 640
+        },
+        {
+          "id": "compound-Difference/black-below",
+          "wrong": 0,
+          "visits": 1008
+        },
+        {
+          "id": "compound-Difference/black-above",
+          "wrong": 0,
+          "visits": 672
+        },
+        {
+          "id": "compound-Difference/left-paper",
+          "wrong": 0,
+          "visits": 1152
+        },
+        {
+          "id": "compound-Difference/right-paper",
+          "wrong": 0,
+          "visits": 1152
+        },
+        {
+          "id": "compound-Difference/top-paper",
+          "wrong": 0,
+          "visits": 2112
+        },
+        {
+          "id": "separate-Difference/A-only",
+          "wrong": 0,
+          "visits": 1280
+        },
+        {
+          "id": "separate-Difference/B-only",
+          "wrong": 0,
+          "visits": 768
+        },
+        {
+          "id": "separate-Difference/shared-overlap",
+          "wrong": 0,
+          "visits": 1024
+        },
+        {
+          "id": "separate-Difference/A-upper-left",
+          "wrong": 0,
+          "visits": 960
+        },
+        {
+          "id": "separate-Difference/B-lower-right",
+          "wrong": 0,
+          "visits": 1024
+        },
+        {
+          "id": "separate-Difference/black-upper-left",
+          "wrong": 0,
+          "visits": 960
+        },
+        {
+          "id": "separate-Difference/black-lower-right",
+          "wrong": 0,
+          "visits": 640
+        },
+        {
+          "id": "separate-Difference/black-below",
+          "wrong": 0,
+          "visits": 1008
+        },
+        {
+          "id": "separate-Difference/black-above",
+          "wrong": 0,
+          "visits": 672
+        },
+        {
+          "id": "separate-Difference/left-paper",
+          "wrong": 0,
+          "visits": 1152
+        },
+        {
+          "id": "separate-Difference/right-paper",
+          "wrong": 0,
+          "visits": 1152
+        },
+        {
+          "id": "separate-Difference/top-paper",
+          "wrong": 0,
+          "visits": 2112
+        },
+        {
+          "id": "flat-union/A-only",
+          "wrong": 0,
+          "visits": 1280
+        },
+        {
+          "id": "flat-union/B-only",
+          "wrong": 0,
+          "visits": 768
+        },
+        {
+          "id": "flat-union/shared-overlap",
+          "wrong": 0,
+          "visits": 1024
+        },
+        {
+          "id": "flat-union/A-upper-left",
+          "wrong": 0,
+          "visits": 960
+        },
+        {
+          "id": "flat-union/B-lower-right",
+          "wrong": 0,
+          "visits": 1024
+        },
+        {
+          "id": "flat-union/black-upper-left",
+          "wrong": 0,
+          "visits": 960
+        },
+        {
+          "id": "flat-union/black-lower-right",
+          "wrong": 0,
+          "visits": 640
+        },
+        {
+          "id": "flat-union/black-below",
+          "wrong": 0,
+          "visits": 1008
+        },
+        {
+          "id": "flat-union/black-above",
+          "wrong": 0,
+          "visits": 672
+        },
+        {
+          "id": "flat-union/left-paper",
+          "wrong": 0,
+          "visits": 1152
+        },
+        {
+          "id": "flat-union/right-paper",
+          "wrong": 0,
+          "visits": 1152
+        },
+        {
+          "id": "flat-union/top-paper",
+          "wrong": 0,
+          "visits": 2112
+        },
+        {
+          "id": "flat-XOR/A-only",
+          "wrong": 0,
+          "visits": 1280
+        },
+        {
+          "id": "flat-XOR/B-only",
+          "wrong": 0,
+          "visits": 768
+        },
+        {
+          "id": "flat-XOR/shared-overlap",
+          "wrong": 0,
+          "visits": 1024
+        },
+        {
+          "id": "flat-XOR/A-upper-left",
+          "wrong": 0,
+          "visits": 960
+        },
+        {
+          "id": "flat-XOR/B-lower-right",
+          "wrong": 0,
+          "visits": 1024
+        },
+        {
+          "id": "flat-XOR/black-upper-left",
+          "wrong": 0,
+          "visits": 960
+        },
+        {
+          "id": "flat-XOR/black-lower-right",
+          "wrong": 0,
+          "visits": 640
+        },
+        {
+          "id": "flat-XOR/black-below",
+          "wrong": 0,
+          "visits": 1008
+        },
+        {
+          "id": "flat-XOR/black-above",
+          "wrong": 0,
+          "visits": 672
+        },
+        {
+          "id": "flat-XOR/left-paper",
+          "wrong": 0,
+          "visits": 1152
+        },
+        {
+          "id": "flat-XOR/right-paper",
+          "wrong": 0,
+          "visits": 1152
+        },
+        {
+          "id": "flat-XOR/top-paper",
+          "wrong": 0,
+          "visits": 2112
+        },
+        {
+          "id": "orientation",
+          "wrong": 0,
+          "visits": 32
+        },
+        {
+          "id": "marker-paper",
+          "wrong": 0,
+          "visits": 64
+        }
+      ]
+    }
+  ],
+  "agreement": true
+}

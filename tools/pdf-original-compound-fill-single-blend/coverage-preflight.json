@@ -1,0 +1,43 @@
+{
+  "id": "ISO-COMPOUND-FILL-SINGLE-BLEND-01",
+  "primary": "ISO32000-1:2008 8.5.3.3.1-2;support11.3.5.2/Table136",
+  "status": "claimed-before-authoring",
+  "pin": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+  "gap": "The overlap of two same-orientation subpaths in one nonzero fill blends once as part of one painted region. Two separate white Difference fills on explicit black invert twice at the overlap. Flat union/XOR controls and endpoint arithmetic independently specify white/black. No fractional alpha,empty page backdrop,or winding math credit.",
+  "prior": [
+    {
+      "file": "tests/OneImage.Pdf.Tests/SpecTruth/GeometryTests.cs",
+      "sha": "73db589cb4cbc4031e3fe81fc30a223e97ebe435",
+      "assertion": "NonZeroWindingFillsOverlap uses Normal opaque black, so repeated opaque paint is invisible; EvenOddLeavesOverlapEmpty and opposite winding test different fill rules."
+    },
+    {
+      "file": "tests/OneImage.Pdf.Tests/SpecTruth/TransparencyTests.cs",
+      "sha": "80cbbdc404b382071e8365f090ea9fbc94283c47",
+      "assertion": "SeparableBlendMode(single rectangle) includes Difference; OverlappingTranslucentFillsAccumulate uses two fills. Neither exact witness blends same compound fill overlap."
+    },
+    {
+      "file": "tests/OneImage.Pdf.Tests/SpecTruth/StrokeTests.cs",
+      "sha": "1e847f6bd7c18eabf10a73ae886e765e893d2718",
+      "assertion": "SelfOverlappingStrokeIsPaintedOnce covers stroke; combined fill/stroke is separate implicit-group contract."
+    },
+    {
+      "file": "tools/mit-pdf-corpus/generate.py",
+      "sha": "2bec22ea083ea4eb6a54f64335e581bf1f3b813f",
+      "pin": "fc96ef968267bbdbcffc4d2ab638c4d20264ebdc",
+      "assertion": "Original40 blend-empty-backdrop uses separate Screen/ColorDodge rectangles; multiply-painted-backdrop uses one rectangle. No same compound-fill Difference overlap."
+    }
+  ],
+  "reference_routes": {
+    "pins_verified_before_authoring": true,
+    "pdfium": "153.0.7999.0/pypdfium2 5.13.0",
+    "mupdf": "1.26.11/PyMuPDF1.26.6",
+    "pdfjs": "6.5.438/build0a4153349/Canvas1.1.1",
+    "worker_source": "case Difference maps to Canvas difference; pinned source line40161",
+    "synthetic_backend_only": "Actual pinned Canvas nonzero compound white Difference over black gives white in overlap; two separate fills give black. No PDF input or rendering credit."
+  },
+  "mapping": {
+    "verified": false,
+    "credit": 0
+  },
+  "rights": "Original MIT flat geometry only; no borrowed/private/malformed/security/crash/exploit inputs."
+}

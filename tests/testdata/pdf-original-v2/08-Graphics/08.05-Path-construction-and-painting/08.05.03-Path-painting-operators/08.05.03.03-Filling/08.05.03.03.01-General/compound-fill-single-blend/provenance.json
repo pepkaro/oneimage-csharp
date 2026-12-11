@@ -1,0 +1,113 @@
+{
+  "summary": {
+    "id": "ISO-COMPOUND-FILL-SINGLE-BLEND-01",
+    "unique_originals": 1,
+    "reference_captures": 6,
+    "reference_visits": 191640,
+    "reference_wrong": 0,
+    "focused_unique_rows": 2,
+    "focused_pass": 2,
+    "product_visits": 63880,
+    "product_wrong": 0,
+    "analyzers": 5,
+    "diagnostics": 0,
+    "normal_project_CI": "Pending; separate normal-project failure not retried",
+    "scope": "A compound nonzero fill blends the combined inside region once; separate fills invert the overlap twice.",
+    "upstream_credit": "None; no exact pinned visual correspondence verified",
+    "new_font_or_decoder_credit": 0
+  },
+  "original": {
+    "bytes": 825,
+    "sha256": "ae1d4b9f71394cc67ff8e591a5b3a9a15b47e966e998664fe4bdd53d954accd7",
+    "license": "MIT",
+    "rights": "Independently authored original MIT PDF and flat union/XOR geometry; no fonts/images/private/copied assets."
+  },
+  "oracle_sha256": "22c2160607df0610b850eb0a453d584fc09b261e6fa40b7e1099cc60e33b6e1e",
+  "test_sha256": "87c52aa4a22e711c263dbe4150b9ef6a726406410061da8aa6dff91268fda51b",
+  "primary": {
+    "primary_pdf_sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+    "primary": "ISO32000-1:2008 8.5.3.3.1-2;support11.3.5.2/Table136",
+    "physical_pages_zero_based": [
+      143,
+      333
+    ],
+    "text_hashes": {
+      "143": "b0a41046a362d03eab11bababc672b0280c800b8ea6ea2e5233a8707a8f6b29c",
+      "333": "0c361559228b668208966de39174504adffec199f2a481f9b1b2fc217e52664a"
+    },
+    "rule": "One nonzero fill paints the combined inside region once, including same-orientation overlap. White Difference over explicit opaque black inverts it to white once; two separate white Difference fills invert the shared area twice back to black. Flat union/XOR controls fix literal endpoints.",
+    "legality": "PDF1.7;fourfiniteacyclicobjects;oneexactlengthstream;positive axisaligned rectangles;sameorientation;explicitopaqueDifferencewithca1CA1;completeordinarypaths;balancedqQ;no fonts/images/annotations/externalassets/partialalpha/repair/malformed/security/crash/exploitinput.",
+    "verified_before_capture": true
+  },
+  "expected": [
+    {
+      "dpi": 72,
+      "path": "expected-72.png",
+      "sha256": "21864cbd833ceece6754174a62864ec14ad2ed41b09d1efb75973dacba41e8c9",
+      "dimensions": [
+        584,
+        136
+      ],
+      "engine": "PDFium"
+    },
+    {
+      "dpi": 144,
+      "path": "expected-144.png",
+      "sha256": "85d966a4040d239b63b2bea321c1927e6ee4dda17837d18369e04af87f6e6275",
+      "dimensions": [
+        1168,
+        272
+      ],
+      "engine": "PDFium"
+    }
+  ],
+  "pins": {
+    "versions": {
+      "pdfium": "153.0.7999.0",
+      "pypdfium": "5.13.0",
+      "mupdf": "1.26.11",
+      "pymupdf": "1.26.6",
+      "pdfjs": "6.5.438",
+      "build": "0a4153349",
+      "canvas": "1.1.1",
+      "node": "24.22.3"
+    },
+    "hashes": [
+      {
+        "name": "libpdfium.so",
+        "sha256": "224f8ece41f7e35891f11c10073b7b7062d7a18e9ef870586162a85c46130f7d"
+      },
+      {
+        "name": "libmupdf.so.26.11",
+        "sha256": "2802c2bfedc5b2f4381d93dc2367c9987fa307fabc45c7a041d819c950cc5791"
+      },
+      {
+        "name": "pdfjs-dist/legacy/build/pdf.mjs",
+        "sha256": "2792b7c390ad6d5f4245d326b70deebbc990fa4bcac691412f6df886abb9e867"
+      },
+      {
+        "name": "pdfjs-dist/legacy/build/pdf.worker.mjs",
+        "sha256": "8336aabf764cb08c818555a2fd2545e4fed10837146de927564875c93b3c4f83"
+      },
+      {
+        "name": "@napi-rs/canvas-linux-x64-gnu/skia.linux-x64-gnu.node",
+        "sha256": "ef8a8b0c32ad747561d52d1a5961601ed8587b62eff30f4790afe749fc47d625"
+      }
+    ]
+  },
+  "settings": {
+    "page": 0,
+    "dpi": [
+      72,
+      144
+    ],
+    "box": "CropBox",
+    "background": "opaque white",
+    "annotations": "off",
+    "intent": "display"
+  },
+  "regression": "tests/OneImage.Pdf.Tests/CompoundFillSingleBlendTests.cs",
+  "reference_evidence": "tools/pdf-original-compound-fill-single-blend/reference-grading.json",
+  "product_evidence": "tools/pdf-original-compound-fill-single-blend/focused-accounting.json",
+  "limits": "Exact guarded interiors only; no whole-image equality, full upstream row, normal-project/CI pass, merge or release"
+}
