@@ -1,0 +1,59 @@
+{
+  "fonts": [
+    {
+      "file": "original-2048.ttf",
+      "sha256": "ade8261ece85c2ede406ceb6d9b1d880f588680d51cb964f4c8d9e1a8f09a916",
+      "unitsPerEm": 2048,
+      "advance_design": 1024,
+      "advance_PDF": 500,
+      "design_bbox": [
+        256,
+        256,
+        768,
+        1280
+      ],
+      "PDF_descriptor_bbox": [
+        125,
+        125,
+        375,
+        625
+      ],
+      "complete_tables": true,
+      "checksums": true,
+      "fsType": 0
+    },
+    {
+      "file": "original-1000.ttf",
+      "sha256": "05b0ef67c3769fb1d5acf87247f72b5154af429b0c0a54db3284506119b8ba1b",
+      "unitsPerEm": 1000,
+      "advance_design": 500,
+      "advance_PDF": 500,
+      "design_bbox": [
+        125,
+        125,
+        375,
+        625
+      ],
+      "PDF_descriptor_bbox": [
+        125,
+        125,
+        375,
+        625
+      ],
+      "complete_tables": true,
+      "checksums": true,
+      "fsType": 0
+    }
+  ],
+  "external_primary": [
+    {
+      "url": "https://learn.microsoft.com/en-us/typography/opentype/otspec190/head",
+      "rule": "unitsPerEm16..16384 valid;setsdesigncoordinategrid;2048poweroftwo"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/typography/opentype/otspec181/hmtx",
+      "rule": "advanceWidth and lsb in font designunits"
+    }
+  ],
+  "source_inspected_before_authoring": true
+}

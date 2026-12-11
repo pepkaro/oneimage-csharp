@@ -1,0 +1,45 @@
+{
+  "id": "ISO-TRUETYPE-DESIGN-UNITS-RASTER-01",
+  "primary": "ISO32000-1:2008 9.6.3,9.2.4,Table111 Widths;OpenType1.9 head/hmtx",
+  "status": "claimed-before-authoring",
+  "pin": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+  "gap": "Full original nonhinted simple TrueType2048 font normalizes visible outline while PDF width500 yields32pointadvance at64Tf; equivalent1000font,explicitTm andflatrectangles are controls.",
+  "prior": [
+    {
+      "file": "tests/OnePdf.Tests/Fonts/FontEmbeddingTests.cs",
+      "pin": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+      "blob": "9d60f2176bb0ac14f7fd6101e9946fd229829ea9",
+      "assertion": "Valid font reader branch asserts UnitsPerEm2048 and normalized advance667; generic normalization already covered,no new numeric/reader credit. No borrowed asset opened."
+    },
+    {
+      "file": "tests/OnePdf.Tests/PdfFonts/TinyTrueType.cs",
+      "blob": "961c30f8bc6fc5e59b7038f7cbac0bb01f073e7b",
+      "assertion": "head unitsPerEm1000; ordinary PdfFontTests outline matrix0.001"
+    },
+    {
+      "prs": [
+        234,
+        244,
+        245
+      ],
+      "assertion": "Exact owned font generator assertions use unitsPerEm1000. Bearing,kern,zeroadvance retain separate credit."
+    },
+    {
+      "file": "SpecTruth/TextPositionTests.cs",
+      "assertion": "Type3 and standardHelvetica,not independently measurable paired2048/1000TrueType outlines"
+    }
+  ],
+  "reference_routes": {
+    "pins_verified_before_authoring": true,
+    "pdfium": "153.0.7999.0/pypdfium2 5.13.0",
+    "mupdf": "1.26.11/PyMuPDF1.26.6",
+    "pdfjs": "6.5.438/build0a4153349/Canvas1.1.1/Node24.22.3",
+    "source": "Pinned FontRendererFactory reads head unitsPerEm and uses1/unitsPerEm matrix; ordinary full embeddedTrueType routes available in all engines."
+  },
+  "mapping": {
+    "verified": false,
+    "credit": 0
+  },
+  "scope": "Only paired2048/1000-font PDF raster normalization integration. No new font-reader/numeric/decoder,metrics,extraction or upstream visual credit.",
+  "rights": "Two original independently authored MIT geometric fonts and PDF/oracle;no system/copied/private assets."
+}

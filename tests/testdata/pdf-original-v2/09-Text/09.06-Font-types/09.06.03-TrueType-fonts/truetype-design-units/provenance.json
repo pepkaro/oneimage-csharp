@@ -1,0 +1,116 @@
+{
+  "summary": {
+    "id": "ISO-TRUETYPE-DESIGN-UNITS-RASTER-01",
+    "unique_originals": 1,
+    "reference_captures": 6,
+    "reference_visits": 144360,
+    "reference_wrong": 0,
+    "focused_unique_rows": 2,
+    "focused_pass": 2,
+    "product_visits": 48120,
+    "product_wrong": 0,
+    "analyzers": 5,
+    "diagnostics": 0,
+    "normal_project_CI": "Pending; separate normal-project failure not retried",
+    "scope": "TrueType 2048 design units normalize to PDF glyph space and match 1000-unit and literal flat controls.",
+    "upstream_credit": "None; no exact pinned visual correspondence verified",
+    "new_font_or_decoder_credit": 0
+  },
+  "original": {
+    "bytes": 3700,
+    "sha256": "449604ce7db0a82a35731a9d98088077fb3f3fdd52a9d6a94ed59fa84261f473",
+    "license": "MIT",
+    "rights": "Two independently authored MIT full geometric TrueType fonts,ordinary PDF andanalyticflatgeometry;no system,external,copied orprivatefont/PDFasset."
+  },
+  "oracle_sha256": "96872ca90ba35297e33f01646e81fc1c5e2b2d252a89f6a7a183b474b8457e00",
+  "test_sha256": "e4122539d81f3005f050f3749cd60d8857f964090d109645de4708aa2a797594",
+  "primary": {
+    "primary_pdf_sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+    "primary": "ISO32000-1:2008 9.6.3,9.2.4/Table111 Widths;OpenType1.9 head/hmtx",
+    "physical_pages_zero_based": [
+      248,
+      262,
+      264
+    ],
+    "text_hashes": {
+      "248": "972fc44262d4d19e40e8384c80778a8ac893b75832dd9d7082b1c4889b623eae",
+      "262": "e69d8e3d214822f7a20d86bc8a671b0b7ad276a84ba2b2dd6ef7c71772fb562c",
+      "264": "4c7f4588a6a5e704153a544d08bc426ad81f10b7e7b11b2f9c9c473e0c70f5bc"
+    },
+    "rule": "PDF glyph coordinates and widths use1000units per textspaceunit. TrueType designunits scale by1000/unitsPerEm:2048program advance1024 becomesPDFwidth500; contour[256,256,768,1280] becomes[125,125,375,625]. At64Tf,ink[8,8,24,40],advance32. A complete1000unitfont andliteralgeometry independently control sameoutput.",
+    "legality": "PDF1.5,tenfiniteacyclicobjects,threeexactlengthstreams;two complete ordinary owned TrueType programs,valid bounded hmtx/glyf/cmap/head,unitsPerEm1000and2048,clockwiseclosedrectangles,fsType0;complete nonsymbolic WinAnsi dictionaries,width500matchingbothprograms afterunitnormalization,accuratePDFdescriptorin1000units. No malformed,repair,security,crash,exploit,private,borrowed orsystemfont input.",
+    "verified_before_capture": true
+  },
+  "expected": [
+    {
+      "dpi": 72,
+      "path": "expected-72.png",
+      "sha256": "e2e96b61a653dd63e7afc354f629656ba6e0288579ea99264d65aa2186332636",
+      "dimensions": [
+        576,
+        112
+      ],
+      "engine": "PDFium"
+    },
+    {
+      "dpi": 144,
+      "path": "expected-144.png",
+      "sha256": "ded7d97288e723ada5bc8f55f8dc06d131b664a07cd9b5084d2db31e17ec4e8a",
+      "dimensions": [
+        1152,
+        224
+      ],
+      "engine": "PDFium"
+    }
+  ],
+  "pins": {
+    "versions": {
+      "pdfium": "153.0.7999.0",
+      "pypdfium": "5.13.0",
+      "mupdf": "1.26.11",
+      "pymupdf": "1.26.6",
+      "pdfjs": "6.5.438",
+      "build": "0a4153349",
+      "canvas": "1.1.1",
+      "node": "24.22.3"
+    },
+    "hashes": [
+      {
+        "name": "libpdfium.so",
+        "sha256": "224f8ece41f7e35891f11c10073b7b7062d7a18e9ef870586162a85c46130f7d"
+      },
+      {
+        "name": "libmupdf.so.26.11",
+        "sha256": "2802c2bfedc5b2f4381d93dc2367c9987fa307fabc45c7a041d819c950cc5791"
+      },
+      {
+        "name": "pdfjs-dist/legacy/build/pdf.mjs",
+        "sha256": "2792b7c390ad6d5f4245d326b70deebbc990fa4bcac691412f6df886abb9e867"
+      },
+      {
+        "name": "pdfjs-dist/legacy/build/pdf.worker.mjs",
+        "sha256": "8336aabf764cb08c818555a2fd2545e4fed10837146de927564875c93b3c4f83"
+      },
+      {
+        "name": "@napi-rs/canvas-linux-x64-gnu/skia.linux-x64-gnu.node",
+        "sha256": "ef8a8b0c32ad747561d52d1a5961601ed8587b62eff30f4790afe749fc47d625"
+      }
+    ],
+    "node_binary_sha256": "a7ec1b37e6ff9d187e4198c5b6df9a4eb1c74dd31804fb3bac55cc4ceca1ac01"
+  },
+  "settings": {
+    "page": 0,
+    "dpi": [
+      72,
+      144
+    ],
+    "box": "CropBox",
+    "background": "opaque white",
+    "annotations": "off",
+    "intent": "display"
+  },
+  "regression": "tests/OneImage.Pdf.Tests/TrueTypeDesignUnitsTests.cs",
+  "reference_evidence": "tools/pdf-original-truetype-design-units/reference-grading.json",
+  "product_evidence": "tools/pdf-original-truetype-design-units/focused-accounting.json",
+  "limits": "Exact guarded interiors only; no whole-image equality, full upstream row, normal-project/CI pass, merge or release"
+}

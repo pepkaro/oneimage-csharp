@@ -1,0 +1,34 @@
+{
+  "pdf_bytes": 3700,
+  "pdf_sha256": "449604ce7db0a82a35731a9d98088077fb3f3fdd52a9d6a94ed59fa84261f473",
+  "oracle_sha256": "96872ca90ba35297e33f01646e81fc1c5e2b2d252a89f6a7a183b474b8457e00",
+  "test_sha256": "e4122539d81f3005f050f3749cd60d8857f964090d109645de4708aa2a797594",
+  "guards": 42,
+  "visits72": 9624,
+  "font_hashes": {
+    "original-1000.ttf": "05b0ef67c3769fb1d5acf87247f72b5154af429b0c0a54db3284506119b8ba1b",
+    "original-2048.ttf": "ade8261ece85c2ede406ceb6d9b1d880f588680d51cb964f4c8d9e1a8f09a916"
+  },
+  "wrong_models": {
+    "assume-1000-design-units": {
+      "wrong72": 1364,
+      "wrong144": 5469,
+      "scaling": "independently sampled continuous analytic rectangles at both resolutions"
+    },
+    "normalize-twice": {
+      "wrong72": 588,
+      "wrong144": 2376,
+      "scaling": "independently sampled continuous analytic rectangles at both resolutions"
+    },
+    "use-raw-design-advance": {
+      "wrong72": 576,
+      "wrong144": 2304,
+      "scaling": "independently sampled continuous analytic rectangles at both resolutions"
+    },
+    "omit-glyph": {
+      "wrong72": 576,
+      "wrong144": 2304,
+      "scaling": "independently sampled continuous analytic rectangles at both resolutions"
+    }
+  }
+}
