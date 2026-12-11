@@ -1,0 +1,117 @@
+{
+  "summary": {
+    "id": "ISO-TENSOR-FLAG3-BOTTOM-EDGE-01",
+    "unique_originals": 1,
+    "reference_captures": 6,
+    "reference_visits": 356160,
+    "reference_wrong": 0,
+    "focused_unique_rows": 2,
+    "focused_pass": 2,
+    "product_visits": 118720,
+    "product_wrong": 0,
+    "analyzers": 5,
+    "diagnostics": 0,
+    "normal_project_CI": "Pending; separate normal-project failure not retried",
+    "scope": "A complete Type7 flag3 continuation reuses the specified previous bottom edge; geometry matches explicitflag0 and flatcontrols.",
+    "upstream_credit": "None; no exact pinned visual correspondence verified",
+    "new_font_or_decoder_credit": 0
+  },
+  "original": {
+    "bytes": 1111,
+    "sha256": "a2de038fb2c48e13299afb2b36e30bf55915184753f74a159f9f447357d9e73a",
+    "license": "MIT",
+    "rights": "Independently authored original MIT tensor controlnet,raw complete mesh records,PDF and flat geometry; no external/private/copied assets."
+  },
+  "oracle_sha256": "3b62eb419e940d0acc7c76595960243081a20af15f5e41266d5f3addd9cc630e",
+  "test_sha256": "a7599ee8d021c5aa5dadb60c324301003dd9eefc51f058fdcc9db36b1e705f59",
+  "primary": {
+    "primary_pdf_sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+    "primary": "ISO32000-1:2008 8.7.4.5.8/Table86",
+    "physical_pages_zero_based": [
+      205,
+      206,
+      207,
+      208
+    ],
+    "text_hashes": {
+      "205": "e1d7af775bf480e8e9c70ec1896aef5bbd3adeb83aaf3b88a4a411a8d905dbdf",
+      "206": "32f16c7b41409005164fde3d78e9d7b76f5502767213015853c89be978195700",
+      "207": "59859e4b07f76aa1201f4586f009056dd6205e13fc54459d7bd5a398f3bc6f7e",
+      "208": "b224c5fe9ca85e397ac94015d4e08892c19583a213e981b47eea995658d6204e"
+    },
+    "rule": "Type7 flag3 implicitly reuses previous p30,p20,p10,p00 as new p00,p01,p02,p03 and previous c30,c00 as newc00,c03;12remainingcontrolpointsand2colorsfollow. The new affine patch below the old one matches two explicitflag0 records and an independently filledrectangle. Constantblackcornersonly,noFunction.",
+    "legality": "PDF1.7;sixfiniteacyclicobjects;threeexactlengthstreams;rawcomplete8bitmeshrecords;subject0+3length64,control0+0length74;allcoords24..120finite;nondegenerateaffinebicubicpatchesJacobian+3456and-3456;validDeviceGray0corners;balancedqQ;no font/image/annotation/private/copied/malformed/security/crash/exploitinputs.",
+    "verified_before_capture": true
+  },
+  "expected": [
+    {
+      "dpi": 72,
+      "path": "expected-72.png",
+      "sha256": "7246cbb9584582ea71e4465c5e40eb0f54f8e69143960e8bfe592daace1bf077",
+      "dimensions": [
+        432,
+        152
+      ],
+      "engine": "PDFium"
+    },
+    {
+      "dpi": 144,
+      "path": "expected-144.png",
+      "sha256": "4bd18dd3f53d2e83c7fd3f02c34ee073e2a2da89f1d763250badc0c87e51b22c",
+      "dimensions": [
+        864,
+        304
+      ],
+      "engine": "PDFium"
+    }
+  ],
+  "pins": {
+    "versions": {
+      "pdfium": "153.0.7999.0",
+      "pypdfium": "5.13.0",
+      "mupdf": "1.26.11",
+      "pymupdf": "1.26.6",
+      "pdfjs": "6.5.438",
+      "build": "0a4153349",
+      "canvas": "1.1.1",
+      "node": "24.22.3"
+    },
+    "hashes": [
+      {
+        "name": "libpdfium.so",
+        "sha256": "224f8ece41f7e35891f11c10073b7b7062d7a18e9ef870586162a85c46130f7d"
+      },
+      {
+        "name": "libmupdf.so.26.11",
+        "sha256": "2802c2bfedc5b2f4381d93dc2367c9987fa307fabc45c7a041d819c950cc5791"
+      },
+      {
+        "name": "pdfjs-dist/legacy/build/pdf.mjs",
+        "sha256": "2792b7c390ad6d5f4245d326b70deebbc990fa4bcac691412f6df886abb9e867"
+      },
+      {
+        "name": "pdfjs-dist/legacy/build/pdf.worker.mjs",
+        "sha256": "8336aabf764cb08c818555a2fd2545e4fed10837146de927564875c93b3c4f83"
+      },
+      {
+        "name": "@napi-rs/canvas-linux-x64-gnu/skia.linux-x64-gnu.node",
+        "sha256": "ef8a8b0c32ad747561d52d1a5961601ed8587b62eff30f4790afe749fc47d625"
+      }
+    ]
+  },
+  "settings": {
+    "page": 0,
+    "dpi": [
+      72,
+      144
+    ],
+    "box": "CropBox",
+    "background": "opaque white",
+    "annotations": "off",
+    "intent": "display"
+  },
+  "regression": "tests/OneImage.Pdf.Tests/TensorFlagThreeContinuationTests.cs",
+  "reference_evidence": "tools/pdf-original-tensor-flag3-bottom-edge/reference-grading.json",
+  "product_evidence": "tools/pdf-original-tensor-flag3-bottom-edge/focused-accounting.json",
+  "limits": "Exact guarded interiors only; no whole-image equality, full upstream row, normal-project/CI pass, merge or release"
+}

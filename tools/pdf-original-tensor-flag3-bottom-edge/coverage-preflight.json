@@ -1,0 +1,45 @@
+{
+  "id": "ISO-TENSOR-FLAG3-BOTTOM-EDGE-01",
+  "primary": "ISO32000-1:2008 8.7.4.5.8/Table86",
+  "status": "claimed-before-authoring",
+  "oneimage_pin": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+  "onepdf_inspected_pin": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+  "gap": "Type7 flag3 reuses previous p30,p20,p10,p00 as new p00,p01,p02,p03, supplies12remainingpoints and2colors. A constantblack nondegenerate continuation below the first patch matches completeflag0 and flatrectanglecontrols.",
+  "prior": [
+    {
+      "pr": 218,
+      "head": "050ef4984f334581b6334973f7462162a84c6d1c",
+      "test_sha": "e9cf1862af302b7ec537108cfcbba1049b8630c1",
+      "author_core_sha": "c0ad73d13bb6c505994ef5b970c8c5182348ac99",
+      "assertion": "Exact original flags0,2; rightedge horizontaladjacentrectangle; no flag3 record."
+    },
+    {
+      "file": "tests/OnePdf.Tests/Shading/MeshShadingTests.cs",
+      "sha": "a8b91a686aeca1825d34ec7511aa7e6fbedad1aa",
+      "assertion": "Ordinary CoonsPatchesShareAnEdgeThroughTheFlag is Type6 flag1; TensorPatchInteriorPointsMoveTheSurface is one Type7 flag0. Those numeric/tessellation assertions retain credit; robustness cases were not selected or executed."
+    },
+    {
+      "pr": 217,
+      "assertion": "Type6 flag3 uses12pointCoonsrepresentation; not16pointType7continuation. Genericflag3edgeconcept not recredited."
+    },
+    {
+      "file": "tools/pdf-original-corpus-v2/cases.json",
+      "pin": "e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd",
+      "sha": "a9a09eee2bb2ce8d9184cc6e5e3f9003d6f85811",
+      "assertion": "Exact102view metadata contains no mesh/tensor case; not a claim about unseen assets."
+    }
+  ],
+  "reference_routes": {
+    "pins_verified_before_authoring": true,
+    "pdfium": "153.0.7999.0/pypdfium2 5.13.0",
+    "mupdf": "1.26.11/PyMuPDF1.26.6",
+    "pdfjs": "6.5.438/build0a4153349/Canvas1.1.1",
+    "source": "Pinned worker _decodeType7Shading has explicitcase3edgecoordinates andcolors; nativeType7route alreadyqualifiedin218."
+  },
+  "mapping": {
+    "verified": false,
+    "credit": 0
+  },
+  "scope": "Type7flag3geometry/recordconsumption only; no gradient/cornercolor/function/allflags/generictessellation/decoder/upstreamvisual credit.",
+  "rights": "Independently authored original MIT tensorcontrolnet,stream and flatgeometry; no external/private/copiedasset."
+}
