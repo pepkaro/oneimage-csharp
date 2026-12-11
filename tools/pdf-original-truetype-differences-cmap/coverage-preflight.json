@@ -1,0 +1,43 @@
+{
+  "id": "ISO-TRUETYPE-DIFFERENCES-CMAP-01",
+  "primary": "ISO32000-1:2008 9.6.6.4; support9.6.6.1/Table114,9.6.3",
+  "status": "claimed-before-authoring",
+  "pin": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+  "gap": "Code65 override /B in nonsymbolic simple TrueType selects Unicode U0042 through actual (3,1)cmap and paints GID2, with complete matching PDF/program metrics. Plain BB,explicit Tm and flat rectangles independently control selection and position; plain AA discriminates base encoding.",
+  "prior": [
+    {
+      "file": "tests/OnePdf.Tests/PdfFonts/PdfFontTests.cs",
+      "pin": "d813ec6ba9dd138f7d2a6f3b8f5a51dc9c5f4bc8",
+      "blob": "65e0e73ed933bdef643369b845b39227e4db3a26",
+      "assertions": "DifferencesWithUniNamesOddNamesAndSuffixes is Type1 Unicode; NonsymbolicTrueTypeMapsNamesThroughUnicodeCmapThenPost uses named WinAnsi with Unicode cmap and a separate Differences-only postOnly font with no cmap. No new generic name/Unicode/post fallback/parser credit."
+    },
+    {
+      "pr": 188,
+      "assertions": "Type3 indirect /L glyph name resolution, not TrueType cmap selection"
+    },
+    {
+      "pr": 245,
+      "assertions": "Exact owned geometric font with simple WinAnsi, no Differences; zero-advance rendering retains credit"
+    },
+    {
+      "file": "SpecTruth/TextPositionTests.cs",
+      "assertions": "Type3 CharProcs Differences, not TrueType mapping"
+    }
+  ],
+  "reference_routes": {
+    "pins_verified_before_authoring": true,
+    "pdfium": "153.0.7999.0/pypdfium2 5.13.0",
+    "mupdf": "1.26.11/PyMuPDF1.26.6",
+    "pdfjs": "6.5.438/build0a4153349/Canvas1.1.1",
+    "node": "24.22.3",
+    "node_sha256": "a7ec1b37e6ff9d187e4198c5b6df9a4eb1c74dd31804fb3bac55cc4ceca1ac01",
+    "source": "Pinned worker8336aabf... readCmapTable/checkAndRepair:33156-33210 uses Differences first, then base encoding, then glyph name to Unicode and (3,1)cmap. Native font routes already render the exact owned font."
+  },
+  "mapping": {
+    "verified": false,
+    "credit": 0
+  },
+  "scope": "Only Differences-to-Unicode-cmap glyph selection PDF raster integration; no generic parser/decoder, font design, metrics, extraction or upstream visual credit.",
+  "guideline": "Primary recommends no Differences for maximum TrueType portability, but explicitly specifies dictionary Differences behavior for nonsymbolic fonts. This fixture tests that prescribed legal reader path, not compliance with the portability recommendation.",
+  "rights": "MIT original geometric font reused byte-identically from published245; new independently authored PDF/flat geometry/oracle; no external font/assets."
+}

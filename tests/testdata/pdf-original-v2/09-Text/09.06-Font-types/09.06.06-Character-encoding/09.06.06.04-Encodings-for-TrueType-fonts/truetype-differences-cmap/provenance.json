@@ -1,0 +1,114 @@
+{
+  "summary": {
+    "id": "ISO-TRUETYPE-DIFFERENCES-CMAP-01",
+    "unique_originals": 1,
+    "reference_captures": 6,
+    "reference_visits": 154860,
+    "reference_wrong": 0,
+    "focused_unique_rows": 2,
+    "focused_pass": 2,
+    "product_visits": 51620,
+    "product_wrong": 0,
+    "analyzers": 5,
+    "diagnostics": 0,
+    "normal_project_CI": "Pending; separate normal-project failure not retried",
+    "scope": "A nonsymbolic TrueType Differences replacement selects B via its Unicode cmap and paints independent flat B geometry.",
+    "upstream_credit": "None; no exact pinned visual correspondence verified",
+    "new_font_or_decoder_credit": 0
+  },
+  "original": {
+    "bytes": 2574,
+    "sha256": "7cf39278f0d9f6212f83d90367410d3637f803107b3a0f60ecb5a8484af8b058",
+    "license": "MIT",
+    "rights": "Independent MIT geometric TrueType program reused byte-identically from published245; independently authored PDF, flat controls and oracle. No external/system/borrowed/private font or PDF assets."
+  },
+  "oracle_sha256": "f046c70f54d185cd07e54ecd9573cc817fe93320f2daedc159cf6720234e070e",
+  "test_sha256": "8be8763331b9c962704e1fc6e621875ec46a3d46f139a28b825c19a35743b167",
+  "primary": {
+    "primary_pdf_sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+    "primary": "ISO32000-1:2008 9.6.6.4; support9.6.6.1/Table114,9.6.3",
+    "physical_pages_zero_based": [
+      272,
+      273
+    ],
+    "text_hashes": {
+      "272": "3929977ca2d513b8f91a085be866d92b00a2fc968744ad0e6de646ff03864aed",
+      "273": "f8242e48ce3dd639698a7793c733213ca610349ea7cbe97f321680171d501eec"
+    },
+    "rule": "For a nonsymbolic simple TrueType font with dictionary Encoding, initialize from BaseEncoding and update from Differences; glyph name maps through Adobe Glyph List to Unicode,then (3,1)cmap selects glyph. Code65->/B->U0042->GID2. This prescribed reader behavior is explicit despite a portability recommendation to avoid overrides.",
+    "legality": "PDF1.5,eight finite acyclic objects,two exact length streams,embedded owned valid nonsymbolic TrueType font with(3,1)cmap,no repair. Differences65/B valid name/range; PDF width700 matches selected program glyphB. Plain WinAnsi controls complete widths600/700. No malformed/security/crash/exploit/private/copied inputs.",
+    "verified_before_capture": true
+  },
+  "expected": [
+    {
+      "dpi": 72,
+      "path": "expected-72.png",
+      "sha256": "dfa8ac54f8eb3dde0254253fd2e436fac9919545de7c52c3526daf037d6967f0",
+      "dimensions": [
+        824,
+        112
+      ],
+      "engine": "PDFium"
+    },
+    {
+      "dpi": 144,
+      "path": "expected-144.png",
+      "sha256": "ef594e9dff9db8f9b744ab5af6ed7e725ccf5e92baacf2e3008aeac71aa19d09",
+      "dimensions": [
+        1648,
+        224
+      ],
+      "engine": "PDFium"
+    }
+  ],
+  "pins": {
+    "versions": {
+      "pdfium": "153.0.7999.0",
+      "pypdfium": "5.13.0",
+      "mupdf": "1.26.11",
+      "pymupdf": "1.26.6",
+      "pdfjs": "6.5.438",
+      "build": "0a4153349",
+      "canvas": "1.1.1",
+      "node": "24.22.3"
+    },
+    "hashes": [
+      {
+        "name": "libpdfium.so",
+        "sha256": "224f8ece41f7e35891f11c10073b7b7062d7a18e9ef870586162a85c46130f7d"
+      },
+      {
+        "name": "libmupdf.so.26.11",
+        "sha256": "2802c2bfedc5b2f4381d93dc2367c9987fa307fabc45c7a041d819c950cc5791"
+      },
+      {
+        "name": "pdfjs-dist/legacy/build/pdf.mjs",
+        "sha256": "2792b7c390ad6d5f4245d326b70deebbc990fa4bcac691412f6df886abb9e867"
+      },
+      {
+        "name": "pdfjs-dist/legacy/build/pdf.worker.mjs",
+        "sha256": "8336aabf764cb08c818555a2fd2545e4fed10837146de927564875c93b3c4f83"
+      },
+      {
+        "name": "@napi-rs/canvas-linux-x64-gnu/skia.linux-x64-gnu.node",
+        "sha256": "ef8a8b0c32ad747561d52d1a5961601ed8587b62eff30f4790afe749fc47d625"
+      }
+    ],
+    "node_binary_sha256": "a7ec1b37e6ff9d187e4198c5b6df9a4eb1c74dd31804fb3bac55cc4ceca1ac01"
+  },
+  "settings": {
+    "page": 0,
+    "dpi": [
+      72,
+      144
+    ],
+    "box": "CropBox",
+    "background": "opaque white",
+    "annotations": "off",
+    "intent": "display"
+  },
+  "regression": "tests/OneImage.Pdf.Tests/TrueTypeDifferencesCmapTests.cs",
+  "reference_evidence": "tools/pdf-original-truetype-differences-cmap/reference-grading.json",
+  "product_evidence": "tools/pdf-original-truetype-differences-cmap/focused-accounting.json",
+  "limits": "Exact guarded interiors only; no whole-image equality, full upstream row, normal-project/CI pass, merge or release"
+}
