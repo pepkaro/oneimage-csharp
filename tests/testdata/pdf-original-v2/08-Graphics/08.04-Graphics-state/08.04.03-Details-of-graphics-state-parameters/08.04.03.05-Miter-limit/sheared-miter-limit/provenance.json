@@ -1,0 +1,113 @@
+{
+  "summary": {
+    "id": "ISO-SHEARED-MITER-USER-ANGLE-01",
+    "unique_originals": 1,
+    "reference_captures": 6,
+    "reference_visits": 29745,
+    "reference_wrong": 0,
+    "focused_unique_rows": 2,
+    "focused_pass": 2,
+    "product_visits": 9915,
+    "product_wrong": 0,
+    "analyzers": 5,
+    "diagnostics": 0,
+    "normal_project_CI": "Pending; separate normal-project failure not retried",
+    "scope": "The miter-limit threshold uses the user-space angle before applying shear.",
+    "upstream_credit": "None; no exact pinned visual correspondence verified",
+    "new_font_or_decoder_credit": 0
+  },
+  "original": {
+    "bytes": 879,
+    "sha256": "95e7cdac4c75514e461ecca66fb5e78f870fd5ea8ac63f57a69e4eff55d1d329",
+    "license": "MIT",
+    "rights": "Independently authored original MIT PDF and analytic flat polygons; no external font/image/private/copied asset."
+  },
+  "oracle_sha256": "23a2b3efb9b2b23b8ab44158a04b6620e541ec07d8e523cb6971658ae845c5e2",
+  "test_sha256": "153ed54f1b506b2ebf23fec4c971da4533a14077c0ffe38315e79f406a20a9d8",
+  "primary": {
+    "primary_pdf_sha256": "9de0ca9e8570d6209e8bd48a355be8eb6ec376acfc3fc3ae97cd8730351417ff",
+    "primary": "ISO32000-1:2008 8.4.3.5;support8.4.3.2,8.4.3.4,8.5.3.2",
+    "physical_pages_zero_based": [
+      132,
+      133
+    ],
+    "text_hashes": {
+      "132": "e1da21b3e36d00f12bf39f75bc0a4526ecf051854095f3fcf734b4d84091f7e4",
+      "133": "936f5c85a26bad4cd1752c2fdbe269ae5f28a0da580a51168925a9d8e553cf2b"
+    },
+    "rule": "Miter ratio1/sin(phi/2) uses the angle in user space. Rightangle ratio sqrt2 is between1.1 and2 before shear; transform the selected complete user-space stroke outline afterward. Deviceangleatan(.5) would have ratio4.3525, incorrectly beveling at M2.",
+    "legality": "PDF1.7;4finiteacyclicobjects;1exact-lengthstream;Resourcesempty;no fonts/images/annotations/patterns/externalassets;allstateoperatorsprecedepathconstruction;balancedqQ;nondegenerateopenstraightL;positivewidth48,miter1.1or2or10;finiteinvertibleshear determinant1;ordinaryconformingMITgeometry,no malformed/security/crash/exploit input.",
+    "verified_before_capture": true
+  },
+  "expected": [
+    {
+      "dpi": 72,
+      "path": "expected-72.png",
+      "sha256": "37fbdd8272dc42a10581d49fad579465f08376f16bf0088413de0e4759f775a6",
+      "dimensions": [
+        900,
+        320
+      ],
+      "engine": "PDFium"
+    },
+    {
+      "dpi": 144,
+      "path": "expected-144.png",
+      "sha256": "8798915ea1862a372cc6c5f80f7498a064942ae96f635709d43fd29b21f4abd6",
+      "dimensions": [
+        1800,
+        640
+      ],
+      "engine": "PDFium"
+    }
+  ],
+  "pins": {
+    "versions": {
+      "pdfium": "153.0.7999.0",
+      "pypdfium": "5.13.0",
+      "mupdf": "1.26.11",
+      "pymupdf": "1.26.6",
+      "pdfjs": "6.5.438",
+      "build": "0a4153349",
+      "canvas": "1.1.1",
+      "node": "24.22.3"
+    },
+    "hashes": [
+      {
+        "name": "libpdfium.so",
+        "sha256": "224f8ece41f7e35891f11c10073b7b7062d7a18e9ef870586162a85c46130f7d"
+      },
+      {
+        "name": "libmupdf.so.26.11",
+        "sha256": "2802c2bfedc5b2f4381d93dc2367c9987fa307fabc45c7a041d819c950cc5791"
+      },
+      {
+        "name": "pdfjs-dist/legacy/build/pdf.mjs",
+        "sha256": "2792b7c390ad6d5f4245d326b70deebbc990fa4bcac691412f6df886abb9e867"
+      },
+      {
+        "name": "pdfjs-dist/legacy/build/pdf.worker.mjs",
+        "sha256": "8336aabf764cb08c818555a2fd2545e4fed10837146de927564875c93b3c4f83"
+      },
+      {
+        "name": "@napi-rs/canvas-linux-x64-gnu/skia.linux-x64-gnu.node",
+        "sha256": "ef8a8b0c32ad747561d52d1a5961601ed8587b62eff30f4790afe749fc47d625"
+      }
+    ]
+  },
+  "settings": {
+    "page": 0,
+    "dpi": [
+      72,
+      144
+    ],
+    "box": "CropBox",
+    "background": "opaque white",
+    "annotations": "off",
+    "intent": "display"
+  },
+  "regression": "tests/OneImage.Pdf.Tests/ShearedMiterLimitTests.cs",
+  "reference_evidence": "tools/pdf-original-sheared-miter-limit/reference-grading.json",
+  "product_evidence": "tools/pdf-original-sheared-miter-limit/focused-accounting.json",
+  "limits": "Exact guarded interiors only; no whole-image equality, full upstream row, normal-project/CI pass, merge or release"
+}

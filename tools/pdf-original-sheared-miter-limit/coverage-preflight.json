@@ -1,0 +1,53 @@
+{
+  "id": "ISO-SHEARED-MITER-USER-ANGLE-01",
+  "primary": "ISO32000-1:2008 8.4.3.5;support8.4.3.2,8.4.3.4,8.5.3.2",
+  "status": "claimed-before-authoring",
+  "oneimage_pin": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+  "gap": "The interior90degree user angle has miter ratio sqrt2 before CTM shear[1,0,-2,1]. M2 retains miter while M1.1 bevels; measuring the transformed angle would incorrectly bevel M2. Direct bevel/M10/independent filled polygons are controls.",
+  "prior": [
+    {
+      "path": "tests/OneImage.Pdf.Tests/SpecTruth/StrokeTests.cs",
+      "sha": "1e847f6bd7c18eabf10a73ae886e765e893d2718",
+      "assertion": "MiterLimit1.4,1.5,10 at identity right-angle; NonUniformScaleWidensTheStroke has isolated straight strokes, no threshold under shear."
+    },
+    {
+      "path": "tools/pdf-original-corpus-v2/joins/generate.py",
+      "sha": "a75106e4485d0583ab067cfc9b14c7766547c3b9",
+      "pin": "e50bf0bd6d37a0b92fa8e082b02d760a0b2765dd",
+      "assertion": "Three joins all use identity CTM,90degree corner,M10."
+    },
+    {
+      "pr": 171,
+      "assertion": "Sheared finite butt cap has no join; width/cap transform credit retained."
+    },
+    {
+      "pr": 173,
+      "assertion": "LJ0 vsomission;M10 fixed; no threshold."
+    },
+    {
+      "pr": 233,
+      "assertion": "Text j0 vsj2;M10 sqrt5 wellawaythreshold; userangle threshold not asserted."
+    }
+  ],
+  "source_route": {
+    "path": "src/OneImage.Pdf/Render/CanvasDevice.cs",
+    "pin": "eb47d5a0155bdb38f6fc7b08a5fa7279fd004a12",
+    "lines": "StrokeUserPath constructs user outline using miterlimit then transforms; no source change."
+  },
+  "screened": [
+    {
+      "candidate": "Axial shading Function array one scalar per color component",
+      "clause": "8.7.4.5.3",
+      "status": "exact-covered-skip-no-fixture",
+      "source": "tests/OneImage.Pdf.Tests/SpecTruth/ShadingTests.cs",
+      "sha": "3d3d10cf27ae8c1e0270cfb7ba35d190b6464c8f",
+      "assertion": "FunctionArrayGivesOneComponentEach lines184-188 evaluates actual RGB shading(t,1-t,.5); no new scalararray credit."
+    }
+  ],
+  "mapping": {
+    "verified": false,
+    "credit": 0
+  },
+  "scope": "User-space miter-threshold selection under invertible shear only; no new basic join,thresholdmath,stroke transform or upstream-suite credit.",
+  "rights": "Original MIT finite flat PDF, no fonts/images/borrowed/private assets."
+}
